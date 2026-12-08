@@ -2,7 +2,7 @@ import { AppStoreServerAPIClient, SignedDataVerifier, Environment, APIException,
 import { Buffer } from 'node:buffer';
 import { ROOTS } from './roots.js';
 import { validateTransaction, unavailable, invalid, UUID } from './core.js';
-const BUNDLE='com.kiko.app';
+const BUNDLE='com.kiko.travelcommunity';
 export function appleService(env, {makeVerifier,makeClient} = {}) {
  const id=env('APPLE_APP_ID');
  const ready=!!(id&&/^[1-9]\d*$/.test(id)&&Number.isSafeInteger(Number(id))&&env('APPLE_IAP_KEY_ID')&&env('APPLE_IAP_ISSUER_ID')&&env('APPLE_IAP_PRIVATE_KEY'));

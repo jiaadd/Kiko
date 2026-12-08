@@ -1,0 +1,13 @@
+{
+  "codemagic.yaml": "dced03b5fb495b484a7237b1224f4caa5e1fa83d75162ae79881eb3c7173dcf2",
+  "Kiko.xcodeproj/project.pbxproj": "4178527133ab17804a58b7497fc74fd464945095549af66a799c9586d425817b",
+  "Kiko/Resources/Info.plist": "fa42d48bc91e3c78a47a780a56f5c98df3c9d979757c0ce6e47e2b31d185a5dd",
+  "scripts/generate_project.rb": "49bdcfecc278aaa32f2c548fa402928ae064d9930e5b99b623dc7a75d1f9bb3b",
+  "scripts/check_project.rb": "5ef60698ae08cbd0030a04f8415d4ab45219147019f23c678222f5984d24d059",
+  "config/commerce/diamond-products.json": "ec2d6a5f00b63d90aa629428a10bf126176357891be77491b0e38ed3ee88fabe",
+  "supabase/functions/commerce/apple.js": "4b9d14c9c060888e2d321a5942b3b47a0017332c8b43b62b08f31e2159d51278",
+  "supabase/functions/commerce/core.js": "e87d9f37175ab0918d9766e27b8790690f764053d6fd3bb5c71dd5a7e8b63463",
+  "supabase/functions/push/provider.js": "1a1e6f8b802bfff6ff7abed0ba4b223ef67087658ccc89d7c1040c75127b9530",
+  "supabase/tests/commerce_test.js": "f3fbad7fb7d3facd1f84f75640a6e1f6e65dd314b97030e5f8891c47c93cabd7",
+  "supabase/tests/push_test.js": "1033683bd116a3286b7ae81853dd4627aab0f79fe7237939e7d516121dd0f3e8"
+}

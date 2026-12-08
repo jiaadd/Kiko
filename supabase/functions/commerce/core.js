@@ -16,7 +16,7 @@ export function validateRequest(b){
  }
 }
 export function validateTransaction(tx,id,environment){
- if(!tx||typeof id!=='string'||!DIGITS.test(id)||tx.transactionId!==id||!UUID.test(tx.appAccountToken??'')||typeof tx.productId!=='string'||!tx.productId.length||tx.quantity!==1||tx.type!=='Consumable'||tx.bundleId!=='com.kiko.app'||tx.environment!==environment||!Number.isSafeInteger(tx.signedDate)||tx.signedDate<=0|| (tx.revocationDate!==undefined&&(!Number.isSafeInteger(tx.revocationDate)||tx.revocationDate<=0))) unavailable('verification_pending');
+ if(!tx||typeof id!=='string'||!DIGITS.test(id)||tx.transactionId!==id||!UUID.test(tx.appAccountToken??'')||typeof tx.productId!=='string'||!tx.productId.length||tx.quantity!==1||tx.type!=='Consumable'||tx.bundleId!=='com.kiko.travelcommunity'||tx.environment!==environment||!Number.isSafeInteger(tx.signedDate)||tx.signedDate<=0|| (tx.revocationDate!==undefined&&(!Number.isSafeInteger(tx.revocationDate)||tx.revocationDate<=0))) unavailable('verification_pending');
 }
 function decode(s){return JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(s.replaceAll('-','+').replaceAll('_','/').padEnd(Math.ceil(s.length/4)*4,'=')),c=>c.charCodeAt(0))));}
 function validKey(v,kind){if(typeof v!=='string')return false;if(v.startsWith(kind==='public'?'sb_publishable_':'sb_secret_'))return v.length>20;try{return decode(v.split('.')[1]).role===(kind==='public'?'anon':'service_role');}catch{return false;}}

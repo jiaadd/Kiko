@@ -1,0 +1,13 @@
+{
+  "runner": "official isolated Deno 2.9.6, frozen existing commerce lockfile",
+  "command": "deno test --frozen-lockfile --config supabase/functions/commerce/deno.json supabase/tests/commerce_test.js supabase/tests/push_test.js",
+  "exit_code": 0,
+  "commerce_tests": 17,
+  "push_tests": 12,
+  "passed": 29,
+  "failed": 0,
+  "real_apple_purchase": false,
+  "real_push_sent": false,
+  "deployment": false,
+  "observed_tool_chunk": "a2192f"
+}

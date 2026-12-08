@@ -1,0 +1,30 @@
+{
+  "yaml_schema": "pass",
+  "schema_source": "https://codemagic.io/codemagic-schema.json",
+  "scripts": [
+    {
+      "name": "Verify native iOS project configuration",
+      "bash_syntax": "pass"
+    },
+    {
+      "name": "Set up App Store signing",
+      "bash_syntax": "pass"
+    },
+    {
+      "name": "Set next App Store build number",
+      "bash_syntax": "pass"
+    },
+    {
+      "name": "Build signed IPA",
+      "bash_syntax": "pass"
+    }
+  ],
+  "native_preflight": "pass",
+  "archive_configuration": "Release",
+  "integration": "Kiko",
+  "apple_id": "6844414912",
+  "bundle_id": "com.kiko.travelcommunity",
+  "iap_products_unchanged": 8,
+  "local_native_build_run_install": false,
+  "remote_build_upload": false
+}

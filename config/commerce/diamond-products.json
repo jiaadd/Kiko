@@ -3,7 +3,7 @@
   "catalog_version": "2026-12-02-v1",
   "integration_status": "source_reviewed_backend_deployed_apple_configuration_pending",
   "app_id": "38404916",
-  "bundle_id": "com.kiko.app",
+  "bundle_id": "com.kiko.travelcommunity",
   "storekit_version": 1,
   "product_type": "consumable",
   "wallet_currency": "diamonds",

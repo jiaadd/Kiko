@@ -1,15 +1,22 @@
 # Task Plan: Kiko 攀岩社区改造与交付
 
 ## Goal
-2026-12-07 用户再次改为攀岩社区，以 `/Users/shangbao666/Desktop/图库-37/海外A面20 2/` 全部32张PNG为准。保留Kiko、com.kiko.app、现有8商品及原用户数据，取消直播；发布成功99 Coins，失败不扣。旧AI方向已由本轮取代。
+2026-12-07 用户再次改为攀岩社区，以 `/Users/shangbao666/Desktop/图库-37/海外A面20 2/` 全部32张PNG为准。保留Kiko、现有8商品及原用户数据，取消直播；发布成功99 Coins，失败不扣。旧AI方向已由本轮取代。2026-12-08用户为Apple ID 6844414912确认Bundle ID为com.kiko.travelcommunity，取代此前工程com.kiko.app。
 
 ## Next Step
-本轮26作品／11简介文案已在线替换并验证，83评论及媒体／社交／钱包不变。继续保留新版暂不安装要求；最新原生保留产物build/acceptance-20261208-inbox-return/Kiko.app。后续按用户新任务继续。
+本地 Codemagic 配置与 Bundle ID 同步已完成并验证；用户将改动推送到连接仓库后，可选择 kiko-ios-app-store。真实远端证书／集成权限及构建上传尚未验证。继续保留原生新版暂不安装要求；后端包名变更仅本地源码，真实 Apple 验单启用时需部署并配置 APPLE_APP_ID 6844414912。
 
 ## Current Phase
-Phase23 complete within database copy scope; public privacyv12 adds credits, legal bytes unchanged. No native changes/build/install in this round.
+Phase24 complete within local configuration/validation scope; no native build/run/install, remote CI build/upload or backend deployment.
 
 ## Phases
+
+### Phase24: Codemagic 原生打包与上传配置（2026-12-08）
+- [x] 识别原文件为 Unison／Runner 模板；核对 Kiko 共享 scheme、Release、签名与版本信息。
+- [x] 用户确认 Apple ID 6844414912 对应 com.kiko.travelcommunity；同步工程、生成／检查脚本、URL类型和本地服务端标识。
+- [x] 完成 Kiko 集成、原生工程路径、匹配签名资料、构建号、IPA 与 auth: integration 上传配置。
+- [x] 官方 Schema、4脚本语法、项目／plist检查通过；隔离元数据副本5构建号情况、受影响后端29回归通过。8商品逐项不变。
+- **Status:** complete for local configuration. No local native build/run/install, remote CI build/upload or backend deployment.
 
 ### Phase23: 内容文案与素材署名分离（2026-12-08）
 - [x] 用户截图定位，22资料／26作品／83评论备份；当前个人简介用户已手改，保留。

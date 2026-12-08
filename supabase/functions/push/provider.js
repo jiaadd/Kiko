@@ -33,7 +33,7 @@ export function createProvider({env=n=>Deno.env.get(n),now=Date.now,fetcher=fetc
    // Explicitly forbid HTTP/1 fallback. Hosted transport acceptance is outstanding.
    client??=clientFactory({http1:false,http2:true});
    const host=m.environment==='sandbox'?'https://api.sandbox.push.apple.com':'https://api.push.apple.com';
-   const r=await fetcher(`${host}/3/device/${m.token}`,{method:'POST',client,redirect:'error',signal:controller.signal,headers:{authorization:`bearer ${auth}`,'content-type':'application/json','apns-topic':'com.kiko.app','apns-push-type':'alert','apns-priority':'10','apns-expiration':String(Math.floor(expiry/1000)),'apns-collapse-id':m.event_id},body:JSON.stringify(notificationPayload(m.event_id))});
+   const r=await fetcher(`${host}/3/device/${m.token}`,{method:'POST',client,redirect:'error',signal:controller.signal,headers:{authorization:`bearer ${auth}`,'content-type':'application/json','apns-topic':'com.kiko.travelcommunity','apns-push-type':'alert','apns-priority':'10','apns-expiration':String(Math.floor(expiry/1000)),'apns-collapse-id':m.event_id},body:JSON.stringify(notificationPayload(m.event_id))});
    let body={};if(r.status!==200&&r.body){const reader=r.body.getReader();let size=0,parts=[];try{while(true){const x=await reader.read();if(x.done)break;size+=x.value.length;if(size>4096)throw new Error();parts.push(x.value);}const all=new Uint8Array(size);let off=0;for(const x of parts){all.set(x,off);off+=x.length;}body=JSON.parse(new TextDecoder().decode(all));}finally{void reader.cancel().catch(()=>{});}}
    else if(r.body)void r.body.cancel().catch(()=>{});
    return classifyResult(r.status,body);

@@ -47,7 +47,7 @@ Deno.test('testProviderPositivePayloadUsesFixedHostAndOriginalDeadline',async()=
  const p=createProvider({env,http2Supported:true,now:()=>1000,signAuthorization:async()=>'test-only-placeholder',clientFactory:o=>{options=o;return {close(){closed++;}};},fetcher:async(url,init)=>{seen.push([url,init]);return new Response(null,{status:200});}});
  assert(p.ready);const r=await p.send({event_id:E,token:'abcdef',environment:'sandbox',expires_at:new Date(300000).toISOString()},50000);
  assert(r.outcome==='accepted'&&seen.length===1);assert(seen[0][0]==='https://api.sandbox.push.apple.com/3/device/abcdef');
- assert(options.http1===false&&options.http2===true);const i=seen[0][1];assert(i.headers['apns-topic']==='com.kiko.app'&&i.headers['apns-expiration']==='300');assert(i.headers['apns-collapse-id']===E&&i.redirect==='error');assert(JSON.stringify(JSON.parse(i.body))===JSON.stringify(notificationPayload(E)));p.close();assert(closed===1);
+ assert(options.http1===false&&options.http2===true);const i=seen[0][1];assert(i.headers['apns-topic']==='com.kiko.travelcommunity'&&i.headers['apns-expiration']==='300');assert(i.headers['apns-collapse-id']===E&&i.redirect==='error');assert(JSON.stringify(JSON.parse(i.body))===JSON.stringify(notificationPayload(E)));p.close();assert(closed===1);
 });
 Deno.test('testColdDeniedPermissionUsesExactStatusVersionWithoutProvider',async()=>{
  const seen=[];const h=createHandler({env,providerReady:()=>false,fetcher:async(url,init)=>{if(String(url).endsWith('/user'))return Response.json({id:A});const p=JSON.parse(init.body);seen.push(p);return Response.json(p.p_action==='status'?{configured:false,registered:true,registration_id:B}:{unregistered:true});}});

@@ -1,0 +1,33 @@
+[
+  {
+    "command": [
+      "ruby",
+      "scripts/check_project.rb"
+    ],
+    "exit_code": 0,
+    "stdout": "Project structure OK: 65 app sources, 16 test sources; no build performed.\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "ruby",
+      "-c",
+      "scripts/generate_project.rb"
+    ],
+    "exit_code": 0,
+    "stdout": "Syntax OK\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "plutil",
+      "-lint",
+      "Kiko.xcodeproj/project.pbxproj",
+      "Kiko/Resources/Info.plist",
+      "Kiko/Resources/Kiko.entitlements"
+    ],
+    "exit_code": 0,
+    "stdout": "Kiko.xcodeproj/project.pbxproj: OK\nKiko/Resources/Info.plist: OK\nKiko/Resources/Kiko.entitlements: OK\n",
+    "stderr": ""
+  }
+]

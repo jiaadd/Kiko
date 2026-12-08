@@ -200,3 +200,16 @@ RemoteImageView previously cancelled, blanked and decoded full image on the main
 
 ## 2026-12-08 — Phase23 文案整理完成
 直接事务更新26正文＋11简介；用户手改Avery简介和其他自然简介保留，83评论不变。正文来源长链接移出，现有公开支持页／独立media-credits保留署名。14Node／8HTTP通过；22钱包、媒体、92赞、45关注不变。无原生修改／构建／安装。详见docs/内容文案整理-2026-12-08.md和content-copy/。
+
+
+## 2026-12-08 — Phase24 Codemagic 配置核对
+- 用户新放置 codemagic.yaml 尚未跟踪；当前 Git commit 74759f8，其他源码起始干净。模板为 Unison／Runner／com.unisonvocal.community，需改为根目录原生 Kiko.xcodeproj 与共享 Kiko scheme。
+- 当前 Debug／Release Bundle ID 为 com.kiko.app；历史提交文案为 com.kiko.travelcommunity。已异步询问 Apple ID 6844414912 对应的苹果实际记录，未擅自切换标识。
+- 官方发布文档确认 integrations.app_store_connect 配合集成同名 Kiko，publishing.app_store_connect.auth: integration 控制 IPA 上传；submit_to_testflight／submit_to_app_store 控制额外送审，false 不禁用上传。
+- 官方签名文档：environment.ios_signing 按 app_store＋Bundle ID 取 Codemagic 已配置证书和描述文件，xcode-project use-profiles 应用于工程；没有读取或配置远端账号私钥。
+- 模板版本号脚本将真实权限错误静默忽略，应改为失败即停，仅成功且返回空的首包场景从 1 开始。官方 CLI get-latest-build-number 同时读取 App Store 与 TestFlight。
+- 文档：https://docs.codemagic.io/yaml-publishing/app-store-connect/；https://docs.codemagic.io/yaml-code-signing/signing-ios/；Schema https://codemagic.io/codemagic-schema.json。
+
+- 用户已明确确认新苹果记录使用 com.kiko.travelcommunity；按此同步主程序／测试目标两配置、生成／检查脚本、URL类型、商品源表包名与本地 Apple 验单／APNs Topic。8SKU价格数量逐项不变，旧商品前缀和Keychain服务名保留。历史app_id38404916仍是非Apple编号；CI明确使用6844414912，后续服务端APPLE_APP_ID也应使用新值。
+- 最终官方Schema／4bash语法／native preflight／plist／Ruby结构（65+16源）通过；5种构建号情况实际agvtool仅改隔离元数据副本，通过。29受影响Deno回归（17commerce+12push）通过，无真实Apple交易／推送／服务端部署；后端新BID源码待真实验单配置时部署。原模板未确认收件人通知已移除。证据codemagic/与docs/codemagic-setup.md。
+- 已读取Supabase changelog；本轮不改SDK或Supabase API，相关breaking changes不适用。Deno不在PATH，临时目录只读工具搜索遇不存在／受限目录，npm也不在PATH；从官方npm平台包按SHA512校验获得隔离Deno2.9.6，未改项目依赖和锁文件。

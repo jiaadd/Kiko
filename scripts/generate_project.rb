@@ -88,12 +88,12 @@ end
 app.build_configurations.each do |config|
   config.build_settings['CODE_SIGN_ENTITLEMENTS'] = 'Kiko/Resources/Kiko.entitlements'
   config.build_settings['KIKO_PUSH_ENVIRONMENT'] = config.name == 'Debug' ? 'development' : 'production'
-  config.build_settings['PRODUCT_BUNDLE_IDENTIFIER'] = 'com.kiko.app'
+  config.build_settings['PRODUCT_BUNDLE_IDENTIFIER'] = 'com.kiko.travelcommunity'
   config.build_settings['INFOPLIST_FILE'] = 'Kiko/Resources/Info.plist'
   config.build_settings['GENERATE_INFOPLIST_FILE'] = 'NO'
 end
 tests.build_configurations.each do |config|
-  config.build_settings['PRODUCT_BUNDLE_IDENTIFIER'] = 'com.kiko.app.tests'
+  config.build_settings['PRODUCT_BUNDLE_IDENTIFIER'] = 'com.kiko.travelcommunity.tests'
   config.build_settings['GENERATE_INFOPLIST_FILE'] = 'YES'
   config.build_settings['TEST_HOST'] = '$(BUILT_PRODUCTS_DIR)/Kiko.app/Kiko'
   config.build_settings['BUNDLE_LOADER'] = '$(TEST_HOST)'

@@ -1,0 +1,49 @@
+{
+  "network": "stubbed App Store Connect command; no account contacted",
+  "metadata_versioning": "real agvtool on isolated project copies",
+  "passed": 5,
+  "failed": 0,
+  "native_build_run_install": false,
+  "cases": [
+    {
+      "case": "first-build",
+      "exit_code": 0,
+      "cf_bundle_version": "1",
+      "expected": true,
+      "stdout": "Using build number: 1\nSetting version of project Kiko to: \n    1.\n\nAlso setting CFBundleVersion key (assuming it exists)\n\nUpdating CFBundleVersion in Info.plist(s)...\n\nUpdated CFBundleVersion in \"Kiko.xcodeproj/../Kiko/Resources/Info.plist\" to 1\nCannot find \"Kiko.xcodeproj/../NO\"\nCannot find \"Kiko.xcodeproj/../YES\"\n\n\n",
+      "stderr": ""
+    },
+    {
+      "case": "existing-build",
+      "exit_code": 0,
+      "cf_bundle_version": "42",
+      "expected": true,
+      "stdout": "Using build number: 42\nSetting version of project Kiko to: \n    42.\n\nAlso setting CFBundleVersion key (assuming it exists)\n\nUpdating CFBundleVersion in Info.plist(s)...\n\nUpdated CFBundleVersion in \"Kiko.xcodeproj/../Kiko/Resources/Info.plist\" to 42\nCannot find \"Kiko.xcodeproj/../NO\"\nCannot find \"Kiko.xcodeproj/../YES\"\n\n\n",
+      "stderr": ""
+    },
+    {
+      "case": "ci-counter-ahead",
+      "exit_code": 0,
+      "cf_bundle_version": "100",
+      "expected": true,
+      "stdout": "Using build number: 100\nSetting version of project Kiko to: \n    100.\n\nAlso setting CFBundleVersion key (assuming it exists)\n\nUpdating CFBundleVersion in Info.plist(s)...\n\nUpdated CFBundleVersion in \"Kiko.xcodeproj/../Kiko/Resources/Info.plist\" to 100\nCannot find \"Kiko.xcodeproj/../NO\"\nCannot find \"Kiko.xcodeproj/../YES\"\n\n\n",
+      "stderr": ""
+    },
+    {
+      "case": "authorization-failure",
+      "exit_code": 17,
+      "cf_bundle_version": "$(CURRENT_PROJECT_VERSION)",
+      "expected": true,
+      "stdout": "",
+      "stderr": "Injected API authorization failure\n"
+    },
+    {
+      "case": "invalid-api-output",
+      "exit_code": 1,
+      "cf_bundle_version": "$(CURRENT_PROJECT_VERSION)",
+      "expected": true,
+      "stdout": "",
+      "stderr": "Expected numeric App Store and Codemagic build numbers.\n"
+    }
+  ]
+}

@@ -59,7 +59,7 @@ end
 app.build_configurations.each do |config|
   abort 'Push environment mismatch' unless config.build_settings['KIKO_PUSH_ENVIRONMENT'] == (config.name == 'Debug' ? 'development' : 'production')
   abort 'Push signing path mismatch' unless config.build_settings['CODE_SIGN_ENTITLEMENTS'] == 'Kiko/Resources/Kiko.entitlements'
-  abort 'Unexpected bundle identifier' unless config.build_settings['PRODUCT_BUNDLE_IDENTIFIER'] == 'com.kiko.app'
+  abort 'Unexpected bundle identifier' unless config.build_settings['PRODUCT_BUNDLE_IDENTIFIER'] == 'com.kiko.travelcommunity'
   abort 'Unexpected Swift mode' unless config.build_settings['SWIFT_VERSION'] == '5.0'
   abort 'Unexpected deployment target' unless config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] == '16.0'
 end

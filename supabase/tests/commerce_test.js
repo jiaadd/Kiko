@@ -3,7 +3,7 @@ import { strict as assert } from 'node:assert';
 import { validateRequest, validateTransaction, createHandler } from '../functions/commerce/core.js';
 import { appleService } from '../functions/commerce/apple.js';
 const token='11111111-1111-4111-8111-111111111111';
-const tx={transactionId:'123',appAccountToken:token,productId:'sku',quantity:1,type:'Consumable',bundleId:'com.kiko.app',environment:'Production',signedDate:1000};
+const tx={transactionId:'123',appAccountToken:token,productId:'sku',quantity:1,type:'Consumable',bundleId:'com.kiko.travelcommunity',environment:'Production',signedDate:1000};
 Deno.test('Apple verified fields: product/token/quantity/environment/type/id cannot be swapped',()=>{
  assert.doesNotThrow(()=>validateTransaction(tx,'123','Production'));
  for(const patch of [{transactionId:'124'},{appAccountToken:'owner'},{quantity:2},{type:'Auto-Renewable Subscription'},{environment:'Sandbox'},{bundleId:'other'},{productId:''},{signedDate:undefined}]) assert.throws(()=>validateTransaction({...tx,...patch},'123','Production'));

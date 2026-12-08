@@ -405,3 +405,13 @@ Implemented ten-file native change: actual-layout initial skeletons; same-view c
 
 ## 2026-12-08 — Phase23 文案整理完成
 直接事务更新26正文＋11简介；用户手改Avery简介和其他自然简介保留，83评论不变。正文来源长链接移出，现有公开支持页／独立media-credits保留署名。14Node／8HTTP通过；22钱包、媒体、92赞、45关注不变。无原生修改／构建／安装。详见docs/内容文案整理-2026-12-08.md和content-copy/。
+
+
+## 2026-12-08 — Phase24 Codemagic 开始
+用户授权配置本地 YAML，指定 Apple ID 6844414912、Kiko 集成和 auth: integration。先完成项目／scheme／签名核对，Bundle ID 待苹果记录确认。仅静态校验。resolve-plan-dir.sh 无执行位改用 bash 成功；官方文档 .md 两次404，改用已正常打开的官方网页；组合 patch 末尾锚点失败、无业务文件写入，改为精确单文件 patch。
+
+
+## 2026-12-08 — Phase24 Codemagic 本地配置完成
+- 用户确认com.kiko.travelcommunity，取代旧工程BID。codemagic.yaml由Unison／Runner改为Kiko原生工程、Kiko集成、AppleID6844414912，app_store签名与auth: integration上传；false送审选项只保留手动送审，未禁用上传。版本脚本不再吞权限错误。
+- 同步生成／检查脚本、URL类型、商品源表包名和本地服务端标识；8SKU价格数量与Git原始版本一致。官方Schema／4脚本语法／工程65+16结构／plist通过，5版本号情况通过，29受影响Deno回归通过。
+- 未编译／运行／安装iOS；未触发远端构建、IPA上传、送审、后端部署或提交推送。后端BID源码在真实Apple验单配置时需部署，旧验收范围不扩大。证据codemagic/，配置说明docs/codemagic-setup.md。

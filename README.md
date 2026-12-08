@@ -1,6 +1,10 @@
 # Kiko
 
-English climbing and Lifestyle community. **Kiko** / **com.kiko.app** / UIKit / Swift 5 / iOS 16 / Supabase.
+English climbing and Lifestyle community. **Kiko** / **com.kiko.travelcommunity** / UIKit / Swift 5 / iOS 16 / Supabase.
+
+## Codemagic App Store build - 2026-12-08
+
+Root `codemagic.yaml` uses the `kiko-ios-app-store` workflow, `Kiko.xcodeproj`, the shared `Kiko` scheme, App Store Connect integration `Kiko` and Apple ID `6844414912`. Its `publishing.app_store_connect.auth: integration` uploads the signed IPA; review submission remains manual. [Configuration and validation scope](docs/codemagic-setup.md).
 
 ## Current product - 2026-12-08
 
@@ -52,7 +56,7 @@ Historical evidence only. Its retired native module was removed on December8; ea
 
 2026-12-03旧132项与前序176项测试已由当前187项测试取代，现包含协议、AI、加载优化、评论安全及Trip Planner相关修改。公开协议和支持网址已部署。用户本轮明确不做推送、自行打包，内购按原生Apple登录弹窗范围验收；不据此声称完成支付结算。邮件已实际收到并点击，不扩展为完整密码重设通过。用户已要求模块完成后直接继续，无需重复确认。
 
-工程入口：[Kiko.xcodeproj](/Users/shangbao666/Desktop/Project/Kiko/Kiko.xcodeproj)，Swift 5 / UIKit / iOS 16，Bundle ID `com.kiko.app`。用户误改签名已按要求恢复Automatic，Team/手动描述文件未指定；真机前需选择实际Apple团队。
+工程入口：[Kiko.xcodeproj](/Users/shangbao666/Desktop/Project/Kiko/Kiko.xcodeproj)，Swift 5 / UIKit / iOS 16，Bundle ID `com.kiko.travelcommunity`（2026-12-08按用户确认的苹果记录统一，取代旧工程 `com.kiko.app`）。本地Automatic签名未指定Team/手动描述文件；Codemagic由匹配的App Store签名文件配置工程。
 
 2026-12-04充值弹窗按用户标准验收通过：隔离测试包`im.seex.sao2`实际加载`neiku_30`（本次价格$4.99），成功拉起Apple账号/密码系统弹窗。正式商品表、包名和签名保持原配置；此记录仅覆盖弹窗范围，详见[充值弹窗验收](/Users/shangbao666/Desktop/Project/Kiko/docs/apple-commerce-setup.md)。
 
