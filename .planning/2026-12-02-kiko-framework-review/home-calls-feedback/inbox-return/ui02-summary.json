@@ -1,0 +1,42 @@
+{
+  "devicesAndConfigurations" : [
+    {
+      "device" : {
+        "architecture" : "x86_64",
+        "deviceId" : "5D4EB8A2-728A-4A44-8DA6-BA43B0EDF2C5",
+        "deviceName" : "Kiko Inbox Return QA",
+        "modelName" : "iPhone 17 Pro",
+        "osBuildNumber" : "23A8464",
+        "osVersion" : "26.0.1",
+        "platform" : "iOS Simulator"
+      },
+      "expectedFailures" : 0,
+      "failedTests" : 0,
+      "passedTests" : 1,
+      "skippedTests" : 0,
+      "testPlanConfiguration" : {
+        "configurationId" : "1",
+        "configurationName" : "Test Scheme Action"
+      }
+    }
+  ],
+  "environmentDescription" : "KikoInboxAcceptance · Built with macOS 15.8.1",
+  "expectedFailures" : 0,
+  "failedTests" : 0,
+  "finishTime" : 1796712206.175,
+  "passedTests" : 1,
+  "result" : "Passed",
+  "skippedTests" : 0,
+  "startTime" : 1796712098.134,
+  "statistics" : [
+
+  ],
+  "testFailures" : [
+
+  ],
+  "title" : "Test - KikoInboxAcceptance",
+  "topInsights" : [
+
+  ],
+  "totalTestCount" : 1
+}

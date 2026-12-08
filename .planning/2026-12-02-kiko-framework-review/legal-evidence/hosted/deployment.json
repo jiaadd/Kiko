@@ -1,0 +1,22 @@
+{
+  "project": "dmbxaalmrqnypjprlwbx",
+  "account": "公司账号",
+  "name": "privacy",
+  "status": "ACTIVE",
+  "version": 1,
+  "verify_jwt": false,
+  "files": [
+    {
+      "name": "privacy/index.js",
+      "exactMatch": true
+    },
+    {
+      "name": "privacy/core.js",
+      "exactMatch": true
+    },
+    {
+      "name": "privacy/documents.js",
+      "exactMatch": true
+    }
+  ]
+}

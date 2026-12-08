@@ -1,0 +1,799 @@
+{
+  "recorded_at": "2026-12-03T03:03:06.994Z",
+  "project_ref": "dmbxaalmrqnypjprlwbx",
+  "account": "公司账号",
+  "region": "ap-southeast-1",
+  "migration": {
+    "version": "20261203030026",
+    "name": "social_messages",
+    "source_sha256": "3ce37fc292fdb812d872d406a157b1c848adcf93df69b7e548d670a4fb8cef00",
+    "reviewed_local_filename": "20261203014240_social_messages.sql",
+    "current_local_filename": "20261203030026_social_messages.sql",
+    "rename_only_content_unchanged": true
+  },
+  "functions": [
+    {
+      "name": "community",
+      "id": "2414bcf4-4238-455b-ada7-941423418f93",
+      "version": 2,
+      "status": "ACTIVE",
+      "verify_jwt": false,
+      "platform_bundle_sha256": "c4733584f754544f570eb4ac19a5947b4b3ee9e72938ec644012166e22ba547c",
+      "deployed_source_equal_ignoring_trailing_newline": true,
+      "source_sha256": "922bf8035e353a3ac2ebc31cec105cef86839ba3c97be1e7280f032d5ca2f236"
+    },
+    {
+      "name": "social",
+      "id": "66c4b1c7-ea64-421a-8d49-05efd56e42a3",
+      "version": 1,
+      "status": "ACTIVE",
+      "verify_jwt": false,
+      "platform_bundle_sha256": "21ce78fe29d794c71668258e21b02ee276bbd8151620dc729dc94cdbc7d04df0",
+      "deployed_source_equal_ignoring_trailing_newline": true,
+      "source_sha256": "4fe237ecc558c988d61ff6815856f58189c93235ea73752892154adeea585cbc"
+    }
+  ],
+  "catalog_and_permissions": {
+    "bucket": {
+      "id": "kiko-social",
+      "mime": [
+        "image/jpeg"
+      ],
+      "public": false,
+      "max_bytes": 1048576
+    },
+    "counts": {
+      "users": 0,
+      "events": 0,
+      "videos": 0,
+      "objects": 0,
+      "wallets": 0,
+      "messages": 0,
+      "profiles": 0,
+      "destinations": 26,
+      "conversations": 0,
+      "notifications": 0
+    },
+    "tables": [
+      {
+        "rls": true,
+        "name": "profiles",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "account_rate_limits",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "destinations",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "short_videos",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "video_likes",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "video_saves",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "video_comments",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "content_reports",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "wallets",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "diamond_ledger",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "checkins",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "user_follows",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "user_blocks",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "social_conversations",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "social_messages",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "social_notifications",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "social_reads",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "social_uploads",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "social_reports",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "social_events",
+        "schema": "public"
+      }
+    ],
+    "permissions": {
+      "anon_rpc": false,
+      "service_rpc": true,
+      "anon_event_helper": false,
+      "authenticated_rpc": false,
+      "authenticated_name_update": true,
+      "authenticated_cover_update": false,
+      "authenticated_event_helper": true,
+      "authenticated_avatar_update": false,
+      "authenticated_events_insert": false,
+      "authenticated_events_select": true,
+      "authenticated_private_schema": false,
+      "authenticated_messages_select": false
+    },
+    "publication": [
+      {
+        "table": "social_events",
+        "schema": "public"
+      }
+    ],
+    "event_policy": [
+      {
+        "cmd": "SELECT",
+        "qual": "((user_id = ( SELECT auth.uid() AS uid)) AND ( SELECT social_event_session() AS social_event_session))",
+        "roles": [
+          "authenticated"
+        ],
+        "tablename": "social_events",
+        "permissive": "PERMISSIVE",
+        "policyname": "events_recipient_live",
+        "schemaname": "public",
+        "with_check": null
+      }
+    ],
+    "server_version": "17.12",
+    "profile_trigger": {
+      "config": [
+        "search_path=\"\""
+      ],
+      "definer": true,
+      "function": "social_profile_event"
+    }
+  },
+  "post_probe_counts": {
+    "users": 0,
+    "events": 0,
+    "ledger": 0,
+    "uploads": 0,
+    "wallets": 0,
+    "checkins": 0,
+    "messages": 0,
+    "profiles": 0,
+    "destinations": 26,
+    "conversations": 0,
+    "social_objects": 0,
+    "social_reports": 0
+  },
+  "issues": {
+    "issues": [
+      {
+        "id": "authenticated_security_definer_function_executable",
+        "title": "Signed-In Users Can Execute SECURITY DEFINER Function",
+        "description": "Detects `SECURITY DEFINER` functions that are callable by signed-in users. Revoke `EXECUTE`, switch the function to `SECURITY INVOKER`, or move it out of your exposed API schema if signed-in users should not call it.",
+        "severity": "warning",
+        "category": "security",
+        "source": "lint",
+        "docs_url": "https://supabase.com/docs/guides/database/database-linter?lint=0029_authenticated_security_definer_function_executable",
+        "affected_count": 1,
+        "affected": [
+          {
+            "id": "authenticated_security_definer_function_executable_public_social_event_session_",
+            "resource": {
+              "type": "function",
+              "name": "social_event_session()",
+              "schema": "public"
+            },
+            "detail": "Function `public.social_event_session()` can be executed by the `authenticated` role as a `SECURITY DEFINER` function via `/rest/v1/rpc/social_event_session`. Revoke `EXECUTE` or switch it to `SECURITY INVOKER` if that is not intentional.",
+            "severity": "warning"
+          }
+        ]
+      },
+      {
+        "id": "auth_db_connections_absolute",
+        "title": "Auth DB Connection Strategy is not Percentage",
+        "description": "Using a percentage based allocation connection strategy for Auth can help to improve the server's performance when increasing instance size.",
+        "severity": "info",
+        "category": "performance",
+        "source": "lint",
+        "docs_url": "https://supabase.com/docs/guides/deployment/going-into-prod",
+        "affected_count": 1,
+        "affected": [
+          {
+            "id": "auth_db_connections_absolute",
+            "resource": {
+              "type": "auth",
+              "name": "Auth",
+              "schema": null
+            },
+            "detail": "Your project's Auth server is configured to use at most 10 connections. Increasing the instance size without manually adjusting this number will not improve the performance of the Auth server. Switch to a percentage based connection allocation strategy instead.",
+            "severity": "info"
+          }
+        ]
+      },
+      {
+        "id": "rls_enabled_no_policy",
+        "title": "RLS Enabled No Policy",
+        "description": "Detects cases where row level security (RLS) has been enabled on a table but no RLS policies have been created.",
+        "severity": "info",
+        "category": "security",
+        "source": "lint",
+        "docs_url": "https://supabase.com/docs/guides/database/database-linter?lint=0008_rls_enabled_no_policy",
+        "affected_count": 18,
+        "affected": [
+          {
+            "id": "rls_enabled_no_policy_private_account_rate_limits",
+            "resource": {
+              "type": "table",
+              "name": "account_rate_limits",
+              "schema": "private"
+            },
+            "detail": "Table `private.account_rate_limits` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_checkins",
+            "resource": {
+              "type": "table",
+              "name": "checkins",
+              "schema": "private"
+            },
+            "detail": "Table `private.checkins` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_diamond_ledger",
+            "resource": {
+              "type": "table",
+              "name": "diamond_ledger",
+              "schema": "private"
+            },
+            "detail": "Table `private.diamond_ledger` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_social_reads",
+            "resource": {
+              "type": "table",
+              "name": "social_reads",
+              "schema": "private"
+            },
+            "detail": "Table `private.social_reads` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_social_reports",
+            "resource": {
+              "type": "table",
+              "name": "social_reports",
+              "schema": "private"
+            },
+            "detail": "Table `private.social_reports` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_social_uploads",
+            "resource": {
+              "type": "table",
+              "name": "social_uploads",
+              "schema": "private"
+            },
+            "detail": "Table `private.social_uploads` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_wallets",
+            "resource": {
+              "type": "table",
+              "name": "wallets",
+              "schema": "private"
+            },
+            "detail": "Table `private.wallets` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_public_content_reports",
+            "resource": {
+              "type": "table",
+              "name": "content_reports",
+              "schema": "public"
+            },
+            "detail": "Table `public.content_reports` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_public_destinations",
+            "resource": {
+              "type": "table",
+              "name": "destinations",
+              "schema": "public"
+            },
+            "detail": "Table `public.destinations` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_public_short_videos",
+            "resource": {
+              "type": "table",
+              "name": "short_videos",
+              "schema": "public"
+            },
+            "detail": "Table `public.short_videos` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_public_social_conversations",
+            "resource": {
+              "type": "table",
+              "name": "social_conversations",
+              "schema": "public"
+            },
+            "detail": "Table `public.social_conversations` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_public_social_messages",
+            "resource": {
+              "type": "table",
+              "name": "social_messages",
+              "schema": "public"
+            },
+            "detail": "Table `public.social_messages` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_public_social_notifications",
+            "resource": {
+              "type": "table",
+              "name": "social_notifications",
+              "schema": "public"
+            },
+            "detail": "Table `public.social_notifications` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_public_user_blocks",
+            "resource": {
+              "type": "table",
+              "name": "user_blocks",
+              "schema": "public"
+            },
+            "detail": "Table `public.user_blocks` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_public_user_follows",
+            "resource": {
+              "type": "table",
+              "name": "user_follows",
+              "schema": "public"
+            },
+            "detail": "Table `public.user_follows` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_public_video_comments",
+            "resource": {
+              "type": "table",
+              "name": "video_comments",
+              "schema": "public"
+            },
+            "detail": "Table `public.video_comments` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_public_video_likes",
+            "resource": {
+              "type": "table",
+              "name": "video_likes",
+              "schema": "public"
+            },
+            "detail": "Table `public.video_likes` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_public_video_saves",
+            "resource": {
+              "type": "table",
+              "name": "video_saves",
+              "schema": "public"
+            },
+            "detail": "Table `public.video_saves` has RLS enabled, but no policies exist",
+            "severity": "info"
+          }
+        ]
+      },
+      {
+        "id": "unindexed_foreign_keys",
+        "title": "Unindexed foreign keys",
+        "description": "Identifies foreign key constraints without a covering index, which can impact database performance.",
+        "severity": "info",
+        "category": "performance",
+        "source": "lint",
+        "docs_url": "https://supabase.com/docs/guides/database/database-linter?lint=0001_unindexed_foreign_keys",
+        "affected_count": 6,
+        "affected": [
+          {
+            "id": "unindexed_foreign_keys_private_social_reads_social_reads_user_id_fkey",
+            "resource": {
+              "type": "table",
+              "name": "social_reads",
+              "schema": "private"
+            },
+            "detail": "Table `private.social_reads` has a foreign key `social_reads_user_id_fkey` without a covering index. This can lead to suboptimal query performance.",
+            "severity": "info"
+          },
+          {
+            "id": "unindexed_foreign_keys_private_social_reports_social_reports_author_id_fkey",
+            "resource": {
+              "type": "table",
+              "name": "social_reports",
+              "schema": "private"
+            },
+            "detail": "Table `private.social_reports` has a foreign key `social_reports_author_id_fkey` without a covering index. This can lead to suboptimal query performance.",
+            "severity": "info"
+          },
+          {
+            "id": "unindexed_foreign_keys_private_social_reports_social_reports_message_id_fkey",
+            "resource": {
+              "type": "table",
+              "name": "social_reports",
+              "schema": "private"
+            },
+            "detail": "Table `private.social_reports` has a foreign key `social_reports_message_id_fkey` without a covering index. This can lead to suboptimal query performance.",
+            "severity": "info"
+          },
+          {
+            "id": "unindexed_foreign_keys_private_social_uploads_social_uploads_conversation_id_fkey",
+            "resource": {
+              "type": "table",
+              "name": "social_uploads",
+              "schema": "private"
+            },
+            "detail": "Table `private.social_uploads` has a foreign key `social_uploads_conversation_id_fkey` without a covering index. This can lead to suboptimal query performance.",
+            "severity": "info"
+          },
+          {
+            "id": "unindexed_foreign_keys_public_social_notifications_social_notifications_actor_id_fkey",
+            "resource": {
+              "type": "table",
+              "name": "social_notifications",
+              "schema": "public"
+            },
+            "detail": "Table `public.social_notifications` has a foreign key `social_notifications_actor_id_fkey` without a covering index. This can lead to suboptimal query performance.",
+            "severity": "info"
+          },
+          {
+            "id": "unindexed_foreign_keys_public_social_notifications_social_notifications_video_id_fkey",
+            "resource": {
+              "type": "table",
+              "name": "social_notifications",
+              "schema": "public"
+            },
+            "detail": "Table `public.social_notifications` has a foreign key `social_notifications_video_id_fkey` without a covering index. This can lead to suboptimal query performance.",
+            "severity": "info"
+          }
+        ]
+      },
+      {
+        "id": "unused_index",
+        "title": "Unused Index",
+        "description": "Detects if an index has never been used and may be a candidate for removal.",
+        "severity": "info",
+        "category": "performance",
+        "source": "lint",
+        "docs_url": "https://supabase.com/docs/guides/database/database-linter?lint=0005_unused_index",
+        "affected_count": 23,
+        "affected": [
+          {
+            "id": "unused_index_private_social_reports_social_reports_rate",
+            "resource": {
+              "type": "table",
+              "name": "social_reports",
+              "schema": "private"
+            },
+            "detail": "Index `social_reports_rate` on table `private.social_reports` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_private_social_uploads_uploads_rate",
+            "resource": {
+              "type": "table",
+              "name": "social_uploads",
+              "schema": "private"
+            },
+            "detail": "Index `uploads_rate` on table `private.social_uploads` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_content_reports_reports_owner_idx",
+            "resource": {
+              "type": "table",
+              "name": "content_reports",
+              "schema": "public"
+            },
+            "detail": "Index `reports_owner_idx` on table `public.content_reports` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_content_reports_reports_video_idx",
+            "resource": {
+              "type": "table",
+              "name": "content_reports",
+              "schema": "public"
+            },
+            "detail": "Index `reports_video_idx` on table `public.content_reports` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_short_videos_videos_destination_idx",
+            "resource": {
+              "type": "table",
+              "name": "short_videos",
+              "schema": "public"
+            },
+            "detail": "Index `videos_destination_idx` on table `public.short_videos` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_short_videos_videos_feed_idx",
+            "resource": {
+              "type": "table",
+              "name": "short_videos",
+              "schema": "public"
+            },
+            "detail": "Index `videos_feed_idx` on table `public.short_videos` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_short_videos_videos_owner_idx",
+            "resource": {
+              "type": "table",
+              "name": "short_videos",
+              "schema": "public"
+            },
+            "detail": "Index `videos_owner_idx` on table `public.short_videos` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_social_conversations_conversations_high",
+            "resource": {
+              "type": "table",
+              "name": "social_conversations",
+              "schema": "public"
+            },
+            "detail": "Index `conversations_high` on table `public.social_conversations` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_social_conversations_conversations_low",
+            "resource": {
+              "type": "table",
+              "name": "social_conversations",
+              "schema": "public"
+            },
+            "detail": "Index `conversations_low` on table `public.social_conversations` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_social_events_events_recipient",
+            "resource": {
+              "type": "table",
+              "name": "social_events",
+              "schema": "public"
+            },
+            "detail": "Index `events_recipient` on table `public.social_events` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_social_messages_messages_page",
+            "resource": {
+              "type": "table",
+              "name": "social_messages",
+              "schema": "public"
+            },
+            "detail": "Index `messages_page` on table `public.social_messages` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_social_messages_messages_sender_rate",
+            "resource": {
+              "type": "table",
+              "name": "social_messages",
+              "schema": "public"
+            },
+            "detail": "Index `messages_sender_rate` on table `public.social_messages` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_social_notifications_notifications_page",
+            "resource": {
+              "type": "table",
+              "name": "social_notifications",
+              "schema": "public"
+            },
+            "detail": "Index `notifications_page` on table `public.social_notifications` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_user_blocks_blocks_author_idx",
+            "resource": {
+              "type": "table",
+              "name": "user_blocks",
+              "schema": "public"
+            },
+            "detail": "Index `blocks_author_idx` on table `public.user_blocks` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_user_blocks_blocks_page",
+            "resource": {
+              "type": "table",
+              "name": "user_blocks",
+              "schema": "public"
+            },
+            "detail": "Index `blocks_page` on table `public.user_blocks` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_user_follows_followers_page",
+            "resource": {
+              "type": "table",
+              "name": "user_follows",
+              "schema": "public"
+            },
+            "detail": "Index `followers_page` on table `public.user_follows` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_user_follows_follows_author_idx",
+            "resource": {
+              "type": "table",
+              "name": "user_follows",
+              "schema": "public"
+            },
+            "detail": "Index `follows_author_idx` on table `public.user_follows` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_user_follows_follows_page",
+            "resource": {
+              "type": "table",
+              "name": "user_follows",
+              "schema": "public"
+            },
+            "detail": "Index `follows_page` on table `public.user_follows` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_video_comments_comments_owner_idx",
+            "resource": {
+              "type": "table",
+              "name": "video_comments",
+              "schema": "public"
+            },
+            "detail": "Index `comments_owner_idx` on table `public.video_comments` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_video_comments_comments_video_idx",
+            "resource": {
+              "type": "table",
+              "name": "video_comments",
+              "schema": "public"
+            },
+            "detail": "Index `comments_video_idx` on table `public.video_comments` has not been used",
+            "severity": "info"
+          }
+        ]
+      }
+    ],
+    "checks": [
+      {
+        "type": "security",
+        "status": "complete"
+      },
+      {
+        "type": "performance",
+        "status": "complete"
+      },
+      {
+        "type": "health",
+        "status": "complete"
+      }
+    ]
+  },
+  "checks": {
+    "swift_syntax_parse": {
+      "files": 49,
+      "swift_version": 5,
+      "exit_code": 0
+    },
+    "project_structure": {
+      "app_swift": 41,
+      "test_swift": 8,
+      "asset_catalogs": 3,
+      "exit_code": 0
+    },
+    "asset_manifests": 9,
+    "original_artwork_byte_identical": 6,
+    "sql_ast": {
+      "migration_statements": 73,
+      "plpgsql_functions": 9,
+      "do_blocks": 1,
+      "regression_statements": 20,
+      "regression_do_blocks": 6
+    },
+    "js_syntax_inputs": 4,
+    "negative_boundaries": {
+      "report": "social-boundary-probes.json",
+      "passed": 10,
+      "total": 10
+    },
+    "source_manifest": "social-source-manifest.json",
+    "source_and_resources": 86,
+    "whole_source_review": "../.superpowers/sdd/social-messages-plan/whole-final-review.md",
+    "scoped_final_fix_review": "../.superpowers/sdd/social-messages-plan/whole-final-fix-rereview.md"
+  },
+  "limits": {
+    "ios_build": false,
+    "typecheck": false,
+    "simulator": false,
+    "app_runtime": false,
+    "test_body_execution": false,
+    "real_user_business_flow": false,
+    "rendered_pixel_fidelity": false,
+    "rtc": false,
+    "iap_purchase": false,
+    "ai_provider": false
+  }
+}
+

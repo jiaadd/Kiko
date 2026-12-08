@@ -1,0 +1,16 @@
+running 12 tests from ./supabase/functions/community/comment_safety_test.js
+Comment report binds verified actor/session and exact actual-comment contract ... ok (40ms)
+Comment report rejects missing comment before Auth/RPC ... ok (2ms)
+Comment report rejects missing UUID before Auth/RPC ... ok (1ms)
+Comment report rejects retarget field before Auth/RPC ... ok (690µs)
+Comment report rejects injected author before Auth/RPC ... ok (1ms)
+Comment report rejects invented reason before Auth/RPC ... ok (788µs)
+Comment report rejects nonstring details before Auth/RPC ... ok (615µs)
+Comment report rejects oversized details before Auth/RPC ... ok (622µs)
+Comment report rejects private outcome before Auth/RPC ... ok (697µs)
+Community safely presents comment_unavailable without upstream diagnostics ... ok (1ms)
+Community safely presents content_not_allowed without upstream diagnostics ... ok (700µs)
+Community safely presents report_conflict without upstream diagnostics ... ok (633µs)
+
+ok | 12 passed | 0 failed (62ms)
+

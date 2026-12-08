@@ -1,0 +1,10 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"issues\":[{\"id\":\"auth_leaked_password_protection\",\"title\":\"Leaked Password Protection Disabled\",\"description\":\"Leaked password protection is currently disabled.\",\"severity\":\"warning\",\"category\":\"security\",\"source\":\"lint\",\"docs_url\":\"https://supabase.com/docs/guides/auth/password-security#password-strength-and-leaked-password-protection\",\"affected_count\":1,\"affected\":[{\"id\":\"auth_leaked_password_protection\",\"resource\":{\"type\":\"auth\",\"name\":\"Auth\",\"schema\":null},\"detail\":\"Supabase Auth prevents the use of compromised passwords by checking against HaveIBeenPwned.org. Enable this feature to enhance security.\",\"severity\":\"warning\"}]},{\"id\":\"authenticated_security_definer_function_executable\",\"title\":\"Signed-In Users Can Execute SECURITY DEFINER Function\",\"description\":\"Detects `SECURITY DEFINER` functions that are callable by signed-in users. Revoke `EXECUTE`, switch the function to `SECURITY INVOKER`, or move it out of your exposed API schema if signed-in users should not call it.\",\"severity\":\"warning\",\"category\":\"security\",\"source\":\"lint\",\"docs_url\":\"https://supabase.com/docs/guides/database/database-linter?lint=0029_authenticated_security_definer_function_executable\",\"affected_count\":1,\"affected\":[{\"id\":\"authenticated_security_definer_function_executable_public_social_event_session_\",\"resource\":{\"type\":\"function\",\"name\":\"social_event_session()\",\"schema\":\"public\"},\"detail\":\"Function `public.social_event_session()` can be executed by the `authenticated` role as a `SECURITY DEFINER` function via `/rest/v1/rpc/social_event_session`. Revoke `EXECUTE` or switch it to `SECURITY INVOKER` if that is not intentional.\",\"severity\":\"warning\"}]}],\"checks\":[{\"type\":\"security\",\"status\":\"complete\"},{\"type\":\"performance\",\"status\":\"complete\"},{\"type\":\"health\",\"status\":\"complete\"}]}"
+    }
+  ],
+  "structuredContent": null,
+  "isError": false
+}

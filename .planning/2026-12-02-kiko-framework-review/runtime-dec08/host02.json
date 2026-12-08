@@ -1,0 +1,7 @@
+{
+  "native_auto_registered": true,
+  "mutual_follow_and_conversation": true,
+  "native_message_received_by_peer": true,
+  "peer_reply_sent": true,
+  "native_reply_visible": true
+}

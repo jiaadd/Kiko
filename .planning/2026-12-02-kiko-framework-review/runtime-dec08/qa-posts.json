@@ -1,0 +1,30 @@
+{
+  "ids": {
+    "video": "ed6a5b75-aa0a-4ae4-bf0c-1a911f37e318",
+    "image": "30e85866-809b-46d2-9d28-52a2b84eeb49"
+  },
+  "pending_reservation": {
+    "next_day": 1,
+    "reserved": 198,
+    "available": 102,
+    "next_reward": 10,
+    "refund_debt": 0,
+    "server_time": "2026-12-08T04:09:02.977928+00:00",
+    "claimed_today": false,
+    "next_reset_at": "2026-12-09T00:00:00+00:00"
+  },
+  "checks": [
+    {
+      "name": "native_photo_and_video_pending",
+      "passed": true
+    },
+    {
+      "name": "two_posts_reserve_198",
+      "passed": true
+    },
+    {
+      "name": "owner_caption_edit_persists",
+      "passed": true
+    }
+  ]
+}

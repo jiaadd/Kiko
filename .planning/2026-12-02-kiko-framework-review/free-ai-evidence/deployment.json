@@ -1,0 +1,179 @@
+{
+  "checkedAt": "2026-12-04T02:46:10.322Z",
+  "account": "Company",
+  "organization": "Thingtill Org",
+  "projectId": "dmbxaalmrqnypjprlwbx",
+  "migration": {
+    "version": "20261204024234",
+    "name": "siliconflow_free_assistant",
+    "deployedBeforeEdge": true,
+    "localSqlUnchangedAfterVersionAlignment": true
+  },
+  "edge": {
+    "id": "7a418196-cf7c-4a1c-9724-7805abdf230e",
+    "slug": "assistant",
+    "name": "assistant",
+    "status": "ACTIVE",
+    "version": 3,
+    "created_at": 1796275780991,
+    "updated_at": 1796352162227,
+    "verify_jwt": false,
+    "import_map": false,
+    "entrypoint_path": "file:///tmp/user_fn_dmbxaalmrqnypjprlwbx_7a418196-cf7c-4a1c-9724-7805abdf230e_3/source/assistant/index.js",
+    "ezbr_sha256": "1f4fb1d1cdcc141781326f097ab3324d37511f60e7806a243c0497334a9c689b"
+  },
+  "readback": {
+    "files": [
+      "assistant/index.js",
+      "assistant/core.js",
+      "assistant/provider.js"
+    ],
+    "allByteIdentical": true,
+    "recipient": "SiliconFlow",
+    "version": "siliconflow-v1",
+    "explicitRecipientRequired": true,
+    "actionExecute": [
+      "postgres",
+      "service_role"
+    ],
+    "constraintVersions": [
+      "openai-v1",
+      "siliconflow-v1"
+    ]
+  },
+  "sourceHashes": [
+    {
+      "path": "supabase/functions/assistant/index.js",
+      "bytes": 167,
+      "sha256": "fcae2d9b0a9632d21c4d69a04bf131b18f4776395e09aaf9b167861d103d01f5"
+    },
+    {
+      "path": "supabase/functions/assistant/core.js",
+      "bytes": 7524,
+      "sha256": "207e912d93302a614dce8741238325c240589b480e55a7b8fcdf34285ad6852d"
+    },
+    {
+      "path": "supabase/functions/assistant/provider.js",
+      "bytes": 3294,
+      "sha256": "be2c337fa71de4d9aa9b8df5ee39b362a79b67dc1443e57aae330ba32d93ba9d"
+    },
+    {
+      "path": "supabase/migrations/20261204024234_siliconflow_free_assistant.sql",
+      "bytes": 9164,
+      "sha256": "02e81fe4c6525214c51939238cf8a9eacdf97f953cb70ff985c844facf0c4a68"
+    },
+    {
+      "path": "Kiko/Features/AI/AIModels.swift",
+      "bytes": 5560,
+      "sha256": "68f80f1cb6dd6e328a155c235abc8c74abbd161d0d1602c75efacd5106791561"
+    },
+    {
+      "path": "Kiko/Features/AI/AIConversationState.swift",
+      "bytes": 13931,
+      "sha256": "54c7ef83fb0cce84dc9fcb04e75f672107fc4a832c6c0ec6bf66836de2dc5583"
+    },
+    {
+      "path": "Kiko/Features/AI/AIService.swift",
+      "bytes": 3086,
+      "sha256": "21b37644c4973b661121f9c6c347dc54448b47f4bb27a0c0b22499927d29c1e4"
+    },
+    {
+      "path": "Kiko/Features/Community/TravelAssistantViewController.swift",
+      "bytes": 25140,
+      "sha256": "75d4b8feef420f4925df6ea28cabd7f7ba9d1ecab778459da73e04f7c0761758"
+    },
+    {
+      "path": "Kiko/Features/AccountDeletion/AccountDeletionViewController.swift",
+      "bytes": 6728,
+      "sha256": "83008b8bd3823df381bf971ee951b033b5baf85c91cc599a0a145d4e85faa9de"
+    },
+    {
+      "path": "Kiko/Resources/Legal/privacy.html",
+      "bytes": 14377,
+      "sha256": "9081be05b99b8fff5f900cc6e182c8ffe73c4eccb7bfd44302a7c3f0178a8840"
+    },
+    {
+      "path": "Kiko/Resources/Legal/terms.html",
+      "bytes": 12114,
+      "sha256": "3ce96c5a0acad6884a90334997f56fcf9596acf40eb59d6315d67ff8cfaa74f3"
+    },
+    {
+      "path": "KikoTests/AIConversationTests.swift",
+      "bytes": 33275,
+      "sha256": "1aca2dc51dee040b627a179483a941a156110a9ae6f115736c80dd029ce2ae16"
+    },
+    {
+      "path": "supabase/tests/assistant_test.js",
+      "bytes": 19498,
+      "sha256": "bcf1f1a35a87d4da17721cadf729873880c9874eb7e52eef24f66354455f3c86"
+    },
+    {
+      "path": "supabase/tests/free_ai_migration_test.mjs",
+      "bytes": 8235,
+      "sha256": "8107da1989045be0b4ab91508ff2ba529d3e1afdcb4c140874169d61d2635c34"
+    }
+  ],
+  "advisors": {
+    "issues": [
+      {
+        "id": "auth_leaked_password_protection",
+        "title": "Leaked Password Protection Disabled",
+        "description": "Leaked password protection is currently disabled.",
+        "severity": "warning",
+        "category": "security",
+        "source": "lint",
+        "docs_url": "https://supabase.com/docs/guides/auth/password-security#password-strength-and-leaked-password-protection",
+        "affected_count": 1,
+        "affected": [
+          {
+            "id": "auth_leaked_password_protection",
+            "resource": {
+              "type": "auth",
+              "name": "Auth",
+              "schema": null
+            },
+            "detail": "Supabase Auth prevents the use of compromised passwords by checking against HaveIBeenPwned.org. Enable this feature to enhance security.",
+            "severity": "warning"
+          }
+        ]
+      },
+      {
+        "id": "authenticated_security_definer_function_executable",
+        "title": "Signed-In Users Can Execute SECURITY DEFINER Function",
+        "description": "Detects `SECURITY DEFINER` functions that are callable by signed-in users. Revoke `EXECUTE`, switch the function to `SECURITY INVOKER`, or move it out of your exposed API schema if signed-in users should not call it.",
+        "severity": "warning",
+        "category": "security",
+        "source": "lint",
+        "docs_url": "https://supabase.com/docs/guides/database/database-linter?lint=0029_authenticated_security_definer_function_executable",
+        "affected_count": 1,
+        "affected": [
+          {
+            "id": "authenticated_security_definer_function_executable_public_social_event_session_",
+            "resource": {
+              "type": "function",
+              "name": "social_event_session()",
+              "schema": "public"
+            },
+            "detail": "Function `public.social_event_session()` can be executed by the `authenticated` role as a `SECURITY DEFINER` function via `/rest/v1/rpc/social_event_session`. Revoke `EXECUTE` or switch it to `SECURITY INVOKER` if that is not intentional.",
+            "severity": "warning"
+          }
+        ]
+      }
+    ],
+    "checks": [
+      {
+        "type": "security",
+        "status": "complete"
+      },
+      {
+        "type": "performance",
+        "status": "complete"
+      },
+      {
+        "type": "health",
+        "status": "complete"
+      }
+    ]
+  },
+  "advisorsScope": "Same two warnings as preflight; no additional warning in this migration. No claim that whole project has zero warnings."
+}

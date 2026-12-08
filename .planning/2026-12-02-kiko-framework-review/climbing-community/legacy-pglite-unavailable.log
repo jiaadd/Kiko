@@ -1,0 +1,284 @@
+TAP version 13
+# Subtest: accept {"action":"climb_catalog"}
+ok 1 - accept {"action":"climb_catalog"}
+  ---
+  duration_ms: 2.107163
+  type: 'test'
+  ...
+# Subtest: accept {"action":"climb_feed","source":"feed","following":false,"limit":20}
+ok 2 - accept {"action":"climb_feed","source":"feed","following":false,"limit":20}
+  ---
+  duration_ms: 0.229599
+  type: 'test'
+  ...
+# Subtest: accept {"action":"climb_feed","source":"feed","topic_id":"outdoor","author_id":"a1111111-1111-4111-8111-111111111111"}
+ok 3 - accept {"action":"climb_feed","source":"feed","topic_id":"outdoor","author_id":"a1111111-1111-4111-8111-111111111111"}
+  ---
+  duration_ms: 0.318329
+  type: 'test'
+  ...
+# Subtest: accept {"action":"climb_summary"}
+ok 4 - accept {"action":"climb_summary"}
+  ---
+  duration_ms: 0.15368
+  type: 'test'
+  ...
+# Subtest: accept {"action":"climb_summary","author_id":"a1111111-1111-4111-8111-111111111111"}
+ok 5 - accept {"action":"climb_summary","author_id":"a1111111-1111-4111-8111-111111111111"}
+  ---
+  duration_ms: 0.278001
+  type: 'test'
+  ...
+# Subtest: accept {"action":"climb_profile","age":27}
+ok 6 - accept {"action":"climb_profile","age":27}
+  ---
+  duration_ms: 0.228694
+  type: 'test'
+  ...
+# Subtest: accept {"action":"climb_profile","age":null}
+ok 7 - accept {"action":"climb_profile","age":null}
+  ---
+  duration_ms: 0.154864
+  type: 'test'
+  ...
+# Subtest: accept {"action":"climb_progress_start","lesson_id":"footwork","session_id":"a1111111-1111-4111-8111-111111111111"}
+ok 8 - accept {"action":"climb_progress_start","lesson_id":"footwork","session_id":"a1111111-1111-4111-8111-111111111111"}
+  ---
+  duration_ms: 0.190978
+  type: 'test'
+  ...
+# Subtest: accept {"action":"climb_progress","lesson_id":"footwork","session_id":"a1111111-1111-4111-8111-111111111111","position":8}
+ok 9 - accept {"action":"climb_progress","lesson_id":"footwork","session_id":"a1111111-1111-4111-8111-111111111111","position":8}
+  ---
+  duration_ms: 0.19121
+  type: 'test'
+  ...
+# Subtest: reject {"action":"climb_catalog","user_id":"a1111111-1111-4111-8111-111111111111"}
+ok 10 - reject {"action":"climb_catalog","user_id":"a1111111-1111-4111-8111-111111111111"}
+  ---
+  duration_ms: 0.591087
+  type: 'test'
+  ...
+# Subtest: reject {"action":"climb_feed","source":"all"}
+ok 11 - reject {"action":"climb_feed","source":"all"}
+  ---
+  duration_ms: 0.195661
+  type: 'test'
+  ...
+# Subtest: reject {"action":"climb_feed","source":"feed","topic_id":"../secret"}
+ok 12 - reject {"action":"climb_feed","source":"feed","topic_id":"../secret"}
+  ---
+  duration_ms: 0.173358
+  type: 'test'
+  ...
+# Subtest: reject {"action":"climb_feed","source":"feed","author_id":"bad"}
+ok 13 - reject {"action":"climb_feed","source":"feed","author_id":"bad"}
+  ---
+  duration_ms: 1.303851
+  type: 'test'
+  ...
+# Subtest: reject {"action":"climb_feed","source":"feed","limit":100}
+ok 14 - reject {"action":"climb_feed","source":"feed","limit":100}
+  ---
+  duration_ms: 0.121749
+  type: 'test'
+  ...
+# Subtest: reject {"action":"climb_profile","age":12}
+ok 15 - reject {"action":"climb_profile","age":12}
+  ---
+  duration_ms: 0.108378
+  type: 'test'
+  ...
+# Subtest: reject {"action":"climb_profile","age":121}
+ok 16 - reject {"action":"climb_profile","age":121}
+  ---
+  duration_ms: 0.081328
+  type: 'test'
+  ...
+# Subtest: reject {"action":"climb_profile","age":"27"}
+ok 17 - reject {"action":"climb_profile","age":"27"}
+  ---
+  duration_ms: 0.069526
+  type: 'test'
+  ...
+# Subtest: reject {"action":"climb_profile","age":20.5}
+ok 18 - reject {"action":"climb_profile","age":20.5}
+  ---
+  duration_ms: 0.104103
+  type: 'test'
+  ...
+# Subtest: reject {"action":"climb_profile","age":27,"user_id":"a1111111-1111-4111-8111-111111111111"}
+ok 19 - reject {"action":"climb_profile","age":27,"user_id":"a1111111-1111-4111-8111-111111111111"}
+  ---
+  duration_ms: 0.087753
+  type: 'test'
+  ...
+# Subtest: reject {"action":"climb_progress_start","lesson_id":"footwork","session_id":"bad"}
+ok 20 - reject {"action":"climb_progress_start","lesson_id":"footwork","session_id":"bad"}
+  ---
+  duration_ms: 0.090089
+  type: 'test'
+  ...
+# Subtest: reject {"action":"climb_progress","lesson_id":"footwork","session_id":"a1111111-1111-4111-8111-111111111111","position":-1}
+ok 21 - reject {"action":"climb_progress","lesson_id":"footwork","session_id":"a1111111-1111-4111-8111-111111111111","position":-1}
+  ---
+  duration_ms: 0.075533
+  type: 'test'
+  ...
+# Subtest: reject {"action":"climb_progress","lesson_id":"footwork","session_id":"a1111111-1111-4111-8111-111111111111","position":1.5}
+ok 22 - reject {"action":"climb_progress","lesson_id":"footwork","session_id":"a1111111-1111-4111-8111-111111111111","position":1.5}
+  ---
+  duration_ms: 0.069984
+  type: 'test'
+  ...
+# Subtest: reject {"action":"climb_progress","lesson_id":"footwork","session_id":"a1111111-1111-4111-8111-111111111111","position":90000}
+ok 23 - reject {"action":"climb_progress","lesson_id":"footwork","session_id":"a1111111-1111-4111-8111-111111111111","position":90000}
+  ---
+  duration_ms: 0.068904
+  type: 'test'
+  ...
+# Subtest: reject {"action":"climb_progress","lesson_id":"footwork","session_id":"a1111111-1111-4111-8111-111111111111","position":3,"completed":true}
+ok 24 - reject {"action":"climb_progress","lesson_id":"footwork","session_id":"a1111111-1111-4111-8111-111111111111","position":3,"completed":true}
+  ---
+  duration_ms: 0.061321
+  type: 'test'
+  ...
+# node:internal/modules/package_json_reader:331
+#   throw new ERR_MODULE_NOT_FOUND(packageName, fileURLToPath(base), null);
+#         ^
+# Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@electric-sql/pglite' imported from /Users/shangbao666/Desktop/Project/Kiko/supabase/tests/comment_safety_test.mjs
+#     at Object.getPackageJSONURL (node:internal/modules/package_json_reader:331:9)
+#     at packageResolve (node:internal/modules/esm/resolve:784:25)
+#     at moduleResolve (node:internal/modules/esm/resolve:873:18)
+#     at defaultResolve (node:internal/modules/esm/resolve:1006:11)
+#     at \#cachedDefaultResolve (node:internal/modules/esm/loader:705:20)
+#     at \#resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:725:38)
+#     at ModuleLoader.resolveSync (node:internal/modules/esm/loader:763:56)
+#     at \#resolve (node:internal/modules/esm/loader:687:17)
+#     at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:607:35)
+#     at node:internal/modules/esm/loader:636:32 {
+#   code: 'ERR_MODULE_NOT_FOUND'
+# }
+# Node.js v24.22.3
+# Subtest: supabase/tests/comment_safety_test.mjs
+not ok 2 - supabase/tests/comment_safety_test.mjs
+  ---
+  duration_ms: 121.299029
+  type: 'test'
+  location: '/Users/shangbao666/Desktop/Project/Kiko/supabase/tests/comment_safety_test.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: anonymous support GET serves help without reflecting request credentials or query data
+ok 26 - anonymous support GET serves help without reflecting request credentials or query data
+  ---
+  duration_ms: 34.64648
+  type: 'test'
+  ...
+# Subtest: support HEAD has the same public headers as GET and an empty body
+ok 27 - support HEAD has the same public headers as GET and an empty body
+  ---
+  duration_ms: 0.627187
+  type: 'test'
+  ...
+# Subtest: support accepts only its canonical or local function path and a single trailing slash
+ok 28 - support accepts only its canonical or local function path and a single trailing slash
+  ---
+  duration_ms: 1.619908
+  type: 'test'
+  ...
+# Subtest: version 3.0 climbing legal responses keep their published UTF8 bytes and complete headers
+ok 29 - version 3.0 climbing legal responses keep their published UTF8 bytes and complete headers
+  ---
+  duration_ms: 2.374624
+  type: 'test'
+  ...
+# Subtest: anonymous privacy returns the current English climbing policy with all 9 sections
+ok 30 - anonymous privacy returns the current English climbing policy with all 9 sections
+  ---
+  duration_ms: 0.866594
+  type: 'test'
+  ...
+# Subtest: terms returns its own body and public crosslink
+ok 31 - terms returns its own body and public crosslink
+  ---
+  duration_ms: 1.608125
+  type: 'test'
+  ...
+# Subtest: GET and HEAD disable caching and MIME guessing
+ok 32 - GET and HEAD disable caching and MIME guessing
+  ---
+  duration_ms: 0.781675
+  type: 'test'
+  ...
+# Subtest: write methods cannot modify public documents
+ok 33 - write methods cannot modify public documents
+  ---
+  duration_ms: 3.152647
+  type: 'test'
+  ...
+# Subtest: unknown document paths fail closed with 404
+ok 34 - unknown document paths fail closed with 404
+  ---
+  duration_ms: 2.562648
+  type: 'test'
+  ...
+# Subtest: query strings and a single trailing slash preserve the selected document
+ok 35 - query strings and a single trailing slash preserve the selected document
+  ---
+  duration_ms: 0.885859
+  type: 'test'
+  ...
+# Subtest: public protocol body remains within native UTF8 response limit
+ok 36 - public protocol body remains within native UTF8 response limit
+  ---
+  duration_ms: 0.226318
+  type: 'test'
+  ...
+# Subtest: configuration uses this project and the public function is explicitly anonymous
+ok 37 - configuration uses this project and the public function is explicitly anonymous
+  ---
+  duration_ms: 0.924376
+  type: 'test'
+  ...
+# node:internal/modules/package_json_reader:331
+#   throw new ERR_MODULE_NOT_FOUND(packageName, fileURLToPath(base), null);
+#         ^
+# Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@electric-sql/pglite' imported from /Users/shangbao666/Desktop/Project/Kiko/supabase/tests/social_feedback_test.mjs
+#     at Object.getPackageJSONURL (node:internal/modules/package_json_reader:331:9)
+#     at packageResolve (node:internal/modules/esm/resolve:784:25)
+#     at moduleResolve (node:internal/modules/esm/resolve:873:18)
+#     at defaultResolve (node:internal/modules/esm/resolve:1006:11)
+#     at \#cachedDefaultResolve (node:internal/modules/esm/loader:705:20)
+#     at \#resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:725:38)
+#     at ModuleLoader.resolveSync (node:internal/modules/esm/loader:763:56)
+#     at \#resolve (node:internal/modules/esm/loader:687:17)
+#     at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:607:35)
+#     at node:internal/modules/esm/loader:636:32 {
+#   code: 'ERR_MODULE_NOT_FOUND'
+# }
+# Node.js v24.22.3
+# Subtest: supabase/tests/social_feedback_test.mjs
+not ok 4 - supabase/tests/social_feedback_test.mjs
+  ---
+  duration_ms: 117.316584
+  type: 'test'
+  location: '/Users/shangbao666/Desktop/Project/Kiko/supabase/tests/social_feedback_test.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+1..38
+# tests 38
+# suites 0
+# pass 36
+# fail 2
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 221.056674

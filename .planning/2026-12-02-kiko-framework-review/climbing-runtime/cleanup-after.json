@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "phase": "purged",
+      "attempts": 1,
+      "last_error": null,
+      "request_id": "c5b386fa-52e9-4960-91e8-30f807378830",
+      "finished_at": null
+    },
+    {
+      "phase": "purged",
+      "attempts": 1,
+      "last_error": null,
+      "request_id": "b8324286-ec55-47f7-82db-5e27b00034ef",
+      "finished_at": null
+    }
+  ],
+  "qa_posts": 0,
+  "qa_storage": 0,
+  "qa_profiles": 0,
+  "qa_auth_users": 0
+}

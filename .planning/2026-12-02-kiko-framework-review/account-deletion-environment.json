@@ -1,0 +1,237 @@
+{
+  "checked_at": "2026-12-03T06:56:03.086Z",
+  "environment": {
+    "roles": [
+      {
+        "name": "authenticated",
+        "login": false
+      },
+      {
+        "name": "anon",
+        "login": false
+      },
+      {
+        "name": "service_role",
+        "login": false
+      }
+    ],
+    "buckets": [
+      {
+        "id": "kiko-videos",
+        "public": false,
+        "file_size_limit": 31457280
+      },
+      {
+        "id": "kiko-social",
+        "public": false,
+        "file_size_limit": 1048576
+      }
+    ],
+    "available": [
+      {
+        "name": "pgcrypto",
+        "default_version": "1.3",
+        "installed_version": "1.3"
+      },
+      {
+        "name": "pg_cron",
+        "default_version": "1.6.4",
+        "installed_version": "1.6.4"
+      },
+      {
+        "name": "pg_net",
+        "default_version": "0.20.4",
+        "installed_version": null
+      }
+    ],
+    "extensions": [
+      {
+        "name": "pgcrypto",
+        "schema": "extensions",
+        "version": "1.3"
+      },
+      {
+        "name": "pg_cron",
+        "schema": "pg_catalog",
+        "version": "1.6.4"
+      }
+    ],
+    "api_schemas": null,
+    "storage_columns": [
+      {
+        "type": "uuid",
+        "column": "id"
+      },
+      {
+        "type": "text",
+        "column": "bucket_id"
+      },
+      {
+        "type": "text",
+        "column": "name"
+      },
+      {
+        "type": "uuid",
+        "column": "owner"
+      },
+      {
+        "type": "timestamp with time zone",
+        "column": "created_at"
+      },
+      {
+        "type": "timestamp with time zone",
+        "column": "updated_at"
+      },
+      {
+        "type": "timestamp with time zone",
+        "column": "last_accessed_at"
+      },
+      {
+        "type": "jsonb",
+        "column": "metadata"
+      },
+      {
+        "type": "ARRAY",
+        "column": "path_tokens"
+      },
+      {
+        "type": "text",
+        "column": "version"
+      },
+      {
+        "type": "text",
+        "column": "owner_id"
+      },
+      {
+        "type": "jsonb",
+        "column": "user_metadata"
+      },
+      {
+        "type": "timestamp with time zone",
+        "column": "archived_at"
+      },
+      {
+        "type": "boolean",
+        "column": "is_delete_marker"
+      },
+      {
+        "type": "boolean",
+        "column": "is_versioned"
+      }
+    ]
+  },
+  "storage": {
+    "bucket_columns": [
+      {
+        "name": "id",
+        "type": "text",
+        "default": null
+      },
+      {
+        "name": "name",
+        "type": "text",
+        "default": null
+      },
+      {
+        "name": "owner",
+        "type": "uuid",
+        "default": null
+      },
+      {
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "default": "now()"
+      },
+      {
+        "name": "updated_at",
+        "type": "timestamp with time zone",
+        "default": "now()"
+      },
+      {
+        "name": "public",
+        "type": "boolean",
+        "default": "false"
+      },
+      {
+        "name": "avif_autodetection",
+        "type": "boolean",
+        "default": "false"
+      },
+      {
+        "name": "file_size_limit",
+        "type": "bigint",
+        "default": null
+      },
+      {
+        "name": "allowed_mime_types",
+        "type": "ARRAY",
+        "default": null
+      },
+      {
+        "name": "owner_id",
+        "type": "text",
+        "default": null
+      },
+      {
+        "name": "type",
+        "type": "USER-DEFINED",
+        "default": "'STANDARD'::storage.buckettype"
+      },
+      {
+        "name": "versioning_status",
+        "type": "text",
+        "default": "'DISABLED'::text"
+      },
+      {
+        "name": "lifecycle_configuration",
+        "type": "jsonb",
+        "default": null
+      },
+      {
+        "name": "lifecycle_configuration_generation",
+        "type": "uuid",
+        "default": null
+      }
+    ],
+    "storage_counts": {
+      "objects": 0,
+      "multipart_uploads": 0
+    },
+    "bucket_safe_configuration": [
+      {
+        "id": "kiko-videos",
+        "name": "kiko-videos",
+        "type": "STANDARD",
+        "public": false,
+        "created_at": "2026-12-02T10:13:35.97365+00:00",
+        "updated_at": "2026-12-02T10:13:35.97365+00:00",
+        "file_size_limit": 31457280,
+        "versioning_status": "DISABLED",
+        "allowed_mime_types": [
+          "video/mp4",
+          "image/jpeg"
+        ],
+        "avif_autodetection": false,
+        "lifecycle_configuration": null,
+        "lifecycle_configuration_generation": null
+      },
+      {
+        "id": "kiko-social",
+        "name": "kiko-social",
+        "type": "STANDARD",
+        "public": false,
+        "created_at": "2026-12-03T03:00:26.724643+00:00",
+        "updated_at": "2026-12-03T03:00:26.724643+00:00",
+        "file_size_limit": 1048576,
+        "versioning_status": "DISABLED",
+        "allowed_mime_types": [
+          "image/jpeg"
+        ],
+        "avif_autodetection": false,
+        "lifecycle_configuration": null,
+        "lifecycle_configuration_generation": null
+      }
+    ]
+  },
+  "scope": "read-only schema/config/counts; no users/jobs/objects created or deletion performed"
+}

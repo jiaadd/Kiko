@@ -1,0 +1,29 @@
+✔ anonymous support GET serves help without reflecting request credentials or query data (24.495633ms)
+✔ support HEAD has the same public headers as GET and an empty body (0.402648ms)
+✔ support accepts only its canonical or local function path and a single trailing slash (1.078235ms)
+✔ version 1.2 legal responses keep their published UTF8 bytes and complete headers (2.200405ms)
+✔ anonymous privacy returns the current English body with all 11 sections (0.592269ms)
+✔ terms returns its own body and public crosslink (0.456599ms)
+✔ GET and HEAD disable caching and MIME guessing (0.601051ms)
+✔ write methods cannot modify public documents (2.687214ms)
+✔ unknown document paths fail closed with 404 (2.073085ms)
+✔ query strings and a single trailing slash preserve the selected document (1.035028ms)
+✔ public protocol body remains within native UTF8 response limit (0.176633ms)
+✔ configuration uses this project and the public function is explicitly anonymous (1.156588ms)
+✔ generation bounds reject days, budget, style, unknown owner and price (2.39482ms)
+✔ update requires operation identity, positive revision and complete valid document (0.653119ms)
+✔ plan normalization preserves every day and checklist state but rejects missing days and duplicate ids (0.712895ms)
+✔ provider sends only trip fields to fixed free model and converts model checklist (27.542176ms)
+✔ provider rejects truncation, invalid JSON, incomplete days, tools and missing key (1.53092ms)
+✔ generation uses persisted draft and fenced finish then session-checked status (12.496989ms)
+✔ exact retry and free reads never invoke provider (5.485379ms)
+✔ provider failure releases through finisher and returns authoritative status (2.601256ms)
+✔ anonymous generation cannot reach RPC or provider (0.844472ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 21
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 167.507308

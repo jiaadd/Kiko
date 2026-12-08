@@ -1,0 +1,13 @@
+{
+  "Kiko/Features/Community/VideoCommentsViewController.swift": "3bb1b0de935408ee1dc7291e31208b3f9fe596db0081fecd388e8ca903e7757f",
+  "KikoTests/CommunityFlowTests.swift": "df6c2e34cbc043182b1913c0019ece5b20785f7601d07ca0e5f3ddfdf56c3f09",
+  "supabase/functions/community/index.js": "f95168c3f613ce3aef78b4730f2a06199608382c89c9f127e913402ac215f4c5",
+  "supabase/functions/community/comment_safety_test.js": "bb627028f78ec9c166aed5446658214afad57ddf103c932fe8eb241b161d6764",
+  "supabase/migrations/20261204082026_comment_safety.sql": "9c9164f2e2c7610abdf0c3e554828097e9eb007a25efab3606ba568fb89907b3",
+  "supabase/tests/comment_safety_test.mjs": "a8d5123f26d811ec469c3d8e056f4e072b346e4f585ea0beabe7bd4cfdca7011",
+  "supabase/tests/comment_safety_regression.sql": "e56688fc097925a0a83de53fd49a8c529f9d6f36ed207ef52e62cab4244c5771",
+  "supabase/tests/support_test.js": "7e30aae09be2988ca8a350c8a7febb928be94a8d4853c646649285818ec92ec7",
+  "docs/community-api.md": "49e0929dd13aef932647680c627052ca9091939f3e69cf28b758f1793a47dd6f",
+  "docs/support-api.md": "58925b6cd8e1064de6f0ae1a3bf68c3452563405094a42a89bc9af69c9280693",
+  "docs/support-operator.md": "8c86b1fcfb9222e7e5cd876cd15d81b27aaca912a44550893cb36359f889cab8"
+}

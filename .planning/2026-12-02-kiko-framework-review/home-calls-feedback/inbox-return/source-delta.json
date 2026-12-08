@@ -1,0 +1,7 @@
+[
+  "Kiko/Features/Social/SocialModels.swift",
+  "Kiko/Features/Social/SocialUI.swift",
+  "Kiko/Features/Social/ConversationsViewController.swift",
+  "Kiko/Features/Community/CommunityTabBarController.swift",
+  "KikoTests/SocialAuthorizationTests.swift"
+]

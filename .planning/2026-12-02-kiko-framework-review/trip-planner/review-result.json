@@ -1,0 +1,13 @@
+{
+  "scope": "Trip Planner before hosted acceptance; toolbar follow-up pending",
+  "critical": 0,
+  "important": 0,
+  "fixed": [
+    "shared consent revoke/reaccept fencing",
+    "uncertain retry A retained while B pending",
+    "visible form fields scrubbed on pause"
+  ],
+  "reviewerIndependentNodePassed": 9,
+  "reviewerIndependentSQLPassed": 17,
+  "nativeRootPassed": 9
+}

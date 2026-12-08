@@ -1,0 +1,129 @@
+import XCTest
+import UIKit
+@testable import Kiko
+
+/// Source regressions for the climbing review; not executed without iOS run authorization.
+@MainActor
+final class ClimbingFlowTests: XCTestCase {
+    func testPhotoRetryKeepsIdentityAndDifferentBytesGetNewIdentity() {
+        var selection = ClimbMediaSelection()
+        let first = Data([1, 2, 3]); selection.select(first); let firstID = selection.id
+        selection.select(first)
+        XCTAssertEqual(selection.id, firstID)
+        selection.select(Data([4, 5, 6]))
+        XCTAssertNotEqual(selection.id, firstID)
+        selection.didUpload(id: firstID)
+        XCTAssertEqual(selection.data, Data([4, 5, 6]))
+    }
+
+    func testSelectionAfterPartialSaveHasFreshIdentity() {
+        var selection = ClimbMediaSelection(); let bytes = Data([1])
+        selection.select(bytes); let old = selection.id; selection.didUpload(id: old)
+        XCTAssertNil(selection.data)
+        selection.select(bytes)
+        XCTAssertNotEqual(selection.id, old)
+    }
+
+    func testCursorHistorySupportsReturningToFirstPageWithoutPostStorage() {
+        var pages = ClimbPageWindow()
+        let first = PageCursor(timestamp: "2026-12-07T00:00:00Z", id: UUID())
+        let second = PageCursor(timestamp: "2026-12-06T00:00:00Z", id: UUID())
+        pages.advance(to: first); pages.advance(to: second)
+        XCTAssertEqual(pages.index, 2); XCTAssertEqual(pages.previousStart, first)
+        pages.retreat(); XCTAssertNil(pages.previousStart)
+        pages.retreat(); XCTAssertFalse(pages.hasPrevious)
+        pages.reset(); XCTAssertEqual(pages.index, 0)
+    }
+
+    func testContentCancellationPreservesCommentAndPlaybackOperations() async {
+        let screen = ClimbScreen()
+        var release: [() -> Void] = []
+        let started = expectation(description: "three requests started"); started.expectedFulfillmentCount = 3
+        let operationsApplied = expectation(description: "both operations complete"); operationsApplied.expectedFulfillmentCount = 2
+        let oldContentApplied = expectation(description: "old content is discarded"); oldContentApplied.isInverted = true
+        for content in [false, false, true] {
+            screen.perform({
+                await withCheckedContinuation { (continuation: CheckedContinuation<Void, Never>) in
+                    release.append { continuation.resume() }; started.fulfill()
+                }
+                return true
+            }, contentLoad: content, apply: { _ in
+                (content ? oldContentApplied : operationsApplied).fulfill()
+            })
+        }
+        await fulfillment(of: [started], timeout: 1)
+        screen.cancelContentRequests(); release.forEach { $0() }
+        await fulfillment(of: [operationsApplied, oldContentApplied], timeout: 0.2)
+        screen.endCommunitySession()
+    }
+
+    func testAvatarDecodeHonorsExplicitSmallSizeBeforeLayout() async throws {
+        let url = URL(string: "https://example.com/avatar.jpg")!
+        let renderer = UIGraphicsImageRenderer(size: CGSize(width: 1600, height: 1600))
+        let bytes = renderer.jpegData(withCompressionQuality: 0.7) { context in
+            UIColor.gray.setFill(); context.cgContext.fill(CGRect(x: 0, y: 0, width: 1600, height: 1600))
+        }
+        let image = RemoteImageView(loader: { _ in (bytes, HTTPURLResponse(url: url, statusCode: 200, httpVersion: nil, headerFields: nil)!) })
+        image.load(url, maximumPixelSize: 128)
+        await image.activeRequest?.value
+        XCTAssertNotNil(image.image)
+        XCTAssertLessThanOrEqual(max(image.image!.size.width, image.image!.size.height), 128)
+    }
+}
+
+// Temporary acceptance renderer. Removed after exporting images; never shipped in Kiko.
+@MainActor
+final class ClimbingRuntimeRenderTests: XCTestCase {
+    struct Fixture: Decodable { let email: String; let password: String; let peer: UUID; let post: UUID; let report: UUID }
+    private var window: UIWindow!
+    private var folder: URL!
+    private func capture(_ name: String, _ screen: UIViewController, navigation: Bool = true, delay: Double = 1.6, appear: Bool = true) async throws {
+        let root: UIViewController
+        if navigation { let nav = UINavigationController(rootViewController: screen); ClimbUI.configureNavigation(nav); root = nav } else { root = screen }
+        if appear { window.rootViewController = root; window.makeKeyAndVisible() }
+        else { root.loadViewIfNeeded(); root.view.frame = window.bounds }
+        root.view.setNeedsLayout(); root.view.layoutIfNeeded()
+        if delay > 0 { try await Task.sleep(nanoseconds: UInt64(delay * 1_000_000_000)) }
+        root.view.layoutIfNeeded()
+        let image = UIGraphicsImageRenderer(bounds: root.view.bounds).image { _ in root.view.drawHierarchy(in: root.view.bounds, afterScreenUpdates: true) }
+        guard let bytes = image.pngData() else { XCTFail("No native pixels for \(name)"); return }
+        try bytes.write(to: folder.appendingPathComponent(name + ".png"))
+        if let life = screen as? CommunityScreenLifecycle { life.endCommunitySession() }
+        window.rootViewController = nil
+    }
+    func testRenderCurrentClimbingScreensWithOwnedOnlineQA() async throws {
+        let input = FileManager.default.temporaryDirectory.appendingPathComponent("climbing-qa-input.json")
+        guard FileManager.default.fileExists(atPath: input.path) else { throw XCTSkip("Owned runtime fixture is absent") }
+        let fixture = try JSONDecoder().decode(Fixture.self, from: Data(contentsOf: input))
+        guard fixture.email.hasPrefix("kiko-climb-qa-") else { throw AccountError.invalidResponse }
+        folder = FileManager.default.temporaryDirectory.appendingPathComponent("climbing-acceptance-captures")
+        try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
+        let scene = try XCTUnwrap(UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }.first)
+        window = UIWindow(windowScene: scene); window.frame = scene.coordinateSpace.bounds; window.overrideUserInterfaceStyle = .dark
+        defer { window.isHidden = true; window.rootViewController = nil }
+        let config = try AppConfiguration.load()
+        let account = AccountStore(api: AccountAPI(configuration: config), storage: RenderCredentials())
+        let challenge = try await account.login(LoginInput(email: fixture.email, password: fixture.password)); XCTAssertNil(challenge)
+        guard case .signedIn(let profile) = account.state else { XCTFail("QA login failed"); return }
+        let support = SupportService(configuration: config, account: account, userID: profile.id)
+        let community = CommunityService(configuration: config, account: account, support: support)
+        let social = SocialService(configuration: config, account: account, userID: profile.id, support: support)
+        let climbing = ClimbService(community: community)
+        let catalog = try await climbing.catalog(); XCTAssertEqual(catalog.topics.count, 4); XCTAssertEqual(catalog.lessons.count, 4)
+        let friend = try await social.profile(fixture.peer); XCTAssertTrue(friend.isFriend)
+        let conversation = try await social.open(fixture.peer)
+
+        try await capture("16-messages", ConversationsViewController(service: social))
+        try await capture("20-profile-editor", ClimbProfileEditor(service: social, climbing: climbing, person: try await social.profile(profile.id)))
+        try await capture("23-voice-layout", CallViewController(peer: friend, video: false), navigation: false, delay: 0, appear: false)
+        try await capture("25-video-layout", CallViewController(peer: friend, video: true), navigation: false, delay: 0, appear: false)
+        XCTAssertGreaterThan(try FileManager.default.contentsOfDirectory(atPath: folder.path).count, 25)
+        support.end()
+    }
+}
+@MainActor private final class RenderCredentials: CredentialStoring {
+    private var value: SessionCredentials?
+    func read() throws -> SessionCredentials? { value }
+    func save(_ credentials: SessionCredentials) throws { value = credentials }
+    func clear() throws { value = nil }
+}

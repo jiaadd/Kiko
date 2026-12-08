@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-04",
+  "accepted_scope": "Apple native account/password purchase prompt",
+  "status": "PASS",
+  "bundle_id": "im.seex.sao2",
+  "product_id": "neiku_30",
+  "returned_price": "$4.99",
+  "native_prompt_observed": true,
+  "credentials_not_in_project_or_evidence": true,
+  "formal_sources_catalog_and_signing_unchanged": true,
+  "formal_file_count": 106,
+  "server_credit_tested": false,
+  "local_storekit_configuration_used": false,
+  "user_confirmed_prompt_only_acceptance": true
+}

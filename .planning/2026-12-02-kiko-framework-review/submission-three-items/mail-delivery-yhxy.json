@@ -1,0 +1,10 @@
+{
+  "recipient": "yhxy@kiko.com",
+  "user_id": "b24881bf-e819-4947-86a1-281f9b368685",
+  "requested_at": "2026-12-04T08:20:00.054Z",
+  "response_status": 200,
+  "error_code": null,
+  "error_message": null,
+  "receipt_confirmed": true,
+  "receipt_evidence": "User confirmed receipt; then selected QQ address for remaining recovery flow."
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "name": "trip-planner",
+    "version": 1,
+    "active": "ACTIVE",
+    "verifyJWT": false,
+    "files": [
+      {
+        "name": "index.js",
+        "sha256": "9624b0cfd338d046fb9d46c5055958f74a4608e3fb33d7cd4f4c605ff0c62df4"
+      },
+      {
+        "name": "core.js",
+        "sha256": "f3c8f02ec8509e9c5da7daf13647a92c75e4db9789db72a9be7b4d402398b526"
+      },
+      {
+        "name": "provider.js",
+        "sha256": "27be937f581a327620cbc9d83e0c646ca935729be9c017a8578aa64f4af49a6f"
+      }
+    ]
+  },
+  {
+    "name": "privacy",
+    "version": 5,
+    "active": "ACTIVE",
+    "verifyJWT": false,
+    "files": [
+      {
+        "name": "index.js",
+        "sha256": "b035c45cdcb7cba311470c5d5af6b624089fb3a2de3197bcbfd7ddaa2c5e1b85"
+      },
+      {
+        "name": "core.js",
+        "sha256": "070496768d4be91bec67aecab517a6d59633a1bf3f2b40db7d7fa6337fda10d3"
+      },
+      {
+        "name": "documents.js",
+        "sha256": "fdb8455e1a0374778ecc499310f4fd40dd9730a666e7f61e7a73c0e01d7f0d8a"
+      },
+      {
+        "name": "support.js",
+        "sha256": "ddf1e64754b6e2e3e0adfffb8d6477d2f5bab3681ff485d14d5a9dbef38f773d"
+      }
+    ]
+  }
+]

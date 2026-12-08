@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-07",
+  "project": "dmbxaalmrqnypjprlwbx",
+  "inventory": {
+    "retained_profiles": 11,
+    "alex_diamonds": 475,
+    "alex_reserved": 0,
+    "active_roles": 3,
+    "active_photos": 6,
+    "qa_profiles": 0,
+    "qa_audio_objects": 0,
+    "pending_companion_requests": 0
+  },
+  "commerce": [
+    {
+      "product_id": "pbpzlrnnkragkmfg",
+      "diamonds": 100,
+      "reference_usd": "0.99"
+    },
+    {
+      "product_id": "emqmswdiwbjbocjp",
+      "diamonds": 220,
+      "reference_usd": "1.99"
+    },
+    {
+      "product_id": "ddpfjppcryvuodbh",
+      "diamonds": 600,
+      "reference_usd": "4.99"
+    },
+    {
+      "product_id": "krgmnrtzjuqnmbgl",
+      "diamonds": 1300,
+      "reference_usd": "9.99"
+    },
+    {
+      "product_id": "com.kiko.app.diamonds.1499",
+      "diamonds": 2100,
+      "reference_usd": "14.99"
+    },
+    {
+      "product_id": "phllaidngjzvqgtk",
+      "diamonds": 3000,
+      "reference_usd": "19.99"
+    },
+    {
+      "product_id": "gsofsesdhpprvomo",
+      "diamonds": 8000,
+      "reference_usd": "49.99"
+    },
+    {
+      "product_id": "pbfdatssjvzbjusw",
+      "diamonds": 18000,
+      "reference_usd": "99.99"
+    }
+  ],
+  "sqlRegression": [
+    {
+      "path": "supabase/tests/companion_rollback.sql",
+      "result": "Companion financial, idempotency, consent, session, memory fence, photo rights and deletion assertions passed; all changes rolled back."
+    },
+    {
+      "path": "supabase/tests/companion_media_rollback.sql",
+      "result": "Media ownership, discard cleanup, voice validation, real bundle pricing and stale quote assertions passed; all changes rolled back."
+    },
+    {
+      "path": "supabase/tests/companion_memory_review.sql",
+      "result": "Memory deletion excludes old provider context and preserves visible history: passed (rollback)."
+    },
+    {
+      "path": "supabase/tests/companion_pagination_review.sql",
+      "result": "Conversation pagination, direct ownership-checked opening and old-chat deletion: passed (rollback)."
+    },
+    {
+      "path": "supabase/tests/companion_audio_review.sql",
+      "result": "Fresh audio ownership, cross-owner denial and deleted-chat denial: passed (rollback)."
+    }
+  ],
+  "positiveHTTP": {
+    "edgeVersion": 1,
+    "exitCode": 0,
+    "output": "Anonymous rejection: passed\nLive AI reply, persistence and idempotent 5-Diamond charge: passed\nGallery matching, private original download, 11-Diamond ownership and real 18-Diamond bundle: passed\nSigned audio upload, saved private playback, text-model reply and report: passed\nChat deletion: passed\nDisposable QA account deletion accepted; original member data was not modified.\n",
+    "scope": "Disposable account; current v2 delta verified by Node/SQL and exact source readback."
+  },
+  "advisors": {
+    "issues": [
+      {
+        "id": "auth_leaked_password_protection",
+        "title": "Leaked Password Protection Disabled",
+        "description": "Leaked password protection is currently disabled.",
+        "severity": "warning",
+        "category": "security",
+        "source": "lint",
+        "docs_url": "https://supabase.com/docs/guides/auth/password-security#password-strength-and-leaked-password-protection",
+        "affected_count": 1,
+        "affected": [
+          {
+            "id": "auth_leaked_password_protection",
+            "resource": {
+              "type": "auth",
+              "name": "Auth",
+              "schema": null
+            },
+            "detail": "Supabase Auth prevents the use of compromised passwords by checking against HaveIBeenPwned.org. Enable this feature to enhance security.",
+            "severity": "warning"
+          }
+        ]
+      },
+      {
+        "id": "authenticated_security_definer_function_executable",
+        "title": "Signed-In Users Can Execute SECURITY DEFINER Function",
+        "description": "Detects `SECURITY DEFINER` functions that are callable by signed-in users. Revoke `EXECUTE`, switch the function to `SECURITY INVOKER`, or move it out of your exposed API schema if signed-in users should not call it.",
+        "severity": "warning",
+        "category": "security",
+        "source": "lint",
+        "docs_url": "https://supabase.com/docs/guides/database/database-linter?lint=0029_authenticated_security_definer_function_executable",
+        "affected_count": 1,
+        "affected": [
+          {
+            "id": "authenticated_security_definer_function_executable_public_social_event_session_",
+            "resource": {
+              "type": "function",
+              "name": "social_event_session()",
+              "schema": "public"
+            },
+            "detail": "Function `public.social_event_session()` can be executed by the `authenticated` role as a `SECURITY DEFINER` function via `/rest/v1/rpc/social_event_session`. Revoke `EXECUTE` or switch it to `SECURITY INVOKER` if that is not intentional.",
+            "severity": "warning"
+          }
+        ]
+      }
+    ],
+    "checks": [
+      {
+        "type": "security",
+        "status": "complete"
+      },
+      {
+        "type": "performance",
+        "status": "complete"
+      },
+      {
+        "type": "health",
+        "status": "complete"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "version": "20261207033234",
+      "name": "companion_history_alias",
+      "sha256": "04b134ca9c4516ed6b1034515068568b30644baa05546f9ecdf680a214a485d2"
+    },
+    {
+      "version": "20261207033254",
+      "name": "companion_query_aliases",
+      "sha256": "26962e2747b967c519f6a5cd2b8bce5bdf6008c789ae45fcb5d5084e07d295f0"
+    },
+    {
+      "version": "20261207034334",
+      "name": "companion_offers_and_cleanup",
+      "sha256": "23f82945d91def46f0675a34142f2b403e091fc2115957af55f27ce1506fa0ee"
+    },
+    {
+      "version": "20261207034551",
+      "name": "companion_cleanup_path_binding",
+      "sha256": "4c353dda6c62271784b39b3044b552783dbc33da3ec5411b1b4ef9e33a9b6fd6"
+    },
+    {
+      "version": "20261207035100",
+      "name": "companion_character_gallery",
+      "sha256": "eed0ee16690f699c592eff6eeffbe17ef745c8443e47e89780755e6fdea38cc6"
+    },
+    {
+      "version": "20261207040210",
+      "name": "companion_review_fences_and_paging",
+      "sha256": "15acdc52918df1a7b184377ea5f5f4f0e32b04db0c59e1cb80a8414fcfa67065"
+    }
+  ],
+  "companionAccess": {
+    "companion_tables": 12,
+    "all_rls": true,
+    "client_accessible_tables": 0,
+    "client_can_call_rpc": false
+  }
+}

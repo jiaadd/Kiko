@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-07",
+  "project": "dmbxaalmrqnypjprlwbx",
+  "qaUserID": "1bb07223-82e2-43a4-b72f-6ade4081aa7b",
+  "nativeTests": {
+    "executed": 199,
+    "failed": 0,
+    "repeatForRuntimeUUIDBinding": true
+  },
+  "executionBoundaries": {
+    "deleteChat": "Native confirmation and cancel; normal service RPC applied to disposable QA; native refresh verified",
+    "deleteAccount": "Native DELETE validation/confirmation and cancel; normal service request applied to disposable QA; native Check request status returned accepted and routed to 18+ notice",
+    "speech": "Microphone/Speech permissions and recording start/stop verified; simulator transcription failed with no charge; live successful transcription unverified",
+    "iap": "Prior user-accepted Apple sign-in popup scope retained; no new checkout or settlement performed"
+  },
+  "sql": {
+    "companion_runtime_chat_deleted": [
+      {
+        "live_conversations": 1,
+        "deleted_chat_entries": 0,
+        "photo_rights": 3,
+        "balance": 61
+      }
+    ],
+    "companion_runtime_deletion_requested": [
+      {
+        "request_id": "1701c0b8-a319-4d7e-8bc8-05da4ea01814",
+        "phase": "requested",
+        "attempts": 0,
+        "requested_at": "2026-12-07 05:56:16.518688+00",
+        "safety_until": "2026-12-07 08:56:16.518688+00"
+      }
+    ],
+    "companion_runtime_cleanup_first": [
+      {
+        "deletion_phase": "purged",
+        "deletion_attempts": 1,
+        "qa_auth": 0,
+        "qa_profile": 0,
+        "qa_settings": 0,
+        "qa_conversations": 0,
+        "qa_entries": 0,
+        "qa_photo_rights": 0,
+        "qa_wallets": 0,
+        "qa_storage_objects": 0,
+        "profiles": 11,
+        "alex_balance": 475,
+        "alex_reserved": 0,
+        "catalog_photos": 6
+      }
+    ],
+    "companion_runtime_cleanup_remaining": [
+      {
+        "requests": 0,
+        "memories": 0,
+        "quotes": 0,
+        "purchases": 0,
+        "audio": 0,
+        "reports": 0
+      }
+    ],
+    "companion_runtime_final_catalog": [
+      {
+        "product_id": "pbpzlrnnkragkmfg",
+        "diamonds": 100,
+        "reference_usd": "0.99"
+      },
+      {
+        "product_id": "emqmswdiwbjbocjp",
+        "diamonds": 220,
+        "reference_usd": "1.99"
+      },
+      {
+        "product_id": "ddpfjppcryvuodbh",
+        "diamonds": 600,
+        "reference_usd": "4.99"
+      },
+      {
+        "product_id": "krgmnrtzjuqnmbgl",
+        "diamonds": 1300,
+        "reference_usd": "9.99"
+      },
+      {
+        "product_id": "com.kiko.app.diamonds.1499",
+        "diamonds": 2100,
+        "reference_usd": "14.99"
+      },
+      {
+        "product_id": "phllaidngjzvqgtk",
+        "diamonds": 3000,
+        "reference_usd": "19.99"
+      },
+      {
+        "product_id": "gsofsesdhpprvomo",
+        "diamonds": 8000,
+        "reference_usd": "49.99"
+      },
+      {
+        "product_id": "pbfdatssjvzbjusw",
+        "diamonds": 18000,
+        "reference_usd": "99.99"
+      }
+    ]
+  }
+}

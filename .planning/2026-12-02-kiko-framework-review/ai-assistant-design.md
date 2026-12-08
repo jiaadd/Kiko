@@ -1,0 +1,35 @@
+# Module 5 design: Kiko AI travel assistant
+
+2026-12-03. Approved product basis: 项目框架与功能盘点.md (travel chat, examples, private server history), 钻石充值与消费规则.md (5 Diamonds per saved valid reply), original ai 规划师.png, and user's instruction to continue module by module automatically. This refines implementation; no new paid feature or structured itinerary product is introduced.
+
+2026-12-03 follow-up: user has no existing AI service and explicitly chooses completing OpenAI integration first. Provider choice is now user-confirmed; configurable default model and technical parameters remain implementation choices. No API key was supplied or requested in chat.
+
+## Intent and presentation
+- Replace the existing unavailable-only Ai tab shell with actual English travel questions/replies, saved private chats, New chat, History and explicit loading/failure/retry states.
+- Preserve the original cyan header, Kiko wordmark, decorative robot crop, cream sample questions, black user and gray assistant bubbles, and black composer/tab bar. Original Food Expert/sample nonsense is not product copy. Use existing unchanged AIPrototype artwork; no screenshot controls.
+- Show 5 Diamonds per completed reply and current available/reserved balance; route insufficient funds to existing Recharge. No local business persistence. Reopening reads authoritative history and pending state.
+- A first-send consent sheet explains that the question and recent conversation are sent to OpenAI, that saved valid replies cost5 Diamonds, and asks explicit Continue/Not now. Record the version server-side. No email, profile identity, media, location or entire social data is added to the provider payload. New conversations/history reads are free.
+- Data sharing control can withdraw consent for future requests. Completion rechecks consent, discards/releases an unfinished response after withdrawal, and does not promise to recall data already sent. Bootstrap includes the user's active request so relogin/another-device/newer empty chat cannot hide pending work.
+
+## Implementation choices made by the assistant
+- Use fixed official OpenAI Responses API through a dedicated Supabase Edge function and Foundation REST client. Configurable model secret defaults to current documented gpt-6.1-terra with reasoning effort none for bounded text replies. No client-selected model, URL, system prompt or tool. OPENAI_API_KEY is a later Supabase Secret; never request it in chat or embed it in the app. Missing configuration returns unavailable with zero reservation/debit, while history remains readable. Model access is unverified until later authorized acceptance.
+- Alternatives considered: provider-independent arbitrary endpoint adds unneeded SSRF/configuration surface; device-direct AI exposes credentials and breaks wallet authority. Existing Supabase-only model embedding does not provide a travel chat model. These technical choices are the assistant's, not claims of a new user preference.
+- Plain travel chat only; no booking, maps, web search, guaranteed live opening-hours/prices/visa advice or separately saved structured itinerary. Prompt identifies Kiko, keeps answers in English, redirects unrelated requests, avoids invented live facts and recommends checking official details before booking. Product includes a compact accurate travel-advice note.
+- OpenAI store:false; Supabase alone holds app history. This does not claim zero provider retention. Provider request has no app credentials or user identifiers; no prompt/answer logging. Output is rendered as text.
+
+## Durable requests and wallet
+- New private conversations, requests and consent tables with RLS/no client table access. Each request stores its question, state, saved answer, immutable5-Diamond price, expiry and random worker fence. Server-only RPCs use the existing wallets/ledger and live session helpers.
+- Per-user/request UUID idempotency includes immutable conversation/question matching. Retries return the same pending/completed/failed request; failed retries do not silently create a new paid request. A new user gesture may create a new UUID. One pending request per user prevents concurrent overspending and confusing chat ordering.
+- Lock wallet before request/conversation mutation, consistent with existing wallet paths. Reserve moves5 available→reserved. Success validates worker fence + original live session + deadline, saves answer and commits reserved5 in the SAME transaction. Failure/empty/refusal/incomplete reply/save failure releases5 exactly once. Refund-debt trigger remains authoritative on releases. No altered old migration or ledger column shape.
+- Add explicit ai_reserve/ai_commit/ai_release ledger kinds and native explanations so existing video labels do not misdescribe AI spending.
+- Bounded provider timeout35s, request expiry90s, one-minute pg_cron reaper (reviewed DDL) plus opportunistic own-user cleanup. Reaper locks wallet first and rechecks terminal state/fence; crashed workers cannot freeze funds permanently or charge after expiry. Completion racing cleanup has a single terminal result. Late worker response is ignored after release.
+- A lost native response is resolved by status/history with the same UUID, never by starting another generation automatically. Background/tab exit cancels only client display/polling; server state remains recoverable. Logout/identity change scrubs all screens and guards late results. No background model retry that can create multiple charges.
+
+## Validation boundaries
+No iOS build/typecheck/runtime/simulator, no Swift/JS/SQL test bodies, no provider requests, real users or financial fixtures. Write meaningful regression source and inspect it. Static parse/structure/SQL/JS only, then independent task/final review. Deploy only reviewed DDL/Edge to company Kiko and inspect RLS/ACL/cron/source/version; negative unauthorized/malformed probes only, counters must remain zero. Real model output quality/access, positive paid flow, native layout and compilation remain later acceptance.
+
+## Primary technical references checked
+- [OpenAI quickstart](https://developers.openai.com/api/docs/quickstart), [Responses reference](https://developers.openai.com/api/reference/resources/responses/methods/create), [GPT-6.1 Terra](https://developers.openai.com/api/docs/models/gpt-6.1-terra). Current docs list gpt-5-mini deprecated, so it was not selected as a new default.
+- Existing Supabase Auth/session, wallet/debt and private RPC source in this project are the integration authority; current Cron/Edge docs are checked before backend implementation.
+- [Supabase Cron install](https://supabase.com/docs/guides/cron/install) confirms pg_cron uses pg_catalog; read-only project inspection found pg_cron/pg_net absent before Module5. Only the reviewed new migration may enable pg_cron; no network cron or pg_net is needed.
+- [Apple privacy guideline5.1.2(i)](https://developer.apple.com/app-store/review/guidelines/#data-use-and-sharing) supports explicit disclosure and permission before third-party AI data sharing. The first-send consent is a product behavior, not a claim of App Store approval.

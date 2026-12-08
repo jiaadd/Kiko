@@ -1,0 +1,11 @@
+# User-retained tester profile setup — 2026-12-04
+
+User authorizes profile packaging, several works and friends for account2e35f25f-6335-4600-a7ee-7fadb22631e8. This account must be retained. Use a natural English travel persona, original fictional portrait (imagegen skill) and licensed/original destination content; do not claim an independent natural person or impersonate a real individual. Initial profileTraveler/bioempty/wallet0/no works. Three different new clips preferred, preserve visible credit/license; existing10official assets must not be blindly reposted. Follow+reciprocal relationship only with existing user-ownedKiko content accounts, never outsiders. Use product APIs/RPC and legitimate moderation, no fake purchase or direct arbitrary financial changes. No iOS build/run/source changes needed. Password/token only memory; never write them in files.
+
+- [x] Prepare original avatar/cover and3different usable destination clips withrights.
+- [x] Update profile anduploadimages viaAPI.
+- [x] Publish3works throughsupported workflow andlegitimatecredits/mode; verify actualpublished.
+- [x] Create3mutualfriends withownedcontentaccounts; no unsolicited chat messages sent.
+- [x] Readbackprofile/assets/posts/friendcounts; retainedaccount and revoked only agent session.
+
+Completed 2026-12-04: Alex Rivers profile/avatar/NYC cover,3distinct Pexels clips (Cappadocia/Kyoto/NewYork),3mutualownedcontentfriends (Alps/Bali/Paris),3comments andatleast3likes perpost. All3published andfullremote MP4/JPEG bytes matchSHA256. Initial exact3likes assertion observed4 onCappadocia; SQLproved3requestedactors plusownerlike, preserved andvalidatedminimum3. User expresslyapproved20gift; migratedpromotional ledgerkind only, applied20once withwalletlock/idempotentevent; retriedafterspendstillonegift. Checkin10+gift20spent30,finalavailable0/reserved0/debt0. NoStoreKitordercreated. AddedoneWalletHistoryItem explanationcase so giftsareclearlylabelled; SwiftparsePASS, nofullbuild/run thisfollowup. Publicwallet/ledgerRLS/ACL unchangedandverified. Migrationremoteversion20261204053853 matchedlocalfilename. No passwords/tokenswritten. AccountmustnotbeQAcleaned. Evidence tester-profile/verification.json,licensed-media.json,avatar-generation.json,README.md.

@@ -1,0 +1,1934 @@
+{
+  "recorded_at": "2026-12-03T08:31:50.409657+00:00",
+  "project_ref": "dmbxaalmrqnypjprlwbx",
+  "module": 7,
+  "scope": "Reviewed DDL/Edge deployments, exact source/ACL/catalog readbacks, anonymous denials and naturally scheduled empty cron only; no real user/wake/erasure/provider/native acceptance",
+  "sql_source_proof": {
+    "new_functions": [
+      {
+        "name": "private.account_deletion_hash",
+        "exact_body_equal": true,
+        "sha256": "33dc99bbf5031975a3afe5efa3a388bc9e72958e4f77768502d5fc4ac8a883ec"
+      },
+      {
+        "name": "public.account_deletion_pending",
+        "exact_body_equal": true,
+        "sha256": "36e0a8717bb5c5bfdb6ffe0548a5aa2565b17c82fe44c51c060f61d1e9c4e266"
+      },
+      {
+        "name": "private.social_available",
+        "exact_body_equal": true,
+        "sha256": "c07732bef9ee2d9f9ddc60c9c0427e70341866ed498ad38cfa5bd076e64698d0"
+      },
+      {
+        "name": "private.account_deletion_identity",
+        "exact_body_equal": true,
+        "sha256": "516cf8a6c2274ad9ca9b24ab1ed85ece7d17b951089957bcc671ae549a319659"
+      },
+      {
+        "name": "public.account_deletion_action",
+        "exact_body_equal": true,
+        "sha256": "314f0b338ae9cdbef36922323a5d574925a40d171d9e01d858c9d45c769f792f"
+      },
+      {
+        "name": "private.account_deletion_conversation_insert",
+        "exact_body_equal": true,
+        "sha256": "271ce11a24dd823a68cc1ba98c11f411a431ac12f4381448d6b42590217e9386"
+      },
+      {
+        "name": "private.account_deletion_readonly",
+        "exact_body_equal": true,
+        "sha256": "f4b4aa972bb033cbbcf3a871db636c6c29d0c3aed49a01e3ced4cf305d4919e7"
+      },
+      {
+        "name": "private.social_message",
+        "exact_body_equal": true,
+        "sha256": "ad8f62eee9de6c3471f9076913bb69d0cf1ea8c7c45f7ed7c9c62c4289a04190"
+      },
+      {
+        "name": "private.social_conversation",
+        "exact_body_equal": true,
+        "sha256": "62f602af5334243176fdf74ffa275ba5da91e46253affce03ff444e4bc943844"
+      },
+      {
+        "name": "public.social_action",
+        "exact_body_equal": true,
+        "sha256": "08f4a7e1c7cfe9dd244cce44ae080393b99acc7001667dc35a9d12e082036733"
+      },
+      {
+        "name": "public.support_review_report",
+        "exact_body_equal": true,
+        "sha256": "7153f3d75da1c41696896b565ceae5f01a28877d8a097502f6974bfe6b1629ce"
+      },
+      {
+        "name": "private.support_audit_immutable",
+        "exact_body_equal": true,
+        "sha256": "5e4d043c28fcdf789c6ea3f02d5421f5de2d32fb505663b153b455825ac4d522"
+      },
+      {
+        "name": "public.commerce_settle",
+        "exact_body_equal": true,
+        "sha256": "4f8a97e9123f8c8e9d559427edec45cae413798793788b8897d4ee7d5bd20e02"
+      },
+      {
+        "name": "private.account_deletion_retired",
+        "exact_body_equal": true,
+        "sha256": "23867777c8017d829ccc4ccd5539ad46c56ed3ad51ad069c3231f89426bb14b4"
+      },
+      {
+        "name": "private.account_deletion_sweep",
+        "exact_body_equal": true,
+        "sha256": "e764a67107453660c641a75490997c1a21447d3f9c74874e68819343b458a91b"
+      },
+      {
+        "name": "private.account_deletion_storage_safe",
+        "exact_body_equal": true,
+        "sha256": "d830294a4405818d7274f021a71de00c517c893cdb3550a6e218ad9e72a5210c"
+      },
+      {
+        "name": "private.account_deletion_objects",
+        "exact_body_equal": true,
+        "sha256": "03ab9977e4f8b1d3f96f3540f709610b125373c7c73b287ff967bc8493512946"
+      },
+      {
+        "name": "public.account_deletion_claim",
+        "exact_body_equal": true,
+        "sha256": "1ed87a7a78c19cab01c1606bae270077ac5c780ab352379a0dd6170c3c6b5ea1"
+      },
+      {
+        "name": "public.account_deletion_step",
+        "exact_body_equal": true,
+        "sha256": "9266275ea20e9aa973f6d380b944483d6fe6136e8c4ff7c1f002bea8223cc2c3"
+      },
+      {
+        "name": "private.account_deletion_tick",
+        "exact_body_equal": true,
+        "sha256": "1ffa7e7f9bea0ad6243cf466c77664ef2389643ce891401eefa6c9310477295c"
+      }
+    ],
+    "preserved_legacy": [
+      {
+        "name": "private.social_available_before_deletion",
+        "exact_body_equal": true
+      },
+      {
+        "name": "private.social_action_before_deletion",
+        "exact_body_equal": true
+      },
+      {
+        "name": "public.social_event_session",
+        "exact_body_equal": true
+      },
+      {
+        "name": "private.social_message_before_deletion",
+        "exact_body_equal": true
+      },
+      {
+        "name": "private.social_conversation_before_deletion",
+        "exact_body_equal": true
+      },
+      {
+        "name": "private.commerce_settle_before_deletion",
+        "exact_body_equal": true
+      },
+      {
+        "name": "private.support_review_report_before_deletion",
+        "exact_body_equal": true
+      }
+    ],
+    "reviewed_cli_path": "supabase/migrations/20261203072121_account_deletion.sql",
+    "applied_path": "supabase/migrations/20261203082036_account_deletion.sql",
+    "migration_sha256": "82be117e9c31002c25ca3f1866358c1a33133d1cec1c06188f81fba072716b50",
+    "migration_version": "20261203082036",
+    "all27_function_owners_postgres": true,
+    "private_functions_no_role_execute": true,
+    "public_service_rpc_closed": true
+  },
+  "edge_source_proof": {
+    "functions": [
+      {
+        "name": "account",
+        "metadata": {
+          "id": "cf43418b-1d8d-40f8-93fa-6e1df4a9722a",
+          "slug": "account",
+          "name": "account",
+          "status": "ACTIVE",
+          "version": 5,
+          "created_at": 1796202916730,
+          "updated_at": 1796286046578,
+          "verify_jwt": false,
+          "import_map": false,
+          "entrypoint_path": "/tmp/user_fn_dmbxaalmrqnypjprlwbx_cf43418b-1d8d-40f8-93fa-6e1df4a9722a_5/source/account/index.js",
+          "ezbr_sha256": "1f8de09b30904878c9899a6b82686ad59768422949e00480160cb467e5396c1f"
+        },
+        "files": [
+          {
+            "name": "account/index.js",
+            "byte_equal": true
+          }
+        ]
+      },
+      {
+        "name": "account-deletion",
+        "metadata": {
+          "id": "e2b12248-0d3f-4b37-a60f-f7335657c41f",
+          "slug": "account-deletion",
+          "name": "account-deletion",
+          "status": "ACTIVE",
+          "version": 1,
+          "created_at": 1796286055323,
+          "updated_at": 1796286055323,
+          "verify_jwt": false,
+          "import_map": false,
+          "entrypoint_path": "/tmp/user_fn_dmbxaalmrqnypjprlwbx_e2b12248-0d3f-4b37-a60f-f7335657c41f_1/source/account-deletion/index.js",
+          "ezbr_sha256": "0d8d6b80c84e68e5c5c1c20b47b6aab92b71ab8bd038290da2d8dfcba0332175"
+        },
+        "files": [
+          {
+            "name": "account-deletion/core.js",
+            "byte_equal": true
+          },
+          {
+            "name": "account-deletion/index.js",
+            "byte_equal": true
+          },
+          {
+            "name": "account-deletion/transport.js",
+            "byte_equal": true
+          }
+        ]
+      },
+      {
+        "name": "account-deletion-worker",
+        "metadata": {
+          "id": "a521c129-6cf1-4b1d-bfac-38099a9c99c6",
+          "slug": "account-deletion-worker",
+          "name": "account-deletion-worker",
+          "status": "ACTIVE",
+          "version": 1,
+          "created_at": 1796286062922,
+          "updated_at": 1796286062922,
+          "verify_jwt": false,
+          "import_map": false,
+          "entrypoint_path": "/tmp/user_fn_dmbxaalmrqnypjprlwbx_a521c129-6cf1-4b1d-bfac-38099a9c99c6_1/source/account-deletion-worker/index.js",
+          "ezbr_sha256": "540e241450d4947f69f1eb9fc50e9421a21ab24244609f849b1d0fe6b93469af"
+        },
+        "files": [
+          {
+            "name": "account-deletion-worker/index.js",
+            "byte_equal": true
+          },
+          {
+            "name": "account-deletion/transport.js",
+            "byte_equal": true
+          },
+          {
+            "name": "account-deletion/worker.js",
+            "byte_equal": true
+          }
+        ]
+      }
+    ],
+    "prior_functions": [
+      {
+        "name": "assistant",
+        "unchanged": true
+      },
+      {
+        "name": "community",
+        "unchanged": true
+      },
+      {
+        "name": "commerce-notifications",
+        "unchanged": true
+      },
+      {
+        "name": "commerce",
+        "unchanged": true
+      },
+      {
+        "name": "support",
+        "unchanged": true
+      },
+      {
+        "name": "social",
+        "unchanged": true
+      }
+    ]
+  },
+  "catalog": {
+    "cron": [
+      {
+        "name": "kiko-assistant-expiry",
+        "jobid": 1,
+        "active": true,
+        "command": "select private.assistant_reap()",
+        "schedule": "* * * * *",
+        "username": "postgres"
+      },
+      {
+        "name": "kiko-account-deletion",
+        "jobid": 2,
+        "active": true,
+        "command": "select private.account_deletion_tick()",
+        "schedule": "* * * * *",
+        "username": "postgres"
+      }
+    ],
+    "config": {
+      "rows": 1,
+      "key_bytes_max": 32,
+      "key_bytes_min": 32
+    },
+    "tables": [
+      {
+        "rls": true,
+        "name": "profiles",
+        "schema": "public",
+        "anon_select": false,
+        "service_select": true,
+        "authenticated_select": true
+      },
+      {
+        "rls": true,
+        "name": "account_rate_limits",
+        "schema": "private",
+        "anon_select": false,
+        "service_select": false,
+        "authenticated_select": false
+      },
+      {
+        "rls": true,
+        "name": "destinations",
+        "schema": "public",
+        "anon_select": false,
+        "service_select": true,
+        "authenticated_select": false
+      },
+      {
+        "rls": true,
+        "name": "short_videos",
+        "schema": "public",
+        "anon_select": false,
+        "service_select": true,
+        "authenticated_select": false
+      },
+      {
+        "rls": true,
+        "name": "video_likes",
+        "schema": "public",
+        "anon_select": false,
+        "service_select": true,
+        "authenticated_select": false
+      },
+      {
+        "rls": true,
+        "name": "video_saves",
+        "schema": "public",
+        "anon_select": false,
+        "service_select": true,
+        "authenticated_select": false
+      },
+      {
+        "rls": true,
+        "name": "wallets",
+        "schema": "private",
+        "anon_select": false,
+        "service_select": false,
+        "authenticated_select": false
+      },
+      {
+        "rls": true,
+        "name": "video_comments",
+        "schema": "public",
+        "anon_select": false,
+        "service_select": true,
+        "authenticated_select": false
+      },
+      {
+        "rls": true,
+        "name": "checkins",
+        "schema": "private",
+        "anon_select": false,
+        "service_select": false,
+        "authenticated_select": false
+      },
+      {
+        "rls": true,
+        "name": "user_follows",
+        "schema": "public",
+        "anon_select": false,
+        "service_select": true,
+        "authenticated_select": false
+      },
+      {
+        "rls": true,
+        "name": "user_blocks",
+        "schema": "public",
+        "anon_select": false,
+        "service_select": true,
+        "authenticated_select": false
+      },
+      {
+        "rls": true,
+        "name": "diamond_ledger",
+        "schema": "private",
+        "anon_select": false,
+        "service_select": false,
+        "authenticated_select": false
+      },
+      {
+        "rls": true,
+        "name": "content_reports",
+        "schema": "public",
+        "anon_select": false,
+        "service_select": true,
+        "authenticated_select": false
+      },
+      {
+        "rls": true,
+        "name": "social_conversations",
+        "schema": "public",
+        "anon_select": false,
+        "service_select": true,
+        "authenticated_select": false
+      },
+      {
+        "rls": true,
+        "name": "social_messages",
+        "schema": "public",
+        "anon_select": false,
+        "service_select": true,
+        "authenticated_select": false
+      },
+      {
+        "rls": true,
+        "name": "ai_conversations",
+        "schema": "private",
+        "anon_select": false,
+        "service_select": false,
+        "authenticated_select": false
+      },
+      {
+        "rls": true,
+        "name": "ai_consents",
+        "schema": "private",
+        "anon_select": false,
+        "service_select": false,
+        "authenticated_select": false
+      },
+      {
+        "rls": true,
+        "name": "ai_requests",
+        "schema": "private",
+        "anon_select": false,
+        "service_select": false,
+        "authenticated_select": false
+      },
+      {
+        "rls": true,
+        "name": "social_notifications",
+        "schema": "public",
+        "anon_select": false,
+        "service_select": true,
+        "authenticated_select": false
+      },
+      {
+        "rls": true,
+        "name": "commerce_catalog",
+        "schema": "private",
+        "anon_select": false,
+        "service_select": false,
+        "authenticated_select": false
+      },
+      {
+        "rls": true,
+        "name": "social_reads",
+        "schema": "private",
+        "anon_select": false,
+        "service_select": false,
+        "authenticated_select": false
+      },
+      {
+        "rls": true,
+        "name": "social_uploads",
+        "schema": "private",
+        "anon_select": false,
+        "service_select": false,
+        "authenticated_select": false
+      },
+      {
+        "rls": true,
+        "name": "social_events",
+        "schema": "public",
+        "anon_select": false,
+        "service_select": true,
+        "authenticated_select": true
+      },
+      {
+        "rls": true,
+        "name": "commerce_orders",
+        "schema": "private",
+        "anon_select": false,
+        "service_select": false,
+        "authenticated_select": false
+      },
+      {
+        "rls": true,
+        "name": "commerce_transactions",
+        "schema": "private",
+        "anon_select": false,
+        "service_select": false,
+        "authenticated_select": false
+      },
+      {
+        "rls": true,
+        "name": "commerce_notifications",
+        "schema": "private",
+        "anon_select": false,
+        "service_select": false,
+        "authenticated_select": false
+      },
+      {
+        "rls": true,
+        "name": "social_reports",
+        "schema": "private",
+        "anon_select": false,
+        "service_select": false,
+        "authenticated_select": false
+      },
+      {
+        "rls": true,
+        "name": "support_settings",
+        "schema": "private",
+        "anon_select": false,
+        "service_select": false,
+        "authenticated_select": false
+      },
+      {
+        "rls": true,
+        "name": "support_review_audit",
+        "schema": "private",
+        "anon_select": false,
+        "service_select": false,
+        "authenticated_select": false
+      },
+      {
+        "rls": true,
+        "name": "account_deletion_jobs",
+        "schema": "private",
+        "anon_select": false,
+        "service_select": false,
+        "authenticated_select": false
+      },
+      {
+        "rls": true,
+        "name": "account_deletion_wakes",
+        "schema": "private",
+        "anon_select": false,
+        "service_select": false,
+        "authenticated_select": false
+      },
+      {
+        "rls": true,
+        "name": "support_erased_operations",
+        "schema": "private",
+        "anon_select": false,
+        "service_select": false,
+        "authenticated_select": false
+      },
+      {
+        "rls": true,
+        "name": "commerce_erased_orders",
+        "schema": "private",
+        "anon_select": false,
+        "service_select": false,
+        "authenticated_select": false
+      },
+      {
+        "rls": true,
+        "name": "account_erased_media_keys",
+        "schema": "private",
+        "anon_select": false,
+        "service_select": false,
+        "authenticated_select": false
+      },
+      {
+        "rls": true,
+        "name": "account_deletion_media",
+        "schema": "private",
+        "anon_select": false,
+        "service_select": false,
+        "authenticated_select": false
+      },
+      {
+        "rls": true,
+        "name": "account_deletion_config",
+        "schema": "private",
+        "anon_select": false,
+        "service_select": false,
+        "authenticated_select": false
+      }
+    ],
+    "functions": [
+      {
+        "anon": false,
+        "args": "u uuid",
+        "name": "social_available_before_deletion",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "definer": false,
+        "service": false,
+        "authenticated": false,
+        "body_sha256": "1a23bf4567ae87a8136bdb2cdf4ec62ee75ac6e8b40532f6180b51596c22b0ec"
+      },
+      {
+        "anon": false,
+        "args": "p_user_id uuid, p_session_id uuid, p_action text, p_payload jsonb",
+        "name": "social_action_before_deletion",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "definer": true,
+        "service": false,
+        "authenticated": false,
+        "body_sha256": "325e48540e2faa614d29d3035a602d1bde63b3e4401812285d2e87c18c6de0c1"
+      },
+      {
+        "anon": false,
+        "args": "",
+        "name": "social_event_session",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "public",
+        "definer": true,
+        "service": true,
+        "authenticated": true,
+        "body_sha256": "871ea3ac886ce6b8c2f49bb780bd24916f824b5397e13bf6d3766cb81f7f9e68"
+      },
+      {
+        "anon": false,
+        "args": "bucket text, path text, owner uuid, owner_id text",
+        "name": "account_deletion_retired",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "definer": false,
+        "service": false,
+        "authenticated": false,
+        "body_sha256": "23867777c8017d829ccc4ccd5539ad46c56ed3ad51ad069c3231f89426bb14b4"
+      },
+      {
+        "anon": false,
+        "args": "",
+        "name": "account_deletion_sweep",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "definer": false,
+        "service": false,
+        "authenticated": false,
+        "body_sha256": "e764a67107453660c641a75490997c1a21447d3f9c74874e68819343b458a91b"
+      },
+      {
+        "anon": false,
+        "args": "",
+        "name": "account_deletion_storage_safe",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "definer": false,
+        "service": false,
+        "authenticated": false,
+        "body_sha256": "d830294a4405818d7274f021a71de00c517c893cdb3550a6e218ad9e72a5210c"
+      },
+      {
+        "anon": false,
+        "args": "u uuid",
+        "name": "account_deletion_objects",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "definer": false,
+        "service": false,
+        "authenticated": false,
+        "body_sha256": "03ab9977e4f8b1d3f96f3540f709610b125373c7c73b287ff967bc8493512946"
+      },
+      {
+        "anon": false,
+        "args": "v text",
+        "name": "account_deletion_hash",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "definer": false,
+        "service": false,
+        "authenticated": false,
+        "body_sha256": "33dc99bbf5031975a3afe5efa3a388bc9e72958e4f77768502d5fc4ac8a883ec"
+      },
+      {
+        "anon": false,
+        "args": "u uuid",
+        "name": "social_available",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "definer": false,
+        "service": false,
+        "authenticated": false,
+        "body_sha256": "c07732bef9ee2d9f9ddc60c9c0427e70341866ed498ad38cfa5bd076e64698d0"
+      },
+      {
+        "anon": false,
+        "args": "u uuid, s uuid",
+        "name": "account_deletion_identity",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "definer": false,
+        "service": false,
+        "authenticated": false,
+        "body_sha256": "516cf8a6c2274ad9ca9b24ab1ed85ece7d17b951089957bcc671ae549a319659"
+      },
+      {
+        "anon": false,
+        "args": "",
+        "name": "account_deletion_conversation_insert",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "definer": false,
+        "service": false,
+        "authenticated": false,
+        "body_sha256": "271ce11a24dd823a68cc1ba98c11f411a431ac12f4381448d6b42590217e9386"
+      },
+      {
+        "anon": false,
+        "args": "",
+        "name": "support_audit_immutable",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "definer": false,
+        "service": false,
+        "authenticated": false,
+        "body_sha256": "5e4d043c28fcdf789c6ea3f02d5421f5de2d32fb505663b153b455825ac4d522"
+      },
+      {
+        "anon": false,
+        "args": "u uuid, c social_conversations",
+        "name": "account_deletion_readonly",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "definer": false,
+        "service": false,
+        "authenticated": false,
+        "body_sha256": "f4b4aa972bb033cbbcf3a871db636c6c29d0c3aed49a01e3ced4cf305d4919e7"
+      },
+      {
+        "anon": false,
+        "args": "u uuid, m social_messages",
+        "name": "social_message_before_deletion",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "definer": false,
+        "service": false,
+        "authenticated": false,
+        "body_sha256": "096c089f92047589aaa5b8f0e3891581105cf68b805412ac641ce57070272536"
+      },
+      {
+        "anon": false,
+        "args": "u uuid, c social_conversations",
+        "name": "social_conversation_before_deletion",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "definer": false,
+        "service": false,
+        "authenticated": false,
+        "body_sha256": "1998fdfad76a1aa966d5f893ac5e4cd2355a49473c9811f076461f345424e75c"
+      },
+      {
+        "anon": false,
+        "args": "p_operation_id uuid, p_source text, p_report_id uuid, p_expected_status text, p_new_status text, p_action text, p_operator_id text, p_private_note text, p_restriction_until timestamp with time zone",
+        "name": "support_review_report_before_deletion",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "definer": true,
+        "service": false,
+        "authenticated": false,
+        "body_sha256": "05a28c8122bc13483c9363f756ede8ba6eb628e3663b8f0abc6f7739e144a351"
+      },
+      {
+        "anon": false,
+        "args": "p_operation_id uuid, p_source text, p_report_id uuid, p_expected_status text, p_new_status text, p_action text, p_operator_id text, p_private_note text, p_restriction_until timestamp with time zone",
+        "name": "support_review_report",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "public",
+        "definer": true,
+        "service": true,
+        "authenticated": false,
+        "body_sha256": "7153f3d75da1c41696896b565ceae5f01a28877d8a097502f6974bfe6b1629ce"
+      },
+      {
+        "anon": false,
+        "args": "u uuid, m social_messages",
+        "name": "social_message",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "definer": false,
+        "service": false,
+        "authenticated": false,
+        "body_sha256": "ad8f62eee9de6c3471f9076913bb69d0cf1ea8c7c45f7ed7c9c62c4289a04190"
+      },
+      {
+        "anon": false,
+        "args": "u uuid, c social_conversations",
+        "name": "social_conversation",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "definer": false,
+        "service": false,
+        "authenticated": false,
+        "body_sha256": "62f602af5334243176fdf74ffa275ba5da91e46253affce03ff444e4bc943844"
+      },
+      {
+        "anon": false,
+        "args": "p_user_id uuid, p_session_id uuid, p_tx jsonb, p_notification jsonb",
+        "name": "commerce_settle_before_deletion",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "definer": true,
+        "service": false,
+        "authenticated": false,
+        "body_sha256": "d7f7e5dc0b258177cff930721d07920c2cdf69c428b41d94ec883ae2097dbf6c"
+      },
+      {
+        "anon": false,
+        "args": "",
+        "name": "account_deletion_tick",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "definer": true,
+        "service": false,
+        "authenticated": false,
+        "body_sha256": "1ffa7e7f9bea0ad6243cf466c77664ef2389643ce891401eefa6c9310477295c"
+      },
+      {
+        "anon": false,
+        "args": "p_user_id uuid, p_session_id uuid, p_action text, p_payload jsonb",
+        "name": "account_deletion_action",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "public",
+        "definer": true,
+        "service": true,
+        "authenticated": false,
+        "body_sha256": "314f0b338ae9cdbef36922323a5d574925a40d171d9e01d858c9d45c769f792f"
+      },
+      {
+        "anon": false,
+        "args": "p_user_id uuid",
+        "name": "account_deletion_pending",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "public",
+        "definer": true,
+        "service": true,
+        "authenticated": false,
+        "body_sha256": "36e0a8717bb5c5bfdb6ffe0548a5aa2565b17c82fe44c51c060f61d1e9c4e266"
+      },
+      {
+        "anon": false,
+        "args": "p_token text",
+        "name": "account_deletion_claim",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "public",
+        "definer": true,
+        "service": true,
+        "authenticated": false,
+        "body_sha256": "1ed87a7a78c19cab01c1606bae270077ac5c780ab352379a0dd6170c3c6b5ea1"
+      },
+      {
+        "anon": false,
+        "args": "p_request_id uuid, p_lease_token uuid, p_action text, p_payload jsonb",
+        "name": "account_deletion_step",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\"",
+          "lock_timeout=750ms"
+        ],
+        "schema": "public",
+        "definer": true,
+        "service": true,
+        "authenticated": false,
+        "body_sha256": "9266275ea20e9aa973f6d380b944483d6fe6136e8c4ff7c1f002bea8223cc2c3"
+      },
+      {
+        "anon": false,
+        "args": "p_user_id uuid, p_session_id uuid, p_action text, p_payload jsonb",
+        "name": "social_action",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "public",
+        "definer": true,
+        "service": true,
+        "authenticated": false,
+        "body_sha256": "08f4a7e1c7cfe9dd244cce44ae080393b99acc7001667dc35a9d12e082036733"
+      },
+      {
+        "anon": false,
+        "args": "p_user_id uuid, p_session_id uuid, p_tx jsonb, p_notification jsonb",
+        "name": "commerce_settle",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "public",
+        "definer": true,
+        "service": true,
+        "authenticated": false,
+        "body_sha256": "4f8a97e9123f8c8e9d559427edec45cae413798793788b8897d4ee7d5bd20e02"
+      }
+    ],
+    "extensions": [
+      {
+        "name": "pgcrypto",
+        "schema": "extensions",
+        "version": "1.3"
+      },
+      {
+        "name": "pg_cron",
+        "schema": "pg_catalog",
+        "version": "1.6.4"
+      },
+      {
+        "name": "pg_net",
+        "schema": "extensions",
+        "version": "0.20.4"
+      }
+    ],
+    "schema_usage": [
+      {
+        "net": true,
+        "role": "authenticated",
+        "login": false,
+        "private": false
+      },
+      {
+        "net": true,
+        "role": "anon",
+        "login": false,
+        "private": false
+      },
+      {
+        "net": true,
+        "role": "service_role",
+        "login": false,
+        "private": false
+      }
+    ],
+    "profile_policies": [
+      {
+        "name": "profiles_select_own",
+        "qual": "((( SELECT auth.uid() AS uid) = id) AND ( SELECT social_event_session() AS social_event_session))",
+        "check": null,
+        "roles": [
+          "authenticated"
+        ],
+        "command": "SELECT"
+      },
+      {
+        "name": "profiles_update_own",
+        "qual": "((( SELECT auth.uid() AS uid) = id) AND ( SELECT social_event_session() AS social_event_session))",
+        "check": "((( SELECT auth.uid() AS uid) = id) AND ( SELECT social_event_session() AS social_event_session))",
+        "roles": [
+          "authenticated"
+        ],
+        "command": "UPDATE"
+      }
+    ],
+    "api_role_settings": null,
+    "conversation_columns": [
+      {
+        "name": "high_id",
+        "nullable": "YES"
+      },
+      {
+        "name": "low_id",
+        "nullable": "YES"
+      }
+    ],
+    "conversation_constraints": [
+      {
+        "name": "social_conversations_check",
+        "definition": "CHECK ((low_id < high_id))"
+      },
+      {
+        "name": "social_conversations_high_id_fkey",
+        "definition": "FOREIGN KEY (high_id) REFERENCES profiles(id) ON DELETE SET NULL"
+      },
+      {
+        "name": "social_conversations_low_id_fkey",
+        "definition": "FOREIGN KEY (low_id) REFERENCES profiles(id) ON DELETE SET NULL"
+      },
+      {
+        "name": "social_conversations_low_id_high_id_key",
+        "definition": "UNIQUE (low_id, high_id)"
+      },
+      {
+        "name": "social_conversations_pkey",
+        "definition": "PRIMARY KEY (id)"
+      }
+    ]
+  },
+  "acl": {
+    "new_tables": [
+      {
+        "name": "account_deletion_config",
+        "role": "authenticated",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      },
+      {
+        "name": "account_deletion_config",
+        "role": "anon",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      },
+      {
+        "name": "account_deletion_config",
+        "role": "service_role",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      },
+      {
+        "name": "account_deletion_jobs",
+        "role": "authenticated",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      },
+      {
+        "name": "account_deletion_jobs",
+        "role": "anon",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      },
+      {
+        "name": "account_deletion_jobs",
+        "role": "service_role",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      },
+      {
+        "name": "account_deletion_media",
+        "role": "authenticated",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      },
+      {
+        "name": "account_deletion_media",
+        "role": "anon",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      },
+      {
+        "name": "account_deletion_media",
+        "role": "service_role",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      },
+      {
+        "name": "account_deletion_wakes",
+        "role": "authenticated",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      },
+      {
+        "name": "account_deletion_wakes",
+        "role": "anon",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      },
+      {
+        "name": "account_deletion_wakes",
+        "role": "service_role",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      },
+      {
+        "name": "account_erased_media_keys",
+        "role": "authenticated",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      },
+      {
+        "name": "account_erased_media_keys",
+        "role": "anon",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      },
+      {
+        "name": "account_erased_media_keys",
+        "role": "service_role",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      },
+      {
+        "name": "commerce_erased_orders",
+        "role": "authenticated",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      },
+      {
+        "name": "commerce_erased_orders",
+        "role": "anon",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      },
+      {
+        "name": "commerce_erased_orders",
+        "role": "service_role",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      },
+      {
+        "name": "support_erased_operations",
+        "role": "authenticated",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      },
+      {
+        "name": "support_erased_operations",
+        "role": "anon",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      },
+      {
+        "name": "support_erased_operations",
+        "role": "service_role",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      }
+    ],
+    "default_acl": [
+      {
+        "acl": [
+          "postgres=arwdDxtm/postgres",
+          "anon=arwdDxtm/postgres",
+          "authenticated=arwdDxtm/postgres",
+          "service_role=arwdDxtm/postgres"
+        ],
+        "owner": "postgres",
+        "schema": "public",
+        "object_type": "r"
+      },
+      {
+        "acl": [
+          "postgres=X/postgres",
+          "anon=X/postgres",
+          "authenticated=X/postgres",
+          "service_role=X/postgres"
+        ],
+        "owner": "postgres",
+        "schema": "public",
+        "object_type": "f"
+      },
+      {
+        "acl": [
+          "postgres=rwU/postgres",
+          "anon=rwU/postgres",
+          "authenticated=rwU/postgres",
+          "service_role=rwU/postgres"
+        ],
+        "owner": "postgres",
+        "schema": "public",
+        "object_type": "S"
+      },
+      {
+        "acl": [
+          "postgres=rwU/supabase_admin",
+          "anon=rwU/supabase_admin",
+          "authenticated=rwU/supabase_admin",
+          "service_role=rwU/supabase_admin"
+        ],
+        "owner": "supabase_admin",
+        "schema": "public",
+        "object_type": "S"
+      },
+      {
+        "acl": [
+          "postgres=arwdDxtm/supabase_admin",
+          "anon=arwdDxtm/supabase_admin",
+          "authenticated=arwdDxtm/supabase_admin",
+          "service_role=arwdDxtm/supabase_admin"
+        ],
+        "owner": "supabase_admin",
+        "schema": "public",
+        "object_type": "r"
+      },
+      {
+        "acl": [
+          "postgres=X/supabase_admin",
+          "anon=X/supabase_admin",
+          "authenticated=X/supabase_admin",
+          "service_role=X/supabase_admin"
+        ],
+        "owner": "supabase_admin",
+        "schema": "public",
+        "object_type": "f"
+      }
+    ],
+    "role_memberships": null
+  },
+  "post_probe_counts": {
+    "checked_at": "2026-12-03T08:24:51.184Z",
+    "counts": {
+      "ledger": 0,
+      "videos": 0,
+      "wallets": 0,
+      "messages": 0,
+      "profiles": 0,
+      "auth_users": 0,
+      "net_queued": 0,
+      "ai_requests": 0,
+      "conversations": 0,
+      "deletion_jobs": 0,
+      "erased_orders": 0,
+      "net_responses": 0,
+      "video_reports": 0,
+      "deletion_media": 0,
+      "deletion_wakes": 0,
+      "social_reports": 0,
+      "commerce_orders": 0,
+      "storage_objects": 0,
+      "erased_operations": 0,
+      "storage_multipart": 0,
+      "retired_media_keys": 0,
+      "support_review_audit": 0,
+      "commerce_transactions": 0
+    },
+    "buckets": [
+      {
+        "id": "kiko-videos",
+        "type": "STANDARD",
+        "public": false,
+        "versioning_status": "DISABLED"
+      },
+      {
+        "id": "kiko-social",
+        "type": "STANDARD",
+        "public": false,
+        "versioning_status": "DISABLED"
+      }
+    ],
+    "cron_runs": [
+      {
+        "jobid": 2,
+        "runid": 178,
+        "status": "succeeded",
+        "end_time": "2026-12-03T08:24:00.027858+00:00",
+        "start_time": "2026-12-03T08:24:00.024074+00:00",
+        "return_message": "1 row"
+      },
+      {
+        "jobid": 2,
+        "runid": 176,
+        "status": "succeeded",
+        "end_time": "2026-12-03T08:23:00.038838+00:00",
+        "start_time": "2026-12-03T08:23:00.035405+00:00",
+        "return_message": "1 row"
+      },
+      {
+        "jobid": 2,
+        "runid": 174,
+        "status": "succeeded",
+        "end_time": "2026-12-03T08:22:00.035765+00:00",
+        "start_time": "2026-12-03T08:22:00.031108+00:00",
+        "return_message": "1 row"
+      }
+    ],
+    "migration": [
+      {
+        "name": "account_deletion",
+        "version": "20261203082036"
+      }
+    ],
+    "configuration_rows": {
+      "support": 1,
+      "deletion": 1
+    }
+  },
+  "advisors": {
+    "issues": [
+      {
+        "id": "authenticated_security_definer_function_executable",
+        "title": "Signed-In Users Can Execute SECURITY DEFINER Function",
+        "description": "Detects `SECURITY DEFINER` functions that are callable by signed-in users. Revoke `EXECUTE`, switch the function to `SECURITY INVOKER`, or move it out of your exposed API schema if signed-in users should not call it.",
+        "severity": "warning",
+        "category": "security",
+        "source": "lint",
+        "docs_url": "https://supabase.com/docs/guides/database/database-linter?lint=0029_authenticated_security_definer_function_executable",
+        "affected_count": 1,
+        "affected": [
+          {
+            "id": "authenticated_security_definer_function_executable_public_social_event_session_",
+            "resource": {
+              "type": "function",
+              "name": "social_event_session()",
+              "schema": "public"
+            },
+            "detail": "Function `public.social_event_session()` can be executed by the `authenticated` role as a `SECURITY DEFINER` function via `/rest/v1/rpc/social_event_session`. Revoke `EXECUTE` or switch it to `SECURITY INVOKER` if that is not intentional.",
+            "severity": "warning"
+          }
+        ]
+      },
+      {
+        "id": "auth_db_connections_absolute",
+        "title": "Auth DB Connection Strategy is not Percentage",
+        "description": "Using a percentage based allocation connection strategy for Auth can help to improve the server's performance when increasing instance size.",
+        "severity": "info",
+        "category": "performance",
+        "source": "lint",
+        "docs_url": "https://supabase.com/docs/guides/deployment/going-into-prod",
+        "affected_count": 1,
+        "affected": [
+          {
+            "id": "auth_db_connections_absolute",
+            "resource": {
+              "type": "auth",
+              "name": "Auth",
+              "schema": null
+            },
+            "detail": "Your project's Auth server is configured to use at most 10 connections. Increasing the instance size without manually adjusting this number will not improve the performance of the Auth server. Switch to a percentage based connection allocation strategy instead.",
+            "severity": "info"
+          }
+        ]
+      },
+      {
+        "id": "rls_enabled_no_policy",
+        "title": "RLS Enabled No Policy",
+        "description": "Detects cases where row level security (RLS) has been enabled on a table but no RLS policies have been created.",
+        "severity": "info",
+        "category": "security",
+        "source": "lint",
+        "docs_url": "https://supabase.com/docs/guides/database/database-linter?lint=0008_rls_enabled_no_policy",
+        "affected_count": 34,
+        "affected": [
+          {
+            "id": "rls_enabled_no_policy_private_account_deletion_config",
+            "resource": {
+              "type": "table",
+              "name": "account_deletion_config",
+              "schema": "private"
+            },
+            "detail": "Table `private.account_deletion_config` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_account_deletion_jobs",
+            "resource": {
+              "type": "table",
+              "name": "account_deletion_jobs",
+              "schema": "private"
+            },
+            "detail": "Table `private.account_deletion_jobs` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_account_deletion_media",
+            "resource": {
+              "type": "table",
+              "name": "account_deletion_media",
+              "schema": "private"
+            },
+            "detail": "Table `private.account_deletion_media` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_account_deletion_wakes",
+            "resource": {
+              "type": "table",
+              "name": "account_deletion_wakes",
+              "schema": "private"
+            },
+            "detail": "Table `private.account_deletion_wakes` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_account_erased_media_keys",
+            "resource": {
+              "type": "table",
+              "name": "account_erased_media_keys",
+              "schema": "private"
+            },
+            "detail": "Table `private.account_erased_media_keys` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_account_rate_limits",
+            "resource": {
+              "type": "table",
+              "name": "account_rate_limits",
+              "schema": "private"
+            },
+            "detail": "Table `private.account_rate_limits` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_ai_consents",
+            "resource": {
+              "type": "table",
+              "name": "ai_consents",
+              "schema": "private"
+            },
+            "detail": "Table `private.ai_consents` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_ai_conversations",
+            "resource": {
+              "type": "table",
+              "name": "ai_conversations",
+              "schema": "private"
+            },
+            "detail": "Table `private.ai_conversations` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_ai_requests",
+            "resource": {
+              "type": "table",
+              "name": "ai_requests",
+              "schema": "private"
+            },
+            "detail": "Table `private.ai_requests` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_checkins",
+            "resource": {
+              "type": "table",
+              "name": "checkins",
+              "schema": "private"
+            },
+            "detail": "Table `private.checkins` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_commerce_catalog",
+            "resource": {
+              "type": "table",
+              "name": "commerce_catalog",
+              "schema": "private"
+            },
+            "detail": "Table `private.commerce_catalog` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_commerce_erased_orders",
+            "resource": {
+              "type": "table",
+              "name": "commerce_erased_orders",
+              "schema": "private"
+            },
+            "detail": "Table `private.commerce_erased_orders` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_commerce_notifications",
+            "resource": {
+              "type": "table",
+              "name": "commerce_notifications",
+              "schema": "private"
+            },
+            "detail": "Table `private.commerce_notifications` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_commerce_orders",
+            "resource": {
+              "type": "table",
+              "name": "commerce_orders",
+              "schema": "private"
+            },
+            "detail": "Table `private.commerce_orders` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_commerce_transactions",
+            "resource": {
+              "type": "table",
+              "name": "commerce_transactions",
+              "schema": "private"
+            },
+            "detail": "Table `private.commerce_transactions` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_diamond_ledger",
+            "resource": {
+              "type": "table",
+              "name": "diamond_ledger",
+              "schema": "private"
+            },
+            "detail": "Table `private.diamond_ledger` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_social_reads",
+            "resource": {
+              "type": "table",
+              "name": "social_reads",
+              "schema": "private"
+            },
+            "detail": "Table `private.social_reads` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_social_reports",
+            "resource": {
+              "type": "table",
+              "name": "social_reports",
+              "schema": "private"
+            },
+            "detail": "Table `private.social_reports` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_social_uploads",
+            "resource": {
+              "type": "table",
+              "name": "social_uploads",
+              "schema": "private"
+            },
+            "detail": "Table `private.social_uploads` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_support_erased_operations",
+            "resource": {
+              "type": "table",
+              "name": "support_erased_operations",
+              "schema": "private"
+            },
+            "detail": "Table `private.support_erased_operations` has RLS enabled, but no policies exist",
+            "severity": "info"
+          }
+        ]
+      },
+      {
+        "id": "unindexed_foreign_keys",
+        "title": "Unindexed foreign keys",
+        "description": "Identifies foreign key constraints without a covering index, which can impact database performance.",
+        "severity": "info",
+        "category": "performance",
+        "source": "lint",
+        "docs_url": "https://supabase.com/docs/guides/database/database-linter?lint=0001_unindexed_foreign_keys",
+        "affected_count": 5,
+        "affected": [
+          {
+            "id": "unindexed_foreign_keys_private_commerce_transactions_commerce_transactions_order_id_fkey",
+            "resource": {
+              "type": "table",
+              "name": "commerce_transactions",
+              "schema": "private"
+            },
+            "detail": "Table `private.commerce_transactions` has a foreign key `commerce_transactions_order_id_fkey` without a covering index. This can lead to suboptimal query performance.",
+            "severity": "info"
+          },
+          {
+            "id": "unindexed_foreign_keys_private_social_reads_social_reads_user_id_fkey",
+            "resource": {
+              "type": "table",
+              "name": "social_reads",
+              "schema": "private"
+            },
+            "detail": "Table `private.social_reads` has a foreign key `social_reads_user_id_fkey` without a covering index. This can lead to suboptimal query performance.",
+            "severity": "info"
+          },
+          {
+            "id": "unindexed_foreign_keys_private_social_uploads_social_uploads_conversation_id_fkey",
+            "resource": {
+              "type": "table",
+              "name": "social_uploads",
+              "schema": "private"
+            },
+            "detail": "Table `private.social_uploads` has a foreign key `social_uploads_conversation_id_fkey` without a covering index. This can lead to suboptimal query performance.",
+            "severity": "info"
+          },
+          {
+            "id": "unindexed_foreign_keys_public_social_notifications_social_notifications_actor_id_fkey",
+            "resource": {
+              "type": "table",
+              "name": "social_notifications",
+              "schema": "public"
+            },
+            "detail": "Table `public.social_notifications` has a foreign key `social_notifications_actor_id_fkey` without a covering index. This can lead to suboptimal query performance.",
+            "severity": "info"
+          },
+          {
+            "id": "unindexed_foreign_keys_public_social_notifications_social_notifications_video_id_fkey",
+            "resource": {
+              "type": "table",
+              "name": "social_notifications",
+              "schema": "public"
+            },
+            "detail": "Table `public.social_notifications` has a foreign key `social_notifications_video_id_fkey` without a covering index. This can lead to suboptimal query performance.",
+            "severity": "info"
+          }
+        ]
+      },
+      {
+        "id": "unused_index",
+        "title": "Unused Index",
+        "description": "Detects if an index has never been used and may be a candidate for removal.",
+        "severity": "info",
+        "category": "performance",
+        "source": "lint",
+        "docs_url": "https://supabase.com/docs/guides/database/database-linter?lint=0005_unused_index",
+        "affected_count": 29,
+        "affected": [
+          {
+            "id": "unused_index_private_ai_conversations_ai_conversations_owner_page",
+            "resource": {
+              "type": "table",
+              "name": "ai_conversations",
+              "schema": "private"
+            },
+            "detail": "Index `ai_conversations_owner_page` on table `private.ai_conversations` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_private_ai_requests_ai_requests_history",
+            "resource": {
+              "type": "table",
+              "name": "ai_requests",
+              "schema": "private"
+            },
+            "detail": "Index `ai_requests_history` on table `private.ai_requests` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_private_social_reports_social_reports_rate",
+            "resource": {
+              "type": "table",
+              "name": "social_reports",
+              "schema": "private"
+            },
+            "detail": "Index `social_reports_rate` on table `private.social_reports` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_private_social_reports_support_social_author",
+            "resource": {
+              "type": "table",
+              "name": "social_reports",
+              "schema": "private"
+            },
+            "detail": "Index `support_social_author` on table `private.social_reports` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_private_social_reports_support_social_message",
+            "resource": {
+              "type": "table",
+              "name": "social_reports",
+              "schema": "private"
+            },
+            "detail": "Index `support_social_message` on table `private.social_reports` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_private_social_reports_support_social_owner_page",
+            "resource": {
+              "type": "table",
+              "name": "social_reports",
+              "schema": "private"
+            },
+            "detail": "Index `support_social_owner_page` on table `private.social_reports` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_private_social_uploads_uploads_rate",
+            "resource": {
+              "type": "table",
+              "name": "social_uploads",
+              "schema": "private"
+            },
+            "detail": "Index `uploads_rate` on table `private.social_uploads` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_content_reports_reports_owner_idx",
+            "resource": {
+              "type": "table",
+              "name": "content_reports",
+              "schema": "public"
+            },
+            "detail": "Index `reports_owner_idx` on table `public.content_reports` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_content_reports_reports_video_idx",
+            "resource": {
+              "type": "table",
+              "name": "content_reports",
+              "schema": "public"
+            },
+            "detail": "Index `reports_video_idx` on table `public.content_reports` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_content_reports_support_content_owner_page",
+            "resource": {
+              "type": "table",
+              "name": "content_reports",
+              "schema": "public"
+            },
+            "detail": "Index `support_content_owner_page` on table `public.content_reports` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_short_videos_videos_destination_idx",
+            "resource": {
+              "type": "table",
+              "name": "short_videos",
+              "schema": "public"
+            },
+            "detail": "Index `videos_destination_idx` on table `public.short_videos` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_short_videos_videos_feed_idx",
+            "resource": {
+              "type": "table",
+              "name": "short_videos",
+              "schema": "public"
+            },
+            "detail": "Index `videos_feed_idx` on table `public.short_videos` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_short_videos_videos_owner_idx",
+            "resource": {
+              "type": "table",
+              "name": "short_videos",
+              "schema": "public"
+            },
+            "detail": "Index `videos_owner_idx` on table `public.short_videos` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_social_conversations_conversations_high",
+            "resource": {
+              "type": "table",
+              "name": "social_conversations",
+              "schema": "public"
+            },
+            "detail": "Index `conversations_high` on table `public.social_conversations` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_social_conversations_conversations_low",
+            "resource": {
+              "type": "table",
+              "name": "social_conversations",
+              "schema": "public"
+            },
+            "detail": "Index `conversations_low` on table `public.social_conversations` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_social_events_events_recipient",
+            "resource": {
+              "type": "table",
+              "name": "social_events",
+              "schema": "public"
+            },
+            "detail": "Index `events_recipient` on table `public.social_events` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_social_messages_messages_page",
+            "resource": {
+              "type": "table",
+              "name": "social_messages",
+              "schema": "public"
+            },
+            "detail": "Index `messages_page` on table `public.social_messages` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_social_messages_messages_sender_rate",
+            "resource": {
+              "type": "table",
+              "name": "social_messages",
+              "schema": "public"
+            },
+            "detail": "Index `messages_sender_rate` on table `public.social_messages` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_social_notifications_notifications_page",
+            "resource": {
+              "type": "table",
+              "name": "social_notifications",
+              "schema": "public"
+            },
+            "detail": "Index `notifications_page` on table `public.social_notifications` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_user_blocks_blocks_author_idx",
+            "resource": {
+              "type": "table",
+              "name": "user_blocks",
+              "schema": "public"
+            },
+            "detail": "Index `blocks_author_idx` on table `public.user_blocks` has not been used",
+            "severity": "info"
+          }
+        ]
+      }
+    ],
+    "checks": [
+      {
+        "type": "security",
+        "status": "complete"
+      },
+      {
+        "type": "performance",
+        "status": "complete"
+      },
+      {
+        "type": "health",
+        "status": "complete"
+      }
+    ]
+  },
+  "known_native_residual": "F1 cold invalid-refresh shows ordinary Welcome without cannot-confirm copy; explicit root ruling, no false success"
+}

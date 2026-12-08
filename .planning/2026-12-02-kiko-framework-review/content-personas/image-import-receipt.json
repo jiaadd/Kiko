@@ -1,0 +1,122 @@
+[
+  {
+    "id": "919f773c-1712-4f5c-8726-4b2766f634e1",
+    "name": "Noah Bennett",
+    "kind": "avatar",
+    "sha256": "bad1a617f858dec697ad48b577ad054a82f9efdb7dde8c7b049e339f92630d9f"
+  },
+  {
+    "id": "e5598155-1c22-4aba-af26-155639694181",
+    "name": "Maya Chen",
+    "kind": "avatar",
+    "sha256": "833951db30033e9bcb0745e0c0f4fcb54007c9affd649b0f099f76a73d4a5b12"
+  },
+  {
+    "id": "c92067c4-a51b-47e4-8363-e6f636198f16",
+    "name": "Freya Lund",
+    "kind": "avatar",
+    "sha256": "a32adff8c4bec361c669861ee4ad430eff88b3eeab591f2f5b36cc80ef520d57"
+  },
+  {
+    "id": "919f773c-1712-4f5c-8726-4b2766f634e1",
+    "name": "Noah Bennett",
+    "kind": "cover",
+    "sha256": "18e14fd88e8eb81a621a293ee53406ed8a138a493ee48d93646e14436aabbf32"
+  },
+  {
+    "id": "e5598155-1c22-4aba-af26-155639694181",
+    "name": "Maya Chen",
+    "kind": "cover",
+    "sha256": "26917450678e6b16dc0c8f94580f4ca3f8eec725e22be9c23a6ad274830ea052"
+  },
+  {
+    "id": "c92067c4-a51b-47e4-8363-e6f636198f16",
+    "name": "Freya Lund",
+    "kind": "cover",
+    "sha256": "2aa59f6ac72abb00d640ef01847dd11119dbb32d340c2f5eee69c2d6d8b2730b"
+  },
+  {
+    "id": "6da221e8-c3dd-4b24-bc2e-3e73051c842a",
+    "name": "Camille Laurent",
+    "kind": "avatar",
+    "sha256": "2fc3932f65379380e997eb737d3a15bcc7a4353c9f7cc10e0d1b430d6d59f07e"
+  },
+  {
+    "id": "0caa3b5c-2ae4-4a64-ad20-1785d6d8f462",
+    "name": "Sofia Marin",
+    "kind": "avatar",
+    "sha256": "9834073af079d141cb4c96fa3cd37197e602a424895abf2d9b0666d5f0f8bf11"
+  },
+  {
+    "id": "6da221e8-c3dd-4b24-bc2e-3e73051c842a",
+    "name": "Camille Laurent",
+    "kind": "cover",
+    "sha256": "429aeb4bd60dd8e41434b10ddd977bff0bd26ae0271ea7667a2a96d3621fbeef"
+  },
+  {
+    "id": "0caa3b5c-2ae4-4a64-ad20-1785d6d8f462",
+    "name": "Sofia Marin",
+    "kind": "cover",
+    "sha256": "f29c1e7e7ddd3e22f777d0aa2fce43f95cb7ff27bb10cb1a864b9897c025fe06"
+  },
+  {
+    "id": "c1ca5b30-c472-4408-a312-27d3bb2959b2",
+    "name": "Luca Moretti",
+    "kind": "avatar",
+    "sha256": "96a2889f9da3f7af919c7cad22b96506b0c1bf0367b78c16b0964a3fb441bc48"
+  },
+  {
+    "id": "57e84781-feed-464e-b680-94dfe76b42f9",
+    "name": "Ines Costa",
+    "kind": "avatar",
+    "sha256": "71ac41e42e5a4b1d9d4b617371d56ed89a166de586b22f40b4fc83cd8deed539"
+  },
+  {
+    "id": "708f203b-81d4-491a-b3cc-5b2d07bfdbd0",
+    "name": "Oliver Reed",
+    "kind": "avatar",
+    "sha256": "6004ef2dc40a47fe81438b991dc9df136d564a7850f4f7b5016a78c38d4febb9"
+  },
+  {
+    "id": "c1ca5b30-c472-4408-a312-27d3bb2959b2",
+    "name": "Luca Moretti",
+    "kind": "cover",
+    "sha256": "c2d5772d4fc2aa9451c3f8c69769a7b2dd03fa1672f16fed619fd2452460ef8d"
+  },
+  {
+    "id": "57e84781-feed-464e-b680-94dfe76b42f9",
+    "name": "Ines Costa",
+    "kind": "cover",
+    "sha256": "350eb5a692d5211a3bc2f0153d319c284e9f51f2e512753510adba39f3d52a6d"
+  },
+  {
+    "id": "708f203b-81d4-491a-b3cc-5b2d07bfdbd0",
+    "name": "Oliver Reed",
+    "kind": "cover",
+    "sha256": "1b0eff34db658567532c49b3e143ffa2eaf5ae24b7497b7b30636cc86c865170"
+  },
+  {
+    "id": "167dba33-c646-4851-9be0-2bd52f37b28e",
+    "name": "Ella Berg",
+    "kind": "avatar",
+    "sha256": "840bb66f31145f59ab9daeab2bda8130923352aedf176c23515f753b777b2b14"
+  },
+  {
+    "id": "167dba33-c646-4851-9be0-2bd52f37b28e",
+    "name": "Ella Berg",
+    "kind": "cover",
+    "sha256": "f359921483ae615b64c2cf171414f3f8214f3b0d9a92c1fc4c409d4ba092e8ed"
+  },
+  {
+    "id": "d9b43d3f-2b0e-4558-bc67-e04a943f5d11",
+    "name": "Mateo Ruiz",
+    "kind": "avatar",
+    "sha256": "fa0adca9adb87a129ba87dbddcc3af1ec1e49276f43a2d57bb3316224399d713"
+  },
+  {
+    "id": "d9b43d3f-2b0e-4558-bc67-e04a943f5d11",
+    "name": "Mateo Ruiz",
+    "kind": "cover",
+    "sha256": "c39cf4ef0cfab1be48a5922656f57026c1aa5a907dee8fd92a47039deee2051b"
+  }
+]

@@ -1,0 +1,55 @@
+PASS photo prepare creates real two-image manifest
+PASS same photo UUID and manifest retries idempotently
+PASS photo row has no fake MP4 or duration
+PASS photo reorder is immutable for upload UUID
+PASS photo size is immutable for upload UUID
+PASS photo caption is immutable for upload UUID
+PASS photo destination is immutable for upload UUID
+PASS video cannot reuse photo UUID
+PASS foreign owner cannot claim photo UUID
+PASS SQL rejects empty images photo input
+PASS SQL rejects ten images photo input
+PASS SQL rejects nested unknown field photo input
+PASS SQL rejects oversize photo input
+PASS SQL rejects fractional size photo input
+PASS SQL rejects mixed video fields photo input
+PASS SQL rejects top-level server fields photo input
+PASS SQL rejects missing byte size photo input
+PASS unattested submit cannot reserve diamonds
+PASS photo submit refuses insufficient balance
+PASS existing checkin funds exactly one post
+PASS repeated photo submit reserves exactly 10 once
+PASS pending photo projection exposes only image internals
+PASS photo reservation records one existing ledger event
+PASS repeated rejected photo review releases reservation once
+PASS photo approval commits exactly once without refund
+PASS published photo enters normal feed
+PASS photo detail never requests MP4 playback
+PASS normal photo comment persists
+PASS photo like/save/report use existing relations
+PASS blocked photo Saved projection is exact tombstone
+PASS blocked photo detail is unavailable
+PASS photo deletion cleans every image exactly once
+PASS published photo deletion has no refund
+PASS legacy video prepare without media_type is preserved
+PASS photo cannot reuse existing video UUID
+PASS database rejects photo manifest mutation after creation
+PASS account deletion discovers owner-prefix photo even without Storage owner metadata
+PASS late JPEG upload after account removal is eligible for existing retirement sweeper
+PASS photo wrapper keeps clients and service callers out of internal helpers
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: video rechecks media kind after wallet acquisition exposes a competing photo
+    at reject (file:///Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/feedback-photo-backend/sql-regression.mjs:16:93)
+    at async file:///Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/feedback-photo-backend/sql-regression.mjs:109:2 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: undefined,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.22.3

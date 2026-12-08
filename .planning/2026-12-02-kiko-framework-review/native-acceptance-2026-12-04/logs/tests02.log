@@ -1,0 +1,468 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Kiko.xcodeproj -scheme Kiko -configuration Debug -destination "platform=iOS Simulator,id=BD60EEAC-9AD4-4E40-B5B3-EDF4DB996891" -derivedDataPath /tmp/kiko-native-20261204-derived -resultBundlePath /tmp/kiko-native-20261204-tests02.xcresult CODE_SIGNING_ALLOWED=YES CODE_SIGN_IDENTITY=- DEVELOPMENT_TEAM= CODE_SIGN_ENTITLEMENTS=/tmp/kiko-simulator-only.entitlements
+
+Build settings from command line:
+    CODE_SIGN_ENTITLEMENTS = /tmp/kiko-simulator-only.entitlements
+    CODE_SIGN_IDENTITY = -
+    CODE_SIGNING_ALLOWED = YES
+    DEVELOPMENT_TEAM = 
+
+Writing result bundle at path:
+	/tmp/kiko-native-20261204-tests02.xcresult
+
+Test Suite 'All tests' started at 2026-12-04 11:27:10.978.
+Test Suite 'KikoTests.xctest' started at 2026-12-04 11:27:10.979.
+Test Suite 'AIConversationTests' started at 2026-12-04 11:27:10.980.
+Test Case '-[KikoTests.AIConversationTests testChatViewportKeepsOlderReaderAcrossResizeUntilLatestTapped]' started.
+2026-12-04 11:27:11.600612+0800 Kiko[44043:4239310] [connection] nw_socket_set_connection_idle [C1.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+Test Case '-[KikoTests.AIConversationTests testChatViewportKeepsOlderReaderAcrossResizeUntilLatestTapped]' passed (0.649 seconds).
+Test Case '-[KikoTests.AIConversationTests testConsentGateAndRevocationLeaveSavedHistoryReadable]' started.
+2026-12-04 11:27:11.653562+0800 Kiko[44043:4239232] void * _Nullable NSMapGet(NSMapTable * _Nonnull, const void * _Nullable): map table argument is NULL
+2026-12-04 11:27:11.670677+0800 Kiko[44043:4239232] Unbalanced calls to begin/end appearance transitions for <Kiko.TravelAssistantViewController: 0x10483d600>.
+Test Case '-[KikoTests.AIConversationTests testConsentGateAndRevocationLeaveSavedHistoryReadable]' passed (0.046 seconds).
+Test Case '-[KikoTests.AIConversationTests testDistinctBootstrapPendingDoesNotReplaceCompletedUncertainRequest]' started.
+Test Case '-[KikoTests.AIConversationTests testDistinctBootstrapPendingDoesNotReplaceCompletedUncertainRequest]' passed (0.020 seconds).
+Test Case '-[KikoTests.AIConversationTests testDistinctBootstrapPendingRetainsUnknownOriginalForExplicitResolution]' started.
+Test Case '-[KikoTests.AIConversationTests testDistinctBootstrapPendingRetainsUnknownOriginalForExplicitResolution]' passed (0.009 seconds).
+Test Case '-[KikoTests.AIConversationTests testEmptyBootstrapDoesNotOfferAReplyAndLatestRequiresContent]' started.
+Test Case '-[KikoTests.AIConversationTests testEmptyBootstrapDoesNotOfferAReplyAndLatestRequiresContent]' passed (0.002 seconds).
+Test Case '-[KikoTests.AIConversationTests testFailedTerminalRequiresNewExplicitGestureAndNewUUID]' started.
+Test Case '-[KikoTests.AIConversationTests testFailedTerminalRequiresNewExplicitGestureAndNewUUID]' passed (0.006 seconds).
+Test Case '-[KikoTests.AIConversationTests testHistoryCanResolveUncertaintyWhenStatusWasNotFound]' started.
+Test Case '-[KikoTests.AIConversationTests testHistoryCanResolveUncertaintyWhenStatusWasNotFound]' passed (0.006 seconds).
+Test Case '-[KikoTests.AIConversationTests testInsufficientFundsLeavesOriginalDraftAndRequestsRecharge]' started.
+Test Case '-[KikoTests.AIConversationTests testInsufficientFundsLeavesOriginalDraftAndRequestsRecharge]' passed (0.005 seconds).
+Test Case '-[KikoTests.AIConversationTests testLateSubmitAfterLogoutCannotPublishOldAnswerOrWallet]' started.
+Test Case '-[KikoTests.AIConversationTests testLateSubmitAfterLogoutCannotPublishOldAnswerOrWallet]' passed (0.008 seconds).
+Test Case '-[KikoTests.AIConversationTests testLogoutDropsLateBootstrapAndWalletWithoutTouchingRecovery]' started.
+Test Case '-[KikoTests.AIConversationTests testLogoutDropsLateBootstrapAndWalletWithoutTouchingRecovery]' passed (0.005 seconds).
+Test Case '-[KikoTests.AIConversationTests testLostCreationIsReconciledBeforeUseAndLaterNewChatGetsFreshKey]' started.
+Test Case '-[KikoTests.AIConversationTests testLostCreationIsReconciledBeforeUseAndLaterNewChatGetsFreshKey]' passed (0.007 seconds).
+Test Case '-[KikoTests.AIConversationTests testLostSubmitResponseRecoversCompletedSameUUIDWithoutAnotherSubmit]' started.
+Test Case '-[KikoTests.AIConversationTests testLostSubmitResponseRecoversCompletedSameUUIDWithoutAnotherSubmit]' passed (0.005 seconds).
+Test Case '-[KikoTests.AIConversationTests testMismatchedConsentResponseDoesNotAuthorizeSending]' started.
+Test Case '-[KikoTests.AIConversationTests testMismatchedConsentResponseDoesNotAuthorizeSending]' passed (0.005 seconds).
+Test Case '-[KikoTests.AIConversationTests testMismatchedProviderOrVersionBlocksGrantAndSendButKeepsHistoryAndRevocation]' started.
+Test Case '-[KikoTests.AIConversationTests testMismatchedProviderOrVersionBlocksGrantAndSendButKeepsHistoryAndRevocation]' passed (0.014 seconds).
+Test Case '-[KikoTests.AIConversationTests testMissingProviderKeepsHistoryReadableAndConsentIsExplicit]' started.
+Test Case '-[KikoTests.AIConversationTests testMissingProviderKeepsHistoryReadableAndConsentIsExplicit]' passed (0.006 seconds).
+Test Case '-[KikoTests.AIConversationTests testMultipleHistoryRefreshesDeduplicateAndKeepEmptyOlderFooter]' started.
+Test Case '-[KikoTests.AIConversationTests testMultipleHistoryRefreshesDeduplicateAndKeepEmptyOlderFooter]' passed (0.046 seconds).
+Test Case '-[KikoTests.AIConversationTests testOpaquePagesDedupeShortEmptyPagesAndCycles]' started.
+Test Case '-[KikoTests.AIConversationTests testOpaquePagesDedupeShortEmptyPagesAndCycles]' passed (0.007 seconds).
+Test Case '-[KikoTests.AIConversationTests testPausedCreationLateReplyIsFencedAndSameKeyRetiredOnReentry]' started.
+Test Case '-[KikoTests.AIConversationTests testPausedCreationLateReplyIsFencedAndSameKeyRetiredOnReentry]' passed (0.011 seconds).
+Test Case '-[KikoTests.AIConversationTests testPendingFromOtherDeviceWinsOverNewerConversationAndNewChat]' started.
+Test Case '-[KikoTests.AIConversationTests testPendingFromOtherDeviceWinsOverNewerConversationAndNewChat]' passed (0.003 seconds).
+Test Case '-[KikoTests.AIConversationTests testProviderChangeBlocksUnknownRetryWhileStatusAndSavedHistoryRemainAvailable]' started.
+Test Case '-[KikoTests.AIConversationTests testProviderChangeBlocksUnknownRetryWhileStatusAndSavedHistoryRemainAvailable]' passed (0.026 seconds).
+Test Case '-[KikoTests.AIConversationTests testRevocationDuringSubmitFencesLateSuccessAndKeepsFailedHistory]' started.
+Test Case '-[KikoTests.AIConversationTests testRevocationDuringSubmitFencesLateSuccessAndKeepsFailedHistory]' passed (0.006 seconds).
+Test Case '-[KikoTests.AIConversationTests testScrollPolicyFollowsSubmitAndCompletionButPreservesOlderReader]' started.
+Test Case '-[KikoTests.AIConversationTests testScrollPolicyFollowsSubmitAndCompletionButPreservesOlderReader]' passed (0.002 seconds).
+Test Case '-[KikoTests.AIConversationTests testScrollPolicyPreservesPrependingHistoryAndOffersNewRecovery]' started.
+Test Case '-[KikoTests.AIConversationTests testScrollPolicyPreservesPrependingHistoryAndOffersNewRecovery]' passed (0.002 seconds).
+Test Case '-[KikoTests.AIConversationTests testStatus404KeepsImmutableUUIDAndQuestionForExplicitRetry]' started.
+Test Case '-[KikoTests.AIConversationTests testStatus404KeepsImmutableUUIDAndQuestionForExplicitRetry]' passed (0.034 seconds).
+Test Suite 'AIConversationTests' passed at 2026-12-04 11:27:11.948.
+	 Executed 24 tests, with 0 failures (0 unexpected) in 0.931 (0.968) seconds
+Test Suite 'AccountDeletionTests' started at 2026-12-04 11:27:11.949.
+Test Case '-[KikoTests.AccountDeletionTests testAcceptanceUsesActualRootAndKeychainFailureIsNotHidden]' started.
+Test Case '-[KikoTests.AccountDeletionTests testAcceptanceUsesActualRootAndKeychainFailureIsNotHidden]' passed (0.124 seconds).
+Test Case '-[KikoTests.AccountDeletionTests testBackgroundCancelsWithoutAutomaticRequest]' started.
+Test Case '-[KikoTests.AccountDeletionTests testBackgroundCancelsWithoutAutomaticRequest]' passed (0.011 seconds).
+Test Case '-[KikoTests.AccountDeletionTests testColdInvalidRefreshCannotHideSecureClearFailure]' started.
+Test Case '-[KikoTests.AccountDeletionTests testColdInvalidRefreshCannotHideSecureClearFailure]' passed (0.011 seconds).
+Test Case '-[KikoTests.AccountDeletionTests testColdInvalidRefreshShowsNeutralSessionNoticeInActualRoot]' started.
+Test Case '-[KikoTests.AccountDeletionTests testColdInvalidRefreshShowsNeutralSessionNoticeInActualRoot]' passed (0.028 seconds).
+Test Case '-[KikoTests.AccountDeletionTests testColdPendingRestoreWithoutProfileUsesRootAndShowsSecureClearFailure]' started.
+Test Case '-[KikoTests.AccountDeletionTests testColdPendingRestoreWithoutProfileUsesRootAndShowsSecureClearFailure]' passed (0.042 seconds).
+Test Case '-[KikoTests.AccountDeletionTests testDelayedRecoveryStatusCannotClearNewIdentity]' started.
+2026-12-04 11:27:12.262647+0800 Kiko[44043:4239309] [connection] nw_socket_set_connection_idle [C1.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+Test Case '-[KikoTests.AccountDeletionTests testDelayedRecoveryStatusCannotClearNewIdentity]' passed (0.256 seconds).
+Test Case '-[KikoTests.AccountDeletionTests testEndedStatusOnRestoreIsNeutralAndNeverClaimsAcceptance]' started.
+2026-12-04 11:27:12.446920+0800 Kiko[44043:4239309] [connection] nw_socket_set_connection_idle [C1.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+Test Case '-[KikoTests.AccountDeletionTests testEndedStatusOnRestoreIsNeutralAndNeverClaimsAcceptance]' passed (0.031 seconds).
+Test Case '-[KikoTests.AccountDeletionTests testLateInvalidColdRefreshCannotEndNewIdentityOrShowExpiredNotice]' started.
+2026-12-04 11:27:12.612791+0800 Kiko[44043:4239309] [connection] nw_endpoint_flow_failed_with_error [C2.1.1 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-04 11:27:12.616946+0800 Kiko[44043:4239309] [connection] nw_endpoint_flow_failed_with_error [C3.1.1.1 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+Test Case '-[KikoTests.AccountDeletionTests testLateInvalidColdRefreshCannotEndNewIdentityOrShowExpiredNotice]' passed (0.239 seconds).
+Test Case '-[KikoTests.AccountDeletionTests testLostResultDoesNotClaimDeleted]' started.
+Test Case '-[KikoTests.AccountDeletionTests testLostResultDoesNotClaimDeleted]' passed (0.014 seconds).
+Test Case '-[KikoTests.AccountDeletionTests testOldAccountCompletionCannotClearNewLogin]' started.
+Test Case '-[KikoTests.AccountDeletionTests testOldAccountCompletionCannotClearNewLogin]' passed (0.006 seconds).
+Test Case '-[KikoTests.AccountDeletionTests testOrdinaryAuthorizedExpiryShowsSameNeutralRootNotice]' started.
+2026-12-04 11:27:12.738780+0800 Kiko[44043:4239301] [connection] nw_endpoint_flow_failed_with_error [C2.1.2 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-04 11:27:12.743069+0800 Kiko[44043:4239301] [connection] nw_endpoint_flow_failed_with_error [C3.1.1.2 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+Test Case '-[KikoTests.AccountDeletionTests testOrdinaryAuthorizedExpiryShowsSameNeutralRootNotice]' passed (0.032 seconds).
+Test Case '-[KikoTests.AccountDeletionTests testPendingCanonicalReceiptAndStableRetry]' started.
+2026-12-04 11:27:12.763541+0800 Kiko[44043:4239301] [connection] nw_endpoint_flow_failed_with_error [C3.1.1.2 127.0.0.1:7897 cancelled socket-flow ((null))] already failing, returning
+Test Case '-[KikoTests.AccountDeletionTests testPendingCanonicalReceiptAndStableRetry]' passed (0.012 seconds).
+Test Case '-[KikoTests.AccountDeletionTests testProfileDenialAfterNoneWaitsForCanonicalStatusBeforeRootTeardown]' started.
+2026-12-04 11:27:12.794786+0800 Kiko[44043:4239301] [Default] Connection 3: received failure notification
+2026-12-04 11:27:12.795091+0800 Kiko[44043:4239301] [Default] Connection 3: failed to connect 3:-9816, reason -1
+2026-12-04 11:27:12.795232+0800 Kiko[44043:4239301] [Default] Connection 3: encountered error(3:-9816)
+2026-12-04 11:27:12.802063+0800 Kiko[44043:4239301] [Default] Task <A2AF8E56-EE73-485F-AAAC-721F9EE01276>.<2> HTTP load failed, 0/0 bytes (error code: -1200 [3:-9816])
+2026-12-04 11:27:12.802587+0800 Kiko[44043:4239306] [Default] Task <A2AF8E56-EE73-485F-AAAC-721F9EE01276>.<2> finished with error [-1200] Error Domain=NSURLErrorDomain Code=-1200 "A TLS error caused the secure connection to fail." UserInfo={_kCFStreamErrorCodeKey=-9816, NSUnderlyingError=0x600000c68900 {Error Domain=kCFErrorDomainCFNetwork Code=-1200 "(null)" UserInfo={_kCFStreamPropertySSLClientCertificateState=0, _kCFNetworkCFStreamSSLErrorOriginalValue=-9816, _kCFStreamErrorDomainKey=3, _kCFStreamErrorCodeKey=-9816, _NSURLErrorNWPathKey=satisfied (Path is satisfied), interface: lo0, proxy}}, _NSURLErrorFailingURLSessionTaskErrorKey=LocalDataTask <A2AF8E56-EE73-485F-AAAC-721F9EE01276>.<2>, _NSURLErrorRelatedURLSessionTaskErrorKey=(
+    "LocalDataTask <A2AF8E56-EE73-485F-AAAC-721F9EE01276>.<2>"
+), NSLocalizedDescription=A TLS error caused the secure connection to fail., NSErrorFailingURLStringKey=https://example.invalid/functions/v1/social, NSErrorFailingURLKey=https://example.invalid/functions/v1/social, _kCFStreamErrorDomainKey=3}
+Test Case '-[KikoTests.AccountDeletionTests testProfileDenialAfterNoneWaitsForCanonicalStatusBeforeRootTeardown]' passed (0.039 seconds).
+Test Case '-[KikoTests.AccountDeletionTests testSessionExpiryUsesCoordinatorNeutralRootAfterAuthorizedTeardown]' started.
+Test Case '-[KikoTests.AccountDeletionTests testSessionExpiryUsesCoordinatorNeutralRootAfterAuthorizedTeardown]' passed (0.039 seconds).
+Test Suite 'AccountDeletionTests' passed at 2026-12-04 11:27:12.846.
+	 Executed 14 tests, with 0 failures (0 unexpected) in 0.882 (0.897) seconds
+Test Suite 'AccountFlowTests' started at 2026-12-04 11:27:12.847.
+Test Case '-[KikoTests.AccountFlowTests testEmailNormalizationDoesNotModifyPassword]' started.
+Test Case '-[KikoTests.AccountFlowTests testEmailNormalizationDoesNotModifyPassword]' passed (0.002 seconds).
+Test Case '-[KikoTests.AccountFlowTests testErrorCodeTakesPrecedenceOverLegacyCode]' started.
+2026-12-04 11:27:12.851651+0800 Kiko[44043:4239301] [connection] nw_endpoint_flow_failed_with_error [C5.1.1 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+Test Case '-[KikoTests.AccountFlowTests testErrorCodeTakesPrecedenceOverLegacyCode]' passed (0.008 seconds).
+Test Case '-[KikoTests.AccountFlowTests testExistingLoginDoesNotEnforceNewPasswordMinimum]' started.
+Test Case '-[KikoTests.AccountFlowTests testExistingLoginDoesNotEnforceNewPasswordMinimum]' passed (0.003 seconds).
+Test Case '-[KikoTests.AccountFlowTests testInvalidCredentialsCannotDecodeAsRegistration]' started.
+Test Case '-[KikoTests.AccountFlowTests testInvalidCredentialsCannotDecodeAsRegistration]' passed (0.009 seconds).
+Test Case '-[KikoTests.AccountFlowTests testLegacyStringCodeAndCuratedMessageStillDecode]' started.
+Test Case '-[KikoTests.AccountFlowTests testLegacyStringCodeAndCuratedMessageStillDecode]' passed (0.003 seconds).
+Test Case '-[KikoTests.AccountFlowTests testNumericAuthCodeUsesSymbolicErrorCode]' started.
+Test Case '-[KikoTests.AccountFlowTests testNumericAuthCodeUsesSymbolicErrorCode]' passed (0.003 seconds).
+Test Case '-[KikoTests.AccountFlowTests testNumericOnlyAuthCodeFallsBackSafely]' started.
+Test Case '-[KikoTests.AccountFlowTests testNumericOnlyAuthCodeFallsBackSafely]' passed (0.003 seconds).
+Test Case '-[KikoTests.AccountFlowTests testRecoveryOnlyAcceptsExactRouteAndRecoveryType]' started.
+Test Case '-[KikoTests.AccountFlowTests testRecoveryOnlyAcceptsExactRouteAndRecoveryType]' passed (0.003 seconds).
+Test Case '-[KikoTests.AccountFlowTests testRegistrationEnvelopeRequiresSignedTicket]' started.
+2026-12-04 11:27:12.893323+0800 Kiko[44043:4239301] [connection] nw_endpoint_flow_failed_with_error [C2.1.3 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+Test Case '-[KikoTests.AccountFlowTests testRegistrationEnvelopeRequiresSignedTicket]' passed (0.003 seconds).
+Test Case '-[KikoTests.AccountFlowTests testRegistrationRequiresExactConfirmation]' started.
+Test Case '-[KikoTests.AccountFlowTests testRegistrationRequiresExactConfirmation]' passed (0.003 seconds).
+Test Suite 'AccountFlowTests' passed at 2026-12-04 11:27:12.900.
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.040 (0.053) seconds
+Test Suite 'AccountStoreTests' started at 2026-12-04 11:27:12.901.
+Test Case '-[KikoTests.AccountStoreTests testAuthorizedRequestRetries401OnceWithRenewedToken]' started.
+Test Case '-[KikoTests.AccountStoreTests testAuthorizedRequestRetries401OnceWithRenewedToken]' passed (0.008 seconds).
+Test Case '-[KikoTests.AccountStoreTests testAuthorizedResponseIsDroppedAfterLogout]' started.
+Test Case '-[KikoTests.AccountStoreTests testAuthorizedResponseIsDroppedAfterLogout]' passed (0.007 seconds).
+2026-12-04 11:27:12.917727+0800 Kiko[44043:4239301] [connection] nw_endpoint_flow_failed_with_error [C6.1.1.1 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+Test Case '-[KikoTests.AccountStoreTests testCancellingRecoveryDoesNotLeaveRestoreInLoadingState]' started.
+Test Case '-[KikoTests.AccountStoreTests testCancellingRecoveryDoesNotLeaveRestoreInLoadingState]' passed (0.005 seconds).
+Test Case '-[KikoTests.AccountStoreTests testInvalidRefreshClearsRevokedSession]' started.
+Test Case '-[KikoTests.AccountStoreTests testInvalidRefreshClearsRevokedSession]' passed (0.005 seconds).
+Test Case '-[KikoTests.AccountStoreTests testLogoutRejectsLateLoginAndNeverPersistsIt]' started.
+Test Case '-[KikoTests.AccountStoreTests testLogoutRejectsLateLoginAndNeverPersistsIt]' passed (0.005 seconds).
+Test Case '-[KikoTests.AccountStoreTests testNetworkFailurePreservesSecureCredentialsForRetry]' started.
+Test Case '-[KikoTests.AccountStoreTests testNetworkFailurePreservesSecureCredentialsForRetry]' passed (0.004 seconds).
+Test Case '-[KikoTests.AccountStoreTests testPasswordUpdateSuccessDoesNotDependOnTokenRefresh]' started.
+Test Case '-[KikoTests.AccountStoreTests testPasswordUpdateSuccessDoesNotDependOnTokenRefresh]' passed (0.004 seconds).
+Test Case '-[KikoTests.AccountStoreTests testProfile401DoesNotDeleteRefreshCredentials]' started.
+Test Case '-[KikoTests.AccountStoreTests testProfile401DoesNotDeleteRefreshCredentials]' passed (0.003 seconds).
+Test Suite 'AccountStoreTests' passed at 2026-12-04 11:27:12.952.
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.041 (0.052) seconds
+Test Suite 'CommunityFlowTests' started at 2026-12-04 11:27:12.953.
+Test Case '-[KikoTests.CommunityFlowTests testCancellationDuringUploadDiscardsWorkspaceAndRejectsLateProgressAndSubmit]' started.
+Test Case '-[KikoTests.CommunityFlowTests testCancellationDuringUploadDiscardsWorkspaceAndRejectsLateProgressAndSubmit]' passed (0.010 seconds).
+Test Case '-[KikoTests.CommunityFlowTests testLostSubmitResponseRetriesSameManifestWithoutPreparingOrUploadingAgain]' started.
+2026-12-04 11:27:12.976974+0800 Kiko[44043:4239302] [connection] nw_endpoint_flow_failed_with_error [C7.1.1.1 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-04 11:27:12.984491+0800 Kiko[44043:4239302] [connection] nw_endpoint_flow_failed_with_error [C2.1.4 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+Test Case '-[KikoTests.CommunityFlowTests testLostSubmitResponseRetriesSameManifestWithoutPreparingOrUploadingAgain]' passed (0.023 seconds).
+Test Case '-[KikoTests.CommunityFlowTests testPartialCoverFailureRetriesOnlyMissingCoverWithSameManifest]' started.
+Test Case '-[KikoTests.CommunityFlowTests testPartialCoverFailureRetriesOnlyMissingCoverWithSameManifest]' passed (0.005 seconds).
+Test Case '-[KikoTests.CommunityFlowTests testProfileHeaderFittingKeepsCreditsBelowCoverAtNarrowWidth]' started.
+2026-12-04 11:27:13.014445+0800 Kiko[44043:4239308] [connection] nw_endpoint_flow_failed_with_error [C5.1.2 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+Test Case '-[KikoTests.CommunityFlowTests testProfileHeaderFittingKeepsCreditsBelowCoverAtNarrowWidth]' passed (0.024 seconds).
+Test Case '-[KikoTests.CommunityFlowTests testPrototypeTabSelectionProgrammaticRoutesAndHiddenDescendants]' started.
+2026-12-04 11:27:13.047841+0800 Kiko[44043:4239310] [connection] nw_endpoint_flow_failed_with_error [C6.1.1.2 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-04 11:27:13.048966+0800 Kiko[44043:4239310] [connection] nw_endpoint_flow_failed_with_error [C6.1.1.2 127.0.0.1:7897 cancelled socket-flow ((null))] already failing, returning
+2026-12-04 11:27:13.049390+0800 Kiko[44043:4239310] [Default] Connection 6: received failure notification
+2026-12-04 11:27:13.049539+0800 Kiko[44043:4239310] [Default] Connection 6: failed to connect 3:-9816, reason -1
+2026-12-04 11:27:13.049687+0800 Kiko[44043:4239310] [Default] Connection 6: encountered error(3:-9816)
+2026-12-04 11:27:13.050783+0800 Kiko[44043:4239310] [Default] Task <05E27AE5-E0BE-46A4-8115-C84EF461D42F>.<2> HTTP load failed, 0/0 bytes (error code: -1200 [3:-9816])
+2026-12-04 11:27:13.051413+0800 Kiko[44043:4239302] [Default] Task <05E27AE5-E0BE-46A4-8115-C84EF461D42F>.<2> finished with error [-1200] Error Domain=NSURLErrorDomain Code=-1200 "A TLS error caused the secure connection to fail." UserInfo={_kCFStreamErrorCodeKey=-9816, NSUnderlyingError=0x600000d1dd70 {Error Domain=kCFErrorDomainCFNetwork Code=-1200 "(null)" UserInfo={_kCFStreamPropertySSLClientCertificateState=0, _kCFNetworkCFStreamSSLErrorOriginalValue=-9816, _kCFStreamErrorDomainKey=3, _kCFStreamErrorCodeKey=-9816, _NSURLErrorNWPathKey=satisfied (Path is satisfied), interface: lo0, proxy}}, _NSURLErrorFailingURLSessionTaskErrorKey=LocalDataTask <05E27AE5-E0BE-46A4-8115-C84EF461D42F>.<2>, _NSURLErrorRelatedURLSessionTaskErrorKey=(
+    "LocalDataTask <05E27AE5-E0BE-46A4-8115-C84EF461D42F>.<2>"
+), NSLocalizedDescription=A TLS error caused the secure connection to fail., NSErrorFailingURLStringKey=https://example.invalid/functions/v1/social, NSErrorFailingURLKey=https://example.invalid/functions/v1/social, _kCFStreamErrorDomainKey=3}
+2026-12-04 11:27:13.059343+0800 Kiko[44043:4239310] [connection] nw_endpoint_flow_failed_with_error [C7.1.1.2 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-04 11:27:13.068287+0800 Kiko[44043:4239310] [connection] nw_endpoint_flow_failed_with_error [C2.1.5 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+Test Case '-[KikoTests.CommunityFlowTests testPrototypeTabSelectionProgrammaticRoutesAndHiddenDescendants]' passed (0.105 seconds).
+Test Case '-[KikoTests.CommunityFlowTests testReplacementBeforeLatePrepareResponseKeepsNewFlowAndRemovesOldWorkspace]' started.
+2026-12-04 11:27:13.135287+0800 Kiko[44043:4239304] [connection] nw_endpoint_flow_failed_with_error [C5.1.3 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-04 11:27:13.159718+0800 Kiko[44043:4239304] [connection] nw_endpoint_flow_failed_with_error [C8.1.1.1 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-04 11:27:13.163801+0800 Kiko[44043:4239304] [connection] nw_endpoint_flow_failed_with_error [C7.1.1.3 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+Test Case '-[KikoTests.CommunityFlowTests testReplacementBeforeLatePrepareResponseKeepsNewFlowAndRemovesOldWorkspace]' passed (0.040 seconds).
+Test Case '-[KikoTests.CommunityFlowTests testSessionClearDropsLatePageWithoutRestoringCursorOrItems]' started.
+Test Case '-[KikoTests.CommunityFlowTests testSessionClearDropsLatePageWithoutRestoringCursorOrItems]' passed (0.005 seconds).
+Test Case '-[KikoTests.CommunityFlowTests testStalePageAfterQueryResetCannotChangeNewLoadingItemsOrCursor]' started.
+Test Case '-[KikoTests.CommunityFlowTests testStalePageAfterQueryResetCannotChangeNewLoadingItemsOrCursor]' passed (0.006 seconds).
+Test Suite 'CommunityFlowTests' passed at 2026-12-04 11:27:13.181.
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.220 (0.228) seconds
+Test Suite 'CommunityModelTests' started at 2026-12-04 11:27:13.182.
+Test Case '-[KikoTests.CommunityModelTests testCaptionLimitAndBlankCommentValidation]' started.
+Test Case '-[KikoTests.CommunityModelTests testCaptionLimitAndBlankCommentValidation]' passed (0.003 seconds).
+Test Case '-[KikoTests.CommunityModelTests testCursorPreservesMicrosecondTimestampWithoutDateRoundTrip]' started.
+Test Case '-[KikoTests.CommunityModelTests testCursorPreservesMicrosecondTimestampWithoutDateRoundTrip]' passed (0.009 seconds).
+Test Case '-[KikoTests.CommunityModelTests testPageMergingDropsDuplicateVideoAtCursorBoundary]' started.
+2026-12-04 11:27:13.197790+0800 Kiko[44043:4239304] [connection] nw_endpoint_flow_failed_with_error [C2.1.6 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+Test Case '-[KikoTests.CommunityModelTests testPageMergingDropsDuplicateVideoAtCursorBoundary]' passed (0.002 seconds).
+2026-12-04 11:27:13.199278+0800 Kiko[44043:4239304] [connection] nw_endpoint_flow_failed_with_error [C2.1.6 127.0.0.1:7897 cancelled socket-flow ((null))] already failing, returning
+Test Case '-[KikoTests.CommunityModelTests testPreparedVideoLimitsRejectNonfiniteDurationAndOversize]' started.
+2026-12-04 11:27:13.200954+0800 Kiko[44043:4239304] [Default] Connection 2: received failure notification
+2026-12-04 11:27:13.201125+0800 Kiko[44043:4239304] [Default] Connection 2: failed to connect 3:-9816, reason -1
+2026-12-04 11:27:13.201248+0800 Kiko[44043:4239304] [Default] Connection 2: encountered error(3:-9816)
+Test Case '-[KikoTests.CommunityModelTests testPreparedVideoLimitsRejectNonfiniteDurationAndOversize]' passed (0.002 seconds).
+2026-12-04 11:27:13.202666+0800 Kiko[44043:4239304] [Default] Task <A567402D-954E-4E45-A911-C6221FF1E264>.<1> HTTP load failed, 0/0 bytes (error code: -1200 [3:-9816])
+Test Case '-[KikoTests.CommunityModelTests testResumePreparationKeepsVerifiedUploadSeparateFromMissingTarget]' started.
+2026-12-04 11:27:13.206556+0800 Kiko[44043:4239301] [Default] Task <A567402D-954E-4E45-A911-C6221FF1E264>.<1> finished with error [-1200] Error Domain=NSURLErrorDomain Code=-1200 "A TLS error caused the secure connection to fail." UserInfo={NSErrorFailingURLStringKey=https://example.invalid/realtime/v1/websocket?apikey=unused&vsn=1.0.0, NSErrorFailingURLKey=https://example.invalid/realtime/v1/websocket?apikey=unused&vsn=1.0.0, _NSURLErrorRelatedURLSessionTaskErrorKey=(
+    "LocalWebSocketTask <A567402D-954E-4E45-A911-C6221FF1E264>.<1>"
+), _NSURLErrorFailingURLSessionTaskErrorKey=LocalWebSocketTask <A567402D-954E-4E45-A911-C6221FF1E264>.<1>, NSLocalizedDescription=A TLS error caused the secure connection to fail.}
+Test Case '-[KikoTests.CommunityModelTests testResumePreparationKeepsVerifiedUploadSeparateFromMissingTarget]' passed (0.017 seconds).
+Test Case '-[KikoTests.CommunityModelTests testUnavailableSavedItemDiscardsIdentityAndMedia]' started.
+Test Case '-[KikoTests.CommunityModelTests testUnavailableSavedItemDiscardsIdentityAndMedia]' passed (0.002 seconds).
+Test Suite 'CommunityModelTests' passed at 2026-12-04 11:27:13.223.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.035 (0.042) seconds
+Test Suite 'PushNavigationTests' started at 2026-12-04 11:27:13.224.
+Test Case '-[KikoTests.PushNavigationTests testBlockedTapDrainsOnlyNoticeAfterModalDismissalWhileRemainingActive]' started.
+2026-12-04 11:27:13.285699+0800 Kiko[44043:4239304] [connection] nw_endpoint_flow_failed_with_error [C8.1.1.2 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-04 11:27:13.287480+0800 Kiko[44043:4239304] [connection] nw_endpoint_flow_failed_with_error [C5.1.4 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-04 11:27:13.317833+0800 Kiko[44043:4239304] [connection] nw_endpoint_flow_failed_with_error [C7.1.1.4 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-04 11:27:13.338249+0800 Kiko[44043:4239304] [connection] nw_endpoint_flow_failed_with_error [C7.1.1.4 127.0.0.1:7897 cancelled socket-flow ((null))] already failing, returning
+2026-12-04 11:27:13.338800+0800 Kiko[44043:4239304] [Default] Connection 7: received failure notification
+2026-12-04 11:27:13.339035+0800 Kiko[44043:4239304] [Default] Connection 7: failed to connect 3:-9816, reason -1
+2026-12-04 11:27:13.339160+0800 Kiko[44043:4239304] [Default] Connection 7: encountered error(3:-9816)
+2026-12-04 11:27:13.340391+0800 Kiko[44043:4239304] [Default] Task <C9D78F7D-0C57-42D6-8F54-11EEE352A530>.<1> HTTP load failed, 0/0 bytes (error code: -1200 [3:-9816])
+2026-12-04 11:27:13.347093+0800 Kiko[44043:4239302] [Default] Task <C9D78F7D-0C57-42D6-8F54-11EEE352A530>.<1> finished with error [-1200] Error Domain=NSURLErrorDomain Code=-1200 "A TLS error caused the secure connection to fail." UserInfo={_kCFStreamErrorCodeKey=-9816, NSUnderlyingError=0x600000d20b10 {Error Domain=kCFErrorDomainCFNetwork Code=-1200 "(null)" UserInfo={_kCFStreamPropertySSLClientCertificateState=0, _kCFNetworkCFStreamSSLErrorOriginalValue=-9816, _kCFStreamErrorDomainKey=3, _kCFStreamErrorCodeKey=-9816, _NSURLErrorNWPathKey=satisfied (Path is satisfied), interface: lo0, proxy}}, _NSURLErrorFailingURLSessionTaskErrorKey=LocalDataTask <C9D78F7D-0C57-42D6-8F54-11EEE352A530>.<1>, _NSURLErrorRelatedURLSessionTaskErrorKey=(
+    "LocalDataTask <C9D78F7D-0C57-42D6-8F54-11EEE352A530>.<1>"
+), NSLocalizedDescription=A TLS error caused the secure connection to fail., NSErrorFailingURLStringKey=https://example.invalid/functions/v1/social, NSErrorFailingURLKey=https://example.invalid/functions/v1/social, _kCFStreamErrorDomainKey=3}
+2026-12-04 11:27:13.371964+0800 Kiko[44043:4239302] [connection] nw_endpoint_flow_failed_with_error [C8.1.1.3 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+Test Case '-[KikoTests.PushNavigationTests testBlockedTapDrainsOnlyNoticeAfterModalDismissalWhileRemainingActive]' passed (0.174 seconds).
+2026-12-04 11:27:13.399187+0800 Kiko[44043:4239304] [connection] nw_endpoint_flow_failed_with_error [C5.1.5 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+Test Case '-[KikoTests.PushNavigationTests testColdIntentExpiresWithoutResolution]' started.
+Test Case '-[KikoTests.PushNavigationTests testColdIntentExpiresWithoutResolution]' passed (0.003 seconds).
+Test Case '-[KikoTests.PushNavigationTests testColdTapWaitsForActualLogin]' started.
+Test Case '-[KikoTests.PushNavigationTests testColdTapWaitsForActualLogin]' passed (0.004 seconds).
+Test Case '-[KikoTests.PushNavigationTests testCurrentTargetRoutesViaActualNavigationEntry]' started.
+Test Case '-[KikoTests.PushNavigationTests testCurrentTargetRoutesViaActualNavigationEntry]' passed (0.018 seconds).
+Test Case '-[KikoTests.PushNavigationTests testLogoutClearsNoticeAndCancelsLifecycleObservation]' started.
+Test Case '-[KikoTests.PushNavigationTests testLogoutClearsNoticeAndCancelsLifecycleObservation]' passed (0.002 seconds).
+Test Case '-[KikoTests.PushNavigationTests testLogoutOrNewAccountFencesLateResolution]' started.
+Test Case '-[KikoTests.PushNavigationTests testLogoutOrNewAccountFencesLateResolution]' passed (0.005 seconds).
+Test Case '-[KikoTests.PushNavigationTests testModalOrRecoveryNeverForceDismisses]' started.
+2026-12-04 11:27:13.454896+0800 Kiko[44043:4239302] [connection] nw_endpoint_flow_failed_with_error [C8.1.1.4 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-04 11:27:13.456830+0800 Kiko[44043:4239302] [connection] nw_endpoint_flow_failed_with_error [C8.1.1.4 127.0.0.1:7897 cancelled socket-flow ((null))] already failing, returning
+2026-12-04 11:27:13.457409+0800 Kiko[44043:4239302] [Default] Connection 8: received failure notification
+2026-12-04 11:27:13.457586+0800 Kiko[44043:4239302] [Default] Connection 8: failed to connect 3:-9816, reason -1
+2026-12-04 11:27:13.457711+0800 Kiko[44043:4239302] [Default] Connection 8: encountered error(3:-9816)
+2026-12-04 11:27:13.458929+0800 Kiko[44043:4239302] [Default] Task <BD92C86D-D25D-4B09-AD70-27B6B160C49D>.<1> HTTP load failed, 0/0 bytes (error code: -1200 [3:-9816])
+2026-12-04 11:27:13.459321+0800 Kiko[44043:4239311] [Default] Task <BD92C86D-D25D-4B09-AD70-27B6B160C49D>.<1> finished with error [-1200] Error Domain=NSURLErrorDomain Code=-1200 "A TLS error caused the secure connection to fail." UserInfo={_kCFStreamErrorCodeKey=-9816, NSUnderlyingError=0x600000d1c9f0 {Error Domain=kCFErrorDomainCFNetwork Code=-1200 "(null)" UserInfo={_kCFStreamPropertySSLClientCertificateState=0, _kCFNetworkCFStreamSSLErrorOriginalValue=-9816, _kCFStreamErrorDomainKey=3, _kCFStreamErrorCodeKey=-9816, _NSURLErrorNWPathKey=satisfied (Path is satisfied), interface: lo0, proxy}}, _NSURLErrorFailingURLSessionTaskErrorKey=LocalDataTask <BD92C86D-D25D-4B09-AD70-27B6B160C49D>.<1>, _NSURLErrorRelatedURLSessionTaskErrorKey=(
+    "LocalDataTask <BD92C86D-D25D-4B09-AD70-27B6B160C49D>.<1>"
+), NSLocalizedDescription=A TLS error caused the secure connection to fail., NSErrorFailingURLStringKey=https://example.invalid/functions/v1/social, NSErrorFailingURLKey=https://example.invalid/functions/v1/social, _kCFStreamErrorDomainKey=3}
+2026-12-04 11:27:13.483336+0800 Kiko[44043:4239308] [connection] nw_endpoint_flow_failed_with_error [C5.1.6 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+Test Case '-[KikoTests.PushNavigationTests testModalOrRecoveryNeverForceDismisses]' passed (0.049 seconds).
+2026-12-04 11:27:13.485233+0800 Kiko[44043:4239308] [connection] nw_endpoint_flow_failed_with_error [C5.1.6 127.0.0.1:7897 cancelled socket-flow ((null))] already failing, returning
+2026-12-04 11:27:13.485805+0800 Kiko[44043:4239308] [Default] Connection 5: received failure notification
+2026-12-04 11:27:13.485959+0800 Kiko[44043:4239308] [Default] Connection 5: failed to connect 3:-9816, reason -1
+2026-12-04 11:27:13.486078+0800 Kiko[44043:4239308] [Default] Connection 5: encountered error(3:-9816)
+Test Case '-[KikoTests.PushNavigationTests testNewIntentFencesOlderResolutionAndDuplicateTapDoesNotResolveTwice]' started.
+2026-12-04 11:27:13.487278+0800 Kiko[44043:4239308] [Default] Task <D61A0E86-B1BD-4C79-B754-7FA7DDF67C2E>.<1> HTTP load failed, 0/0 bytes (error code: -1200 [3:-9816])
+2026-12-04 11:27:13.487806+0800 Kiko[44043:4239310] [Default] Task <D61A0E86-B1BD-4C79-B754-7FA7DDF67C2E>.<1> finished with error [-1200] Error Domain=NSURLErrorDomain Code=-1200 "A TLS error caused the secure connection to fail." UserInfo={NSErrorFailingURLStringKey=https://example.invalid/realtime/v1/websocket?apikey=unused&vsn=1.0.0, NSErrorFailingURLKey=https://example.invalid/realtime/v1/websocket?apikey=unused&vsn=1.0.0, _NSURLErrorRelatedURLSessionTaskErrorKey=(
+    "LocalWebSocketTask <D61A0E86-B1BD-4C79-B754-7FA7DDF67C2E>.<1>"
+), _NSURLErrorFailingURLSessionTaskErrorKey=LocalWebSocketTask <D61A0E86-B1BD-4C79-B754-7FA7DDF67C2E>.<1>, NSLocalizedDescription=A TLS error caused the secure connection to fail.}
+Test Case '-[KikoTests.PushNavigationTests testNewIntentFencesOlderResolutionAndDuplicateTapDoesNotResolveTwice]' passed (0.012 seconds).
+Test Suite 'PushNavigationTests' passed at 2026-12-04 11:27:13.499.
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.267 (0.275) seconds
+Test Suite 'PushRegistrationTests' started at 2026-12-04 11:27:13.499.
+Test Case '-[KikoTests.PushRegistrationTests testColdDeniedPermissionUnregistersOnlyStatusVersion]' started.
+Test Case '-[KikoTests.PushRegistrationTests testColdDeniedPermissionUnregistersOnlyStatusVersion]' passed (0.003 seconds).
+Test Case '-[KikoTests.PushRegistrationTests testDeniedPermissionDetachesExactBinding]' started.
+Test Case '-[KikoTests.PushRegistrationTests testDeniedPermissionDetachesExactBinding]' passed (0.009 seconds).
+Test Case '-[KikoTests.PushRegistrationTests testMissingSetupAndMalformedTokenNotRegistered]' started.
+Test Case '-[KikoTests.PushRegistrationTests testMissingSetupAndMalformedTokenNotRegistered]' passed (0.004 seconds).
+Test Case '-[KikoTests.PushRegistrationTests testOldPrepareAfterNewAccountDoesNotRegister]' started.
+Test Case '-[KikoTests.PushRegistrationTests testOldPrepareAfterNewAccountDoesNotRegister]' passed (0.003 seconds).
+Test Case '-[KikoTests.PushRegistrationTests testRetryReusesImmutableChallengeAndCapability]' started.
+Test Case '-[KikoTests.PushRegistrationTests testRetryReusesImmutableChallengeAndCapability]' passed (0.004 seconds).
+Test Case '-[KikoTests.PushRegistrationTests testTokenRotationCancelsOldAttempt]' started.
+Test Case '-[KikoTests.PushRegistrationTests testTokenRotationCancelsOldAttempt]' passed (0.004 seconds).
+Test Suite 'PushRegistrationTests' passed at 2026-12-04 11:27:13.531.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.026 (0.032) seconds
+Test Suite 'PushServiceFenceTests' started at 2026-12-04 11:27:13.531.
+Test Case '-[KikoTests.PushServiceFenceTests testRegisterFenceInvalidatedWhileActualAuthorizationRefreshAwaits]' started.
+Test Case '-[KikoTests.PushServiceFenceTests testRegisterFenceInvalidatedWhileActualAuthorizationRefreshAwaits]' passed (0.004 seconds).
+Test Case '-[KikoTests.PushServiceFenceTests testUnregisterFenceInvalidatedWhileActualAuthorizationRefreshAwaits]' started.
+Test Case '-[KikoTests.PushServiceFenceTests testUnregisterFenceInvalidatedWhileActualAuthorizationRefreshAwaits]' passed (0.004 seconds).
+Test Suite 'PushServiceFenceTests' passed at 2026-12-04 11:27:13.542.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.009 (0.011) seconds
+Test Suite 'RecoveryLifecycleTests' started at 2026-12-04 11:27:13.543.
+Test Case '-[KikoTests.RecoveryLifecycleTests testCancelReleasesDeferredRootReplacement]' started.
+Test Case '-[KikoTests.RecoveryLifecycleTests testCancelReleasesDeferredRootReplacement]' passed (0.002 seconds).
+Test Case '-[KikoTests.RecoveryLifecycleTests testPreparingRootReplacementInvalidatesAndRejectsOldCompletion]' started.
+Test Case '-[KikoTests.RecoveryLifecycleTests testPreparingRootReplacementInvalidatesAndRejectsOldCompletion]' passed (0.002 seconds).
+Test Case '-[KikoTests.RecoveryLifecycleTests testPresentedRecoveryDefersRootReplacementUntilSuccessfulFinish]' started.
+Test Case '-[KikoTests.RecoveryLifecycleTests testPresentedRecoveryDefersRootReplacementUntilSuccessfulFinish]' passed (0.002 seconds).
+Test Suite 'RecoveryLifecycleTests' passed at 2026-12-04 11:27:13.551.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.006 (0.008) seconds
+Test Suite 'SocialAuthorizationTests' started at 2026-12-04 11:27:13.552.
+Test Case '-[KikoTests.SocialAuthorizationTests testAllAuthoritativeDenialStatusesRequireRedactionRegardlessOfErrorCode]' started.
+Test Case '-[KikoTests.SocialAuthorizationTests testAllAuthoritativeDenialStatusesRequireRedactionRegardlessOfErrorCode]' passed (0.002 seconds).
+Test Case '-[KikoTests.SocialAuthorizationTests testReadRequiresEveryVisibilityConditionAtRequestSubmission]' started.
+Test Case '-[KikoTests.SocialAuthorizationTests testReadRequiresEveryVisibilityConditionAtRequestSubmission]' passed (0.003 seconds).
+Test Case '-[KikoTests.SocialAuthorizationTests testRedactingPreviouslyAvailableConversationRemovesActualIdentityAndPrivatePreview]' started.
+Test Case '-[KikoTests.SocialAuthorizationTests testRedactingPreviouslyAvailableConversationRemovesActualIdentityAndPrivatePreview]' passed (0.044 seconds).
+Test Case '-[KikoTests.SocialAuthorizationTests testRetryableErrorsKeepDraftsAndPendingPayloads]' started.
+Test Case '-[KikoTests.SocialAuthorizationTests testRetryableErrorsKeepDraftsAndPendingPayloads]' passed (0.006 seconds).
+Test Case '-[KikoTests.SocialAuthorizationTests testReturningAppDoesNotReadUntilItsSceneAndSelectedTabAreVisible]' started.
+Test Case '-[KikoTests.SocialAuthorizationTests testReturningAppDoesNotReadUntilItsSceneAndSelectedTabAreVisible]' passed (0.002 seconds).
+Test Case '-[KikoTests.SocialAuthorizationTests testUnavailableConversationResultUsesSameRedactionPolicyAsDeniedHTTP]' started.
+Test Case '-[KikoTests.SocialAuthorizationTests testUnavailableConversationResultUsesSameRedactionPolicyAsDeniedHTTP]' passed (0.002 seconds).
+Test Suite 'SocialAuthorizationTests' passed at 2026-12-04 11:27:13.618.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.059 (0.066) seconds
+Test Suite 'SocialModelTests' started at 2026-12-04 11:27:13.618.
+Test Case '-[KikoTests.SocialModelTests testActualRouterAdmitsReadOnlyAndRejectsUnavailableConversation]' started.
+Test Case '-[KikoTests.SocialModelTests testActualRouterAdmitsReadOnlyAndRejectsUnavailableConversation]' passed (0.016 seconds).
+Test Case '-[KikoTests.SocialModelTests testBlockedOrBannedPresentPeerNeverAdmitsRetainedHistory]' started.
+Test Case '-[KikoTests.SocialModelTests testBlockedOrBannedPresentPeerNeverAdmitsRetainedHistory]' passed (0.002 seconds).
+Test Case '-[KikoTests.SocialModelTests testChatRefreshEndsViewerRejectsDelayedNormalHistoryAndReloadsOwnAvatar]' started.
+2026-12-04 11:27:13.765067+0800 Kiko[44043:4239310] [] nw_protocol_http_connect_input_available [C9.1.1.1:3] State is failed
+2026-12-04 11:27:13.874463+0800 Kiko[44043:4239302] [connection] nw_socket_set_connection_idle [C1.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-04 11:27:13.881844+0800 Kiko[44043:4239310] [connection] nw_endpoint_flow_failed_with_error [C11.1.1.1 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-04 11:27:13.885725+0800 Kiko[44043:4239310] [connection] nw_socket_set_connection_idle [C1.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-04 11:27:13.900347+0800 Kiko[44043:4239310] [connection] nw_endpoint_flow_failed_with_error [C10.1.1.1 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-04 11:27:13.963506+0800 Kiko[44043:4239311] [connection] nw_endpoint_flow_failed_with_error [C11.1.1.2 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-04 11:27:13.965345+0800 Kiko[44043:4239311] [connection] nw_endpoint_flow_failed_with_error [C11.1.1.2 127.0.0.1:7897 cancelled socket-flow ((null))] already failing, returning
+2026-12-04 11:27:13.966552+0800 Kiko[44043:4239311] [Default] Connection 11: received failure notification
+2026-12-04 11:27:13.966760+0800 Kiko[44043:4239311] [Default] Connection 11: failed to connect 3:-9816, reason -1
+2026-12-04 11:27:13.967101+0800 Kiko[44043:4239311] [Default] Connection 11: encountered error(3:-9816)
+2026-12-04 11:27:13.970224+0800 Kiko[44043:4239311] [Default] Task <A661D0FE-B218-41ED-A45B-145AF255FBD1>.<1> HTTP load failed, 0/0 bytes (error code: -1200 [3:-9816])
+2026-12-04 11:27:13.971085+0800 Kiko[44043:4239310] [Default] Task <A661D0FE-B218-41ED-A45B-145AF255FBD1>.<1> finished with error [-1200] Error Domain=NSURLErrorDomain Code=-1200 "A TLS error caused the secure connection to fail." UserInfo={_kCFStreamErrorCodeKey=-9816, NSUnderlyingError=0x600000cf5b60 {Error Domain=kCFErrorDomainCFNetwork Code=-1200 "(null)" UserInfo={_kCFStreamPropertySSLClientCertificateState=0, _kCFNetworkCFStreamSSLErrorOriginalValue=-9816, _kCFStreamErrorDomainKey=3, _kCFStreamErrorCodeKey=-9816, _NSURLErrorNWPathKey=satisfied (Path is satisfied), interface: lo0, proxy}}, _NSURLErrorFailingURLSessionTaskErrorKey=LocalDataTask <A661D0FE-B218-41ED-A45B-145AF255FBD1>.<1>, _NSURLErrorRelatedURLSessionTaskErrorKey=(
+    "LocalDataTask <A661D0FE-B218-41ED-A45B-145AF255FBD1>.<1>"
+), NSLocalizedDescription=A TLS error caused the secure connection to fail., NSErrorFailingURLStringKey=https://example.invalid/photo, NSErrorFailingURLKey=https://example.invalid/photo, _kCFStreamErrorDomainKey=3}
+2026-12-04 11:27:13.980574+0800 Kiko[44043:4239304] [connection] nw_endpoint_flow_failed_with_error [C10.1.1.2 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-04 11:27:14.003610+0800 Kiko[44043:4239304] [connection] nw_socket_set_connection_idle [C1.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-04 11:27:14.006793+0800 Kiko[44043:4239311] [connection] nw_socket_set_connection_idle [C1.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-04 11:27:14.059663+0800 Kiko[44043:4239310] [connection] nw_endpoint_flow_failed_with_error [C10.1.1.3 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-04 11:27:14.150899+0800 Kiko[44043:4239311] [connection] nw_endpoint_flow_failed_with_error [C10.1.1.4 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-04 11:27:14.152111+0800 Kiko[44043:4239311] [connection] nw_endpoint_flow_failed_with_error [C10.1.1.4 127.0.0.1:7897 cancelled socket-flow ((null))] already failing, returning
+2026-12-04 11:27:14.152502+0800 Kiko[44043:4239311] [Default] Connection 10: received failure notification
+2026-12-04 11:27:14.152624+0800 Kiko[44043:4239311] [Default] Connection 10: failed to connect 3:-9816, reason -1
+2026-12-04 11:27:14.152703+0800 Kiko[44043:4239311] [Default] Connection 10: encountered error(3:-9816)
+2026-12-04 11:27:14.153559+0800 Kiko[44043:4239311] [Default] Task <DB6B7D60-932A-4B9B-B487-E4E09A38D9AD>.<4> HTTP load failed, 0/0 bytes (error code: -1200 [3:-9816])
+2026-12-04 11:27:14.154036+0800 Kiko[44043:4239310] [Default] Task <DB6B7D60-932A-4B9B-B487-E4E09A38D9AD>.<4> finished with error [-1200] Error Domain=NSURLErrorDomain Code=-1200 "A TLS error caused the secure connection to fail." UserInfo={_kCFStreamErrorCodeKey=-9816, NSUnderlyingError=0x600000cb1740 {Error Domain=kCFErrorDomainCFNetwork Code=-1200 "(null)" UserInfo={_kCFStreamPropertySSLClientCertificateState=0, _kCFNetworkCFStreamSSLErrorOriginalValue=-9816, _kCFStreamErrorDomainKey=3, _kCFStreamErrorCodeKey=-9816, _NSURLErrorNWPathKey=satisfied (Path is satisfied), interface: lo0, proxy}}, _NSURLErrorFailingURLSessionTaskErrorKey=LocalDataTask <DB6B7D60-932A-4B9B-B487-E4E09A38D9AD>.<4>, _NSURLErrorRelatedURLSessionTaskErrorKey=(
+    "LocalDataTask <DB6B7D60-932A-4B9B-B487-E4E09A38D9AD>.<4>"
+), NSLocalizedDescription=A TLS error caused the secure connection to fail., NSErrorFailingURLStringKey=https://example.invalid/incoming, NSErrorFailingURLKey=https://example.invalid/incoming, _kCFStreamErrorDomainKey=3}
+2026-12-04 11:27:14.243038+0800 Kiko[44043:4239310] [connection] nw_endpoint_flow_failed_with_error [C12.1.1.1 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-04 11:27:14.345182+0800 Kiko[44043:4239310] [connection] nw_socket_set_connection_idle [C1.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+Test Case '-[KikoTests.SocialModelTests testChatRefreshEndsViewerRejectsDelayedNormalHistoryAndReloadsOwnAvatar]' passed (0.733 seconds).
+Test Case '-[KikoTests.SocialModelTests testHistoryPrependDeduplicatesAndKeepsChronologicalTieOrder]' started.
+Test Case '-[KikoTests.SocialModelTests testHistoryPrependDeduplicatesAndKeepsChronologicalTieOrder]' passed (0.003 seconds).
+Test Case '-[KikoTests.SocialModelTests testMissingReadOnlyIsLegacyInaccessible]' started.
+Test Case '-[KikoTests.SocialModelTests testMissingReadOnlyIsLegacyInaccessible]' passed (0.002 seconds).
+Test Case '-[KikoTests.SocialModelTests testNotificationRowsKeepCompleteBodyTextAtNarrowAndWideWidths]' started.
+Test Case '-[KikoTests.SocialModelTests testNotificationRowsKeepCompleteBodyTextAtNarrowAndWideWidths]' passed (0.044 seconds).
+Test Case '-[KikoTests.SocialModelTests testPageCursorPreservesServerPrecisionAndNullEnd]' started.
+Test Case '-[KikoTests.SocialModelTests testPageCursorPreservesServerPrecisionAndNullEnd]' passed (0.010 seconds).
+Test Case '-[KikoTests.SocialModelTests testPendingRetryPreservesIdentifierAndExactPayload]' started.
+Test Case '-[KikoTests.SocialModelTests testPendingRetryPreservesIdentifierAndExactPayload]' passed (0.002 seconds).
+Test Case '-[KikoTests.SocialModelTests testPublicPersonDecodesOnlyContractFields]' started.
+Test Case '-[KikoTests.SocialModelTests testPublicPersonDecodesOnlyContractFields]' passed (0.002 seconds).
+Test Case '-[KikoTests.SocialModelTests testReadOnlyRetainsOnlySurvivorOwnHistoryAndImages]' started.
+Test Case '-[KikoTests.SocialModelTests testReadOnlyRetainsOnlySurvivorOwnHistoryAndImages]' passed (0.006 seconds).
+Test Case '-[KikoTests.SocialModelTests testSignedMediaAndReadStateAreReplacedByFreshServerMessage]' started.
+Test Case '-[KikoTests.SocialModelTests testSignedMediaAndReadStateAreReplacedByFreshServerMessage]' passed (0.002 seconds).
+Test Case '-[KikoTests.SocialModelTests testUnavailableConversationDiscardsEvenSuppliedIdentityAndPreview]' started.
+Test Case '-[KikoTests.SocialModelTests testUnavailableConversationDiscardsEvenSuppliedIdentityAndPreview]' passed (0.002 seconds).
+Test Suite 'SocialModelTests' passed at 2026-12-04 11:27:14.453.
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.823 (0.834) seconds
+Test Suite 'SocialRealtimeTests' started at 2026-12-04 11:27:14.453.
+Test Case '-[KikoTests.SocialRealtimeTests testOnlyOwnRecipientInsertProducesKnownInvalidation]' started.
+Test Case '-[KikoTests.SocialRealtimeTests testOnlyOwnRecipientInsertProducesKnownInvalidation]' passed (0.002 seconds).
+Test Suite 'SocialRealtimeTests' passed at 2026-12-04 11:27:14.456.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.002 (0.003) seconds
+Test Suite 'SupportTests' started at 2026-12-04 11:27:14.457.
+Test Case '-[KikoTests.SupportTests testFocus3CursorRetainsSourceAndMicroseconds]' started.
+Test Case '-[KikoTests.SupportTests testFocus3CursorRetainsSourceAndMicroseconds]' passed (0.010 seconds).
+Test Case '-[KikoTests.SupportTests testFocus3DedupeDoesNotMergeSources]' started.
+Test Case '-[KikoTests.SupportTests testFocus3DedupeDoesNotMergeSources]' passed (0.002 seconds).
+Test Case '-[KikoTests.SupportTests testFocus3RepeatedCursorFailsWithoutDroppingExistingReports]' started.
+2026-12-04 11:27:14.679173+0800 Kiko[44043:4239232] Unbalanced calls to begin/end appearance transitions for <UIViewController: 0x1042188f0>.
+2026-12-04 11:27:14.683702+0800 Kiko[44043:4239232] Unbalanced calls to begin/end appearance transitions for <UIViewController: 0x10457c500>.
+Test Case '-[KikoTests.SupportTests testFocus3RepeatedCursorFailsWithoutDroppingExistingReports]' passed (0.238 seconds).
+Test Case '-[KikoTests.SupportTests testFocus5ClearFencesSuspendedPageAndOldBusyCleanup]' started.
+Test Case '-[KikoTests.SupportTests testFocus5ClearFencesSuspendedPageAndOldBusyCleanup]' passed (0.006 seconds).
+Test Case '-[KikoTests.SupportTests testFocus5ContactRejectsInjectedRecipientsAndInsecureWebsite]' started.
+Test Case '-[KikoTests.SupportTests testFocus5ContactRejectsInjectedRecipientsAndInsecureWebsite]' passed (0.005 seconds).
+Test Case '-[KikoTests.SupportTests testFocus5OldErrorCannotOverwriteFreshLoad]' started.
+Test Case '-[KikoTests.SupportTests testFocus5OldErrorCannotOverwriteFreshLoad]' passed (0.006 seconds).
+Test Suite 'SupportTests' passed at 2026-12-04 11:27:14.730.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.267 (0.273) seconds
+Test Suite 'WalletCheckinPresentationTests' started at 2026-12-04 11:27:14.731.
+Test Case '-[KikoTests.WalletCheckinPresentationTests testOpeningSheetAfterCachedResponseBoundaryImmediatelyRequestsRefresh]' started.
+Test Case '-[KikoTests.WalletCheckinPresentationTests testOpeningSheetAfterCachedResponseBoundaryImmediatelyRequestsRefresh]' passed (0.019 seconds).
+Test Case '-[KikoTests.WalletCheckinPresentationTests testSameSnapshotBusyRendersKeepBoundaryAndNewResponseCanRefreshAgain]' started.
+Test Case '-[KikoTests.WalletCheckinPresentationTests testSameSnapshotBusyRendersKeepBoundaryAndNewResponseCanRefreshAgain]' passed (0.040 seconds).
+Test Suite 'WalletCheckinPresentationTests' passed at 2026-12-04 11:27:14.793.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.060 (0.062) seconds
+Test Suite 'WalletLifetimeAndStatusTests' started at 2026-12-04 11:27:14.794.
+Test Case '-[KikoTests.WalletLifetimeAndStatusTests testCompletedRequestTimeoutCannotRemoveNewRequestAtReusedLookup]' started.
+Test Case '-[KikoTests.WalletLifetimeAndStatusTests testCompletedRequestTimeoutCannotRemoveNewRequestAtReusedLookup]' passed (0.003 seconds).
+Test Case '-[KikoTests.WalletLifetimeAndStatusTests testCurrentPageAndPreflightErrorsSurviveOldEngineStatusUntilNewTransition]' started.
+Test Case '-[KikoTests.WalletLifetimeAndStatusTests testCurrentPageAndPreflightErrorsSurviveOldEngineStatusUntilNewTransition]' passed (0.002 seconds).
+Test Case '-[KikoTests.WalletLifetimeAndStatusTests testDistinctIDlessTransactionsWithReusedLookupEachFinishAndUnlock]' started.
+Test Case '-[KikoTests.WalletLifetimeAndStatusTests testDistinctIDlessTransactionsWithReusedLookupEachFinishAndUnlock]' passed (0.003 seconds).
+Test Case '-[KikoTests.WalletLifetimeAndStatusTests testSameLiveInstanceKeepsItsTokenAcrossTransactionStateChanges]' started.
+Test Case '-[KikoTests.WalletLifetimeAndStatusTests testSameLiveInstanceKeepsItsTokenAcrossTransactionStateChanges]' passed (0.003 seconds).
+Test Suite 'WalletLifetimeAndStatusTests' passed at 2026-12-04 11:27:14.809.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.010 (0.015) seconds
+Test Suite 'WalletOrderTests' started at 2026-12-04 11:27:14.810.
+Test Case '-[KikoTests.WalletOrderTests testOrderSnapshotRequiresTokenProductAmountAndCatalogMatch]' started.
+Test Case '-[KikoTests.WalletOrderTests testOrderSnapshotRequiresTokenProductAmountAndCatalogMatch]' passed (0.003 seconds).
+Test Suite 'WalletOrderTests' passed at 2026-12-04 11:27:14.815.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.003 (0.005) seconds
+Test Suite 'WalletResetClockTests' started at 2026-12-04 11:27:14.817.
+Test Case '-[KikoTests.WalletResetClockTests testDelayedSheetOpeningUsesOriginalResponseReceiptAnchor]' started.
+Test Case '-[KikoTests.WalletResetClockTests testDelayedSheetOpeningUsesOriginalResponseReceiptAnchor]' passed (0.005 seconds).
+Test Case '-[KikoTests.WalletResetClockTests testNewResponseReanchorsToItsOwnReceiptAndServerTimestamp]' started.
+Test Case '-[KikoTests.WalletResetClockTests testNewResponseReanchorsToItsOwnReceiptAndServerTimestamp]' passed (0.008 seconds).
+Test Case '-[KikoTests.WalletResetClockTests testRepeatedSameSnapshotPresentationDoesNotRestartCountdown]' started.
+Test Case '-[KikoTests.WalletResetClockTests testRepeatedSameSnapshotPresentationDoesNotRestartCountdown]' passed (0.006 seconds).
+2026-12-04 11:27:14.839921+0800 Kiko[44043:4239301] [connection] nw_socket_set_connection_idle [C17.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+Test Suite 'WalletResetClockTests' passed at 2026-12-04 11:27:14.840.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.019 (0.024) seconds
+Test Suite 'WalletTransactionTests' started at 2026-12-04 11:27:14.841.
+Test Case '-[KikoTests.WalletTransactionTests testAccountDeletedProofFinishesWithoutWalletConfirmedNotification]' started.
+Test Case '-[KikoTests.WalletTransactionTests testAccountDeletedProofFinishesWithoutWalletConfirmedNotification]' passed (0.007 seconds).
+Test Case '-[KikoTests.WalletTransactionTests testAlreadyVerifiedAppleIDFinishesDuplicateInstanceWithoutAnotherVerification]' started.
+2026-12-04 11:27:14.856458+0800 Kiko[44043:4239306] [connection] nw_socket_set_connection_idle [C16.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+Test Case '-[KikoTests.WalletTransactionTests testAlreadyVerifiedAppleIDFinishesDuplicateInstanceWithoutAnotherVerification]' passed (0.012 seconds).
+Test Case '-[KikoTests.WalletTransactionTests testCancellationFinishesWithoutVerificationOrCredit]' started.
+2026-12-04 11:27:14.863700+0800 Kiko[44043:4239306] [connection] nw_socket_set_connection_idle [C15.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+Test Case '-[KikoTests.WalletTransactionTests testCancellationFinishesWithoutVerificationOrCredit]' passed (0.004 seconds).
+Test Case '-[KikoTests.WalletTransactionTests testDuplicateNotificationsHaveOneVerificationAndFinishOnlyOnServerContract]' started.
+Test Case '-[KikoTests.WalletTransactionTests testDuplicateNotificationsHaveOneVerificationAndFinishOnlyOnServerContract]' passed (0.004 seconds).
+Test Case '-[KikoTests.WalletTransactionTests testFinishRejectsMismatchedIDFalseFlagAndUnknownOutcome]' started.
+Test Case '-[KikoTests.WalletTransactionTests testFinishRejectsMismatchedIDFalseFlagAndUnknownOutcome]' passed (0.002 seconds).
+Test Case '-[KikoTests.WalletTransactionTests testLogoutAndLateOldUserResponseCannotFinishOrPublishOldWallet]' started.
+Test Case '-[KikoTests.WalletTransactionTests testLogoutAndLateOldUserResponseCannotFinishOrPublishOldWallet]' passed (0.007 seconds).
+Test Case '-[KikoTests.WalletTransactionTests testLostOrderReplyReusesRequestAcrossScreensUntilAuthoritativeReply]' started.
+Test Case '-[KikoTests.WalletTransactionTests testLostOrderReplyReusesRequestAcrossScreensUntilAuthoritativeReply]' passed (0.002 seconds).
+Test Case '-[KikoTests.WalletTransactionTests testNewIdentityWaitsForCanceledRequestBeforeReverification]' started.
+Test Case '-[KikoTests.WalletTransactionTests testNewIdentityWaitsForCanceledRequestBeforeReverification]' passed (0.006 seconds).
+Test Case '-[KikoTests.WalletTransactionTests testOpaqueHistoryCursorPreservesMicrosecondsAndRejectsCycles]' started.
+Test Case '-[KikoTests.WalletTransactionTests testOpaqueHistoryCursorPreservesMicrosecondsAndRejectsCycles]' passed (0.013 seconds).
+Test Case '-[KikoTests.WalletTransactionTests testSignedOutQueueWaitsForLiveAttach]' started.
+Test Case '-[KikoTests.WalletTransactionTests testSignedOutQueueWaitsForLiveAttach]' passed (0.004 seconds).
+Test Case '-[KikoTests.WalletTransactionTests testUnknownDeferredDoesNotExposeStatusOrBlockCheckout]' started.
+Test Case '-[KikoTests.WalletTransactionTests testUnknownDeferredDoesNotExposeStatusOrBlockCheckout]' passed (0.002 seconds).
+Test Case '-[KikoTests.WalletTransactionTests testUnverifiedResponseStaysUnfinishedAndManualRetryCanConfirm]' started.
+Test Case '-[KikoTests.WalletTransactionTests testUnverifiedResponseStaysUnfinishedAndManualRetryCanConfirm]' passed (0.008 seconds).
+Test Suite 'WalletTransactionTests' passed at 2026-12-04 11:27:14.922.
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.070 (0.081) seconds
+Test Suite 'KikoTests.xctest' passed at 2026-12-04 11:27:14.922.
+	 Executed 136 tests, with 0 failures (0 unexpected) in 3.770 (3.943) seconds
+Test Suite 'All tests' passed at 2026-12-04 11:27:14.923.
+	 Executed 136 tests, with 0 failures (0 unexpected) in 3.770 (3.945) seconds
+2026-12-04 11:27:15.278 xcodebuild[44030:4238737] [MT] IDETestOperationsObserverDebug: 13.380 elapsed -- Testing started completed.
+2026-12-04 11:27:15.278 xcodebuild[44030:4238737] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-04 11:27:15.278 xcodebuild[44030:4238737] [MT] IDETestOperationsObserverDebug: 13.380 sec, +13.380 sec -- end
+
+Test session results, code coverage, and logs:
+	/tmp/kiko-native-20261204-tests02.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

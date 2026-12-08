@@ -1,0 +1,12 @@
+{
+  "conversation_id": "f91752a6-416b-4481-88b0-35dc82298d84",
+  "checks": [
+    "new_email_0_routes_to_register",
+    "new_email_1_routes_to_register",
+    "mutual_follow_is_friend",
+    "friend_visible_to_both_owners",
+    "private_remark_saved",
+    "remark_not_leaked_to_peer",
+    "bidirectional_private_messages_read_back"
+  ]
+}

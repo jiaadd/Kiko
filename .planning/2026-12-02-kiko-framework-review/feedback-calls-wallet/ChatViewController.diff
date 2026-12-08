@@ -1,0 +1,84 @@
+--- before/Kiko/Features/Social/ChatViewController.swift
++++ Kiko/Features/Social/ChatViewController.swift
+@@ -21,13 +21,13 @@
+     private var activationObservers: [NSObjectProtocol] = []
+     private let table = UITableView(frame: .zero, style: .plain)
+     private let composer = UITextView()
+-    private let send = UIButton(type: .system), photo = UIButton(type: .system), microphone = UIButton(type: .system)
++    private let send = UIButton(type: .system), photo = UIButton(type: .system)
+     private let attachmentButton = UIButton(type: .system)
+     private let status = UILabel()
+     private let peerAvatar = RemoteImageView()
+     private let peerTitle = UIButton(type: .system)
+     private let peerCounts = UILabel()
+-    private let videoButton = UIButton(type: .system), moderationButton = UIButton(type: .system)
++    private let audioButton = UIButton(type: .system), videoButton = UIButton(type: .system), moderationButton = UIButton(type: .system)
+     struct Loads {
+         var messages: (UUID, PageCursor?) async throws -> SocialMessagePage
+         var ownAvatar: () async throws -> URL?
+@@ -46,14 +46,13 @@
+         table.refreshControl = UIRefreshControl(); table.refreshControl?.addTarget(self, action: #selector(retry), for: .valueChanged)
+         table.translatesAutoresizingMaskIntoConstraints = false; view.addSubview(table)
+         composer.font = .preferredFont(forTextStyle: .body); composer.backgroundColor = .white; composer.layer.cornerRadius = 20; composer.accessibilityLabel = "Message"; composer.textContainerInset = UIEdgeInsets(top: 10, left: 10, bottom: 10, right: 10)
+-        microphone.setImage(UIImage(systemName: "mic.fill"), for: .normal); microphone.accessibilityLabel = "Audio call"
+         photo.setImage(UIImage(systemName: "photo"), for: .normal); photo.accessibilityLabel = "Attach photo"
+         send.setImage(UIImage(systemName: "paperplane.fill"), for: .normal); send.accessibilityLabel = "Send message"
+-        [microphone, photo, send].forEach { $0.tintColor = .white; $0.widthAnchor.constraint(equalToConstant: 44).isActive = true; $0.heightAnchor.constraint(greaterThanOrEqualToConstant: 44).isActive = true }
+-        [microphone, photo].forEach { $0.backgroundColor = .white; $0.tintColor = PrototypeUI.text; $0.layer.cornerRadius = 22 }
++        [photo, send].forEach { $0.tintColor = .white; $0.widthAnchor.constraint(equalToConstant: 44).isActive = true; $0.heightAnchor.constraint(greaterThanOrEqualToConstant: 44).isActive = true }
++        photo.backgroundColor = .white; photo.tintColor = PrototypeUI.text; photo.layer.cornerRadius = 22
+         send.tintColor = PrototypeUI.text
+         let input = UIStackView(arrangedSubviews: [composer, send]); input.backgroundColor = .white; input.layer.cornerRadius = 26; input.alignment = .center
+-        let row = UIStackView(arrangedSubviews: [microphone, input, photo]); row.spacing = 6; row.alignment = .center
++        let row = UIStackView(arrangedSubviews: [input, photo]); row.spacing = 6; row.alignment = .center
+         let dock = UIStackView(arrangedSubviews: [attachmentButton, row]); dock.axis = .vertical; dock.spacing = 4; dock.backgroundColor = .black; dock.layer.cornerRadius = 22; dock.isLayoutMarginsRelativeArrangement = true; dock.directionalLayoutMargins = .init(top: 8, leading: 8, bottom: 8, trailing: 8); dock.translatesAutoresizingMaskIntoConstraints = false; view.addSubview(dock)
+         attachmentButton.setTitle("Photo attached • Tap to remove", for: .normal); attachmentButton.tintColor = .white; attachmentButton.isHidden = true
+         NSLayoutConstraint.activate([table.topAnchor.constraint(equalTo: view.safeAreaLayoutGuide.topAnchor, constant: 68), table.leadingAnchor.constraint(equalTo: view.leadingAnchor), table.trailingAnchor.constraint(equalTo: view.trailingAnchor), table.bottomAnchor.constraint(equalTo: dock.topAnchor), dock.leadingAnchor.constraint(equalTo: view.leadingAnchor), dock.trailingAnchor.constraint(equalTo: view.trailingAnchor), dock.bottomAnchor.constraint(equalTo: view.keyboardLayoutGuide.topAnchor), composer.heightAnchor.constraint(equalToConstant: 52)])
+@@ -61,7 +60,6 @@
+         send.addAction(UIAction { [weak self] _ in self?.enqueue() }, for: .touchUpInside)
+         photo.addAction(UIAction { [weak self] _ in self?.pickImage { [weak self] data in guard let self, self.conversation.available else { return }; self.attachment = data; self.attachmentButton.isHidden = false } }, for: .touchUpInside)
+         attachmentButton.addAction(UIAction { [weak self] _ in self?.attachment = nil; self?.attachmentButton.isHidden = true }, for: .touchUpInside)
+-        microphone.addAction(UIAction { [weak self] _ in self?.call(video: false) }, for: .touchUpInside)
+         navigationItem.leftBarButtonItem = nil; navigationItem.rightBarButtonItems = nil
+         peerAvatar.contentMode = .scaleAspectFill; peerAvatar.clipsToBounds = true; peerAvatar.layer.cornerRadius = 22; peerAvatar.layer.borderColor = UIColor.white.cgColor; peerAvatar.layer.borderWidth = 1
+         peerAvatar.widthAnchor.constraint(equalToConstant: 44).isActive = true; peerAvatar.heightAnchor.constraint(equalToConstant: 44).isActive = true
+@@ -69,10 +67,17 @@
+         peerTitle.titleLabel?.font = PrototypeUI.font(18, bold: true); peerTitle.contentHorizontalAlignment = .leading; peerTitle.tintColor = PrototypeUI.text
+         peerCounts.font = PrototypeUI.font(13); peerCounts.adjustsFontSizeToFitWidth = true; peerCounts.minimumScaleFactor = 0.7; peerCounts.textColor = PrototypeUI.blue
+         let names = UIStackView(arrangedSubviews: [peerTitle, peerCounts]); names.axis = .vertical; names.spacing = 3
+-        videoButton.setImage(UIImage(systemName: "video.fill"), for: .normal); videoButton.tintColor = .white; videoButton.backgroundColor = .systemOrange; videoButton.layer.cornerRadius = 6; videoButton.widthAnchor.constraint(equalToConstant: 36).isActive = true; videoButton.heightAnchor.constraint(equalToConstant: 36).isActive = true; videoButton.accessibilityLabel = "Video call"; videoButton.addAction(UIAction { [weak self] _ in self?.call(video: true) }, for: .touchUpInside)
++        names.setContentCompressionResistancePriority(.defaultLow, for: .horizontal)
++        peerTitle.titleLabel?.lineBreakMode = .byTruncatingTail
++        for (button, symbol, label, video) in [(audioButton, "phone.fill", "Audio call", false), (videoButton, "video.fill", "Video call", true)] {
++            button.setImage(UIImage(systemName: symbol), for: .normal); button.tintColor = .systemOrange
++            button.widthAnchor.constraint(equalToConstant: 44).isActive = true; button.heightAnchor.constraint(equalToConstant: 44).isActive = true
++            button.accessibilityLabel = label
++            button.addAction(UIAction { [weak self] _ in self?.call(video: video) }, for: .touchUpInside)
++        }
+         moderationButton.setImage(UIImage(systemName: "ellipsis"), for: .normal); moderationButton.tintColor = PrototypeUI.text; moderationButton.accessibilityLabel = "Conversation options"; moderationButton.widthAnchor.constraint(equalToConstant: 32).isActive = true; moderationButton.heightAnchor.constraint(equalToConstant: 44).isActive = true; moderationButton.addTarget(self, action: #selector(options), for: .touchUpInside)
+         let back = PrototypeUI.backButton(action: UIAction { [weak self] _ in self?.navigationController?.popViewController(animated: true) })
+-        let titleRow = UIStackView(arrangedSubviews: [back, peerAvatar, names, videoButton, moderationButton]); titleRow.spacing = 6; titleRow.alignment = .center; titleRow.translatesAutoresizingMaskIntoConstraints = false; view.addSubview(titleRow)
++        let titleRow = UIStackView(arrangedSubviews: [back, peerAvatar, names, audioButton, videoButton, moderationButton]); titleRow.spacing = 6; titleRow.alignment = .center; titleRow.translatesAutoresizingMaskIntoConstraints = false; view.addSubview(titleRow)
+         NSLayoutConstraint.activate([titleRow.topAnchor.constraint(equalTo: view.safeAreaLayoutGuide.topAnchor, constant: 4), titleRow.leadingAnchor.constraint(equalTo: view.safeAreaLayoutGuide.leadingAnchor, constant: 8), titleRow.trailingAnchor.constraint(equalTo: view.safeAreaLayoutGuide.trailingAnchor, constant: -8), titleRow.heightAnchor.constraint(equalToConstant: 56)])
+         peerTitle.addAction(UIAction { [weak self] _ in guard let self, let id = self.conversation.peer?.id, !self.ended else { return }; self.onOpenProfile?(id) }, for: .touchUpInside)
+         updateAvailability()
+@@ -112,8 +117,8 @@
+     private func call(video: Bool) { guard !ended, hasLoaded, conversation.available, let peer = conversation.peer else { return }; onCall?(peer, video) }
+     private func updateAvailability() {
+         let enabled = !ended && hasLoaded && conversation.available && conversation.peer != nil
+-        [send, photo, microphone, videoButton, moderationButton, peerTitle].forEach { $0.isEnabled = enabled }; composer.isEditable = enabled; navigationItem.rightBarButtonItems?.forEach { $0.isEnabled = enabled }
+-        peerTitle.setTitle(conversation.peer?.displayName ?? (conversation.readOnly ? "Deleted account • Read only" : "Conversation unavailable"), for: .normal); peerAvatar.load(conversation.peer?.avatarURL); peerCounts.text = conversation.peer.map { "Fans \($0.followerCount)    Follow \($0.followingCount)" }
++        [send, photo, audioButton, videoButton, moderationButton, peerTitle].forEach { $0.isEnabled = enabled }; composer.isEditable = enabled; navigationItem.rightBarButtonItems?.forEach { $0.isEnabled = enabled }
++        peerTitle.setTitle(conversation.peer?.preferredName ?? (conversation.readOnly ? "Deleted account • Read only" : "Conversation unavailable"), for: .normal); peerAvatar.load(conversation.peer?.avatarURL); peerCounts.text = conversation.peer.map { "Fans \($0.followerCount)    Follow \($0.followingCount)" }
+     }
+     override func refreshCommunityScreen() {
+         guard isViewLoaded, !ended else { return }
+@@ -280,7 +285,7 @@
+     }
+     @objc private func options() {
+         guard !ended, conversation.available, let peer = conversation.peer else { return }
+-        let alert = UIAlertController(title: peer.displayName, message: nil, preferredStyle: .actionSheet)
++        let alert = UIAlertController(title: peer.preferredName, message: nil, preferredStyle: .actionSheet)
+         alert.addAction(UIAlertAction(title: "Report user", style: .default) { [weak self] _ in self?.showReport(target: peer.id, message: false) })
+         alert.addAction(UIAlertAction(title: "Block", style: .destructive) { [weak self] _ in guard let self else { return }; self.perform({ try await self.service.block(peer.id, value: true) }, apply: { self.unavailable(); self.navigationController?.popViewController(animated: true) }) })
+         alert.addAction(UIAlertAction(title: "Cancel", style: .cancel)); alert.popoverPresentationController?.sourceView = moderationButton; alert.popoverPresentationController?.sourceRect = moderationButton.bounds; present(alert, animated: true)

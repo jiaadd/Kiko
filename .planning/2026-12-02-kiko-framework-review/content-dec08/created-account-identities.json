@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Emma Brooks",
+    "bio": "Bouldering, sea air and slow weekends. Collecting ideas for the next day outside.",
+    "email": "climb1208.3ea69ef27f30@kiko.invalid",
+    "post_id": "263ffe2c-7aa1-49b7-9f3b-ea9d04616c19",
+    "avatar_id": "2cde1e87-76f3-4be3-ad57-777c438edb52",
+    "cover_id": "79fa06d6-2655-4121-aa5f-9be2afed928b",
+    "user_id": "a40224f2-428f-400b-a12c-e8008b8137ae"
+  },
+  {
+    "name": "Ethan Walker",
+    "bio": "Learning to climb one small move at a time. Coffee after every session.",
+    "email": "climb1208.2853bc8badf3@kiko.invalid",
+    "post_id": "9dacabc2-bdd2-49c1-b3e7-8c0e0535fd9c",
+    "avatar_id": "8dcd6f41-c2d4-44c8-930e-f45c386c72fa",
+    "cover_id": "07a4f8f9-8b3c-401d-9419-8fceaba8a907",
+    "user_id": "6a918692-d6ca-4249-9091-44eaab0dfef8"
+  },
+  {
+    "name": "Chloe Martin",
+    "bio": "Climbing walls, woodland walks and a camera full of little details.",
+    "email": "climb1208.72f779e229b7@kiko.invalid",
+    "post_id": "500ee158-9d3b-4a33-bb50-fda90339de25",
+    "avatar_id": "7d06814d-f144-4878-8414-3abe0328df44",
+    "cover_id": "ac517f34-b5ba-44d5-b3ab-af83f48a477a",
+    "user_id": "06e7dba9-b658-41f6-b11d-5d4b05d27dc5"
+  },
+  {
+    "name": "Ryan Parker",
+    "bio": "Weekend bouldering and big landscapes. Always looking for a thoughtful route.",
+    "email": "climb1208.43fd4b3ffed9@kiko.invalid",
+    "post_id": "57430867-85e1-4fe7-839e-72326ea6ef32",
+    "avatar_id": "7e0d9fca-9a24-4c8f-8e84-587eadbf9cc0",
+    "cover_id": "5048025d-8480-4212-b92c-094fc0e3f788",
+    "user_id": "04ad5ef2-9199-4cf8-b021-d02744cfe998"
+  },
+  {
+    "name": "Olivia Hayes",
+    "bio": "Quiet mornings, climbing practice and waterfall walks.",
+    "email": "climb1208.08c764120a65@kiko.invalid",
+    "post_id": "fbc5ea59-4797-4ca2-ad7e-34e8fdcb1a68",
+    "avatar_id": "34f78eb1-3286-45c3-9dfc-569fff9fed4b",
+    "cover_id": "c3ed2bd2-09e5-4506-8362-21db93f1d53b",
+    "user_id": "d2e4d83d-659a-4e59-a3d8-101c9164c45f"
+  },
+  {
+    "name": "Liam Carter",
+    "bio": "City sessions during the week, open horizons on rest days.",
+    "email": "climb1208.b19c9d417d6f@kiko.invalid",
+    "post_id": "2751939c-ac6c-400b-8d02-625ae88c7a5f",
+    "avatar_id": "75995475-efca-4017-a4cd-39aa98cdca37",
+    "cover_id": "695e70d5-0506-4a2f-aef6-8330972a3f42",
+    "user_id": "eb8c01a2-b4fc-43d6-919b-880e40ee2673"
+  },
+  {
+    "name": "Zoe Evans",
+    "bio": "Footwork practice, long drives and finding a good view.",
+    "email": "climb1208.3ffe149dca79@kiko.invalid",
+    "post_id": "a7a12e03-89b1-420b-9aaa-d5bd1e871030",
+    "avatar_id": "6dc408d2-263d-4fd8-a413-7751477aed08",
+    "cover_id": "feae8b5e-622d-42b2-a640-c7e31a524d83",
+    "user_id": "86f5455d-1bb0-4e99-9854-74bd6125079c"
+  },
+  {
+    "name": "Leo Morgan",
+    "bio": "Night-sky notes and climbing goals. Here for the small improvements.",
+    "email": "climb1208.396fef0345ed@kiko.invalid",
+    "post_id": "104400f8-cf73-47b2-9ac0-04dad3946f9c",
+    "avatar_id": "e5f93c80-7873-4dc4-a7d3-02534f34d47b",
+    "cover_id": "29359dbb-61ce-4a5d-be6e-5b4c1423f9b6",
+    "user_id": "72be43e5-2a8f-48ea-9c1f-955ccba77f1c"
+  },
+  {
+    "name": "Hannah Cole",
+    "bio": "Forest trails and a steady climbing routine. Outdoors whenever possible.",
+    "email": "climb1208.cb7e06334c8e@kiko.invalid",
+    "post_id": "30b03117-45f0-4f74-8028-4f49d83b0d3c",
+    "avatar_id": "11a7f77d-f9ab-49b2-8264-af10fea57b14",
+    "cover_id": "0977aed6-1061-47c6-8c22-6a09f3612a53",
+    "user_id": "23fbfe71-e1c8-49a4-bcbf-9765b7006800"
+  },
+  {
+    "name": "Julian Rossi",
+    "bio": "Ocean light, easy hikes and the next bouldering challenge.",
+    "email": "climb1208.9feed5cd99ac@kiko.invalid",
+    "post_id": "4722f595-08de-4555-9eed-f2d12a8e552d",
+    "avatar_id": "fa0c0190-b1a8-4a5a-9b0d-161f126e6c3f",
+    "cover_id": "74dfa05b-63bb-4aec-86b1-90ffbf675c03",
+    "user_id": "7474d030-1b25-4a75-9a9b-c071f10f32f1"
+  }
+]

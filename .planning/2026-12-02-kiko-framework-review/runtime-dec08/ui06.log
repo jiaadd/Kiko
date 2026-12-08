@@ -1,0 +1,117 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -xctestrun /tmp/kiko-runtime-dec08-dd/Build/Products/KikoLiveAcceptance-private.xctestrun -destination "platform=iOS Simulator,id=3419437A-FE5C-44A4-8204-CA2D2C6D87DC" -parallel-testing-enabled NO -resultBundlePath /tmp/kiko-live-ui06.xcresult "-only-testing:KikoLiveUITests/KikoLiveAcceptanceUITests/test04PublishPhotoAndVideo" test-without-building
+
+2026-12-08 12:06:20.867 xcodebuild[38133:378135] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+Writing result bundle at path:
+	/tmp/kiko-live-ui06.xcresult
+
+2026-12-08 12:06:20.878 xcodebuild[38133:378135] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-08 12:06:21.180 xcodebuild[38133:378135] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-08 12:06:23.654567+0800 KikoLiveUITests-Runner[38140:378453] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-08 12:06:24.606.
+Test Suite 'KikoLiveUITests.xctest' started at 2026-12-08 12:06:24.607.
+Test Suite 'KikoLiveAcceptanceUITests' started at 2026-12-08 12:06:24.607.
+Test Case '-[KikoLiveUITests.KikoLiveAcceptanceUITests test04PublishPhotoAndVideo]' started.
+    t =     0.00s Start Test at 2026-12-08 12:06:24.609
+    t =     0.08s Set Up
+    t =     0.09s Open com.kiko.app
+    t =     0.09s     Launch com.kiko.app
+    t =     1.74s         Setting up automation session
+    t =     3.26s         Wait for com.kiko.app to idle
+    t =     4.68s Waiting 20.0s for "kiko.tab.0" Button to exist
+    t =     5.69s     Checking `Expect predicate `existsNoRetry == 1` for object "kiko.tab.0" Button`
+    t =     5.69s         Checking existence of `"kiko.tab.0" Button`
+    t =     5.74s         Capturing element debug description
+    t =     6.76s     Checking `Expect predicate `existsNoRetry == 1` for object "kiko.tab.0" Button`
+    t =     6.76s         Checking existence of `"kiko.tab.0" Button`
+    t =     6.82s Tap "kiko.tab.0" Button
+    t =     6.82s     Wait for com.kiko.app to idle
+    t =     6.83s     Find the "kiko.tab.0" Button
+    t =     6.87s     Check for interrupting elements affecting "kiko.tab.0" Button
+    t =     6.92s     Synthesize event
+    t =     7.22s     Wait for com.kiko.app to idle
+    t =     7.26s Waiting 20.0s for "Create a post" Button to exist
+    t =     8.28s     Checking `Expect predicate `existsNoRetry == 1` for object "Create a post" Button`
+    t =     8.28s         Checking existence of `"Create a post" Button`
+    t =     8.44s Tap "Create a post" Button
+    t =     8.44s     Wait for com.kiko.app to idle
+    t =     8.46s     Find the "Create a post" Button
+    t =     8.61s     Check for interrupting elements affecting "Create a post" Button
+    t =     8.71s     Synthesize event
+    t =     9.00s     Wait for com.kiko.app to idle
+    t =     9.60s Waiting 20.0s for "Add photos or video" Button to exist
+    t =    10.62s     Checking `Expect predicate `existsNoRetry == 1` for object "Add photos or video" Button`
+    t =    10.62s         Checking existence of `"Add photos or video" Button`
+    t =    10.69s Tap "Add photos or video" Button
+    t =    10.69s     Wait for com.kiko.app to idle
+    t =    10.69s     Find the "Add photos or video" Button
+    t =    10.73s     Check for interrupting elements affecting "Add photos or video" Button
+    t =    10.77s     Synthesize event
+    t =    11.06s     Wait for com.kiko.app to idle
+    t =    11.55s Waiting 20.0s for "Photos · up to 9" Button to exist
+    t =    12.57s     Checking `Expect predicate `existsNoRetry == 1` for object "Photos · up to 9" Button`
+    t =    12.57s         Checking existence of `"Photos · up to 9" Button`
+    t =    12.64s Tap "Photos · up to 9" Button
+    t =    12.64s     Wait for com.kiko.app to idle
+    t =    12.65s     Find the "Photos · up to 9" Button
+    t =    12.70s     Check for interrupting elements affecting "Photos · up to 9" Button
+    t =    12.74s     Synthesize event
+    t =    13.04s     Wait for com.kiko.app to idle
+    t =    13.43s Waiting 20.0s for "PXGGridLayout-Info" Image to exist
+    t =    14.46s     Checking `Expect predicate `existsNoRetry == 1` for object "PXGGridLayout-Info" Image`
+    t =    14.46s         Checking existence of `"PXGGridLayout-Info" Image`
+    t =    14.53s         Capturing element debug description
+    t =    15.46s     Checking `Expect predicate `existsNoRetry == 1` for object "PXGGridLayout-Info" Image`
+    t =    15.46s         Checking existence of `"PXGGridLayout-Info" Image`
+    t =    15.54s         Capturing element debug description
+    t =    16.44s     Checking `Expect predicate `existsNoRetry == 1` for object "PXGGridLayout-Info" Image`
+    t =    16.44s         Checking existence of `"PXGGridLayout-Info" Image`
+    t =    18.74s Added attachment named '36-system-media-picker'
+    t =    18.74s Tap "PXGGridLayout-Info" Image
+    t =    18.74s     Wait for com.kiko.app to idle
+    t =    18.75s     Find the "PXGGridLayout-Info" Image
+    t =    19.32s     Check for interrupting elements affecting "PXGGridLayout-Info" Image
+    t =    19.73s     Synthesize event
+    t =    19.81s         Scroll element to visible
+    t =    19.81s         Find the "PXGGridLayout-Info" Image
+    t =    20.43s         Computed hit point {-1, -1} after scrolling to visible
+    t =    20.43s         Failed: Not hittable: Image, {{0.0, 326.0}, {132.9, 133.0}}, identifier: 'PXGGridLayout-Info', label: '照片, 12月07日, 16:40'
+    t =    21.44s     Retrying `Tap "PXGGridLayout-Info" Image` (attempt #2)
+    t =    21.44s         Wait for com.kiko.app to idle
+    t =    21.45s         Find the "PXGGridLayout-Info" Image
+    t =    21.99s         Check for interrupting elements affecting "PXGGridLayout-Info" Image
+    t =    22.37s         Synthesize event
+    t =    22.43s             Scroll element to visible
+    t =    22.43s             Find the "PXGGridLayout-Info" Image
+    t =    23.01s             Computed hit point {-1, -1} after scrolling to visible
+    t =    23.01s             Failed: Not hittable: Image, {{0.0, 326.0}, {132.9, 133.0}}, identifier: 'PXGGridLayout-Info', label: '照片, 12月07日, 16:40'
+    t =    24.02s     Retrying `Tap "PXGGridLayout-Info" Image` (attempt #3)
+    t =    24.02s         Wait for com.kiko.app to idle
+    t =    24.03s         Find the "PXGGridLayout-Info" Image
+    t =    24.55s         Check for interrupting elements affecting "PXGGridLayout-Info" Image
+    t =    24.90s         Synthesize event
+    t =    24.96s             Scroll element to visible
+    t =    24.97s             Find the "PXGGridLayout-Info" Image
+    t =    25.53s             Computed hit point {-1, -1} after scrolling to visible
+    t =    25.53s             Failed: Not hittable: Image, {{0.0, 326.0}, {132.9, 133.0}}, identifier: 'PXGGridLayout-Info', label: '照片, 12月07日, 16:40'
+    t =    25.53s Requesting snapshot of accessibility hierarchy for app with pid 38146
+/tmp/KikoLiveAcceptanceUITests.swift:144: error: -[KikoLiveUITests.KikoLiveAcceptanceUITests test04PublishPhotoAndVideo] : Failed to not hittable: Image, {{0.0, 326.0}, {132.9, 133.0}}, identifier: 'PXGGridLayout-Info', label: '照片, 12月07日, 16:40'
+    t =    26.61s Tear Down
+Test Case '-[KikoLiveUITests.KikoLiveAcceptanceUITests test04PublishPhotoAndVideo]' failed (26.942 seconds).
+Test Suite 'KikoLiveAcceptanceUITests' failed at 2026-12-08 12:06:51.551.
+	 Executed 1 test, with 1 failure (0 unexpected) in 26.942 (26.944) seconds
+Test Suite 'KikoLiveUITests.xctest' failed at 2026-12-08 12:06:51.552.
+	 Executed 1 test, with 1 failure (0 unexpected) in 26.942 (26.946) seconds
+Test Suite 'Selected tests' failed at 2026-12-08 12:06:51.554.
+	 Executed 1 test, with 1 failure (0 unexpected) in 26.942 (26.948) seconds
+2026-12-08 12:07:13.860 xcodebuild[38133:378135] [MT] IDETestOperationsObserverDebug: 52.580 elapsed -- Testing started completed.
+2026-12-08 12:07:13.860 xcodebuild[38133:378135] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-08 12:07:13.860 xcodebuild[38133:378135] [MT] IDETestOperationsObserverDebug: 52.580 sec, +52.580 sec -- end
+
+Test session results, code coverage, and logs:
+	/tmp/kiko-live-ui06.xcresult
+
+** TEST EXECUTE FAILED **
+
+Testing started

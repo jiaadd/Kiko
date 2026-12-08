@@ -1,0 +1,314 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -xctestrun /tmp/kiko-runtime-dec08-dd/Build/Products/KikoLiveAcceptance-private.xctestrun -destination "platform=iOS Simulator,id=3419437A-FE5C-44A4-8204-CA2D2C6D87DC" -parallel-testing-enabled NO -resultBundlePath /tmp/kiko-live-ui09.xcresult "-only-testing:KikoLiveUITests/KikoLiveAcceptanceUITests/test05NativePhotoSavedWalletAndDeletion" test-without-building
+
+2026-12-08 12:16:14.537 xcodebuild[40224:413627] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+Writing result bundle at path:
+	/tmp/kiko-live-ui09.xcresult
+
+2026-12-08 12:16:14.549 xcodebuild[40224:413627] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-08 12:16:15.113 xcodebuild[40224:413627] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-08 12:16:17.548315+0800 KikoLiveUITests-Runner[40229:413908] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-08 12:16:18.477.
+Test Suite 'KikoLiveUITests.xctest' started at 2026-12-08 12:16:18.478.
+Test Suite 'KikoLiveAcceptanceUITests' started at 2026-12-08 12:16:18.478.
+Test Case '-[KikoLiveUITests.KikoLiveAcceptanceUITests test05NativePhotoSavedWalletAndDeletion]' started.
+    t =     0.00s Start Test at 2026-12-08 12:16:18.480
+    t =     0.10s Set Up
+    t =     0.10s Open com.kiko.app
+    t =     0.11s     Launch com.kiko.app
+    t =     1.55s         Setting up automation session
+    t =     2.98s         Wait for com.kiko.app to idle
+    t =     4.38s Waiting 5.0s for "kiko.tab.0" Button to exist
+    t =     5.41s     Checking `Expect predicate `existsNoRetry == 1` for object "kiko.tab.0" Button`
+    t =     5.41s         Checking existence of `"kiko.tab.0" Button`
+    t =     5.50s Waiting 20.0s for "kiko.tab.1" Button to exist
+    t =     6.51s     Checking `Expect predicate `existsNoRetry == 1` for object "kiko.tab.1" Button`
+    t =     6.51s         Checking existence of `"kiko.tab.1" Button`
+    t =     6.69s Tap "kiko.tab.1" Button
+    t =     6.69s     Wait for com.kiko.app to idle
+    t =     6.69s     Find the "kiko.tab.1" Button
+    t =     6.83s     Check for interrupting elements affecting "kiko.tab.1" Button
+    t =     6.95s     Synthesize event
+    t =     7.26s     Wait for com.kiko.app to idle
+    t =     8.05s Waiting 20.0s for Cell (First Match) to exist
+    t =     9.08s     Checking `Expect predicate `existsNoRetry == 1` for object Cell (First Match)`
+    t =     9.08s         Checking existence of `Cell (First Match)`
+    t =     9.13s Tap Cell (First Match)
+    t =     9.13s     Wait for com.kiko.app to idle
+    t =     9.14s     Find the Cell (First Match)
+    t =     9.17s     Check for interrupting elements affecting Cell
+    t =     9.21s     Synthesize event
+    t =     9.51s     Wait for com.kiko.app to idle
+    t =     9.91s Waiting 20.0s for "Message" TextView to exist
+    t =    10.93s     Checking `Expect predicate `existsNoRetry == 1` for object "Message" TextView`
+    t =    10.93s         Checking existence of `"Message" TextView`
+    t =    11.00s Tap "Attach photo" Button
+    t =    11.00s     Wait for com.kiko.app to idle
+    t =    11.00s     Find the "Attach photo" Button
+    t =    11.04s     Check for interrupting elements affecting "Attach photo" Button
+    t =    11.08s     Synthesize event
+    t =    11.38s     Wait for com.kiko.app to idle
+    t =    11.69s Waiting 20.0s for "PXGGridLayout-Info" Image to exist
+    t =    12.71s     Checking `Expect predicate `existsNoRetry == 1` for object "PXGGridLayout-Info" Image`
+    t =    12.71s         Checking existence of `"PXGGridLayout-Info" Image`
+    t =    12.81s         Capturing element debug description
+    t =    13.71s     Checking `Expect predicate `existsNoRetry == 1` for object "PXGGridLayout-Info" Image`
+    t =    13.71s         Checking existence of `"PXGGridLayout-Info" Image`
+    t =    15.93s Tap "PXGGridLayout-Info" Image[0.50, 0.50]
+    t =    15.93s     Wait for com.kiko.app to idle
+    t =    15.93s     Find the "PXGGridLayout-Info" Image
+    t =    16.73s     Check for interrupting elements affecting "PXGGridLayout-Info" Image
+    t =    17.19s     Synthesize event
+    t =    17.19s         Find the "PXGGridLayout-Info" Image
+    t =    17.68s         Find the "PXGGridLayout-Info" Image
+    t =    18.16s         Find the "PXGGridLayout-Info" Image
+    t =    18.93s     Wait for com.kiko.app to idle
+    t =    18.94s Waiting 2.0s for "完成" Button to exist
+    t =    19.96s     Checking `Expect predicate `existsNoRetry == 1` for object "完成" Button`
+    t =    19.96s         Checking existence of `"完成" Button`
+    t =    20.00s         Capturing element debug description
+    t =    20.94s     Checking `Expect predicate `existsNoRetry == 1` for object "完成" Button`
+    t =    20.94s         Checking existence of `"完成" Button`
+    t =    20.98s         Capturing element debug description
+    t =    20.98s     Checking existence of `"完成" Button`
+    t =    21.02s Collecting debug information to assist test failure triage
+    t =    21.02s     Requesting snapshot of accessibility hierarchy for app with pid 40235
+    t =    21.08s Checking existence of `"Add" Button`
+    t =    21.12s Waiting 20.0s for "Photo attached • Tap to remove" Button to exist
+    t =    22.14s     Checking `Expect predicate `existsNoRetry == 1` for object "Photo attached • Tap to remove" Button`
+    t =    22.14s         Checking existence of `"Photo attached • Tap to remove" Button`
+    t =    22.19s Waiting 20.0s for "Message" TextView to exist
+    t =    23.21s     Checking `Expect predicate `existsNoRetry == 1` for object "Message" TextView`
+    t =    23.21s         Checking existence of `"Message" TextView`
+    t =    23.26s Tap "Message" TextView
+    t =    23.26s     Wait for com.kiko.app to idle
+    t =    23.26s     Find the "Message" TextView
+    t =    23.31s     Check for interrupting elements affecting "Message" TextView
+    t =    23.34s     Synthesize event
+    t =    23.65s     Wait for com.kiko.app to idle
+    t =    24.01s Type 'Native photo after...' into "Message" TextView
+    t =    24.01s     Wait for com.kiko.app to idle
+    t =    24.38s     Find the "Message" TextView
+    t =    24.52s     Check for interrupting elements affecting "Message" TextView
+    t =    24.60s     Synthesize event
+    t =    25.18s     Wait for com.kiko.app to idle
+    t =    25.19s Tap "Send message" Button
+    t =    25.19s     Wait for com.kiko.app to idle
+    t =    25.20s     Find the "Send message" Button
+    t =    25.30s     Check for interrupting elements affecting "Send message" Button
+    t =    25.36s     Synthesize event
+    t =    25.67s     Wait for com.kiko.app to idle
+    t =    25.99s Waiting 45.0s for "Sent" StaticText to exist
+    t =    27.01s     Checking `Expect predicate `existsNoRetry == 1` for object "Sent" StaticText`
+    t =    27.01s         Checking existence of `"Sent" StaticText`
+    t =    27.08s         Capturing element debug description
+    t =    28.01s     Checking `Expect predicate `existsNoRetry == 1` for object "Sent" StaticText`
+    t =    28.01s         Checking existence of `"Sent" StaticText`
+    t =    31.13s Waiting 20.0s for "Native photo after fix" StaticText to exist
+    t =    32.15s     Checking `Expect predicate `existsNoRetry == 1` for object "Native photo after fix" StaticText`
+    t =    32.15s         Checking existence of `"Native photo after fix" StaticText`
+    t =    32.43s Added attachment named '39-native-chat-photo-sent'
+2026-12-08 12:16:50.914000+0800 KikoLiveUITests-Runner[40229:413908] KIKO_STAGE:native_photo_sent
+    t =    32.44s Find the "kiko.tab.2" Button
+    t =    33.48s     Find the "kiko.tab.2" Button (retry 1)
+    t =    34.53s     Find the "kiko.tab.2" Button (retry 2)
+    t =    34.57s Checking existence of `"Back" Button`
+    t =    34.61s Find the "Back" Button
+    t =    34.66s Tap "Back" Button
+    t =    34.66s     Wait for com.kiko.app to idle
+    t =    34.67s     Find the "Back" Button
+    t =    34.71s     Check for interrupting elements affecting "Back" Button
+    t =    34.75s     Synthesize event
+    t =    35.06s     Wait for com.kiko.app to idle
+    t =    35.39s Find the "kiko.tab.2" Button
+    t =    35.45s Waiting 20.0s for "kiko.tab.2" Button to exist
+    t =    36.46s     Checking `Expect predicate `existsNoRetry == 1` for object "kiko.tab.2" Button`
+    t =    36.46s         Checking existence of `"kiko.tab.2" Button`
+    t =    36.50s Tap "kiko.tab.2" Button
+    t =    36.50s     Wait for com.kiko.app to idle
+    t =    36.51s     Find the "kiko.tab.2" Button
+    t =    36.54s     Check for interrupting elements affecting "kiko.tab.2" Button
+    t =    36.58s     Synthesize event
+    t =    36.88s     Wait for com.kiko.app to idle
+    t =    37.83s Waiting 20.0s for "Saved posts" Button to exist
+    t =    38.84s     Checking `Expect predicate `existsNoRetry == 1` for object "Saved posts" Button`
+    t =    38.84s         Checking existence of `"Saved posts" Button`
+    t =    38.90s Tap "Saved posts" Button
+    t =    38.90s     Wait for com.kiko.app to idle
+    t =    38.91s     Find the "Saved posts" Button
+    t =    38.96s     Check for interrupting elements affecting "Saved posts" Button
+    t =    39.01s     Synthesize event
+    t =    39.33s     Wait for com.kiko.app to idle
+    t =    40.32s Waiting 20.0s for StaticText (First Match) to exist
+    t =    41.34s     Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
+    t =    41.34s         Checking existence of `StaticText (First Match)`
+    t =    41.67s Added attachment named '40-saved-live-post'
+    t =    41.68s Tap Button (First Match)
+    t =    41.68s     Wait for com.kiko.app to idle
+    t =    41.68s     Find the Button (First Match)
+    t =    41.74s     Check for interrupting elements affecting "BackButton" Button
+    t =    41.80s     Synthesize event
+    t =    42.13s     Wait for com.kiko.app to idle
+    t =    43.02s Waiting 20.0s for "Coin store" Button to exist
+    t =    44.04s     Checking `Expect predicate `existsNoRetry == 1` for object "Coin store" Button`
+    t =    44.05s         Checking existence of `"Coin store" Button`
+    t =    44.10s Tap "Coin store" Button
+    t =    44.11s     Wait for com.kiko.app to idle
+    t =    44.11s     Find the "Coin store" Button
+    t =    44.16s     Check for interrupting elements affecting "Coin store" Button
+    t =    44.20s     Synthesize event
+    t =    44.52s     Wait for com.kiko.app to idle
+    t =    44.90s Waiting 20.0s for "wallet.continue" Button to exist
+    t =    45.93s     Checking `Expect predicate `existsNoRetry == 1` for object "wallet.continue" Button`
+    t =    45.93s         Checking existence of `"wallet.continue" Button`
+    t =    46.00s Waiting 35.0s for "Select 400 Coins" Button to exist
+    t =    47.01s     Checking `Expect predicate `existsNoRetry == 1` for object "Select 400 Coins" Button`
+    t =    47.01s         Checking existence of `"Select 400 Coins" Button`
+    t =    47.08s         Capturing element debug description
+    t =    48.00s     Checking `Expect predicate `existsNoRetry == 1` for object "Select 400 Coins" Button`
+    t =    48.00s         Checking existence of `"Select 400 Coins" Button`
+    t =    48.06s         Capturing element debug description
+    t =    49.08s     Checking `Expect predicate `existsNoRetry == 1` for object "Select 400 Coins" Button`
+    t =    49.08s         Checking existence of `"Select 400 Coins" Button`
+    t =    49.14s         Capturing element debug description
+    t =    50.06s     Checking `Expect predicate `existsNoRetry == 1` for object "Select 400 Coins" Button`
+    t =    50.06s         Checking existence of `"Select 400 Coins" Button`
+    t =    50.12s         Capturing element debug description
+    t =    51.04s     Checking `Expect predicate `existsNoRetry == 1` for object "Select 400 Coins" Button`
+    t =    51.05s         Checking existence of `"Select 400 Coins" Button`
+    t =    51.11s         Capturing element debug description
+    t =    52.03s     Checking `Expect predicate `existsNoRetry == 1` for object "Select 400 Coins" Button`
+    t =    52.03s         Checking existence of `"Select 400 Coins" Button`
+    t =    52.09s         Capturing element debug description
+    t =    53.01s     Checking `Expect predicate `existsNoRetry == 1` for object "Select 400 Coins" Button`
+    t =    53.01s         Checking existence of `"Select 400 Coins" Button`
+    t =    53.07s         Capturing element debug description
+    t =    54.08s     Checking `Expect predicate `existsNoRetry == 1` for object "Select 400 Coins" Button`
+    t =    54.08s         Checking existence of `"Select 400 Coins" Button`
+    t =    54.14s         Capturing element debug description
+    t =    55.05s     Checking `Expect predicate `existsNoRetry == 1` for object "Select 400 Coins" Button`
+    t =    55.05s         Checking existence of `"Select 400 Coins" Button`
+    t =    55.11s         Capturing element debug description
+    t =    56.02s     Checking `Expect predicate `existsNoRetry == 1` for object "Select 400 Coins" Button`
+    t =    56.02s         Checking existence of `"Select 400 Coins" Button`
+    t =    56.08s         Capturing element debug description
+    t =    57.01s     Checking `Expect predicate `existsNoRetry == 1` for object "Select 400 Coins" Button`
+    t =    57.01s         Checking existence of `"Select 400 Coins" Button`
+    t =    57.08s         Capturing element debug description
+    t =    58.01s     Checking `Expect predicate `existsNoRetry == 1` for object "Select 400 Coins" Button`
+    t =    58.01s         Checking existence of `"Select 400 Coins" Button`
+    t =    58.07s         Capturing element debug description
+    t =    59.10s     Checking `Expect predicate `existsNoRetry == 1` for object "Select 400 Coins" Button`
+    t =    59.10s         Checking existence of `"Select 400 Coins" Button`
+    t =    59.16s         Capturing element debug description
+    t =    60.08s     Checking `Expect predicate `existsNoRetry == 1` for object "Select 400 Coins" Button`
+    t =    60.08s         Checking existence of `"Select 400 Coins" Button`
+    t =    60.14s         Capturing element debug description
+    t =    61.06s     Checking `Expect predicate `existsNoRetry == 1` for object "Select 400 Coins" Button`
+    t =    61.06s         Checking existence of `"Select 400 Coins" Button`
+    t =    61.11s         Capturing element debug description
+    t =    62.03s     Checking `Expect predicate `existsNoRetry == 1` for object "Select 400 Coins" Button`
+    t =    62.03s         Checking existence of `"Select 400 Coins" Button`
+    t =    62.09s         Capturing element debug description
+    t =    63.02s     Checking `Expect predicate `existsNoRetry == 1` for object "Select 400 Coins" Button`
+    t =    63.02s         Checking existence of `"Select 400 Coins" Button`
+    t =    63.08s         Capturing element debug description
+    t =    64.01s     Checking `Expect predicate `existsNoRetry == 1` for object "Select 400 Coins" Button`
+    t =    64.01s         Checking existence of `"Select 400 Coins" Button`
+    t =    64.06s         Capturing element debug description
+    t =    65.08s     Checking `Expect predicate `existsNoRetry == 1` for object "Select 400 Coins" Button`
+    t =    65.08s         Checking existence of `"Select 400 Coins" Button`
+    t =    65.14s         Capturing element debug description
+    t =    66.06s     Checking `Expect predicate `existsNoRetry == 1` for object "Select 400 Coins" Button`
+    t =    66.06s         Checking existence of `"Select 400 Coins" Button`
+    t =    66.12s         Capturing element debug description
+    t =    67.02s     Checking `Expect predicate `existsNoRetry == 1` for object "Select 400 Coins" Button`
+    t =    67.02s         Checking existence of `"Select 400 Coins" Button`
+    t =    67.08s         Capturing element debug description
+    t =    68.01s     Checking `Expect predicate `existsNoRetry == 1` for object "Select 400 Coins" Button`
+    t =    68.01s         Checking existence of `"Select 400 Coins" Button`
+    t =    68.07s         Capturing element debug description
+    t =    69.09s     Checking `Expect predicate `existsNoRetry == 1` for object "Select 400 Coins" Button`
+    t =    69.09s         Checking existence of `"Select 400 Coins" Button`
+    t =    69.15s         Capturing element debug description
+    t =    70.07s     Checking `Expect predicate `existsNoRetry == 1` for object "Select 400 Coins" Button`
+    t =    70.07s         Checking existence of `"Select 400 Coins" Button`
+    t =    70.17s         Capturing element debug description
+    t =    71.09s     Checking `Expect predicate `existsNoRetry == 1` for object "Select 400 Coins" Button`
+    t =    71.10s         Checking existence of `"Select 400 Coins" Button`
+    t =    71.15s         Capturing element debug description
+    t =    72.07s     Checking `Expect predicate `existsNoRetry == 1` for object "Select 400 Coins" Button`
+    t =    72.07s         Checking existence of `"Select 400 Coins" Button`
+    t =    72.13s         Capturing element debug description
+    t =    73.03s     Checking `Expect predicate `existsNoRetry == 1` for object "Select 400 Coins" Button`
+    t =    73.03s         Checking existence of `"Select 400 Coins" Button`
+    t =    73.09s         Capturing element debug description
+    t =    74.02s     Checking `Expect predicate `existsNoRetry == 1` for object "Select 400 Coins" Button`
+    t =    74.02s         Checking existence of `"Select 400 Coins" Button`
+    t =    74.07s         Capturing element debug description
+    t =    75.08s     Checking `Expect predicate `existsNoRetry == 1` for object "Select 400 Coins" Button`
+    t =    75.08s         Checking existence of `"Select 400 Coins" Button`
+    t =    75.14s         Capturing element debug description
+    t =    76.03s     Checking `Expect predicate `existsNoRetry == 1` for object "Select 400 Coins" Button`
+    t =    76.03s         Checking existence of `"Select 400 Coins" Button`
+    t =    76.09s         Capturing element debug description
+    t =    77.00s     Checking `Expect predicate `existsNoRetry == 1` for object "Select 400 Coins" Button`
+    t =    77.00s         Checking existence of `"Select 400 Coins" Button`
+    t =    77.06s         Capturing element debug description
+    t =    78.07s     Checking `Expect predicate `existsNoRetry == 1` for object "Select 400 Coins" Button`
+    t =    78.07s         Checking existence of `"Select 400 Coins" Button`
+    t =    78.13s         Capturing element debug description
+    t =    79.02s     Checking `Expect predicate `existsNoRetry == 1` for object "Select 400 Coins" Button`
+    t =    79.02s         Checking existence of `"Select 400 Coins" Button`
+    t =    79.08s         Capturing element debug description
+    t =    80.09s     Checking `Expect predicate `existsNoRetry == 1` for object "Select 400 Coins" Button`
+    t =    80.09s         Checking existence of `"Select 400 Coins" Button`
+    t =    80.15s         Capturing element debug description
+    t =    81.01s     Checking `Expect predicate `existsNoRetry == 1` for object "Select 400 Coins" Button`
+    t =    81.01s         Checking existence of `"Select 400 Coins" Button`
+    t =    81.07s         Capturing element debug description
+    t =    81.07s     Checking existence of `"Select 400 Coins" Button`
+    t =    81.12s Collecting debug information to assist test failure triage
+    t =    81.12s     Requesting snapshot of accessibility hierarchy for app with pid 40235
+    t =    81.20s Find the "Select 400 Coins" Button
+    t =    82.26s     Find the "Select 400 Coins" Button (retry 1)
+    t =    83.33s     Find the "Select 400 Coins" Button (retry 2)
+    t =    83.39s     Collecting debug information to assist test failure triage
+    t =    83.39s         Requesting snapshot of accessibility hierarchy for app with pid 40235
+    t =    83.46s     Requesting snapshot of accessibility hierarchy for app with pid 40235
+    t =    83.54s     Find: Descendants matching type Button
+    t =    83.54s     Find: Elements matching predicate '"Select 400 Coins" IN identifiers'
+    t =    83.55s     Requesting snapshot of accessibility hierarchy for app with pid 40235
+/tmp/KikoLiveAcceptanceUITests.swift:14: error: -[KikoLiveUITests.KikoLiveAcceptanceUITests test05NativePhotoSavedWalletAndDeletion] : Failed to get matching snapshot: No matches found for Elements matching predicate '"Select 400 Coins" IN identifiers' from input {(
+    Button, identifier: 'wallet.continue', label: 'Continue',
+    Button, label: 'Back',
+    Button, label: 'History',
+    Button, label: 'Refresh packages and retry pending confirmation',
+    Button, identifier: 'wallet.package.pbpzlrnnkragkmfg', label: 'Select 100 Coins', value: Selected, US$0.99, Selected,
+    Button, identifier: 'wallet.package.emqmswdiwbjbocjp', label: 'Select 220 Coins', value: US$1.99,
+    Button, identifier: 'wallet.package.ddpfjppcryvuodbh', label: 'Select 600 Coins', value: US$4.99,
+    Button, identifier: 'wallet.package.krgmnrtzjuqnmbgl', label: 'Select 1300 Coins', value: US$9.99,
+    Button, identifier: 'wallet.package.com.kiko.app.diamonds.1499', label: 'Select 2100 Coins', value: US$14.99,
+    Button, identifier: 'wallet.package.phllaidngjzvqgtk', label: 'Select 3000 Coins', value: US$19.99,
+    Button, identifier: 'wallet.package.gsofsesdhpprvomo', label: 'Select 8000 Coins', value: US$49.99,
+    Button, identifier: 'wallet.package.pbfdatssjvzbjusw', label: 'Select 18000 Coins', value: US$99.99
+)}
+    t =    83.96s Tear Down
+Test Case '-[KikoLiveUITests.KikoLiveAcceptanceUITests test05NativePhotoSavedWalletAndDeletion]' failed (84.326 seconds).
+Test Suite 'KikoLiveAcceptanceUITests' failed at 2026-12-08 12:17:42.807.
+	 Executed 1 test, with 1 failure (0 unexpected) in 84.326 (84.328) seconds
+Test Suite 'KikoLiveUITests.xctest' failed at 2026-12-08 12:17:42.808.
+	 Executed 1 test, with 1 failure (0 unexpected) in 84.326 (84.330) seconds
+Test Suite 'Selected tests' failed at 2026-12-08 12:17:42.809.
+	 Executed 1 test, with 1 failure (0 unexpected) in 84.326 (84.331) seconds
+2026-12-08 12:18:07.647 xcodebuild[40224:413627] [MT] IDETestOperationsObserverDebug: 112.443 elapsed -- Testing started completed.
+2026-12-08 12:18:07.647 xcodebuild[40224:413627] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-08 12:18:07.647 xcodebuild[40224:413627] [MT] IDETestOperationsObserverDebug: 112.443 sec, +112.443 sec -- end
+
+Test session results, code coverage, and logs:
+	/tmp/kiko-live-ui09.xcresult
+
+** TEST EXECUTE FAILED **
+
+Testing started

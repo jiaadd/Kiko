@@ -1,0 +1,46 @@
+{
+  "devicesAndConfigurations" : [
+    {
+      "device" : {
+        "architecture" : "x86_64",
+        "deviceId" : "EA0D2AE1-F331-4723-B133-430B5D14A452",
+        "deviceName" : "Kiko Feedback 1208",
+        "modelName" : "iPhone 17 Pro",
+        "osBuildNumber" : "23A8464",
+        "osVersion" : "26.0.1",
+        "platform" : "iOS Simulator"
+      },
+      "expectedFailures" : 0,
+      "failedTests" : 0,
+      "passedTests" : 161,
+      "skippedTests" : 0,
+      "testPlanConfiguration" : {
+        "configurationId" : "1",
+        "configurationName" : "Test Scheme Action"
+      }
+    }
+  ],
+  "environmentDescription" : "Kiko · Built with macOS 15.8.1",
+  "expectedFailures" : 0,
+  "failedTests" : 0,
+  "finishTime" : 1796709388.386,
+  "passedTests" : 161,
+  "result" : "Passed",
+  "skippedTests" : 0,
+  "startTime" : 1796709355.726,
+  "statistics" : [
+
+  ],
+  "testFailures" : [
+
+  ],
+  "title" : "Test - Kiko",
+  "topInsights" : [
+    {
+      "category" : "Longest Test Runs",
+      "impact" : "43% of duration",
+      "text" : "1 longest test run with outlier durations exceeding 0.68s (three standard deviations)"
+    }
+  ],
+  "totalTestCount" : 161
+}

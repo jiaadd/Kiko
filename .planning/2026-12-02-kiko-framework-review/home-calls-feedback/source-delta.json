@@ -1,0 +1,16 @@
+{
+  "files": 132,
+  "changed": [
+    "Kiko/Features/Social/ChatViewController.swift",
+    "Kiko/Features/Social/CallViewController.swift",
+    "Kiko/Features/Social/SocialService.swift",
+    "Kiko/Features/Climbing/ClimbService.swift",
+    "Kiko/Features/Climbing/ClimbFeed.swift",
+    "Kiko/Features/Community/SocialRouter.swift",
+    "Kiko/Features/Community/CommunityTabBarController.swift",
+    "KikoTests/ClimbingFlowTests.swift",
+    "KikoTests/CallPresentationTests.swift",
+    "KikoTests/SocialAuthorizationTests.swift"
+  ],
+  "project_and_signing_restored_exactly": true
+}

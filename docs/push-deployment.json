@@ -1,0 +1,2091 @@
+{
+  "recorded_at": "2026-12-03T10:03:02.595Z",
+  "project_ref": "dmbxaalmrqnypjprlwbx",
+  "module": 8,
+  "scope": "Default-disabled reviewed deployment/source/ACL/RLS/catalog readbacks, anonymous denials and naturally scheduled empty cron only. No real Auth/device/provider/native acceptance in this source phase.",
+  "edge_source_proof": [
+    {
+      "metadata": {
+        "id": "9a77b3ea-e63b-4afa-a5da-36899c38c415",
+        "slug": "push",
+        "name": "push",
+        "status": "ACTIVE",
+        "version": 1,
+        "created_at": 1796292007294,
+        "updated_at": 1796292007294,
+        "verify_jwt": false,
+        "import_map": false,
+        "entrypoint_path": "/tmp/user_fn_dmbxaalmrqnypjprlwbx_9a77b3ea-e63b-4afa-a5da-36899c38c415_1/source/push/index.js",
+        "ezbr_sha256": "c50a31fa0f599c26cb9837ddd24a3e94bdf4472d8e9dc9699cb5eafe48751008"
+      },
+      "files": [
+        {
+          "name": "push/index.js",
+          "byte_equal": true
+        },
+        {
+          "name": "push/core.js",
+          "byte_equal": true
+        },
+        {
+          "name": "push/transport.js",
+          "byte_equal": true
+        },
+        {
+          "name": "push/provider.js",
+          "byte_equal": true
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "id": "5b699aa5-1df5-4816-8796-36209fe7142a",
+        "slug": "push-detach",
+        "name": "push-detach",
+        "status": "ACTIVE",
+        "version": 1,
+        "created_at": 1796292009444,
+        "updated_at": 1796292009444,
+        "verify_jwt": false,
+        "import_map": false,
+        "entrypoint_path": "/tmp/user_fn_dmbxaalmrqnypjprlwbx_5b699aa5-1df5-4816-8796-36209fe7142a_1/source/push-detach/index.js",
+        "ezbr_sha256": "0e6179764260be4969cd30cf58e5bae404554b84ed8a161d23b2aff1c5182759"
+      },
+      "files": [
+        {
+          "name": "push-detach/index.js",
+          "byte_equal": true
+        },
+        {
+          "name": "push/core.js",
+          "byte_equal": true
+        },
+        {
+          "name": "push/transport.js",
+          "byte_equal": true
+        },
+        {
+          "name": "push/provider.js",
+          "byte_equal": true
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "id": "46a33549-3052-43e5-ba8d-b30d3df20929",
+        "slug": "push-worker",
+        "name": "push-worker",
+        "status": "ACTIVE",
+        "version": 1,
+        "created_at": 1796292011402,
+        "updated_at": 1796292011402,
+        "verify_jwt": false,
+        "import_map": false,
+        "entrypoint_path": "/tmp/user_fn_dmbxaalmrqnypjprlwbx_46a33549-3052-43e5-ba8d-b30d3df20929_1/source/push-worker/index.js",
+        "ezbr_sha256": "7cc583c7a66d9cd8d6ea5bbc56bef4905d3430aa5ed46d9b19152c5adeff957c"
+      },
+      "files": [
+        {
+          "name": "push-worker/index.js",
+          "byte_equal": true
+        },
+        {
+          "name": "push/worker.js",
+          "byte_equal": true
+        },
+        {
+          "name": "push/transport.js",
+          "byte_equal": true
+        },
+        {
+          "name": "push/provider.js",
+          "byte_equal": true
+        }
+      ]
+    }
+  ],
+  "catalog": {
+    "cron": [
+      {
+        "id": 1,
+        "name": "kiko-assistant-expiry",
+        "active": true,
+        "command": "select private.assistant_reap()",
+        "schedule": "* * * * *",
+        "username": "postgres"
+      },
+      {
+        "id": 2,
+        "name": "kiko-account-deletion",
+        "active": true,
+        "command": "select private.account_deletion_tick()",
+        "schedule": "* * * * *",
+        "username": "postgres"
+      },
+      {
+        "id": 3,
+        "name": "kiko-push-dispatch",
+        "active": true,
+        "command": "select private.push_tick()",
+        "schedule": "* * * * *",
+        "username": "postgres"
+      }
+    ],
+    "roles": [
+      {
+        "name": "authenticated",
+        "login": false,
+        "private_usage": false,
+        "sequence_usage": false,
+        "sequence_select": false,
+        "sequence_update": false
+      },
+      {
+        "name": "anon",
+        "login": false,
+        "private_usage": false,
+        "sequence_usage": false,
+        "sequence_select": false,
+        "sequence_update": false
+      },
+      {
+        "name": "service_role",
+        "login": false,
+        "private_usage": false,
+        "sequence_usage": false,
+        "sequence_select": false,
+        "sequence_update": false
+      }
+    ],
+    "tables": [
+      {
+        "rls": true,
+        "name": "account_deletion_config",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "account_deletion_jobs",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "account_deletion_media",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "account_deletion_wakes",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "account_erased_media_keys",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "account_rate_limits",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "ai_consents",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "ai_conversations",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "ai_requests",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "checkins",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "commerce_catalog",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "commerce_erased_orders",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "commerce_notifications",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "commerce_orders",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "commerce_transactions",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "diamond_ledger",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "push_batches",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "push_deliveries",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "push_devices",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "push_events",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "push_registration_challenges",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "push_session_fences",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "push_settings",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "push_token_fences",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "push_wakes",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "social_reads",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "social_reports",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "social_uploads",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "support_erased_operations",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "support_review_audit",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "support_settings",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "wallets",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "content_reports",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "destinations",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "profiles",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "short_videos",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "social_conversations",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "social_events",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "social_messages",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "social_notifications",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "user_blocks",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "user_follows",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "video_comments",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "video_likes",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "video_saves",
+        "schema": "public"
+      }
+    ],
+    "indexes": [
+      {
+        "name": "push_batches_pkey",
+        "table": "push_batches",
+        "definition": "CREATE UNIQUE INDEX push_batches_pkey ON private.push_batches USING btree (id)"
+      },
+      {
+        "name": "push_deliveries_event_id_device_version_key",
+        "table": "push_deliveries",
+        "definition": "CREATE UNIQUE INDEX push_deliveries_event_id_device_version_key ON private.push_deliveries USING btree (event_id, device_version)"
+      },
+      {
+        "name": "push_deliveries_pkey",
+        "table": "push_deliveries",
+        "definition": "CREATE UNIQUE INDEX push_deliveries_pkey ON private.push_deliveries USING btree (id)"
+      },
+      {
+        "name": "push_delivery_due",
+        "table": "push_deliveries",
+        "definition": "CREATE INDEX push_delivery_due ON private.push_deliveries USING btree (due_at) WHERE (result IS NULL)"
+      },
+      {
+        "name": "push_device_gc",
+        "table": "push_devices",
+        "definition": "CREATE INDEX push_device_gc ON private.push_devices USING btree (expires_at)"
+      },
+      {
+        "name": "push_devices_detach_hash_key",
+        "table": "push_devices",
+        "definition": "CREATE UNIQUE INDEX push_devices_detach_hash_key ON private.push_devices USING btree (detach_hash)"
+      },
+      {
+        "name": "push_devices_pkey",
+        "table": "push_devices",
+        "definition": "CREATE UNIQUE INDEX push_devices_pkey ON private.push_devices USING btree (id)"
+      },
+      {
+        "name": "push_devices_session_id_environment_key",
+        "table": "push_devices",
+        "definition": "CREATE UNIQUE INDEX push_devices_session_id_environment_key ON private.push_devices USING btree (session_id, environment)"
+      },
+      {
+        "name": "push_devices_token_hash_environment_key",
+        "table": "push_devices",
+        "definition": "CREATE UNIQUE INDEX push_devices_token_hash_environment_key ON private.push_devices USING btree (token_hash, environment)"
+      },
+      {
+        "name": "push_devices_version_key",
+        "table": "push_devices",
+        "definition": "CREATE UNIQUE INDEX push_devices_version_key ON private.push_devices USING btree (version)"
+      },
+      {
+        "name": "push_event_gc",
+        "table": "push_events",
+        "definition": "CREATE INDEX push_event_gc ON private.push_events USING btree (expires_at)"
+      },
+      {
+        "name": "push_events_pkey",
+        "table": "push_events",
+        "definition": "CREATE UNIQUE INDEX push_events_pkey ON private.push_events USING btree (id)"
+      },
+      {
+        "name": "push_events_source_message_recipient_id_key",
+        "table": "push_events",
+        "definition": "CREATE UNIQUE INDEX push_events_source_message_recipient_id_key ON private.push_events USING btree (source_message, recipient_id)"
+      },
+      {
+        "name": "push_events_source_notification_recipient_id_key",
+        "table": "push_events",
+        "definition": "CREATE UNIQUE INDEX push_events_source_notification_recipient_id_key ON private.push_events USING btree (source_notification, recipient_id)"
+      },
+      {
+        "name": "push_challenge_gc",
+        "table": "push_registration_challenges",
+        "definition": "CREATE INDEX push_challenge_gc ON private.push_registration_challenges USING btree (created_at)"
+      },
+      {
+        "name": "push_registration_challenges_challenge_id_key",
+        "table": "push_registration_challenges",
+        "definition": "CREATE UNIQUE INDEX push_registration_challenges_challenge_id_key ON private.push_registration_challenges USING btree (challenge_id)"
+      },
+      {
+        "name": "push_registration_challenges_pkey",
+        "table": "push_registration_challenges",
+        "definition": "CREATE UNIQUE INDEX push_registration_challenges_pkey ON private.push_registration_challenges USING btree (request_id)"
+      },
+      {
+        "name": "push_session_fences_pkey",
+        "table": "push_session_fences",
+        "definition": "CREATE UNIQUE INDEX push_session_fences_pkey ON private.push_session_fences USING btree (session_id, environment)"
+      },
+      {
+        "name": "push_settings_pkey",
+        "table": "push_settings",
+        "definition": "CREATE UNIQUE INDEX push_settings_pkey ON private.push_settings USING btree (singleton)"
+      },
+      {
+        "name": "push_token_fences_pkey",
+        "table": "push_token_fences",
+        "definition": "CREATE UNIQUE INDEX push_token_fences_pkey ON private.push_token_fences USING btree (token_hash, environment)"
+      },
+      {
+        "name": "push_wakes_pkey",
+        "table": "push_wakes",
+        "definition": "CREATE UNIQUE INDEX push_wakes_pkey ON private.push_wakes USING btree (token_hash)"
+      }
+    ],
+    "settings": {
+      "topic": "com.kiko.app",
+      "enabled": false
+    },
+    "triggers": [
+      {
+        "name": "push_message_insert",
+        "table": "social_messages",
+        "definition": "CREATE TRIGGER push_message_insert AFTER INSERT ON public.social_messages FOR EACH ROW EXECUTE FUNCTION private.push_source_insert()"
+      },
+      {
+        "name": "push_notification_insert",
+        "table": "social_notifications",
+        "definition": "CREATE TRIGGER push_notification_insert AFTER INSERT ON public.social_notifications FOR EACH ROW EXECUTE FUNCTION private.push_source_insert()"
+      }
+    ],
+    "functions": [
+      {
+        "anon": false,
+        "args": "",
+        "name": "account_deletion_conversation_insert",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "definer": false,
+        "service": false,
+        "authenticated": false
+      },
+      {
+        "anon": false,
+        "args": "v text",
+        "name": "account_deletion_hash",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "definer": false,
+        "service": false,
+        "authenticated": false
+      },
+      {
+        "anon": false,
+        "args": "u uuid, s uuid",
+        "name": "account_deletion_identity",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "definer": false,
+        "service": false,
+        "authenticated": false
+      },
+      {
+        "anon": false,
+        "args": "u uuid",
+        "name": "account_deletion_objects",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "definer": false,
+        "service": false,
+        "authenticated": false
+      },
+      {
+        "anon": false,
+        "args": "u uuid, c social_conversations",
+        "name": "account_deletion_readonly",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "definer": false,
+        "service": false,
+        "authenticated": false
+      },
+      {
+        "anon": false,
+        "args": "bucket text, path text, owner uuid, owner_id text",
+        "name": "account_deletion_retired",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "definer": false,
+        "service": false,
+        "authenticated": false
+      },
+      {
+        "anon": false,
+        "args": "",
+        "name": "account_deletion_storage_safe",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "definer": false,
+        "service": false,
+        "authenticated": false
+      },
+      {
+        "anon": false,
+        "args": "",
+        "name": "account_deletion_sweep",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "definer": false,
+        "service": false,
+        "authenticated": false
+      },
+      {
+        "anon": false,
+        "args": "",
+        "name": "account_deletion_tick",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "definer": true,
+        "service": false,
+        "authenticated": false
+      },
+      {
+        "anon": false,
+        "args": "p_user_id uuid, p_session_id uuid, p_tx jsonb, p_notification jsonb",
+        "name": "commerce_settle_before_deletion",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "definer": true,
+        "service": false,
+        "authenticated": false
+      },
+      {
+        "anon": false,
+        "args": "e uuid, u uuid",
+        "name": "push_event_target",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "definer": false,
+        "service": false,
+        "authenticated": false
+      },
+      {
+        "anon": false,
+        "args": "u uuid, s uuid",
+        "name": "push_live",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "definer": false,
+        "service": false,
+        "authenticated": false
+      },
+      {
+        "anon": false,
+        "args": "",
+        "name": "push_source_insert",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "definer": true,
+        "service": false,
+        "authenticated": false
+      },
+      {
+        "anon": false,
+        "args": "",
+        "name": "push_tick",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\"",
+          "lock_timeout=750ms"
+        ],
+        "schema": "private",
+        "definer": true,
+        "service": false,
+        "authenticated": false
+      },
+      {
+        "anon": false,
+        "args": "p_user_id uuid, p_session_id uuid, p_action text, p_payload jsonb",
+        "name": "social_action_before_deletion",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "definer": true,
+        "service": false,
+        "authenticated": false
+      },
+      {
+        "anon": false,
+        "args": "u uuid",
+        "name": "social_available",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "definer": false,
+        "service": false,
+        "authenticated": false
+      },
+      {
+        "anon": false,
+        "args": "u uuid",
+        "name": "social_available_before_deletion",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "definer": false,
+        "service": false,
+        "authenticated": false
+      },
+      {
+        "anon": false,
+        "args": "u uuid, c social_conversations",
+        "name": "social_conversation",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "definer": false,
+        "service": false,
+        "authenticated": false
+      },
+      {
+        "anon": false,
+        "args": "u uuid, c social_conversations",
+        "name": "social_conversation_before_deletion",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "definer": false,
+        "service": false,
+        "authenticated": false
+      },
+      {
+        "anon": false,
+        "args": "u uuid, m social_messages",
+        "name": "social_message",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "definer": false,
+        "service": false,
+        "authenticated": false
+      },
+      {
+        "anon": false,
+        "args": "u uuid, m social_messages",
+        "name": "social_message_before_deletion",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "definer": false,
+        "service": false,
+        "authenticated": false
+      },
+      {
+        "anon": false,
+        "args": "",
+        "name": "support_audit_immutable",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "definer": false,
+        "service": false,
+        "authenticated": false
+      },
+      {
+        "anon": false,
+        "args": "p_operation_id uuid, p_source text, p_report_id uuid, p_expected_status text, p_new_status text, p_action text, p_operator_id text, p_private_note text, p_restriction_until timestamp with time zone",
+        "name": "support_review_report_before_deletion",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "definer": true,
+        "service": false,
+        "authenticated": false
+      },
+      {
+        "anon": false,
+        "args": "p_user_id uuid, p_session_id uuid, p_action text, p_payload jsonb",
+        "name": "account_deletion_action",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "public",
+        "definer": true,
+        "service": true,
+        "authenticated": false
+      },
+      {
+        "anon": false,
+        "args": "p_token text",
+        "name": "account_deletion_claim",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "public",
+        "definer": true,
+        "service": true,
+        "authenticated": false
+      },
+      {
+        "anon": false,
+        "args": "p_user_id uuid",
+        "name": "account_deletion_pending",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "public",
+        "definer": true,
+        "service": true,
+        "authenticated": false
+      },
+      {
+        "anon": false,
+        "args": "p_request_id uuid, p_lease_token uuid, p_action text, p_payload jsonb",
+        "name": "account_deletion_step",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\"",
+          "lock_timeout=750ms"
+        ],
+        "schema": "public",
+        "definer": true,
+        "service": true,
+        "authenticated": false
+      },
+      {
+        "anon": false,
+        "args": "p_user_id uuid, p_session_id uuid, p_tx jsonb, p_notification jsonb",
+        "name": "commerce_settle",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "public",
+        "definer": true,
+        "service": true,
+        "authenticated": false
+      },
+      {
+        "anon": false,
+        "args": "p_user_id uuid, p_session_id uuid, p_action text, p_payload jsonb",
+        "name": "push_action",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\"",
+          "lock_timeout=750ms"
+        ],
+        "schema": "public",
+        "definer": true,
+        "service": true,
+        "authenticated": false
+      },
+      {
+        "anon": false,
+        "args": "p_token text",
+        "name": "push_claim",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\"",
+          "lock_timeout=750ms"
+        ],
+        "schema": "public",
+        "definer": true,
+        "service": true,
+        "authenticated": false
+      },
+      {
+        "anon": false,
+        "args": "p_enabled boolean",
+        "name": "push_configure",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "public",
+        "definer": true,
+        "service": true,
+        "authenticated": false
+      },
+      {
+        "anon": false,
+        "args": "p_token text",
+        "name": "push_detach",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\"",
+          "lock_timeout=750ms"
+        ],
+        "schema": "public",
+        "definer": true,
+        "service": true,
+        "authenticated": false
+      },
+      {
+        "anon": false,
+        "args": "p_batch_id uuid, p_lease_token uuid, p_action text, p_payload jsonb",
+        "name": "push_step",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\"",
+          "lock_timeout=750ms"
+        ],
+        "schema": "public",
+        "definer": true,
+        "service": true,
+        "authenticated": false
+      },
+      {
+        "anon": false,
+        "args": "p_user_id uuid, p_session_id uuid, p_action text, p_payload jsonb",
+        "name": "social_action",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "public",
+        "definer": true,
+        "service": true,
+        "authenticated": false
+      },
+      {
+        "anon": false,
+        "args": "",
+        "name": "social_event_session",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "public",
+        "definer": true,
+        "service": true,
+        "authenticated": true
+      },
+      {
+        "anon": false,
+        "args": "p_operation_id uuid, p_source text, p_report_id uuid, p_expected_status text, p_new_status text, p_action text, p_operator_id text, p_private_note text, p_restriction_until timestamp with time zone",
+        "name": "support_review_report",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "public",
+        "definer": true,
+        "service": true,
+        "authenticated": false
+      }
+    ],
+    "extensions": [
+      {
+        "name": "pg_cron",
+        "schema": "pg_catalog",
+        "version": "1.6.4"
+      },
+      {
+        "name": "pg_net",
+        "schema": "extensions",
+        "version": "0.20.4"
+      },
+      {
+        "name": "pgcrypto",
+        "schema": "extensions",
+        "version": "1.3"
+      }
+    ],
+    "foreign_keys": [
+      {
+        "name": "push_deliveries_batch_id_fkey",
+        "table": "push_deliveries",
+        "definition": "FOREIGN KEY (batch_id) REFERENCES private.push_batches(id) ON DELETE SET NULL"
+      },
+      {
+        "name": "push_deliveries_device_id_fkey",
+        "table": "push_deliveries",
+        "definition": "FOREIGN KEY (device_id) REFERENCES private.push_devices(id) ON DELETE CASCADE"
+      },
+      {
+        "name": "push_deliveries_device_version_fkey",
+        "table": "push_deliveries",
+        "definition": "FOREIGN KEY (device_version) REFERENCES private.push_devices(version) ON DELETE CASCADE"
+      },
+      {
+        "name": "push_deliveries_event_id_fkey",
+        "table": "push_deliveries",
+        "definition": "FOREIGN KEY (event_id) REFERENCES private.push_events(id) ON DELETE CASCADE"
+      },
+      {
+        "name": "push_devices_session_id_fkey",
+        "table": "push_devices",
+        "definition": "FOREIGN KEY (session_id) REFERENCES auth.sessions(id) ON DELETE CASCADE"
+      },
+      {
+        "name": "push_devices_user_id_fkey",
+        "table": "push_devices",
+        "definition": "FOREIGN KEY (user_id) REFERENCES profiles(id) ON DELETE CASCADE"
+      },
+      {
+        "name": "push_events_actor_id_fkey",
+        "table": "push_events",
+        "definition": "FOREIGN KEY (actor_id) REFERENCES profiles(id) ON DELETE CASCADE"
+      },
+      {
+        "name": "push_events_recipient_id_fkey",
+        "table": "push_events",
+        "definition": "FOREIGN KEY (recipient_id) REFERENCES profiles(id) ON DELETE CASCADE"
+      },
+      {
+        "name": "push_events_source_message_fkey",
+        "table": "push_events",
+        "definition": "FOREIGN KEY (source_message) REFERENCES social_messages(id) ON DELETE CASCADE"
+      },
+      {
+        "name": "push_events_source_notification_fkey",
+        "table": "push_events",
+        "definition": "FOREIGN KEY (source_notification) REFERENCES social_notifications(id) ON DELETE CASCADE"
+      },
+      {
+        "name": "push_registration_challenges_session_id_fkey",
+        "table": "push_registration_challenges",
+        "definition": "FOREIGN KEY (session_id) REFERENCES auth.sessions(id) ON DELETE CASCADE"
+      },
+      {
+        "name": "push_registration_challenges_user_id_fkey",
+        "table": "push_registration_challenges",
+        "definition": "FOREIGN KEY (user_id) REFERENCES profiles(id) ON DELETE CASCADE"
+      },
+      {
+        "name": "push_session_fences_session_id_fkey",
+        "table": "push_session_fences",
+        "definition": "FOREIGN KEY (session_id) REFERENCES auth.sessions(id) ON DELETE CASCADE"
+      }
+    ],
+    "new_table_acl": [
+      {
+        "name": "push_batches",
+        "role": "anon",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      },
+      {
+        "name": "push_batches",
+        "role": "authenticated",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      },
+      {
+        "name": "push_batches",
+        "role": "service_role",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      },
+      {
+        "name": "push_deliveries",
+        "role": "anon",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      },
+      {
+        "name": "push_deliveries",
+        "role": "authenticated",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      },
+      {
+        "name": "push_deliveries",
+        "role": "service_role",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      },
+      {
+        "name": "push_devices",
+        "role": "anon",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      },
+      {
+        "name": "push_devices",
+        "role": "authenticated",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      },
+      {
+        "name": "push_devices",
+        "role": "service_role",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      },
+      {
+        "name": "push_events",
+        "role": "anon",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      },
+      {
+        "name": "push_events",
+        "role": "authenticated",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      },
+      {
+        "name": "push_events",
+        "role": "service_role",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      },
+      {
+        "name": "push_registration_challenges",
+        "role": "anon",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      },
+      {
+        "name": "push_registration_challenges",
+        "role": "authenticated",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      },
+      {
+        "name": "push_registration_challenges",
+        "role": "service_role",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      },
+      {
+        "name": "push_session_fences",
+        "role": "anon",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      },
+      {
+        "name": "push_session_fences",
+        "role": "authenticated",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      },
+      {
+        "name": "push_session_fences",
+        "role": "service_role",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      },
+      {
+        "name": "push_settings",
+        "role": "anon",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      },
+      {
+        "name": "push_settings",
+        "role": "authenticated",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      },
+      {
+        "name": "push_settings",
+        "role": "service_role",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      },
+      {
+        "name": "push_token_fences",
+        "role": "anon",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      },
+      {
+        "name": "push_token_fences",
+        "role": "authenticated",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      },
+      {
+        "name": "push_token_fences",
+        "role": "service_role",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      },
+      {
+        "name": "push_wakes",
+        "role": "anon",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      },
+      {
+        "name": "push_wakes",
+        "role": "authenticated",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      },
+      {
+        "name": "push_wakes",
+        "role": "service_role",
+        "delete": false,
+        "insert": false,
+        "select": false,
+        "update": false,
+        "truncate": false
+      }
+    ]
+  },
+  "post_probe_counts": {
+    "counts": {
+      "ledger": 0,
+      "videos": 0,
+      "wallets": 0,
+      "messages": 0,
+      "profiles": 0,
+      "auth_users": 0,
+      "net_queued": 0,
+      "push_wakes": 0,
+      "ai_requests": 0,
+      "push_events": 0,
+      "push_batches": 0,
+      "push_devices": 0,
+      "conversations": 0,
+      "deletion_jobs": 0,
+      "erased_orders": 0,
+      "net_responses": 0,
+      "video_reports": 0,
+      "deletion_media": 0,
+      "deletion_wakes": 0,
+      "social_reports": 0,
+      "commerce_orders": 0,
+      "push_deliveries": 0,
+      "storage_objects": 0,
+      "erased_operations": 0,
+      "push_token_fences": 0,
+      "storage_multipart": 0,
+      "retired_media_keys": 0,
+      "push_session_fences": 0,
+      "support_review_audit": 0,
+      "commerce_transactions": 0,
+      "push_registration_challenges": 0
+    },
+    "buckets": [
+      {
+        "id": "kiko-videos",
+        "type": "STANDARD",
+        "public": false,
+        "versioning_status": "DISABLED"
+      },
+      {
+        "id": "kiko-social",
+        "type": "STANDARD",
+        "public": false,
+        "versioning_status": "DISABLED"
+      }
+    ],
+    "cron_runs": [
+      {
+        "jobid": 3,
+        "runid": 378,
+        "status": "succeeded",
+        "end_time": "2026-12-03T10:02:00.063896+00:00",
+        "start_time": "2026-12-03T10:02:00.053747+00:00",
+        "return_message": "1 row"
+      },
+      {
+        "jobid": 3,
+        "runid": 375,
+        "status": "succeeded",
+        "end_time": "2026-12-03T10:01:00.056622+00:00",
+        "start_time": "2026-12-03T10:01:00.045748+00:00",
+        "return_message": "1 row"
+      },
+      {
+        "jobid": 3,
+        "runid": 372,
+        "status": "succeeded",
+        "end_time": "2026-12-03T10:00:00.057295+00:00",
+        "start_time": "2026-12-03T10:00:00.048754+00:00",
+        "return_message": "1 row"
+      }
+    ],
+    "migration": [
+      {
+        "name": "push_notifications",
+        "version": "20261203095959"
+      }
+    ],
+    "configuration_rows": {
+      "push": 1,
+      "support": 1,
+      "deletion": 1
+    }
+  },
+  "advisors": {
+    "issues": [
+      {
+        "id": "authenticated_security_definer_function_executable",
+        "title": "Signed-In Users Can Execute SECURITY DEFINER Function",
+        "description": "Detects `SECURITY DEFINER` functions that are callable by signed-in users. Revoke `EXECUTE`, switch the function to `SECURITY INVOKER`, or move it out of your exposed API schema if signed-in users should not call it.",
+        "severity": "warning",
+        "category": "security",
+        "source": "lint",
+        "docs_url": "https://supabase.com/docs/guides/database/database-linter?lint=0029_authenticated_security_definer_function_executable",
+        "affected_count": 1,
+        "affected": [
+          {
+            "id": "authenticated_security_definer_function_executable_public_social_event_session_",
+            "resource": {
+              "type": "function",
+              "name": "social_event_session()",
+              "schema": "public"
+            },
+            "detail": "Function `public.social_event_session()` can be executed by the `authenticated` role as a `SECURITY DEFINER` function via `/rest/v1/rpc/social_event_session`. Revoke `EXECUTE` or switch it to `SECURITY INVOKER` if that is not intentional.",
+            "severity": "warning"
+          }
+        ]
+      },
+      {
+        "id": "auth_db_connections_absolute",
+        "title": "Auth DB Connection Strategy is not Percentage",
+        "description": "Using a percentage based allocation connection strategy for Auth can help to improve the server's performance when increasing instance size.",
+        "severity": "info",
+        "category": "performance",
+        "source": "lint",
+        "docs_url": "https://supabase.com/docs/guides/deployment/going-into-prod",
+        "affected_count": 1,
+        "affected": [
+          {
+            "id": "auth_db_connections_absolute",
+            "resource": {
+              "type": "auth",
+              "name": "Auth",
+              "schema": null
+            },
+            "detail": "Your project's Auth server is configured to use at most 10 connections. Increasing the instance size without manually adjusting this number will not improve the performance of the Auth server. Switch to a percentage based connection allocation strategy instead.",
+            "severity": "info"
+          }
+        ]
+      },
+      {
+        "id": "rls_enabled_no_policy",
+        "title": "RLS Enabled No Policy",
+        "description": "Detects cases where row level security (RLS) has been enabled on a table but no RLS policies have been created.",
+        "severity": "info",
+        "category": "security",
+        "source": "lint",
+        "docs_url": "https://supabase.com/docs/guides/database/database-linter?lint=0008_rls_enabled_no_policy",
+        "affected_count": 43,
+        "affected": [
+          {
+            "id": "rls_enabled_no_policy_private_account_deletion_config",
+            "resource": {
+              "type": "table",
+              "name": "account_deletion_config",
+              "schema": "private"
+            },
+            "detail": "Table `private.account_deletion_config` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_account_deletion_jobs",
+            "resource": {
+              "type": "table",
+              "name": "account_deletion_jobs",
+              "schema": "private"
+            },
+            "detail": "Table `private.account_deletion_jobs` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_account_deletion_media",
+            "resource": {
+              "type": "table",
+              "name": "account_deletion_media",
+              "schema": "private"
+            },
+            "detail": "Table `private.account_deletion_media` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_account_deletion_wakes",
+            "resource": {
+              "type": "table",
+              "name": "account_deletion_wakes",
+              "schema": "private"
+            },
+            "detail": "Table `private.account_deletion_wakes` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_account_erased_media_keys",
+            "resource": {
+              "type": "table",
+              "name": "account_erased_media_keys",
+              "schema": "private"
+            },
+            "detail": "Table `private.account_erased_media_keys` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_account_rate_limits",
+            "resource": {
+              "type": "table",
+              "name": "account_rate_limits",
+              "schema": "private"
+            },
+            "detail": "Table `private.account_rate_limits` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_ai_consents",
+            "resource": {
+              "type": "table",
+              "name": "ai_consents",
+              "schema": "private"
+            },
+            "detail": "Table `private.ai_consents` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_ai_conversations",
+            "resource": {
+              "type": "table",
+              "name": "ai_conversations",
+              "schema": "private"
+            },
+            "detail": "Table `private.ai_conversations` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_ai_requests",
+            "resource": {
+              "type": "table",
+              "name": "ai_requests",
+              "schema": "private"
+            },
+            "detail": "Table `private.ai_requests` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_checkins",
+            "resource": {
+              "type": "table",
+              "name": "checkins",
+              "schema": "private"
+            },
+            "detail": "Table `private.checkins` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_commerce_catalog",
+            "resource": {
+              "type": "table",
+              "name": "commerce_catalog",
+              "schema": "private"
+            },
+            "detail": "Table `private.commerce_catalog` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_commerce_erased_orders",
+            "resource": {
+              "type": "table",
+              "name": "commerce_erased_orders",
+              "schema": "private"
+            },
+            "detail": "Table `private.commerce_erased_orders` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_commerce_notifications",
+            "resource": {
+              "type": "table",
+              "name": "commerce_notifications",
+              "schema": "private"
+            },
+            "detail": "Table `private.commerce_notifications` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_commerce_orders",
+            "resource": {
+              "type": "table",
+              "name": "commerce_orders",
+              "schema": "private"
+            },
+            "detail": "Table `private.commerce_orders` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_commerce_transactions",
+            "resource": {
+              "type": "table",
+              "name": "commerce_transactions",
+              "schema": "private"
+            },
+            "detail": "Table `private.commerce_transactions` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_diamond_ledger",
+            "resource": {
+              "type": "table",
+              "name": "diamond_ledger",
+              "schema": "private"
+            },
+            "detail": "Table `private.diamond_ledger` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_push_batches",
+            "resource": {
+              "type": "table",
+              "name": "push_batches",
+              "schema": "private"
+            },
+            "detail": "Table `private.push_batches` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_push_deliveries",
+            "resource": {
+              "type": "table",
+              "name": "push_deliveries",
+              "schema": "private"
+            },
+            "detail": "Table `private.push_deliveries` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_push_devices",
+            "resource": {
+              "type": "table",
+              "name": "push_devices",
+              "schema": "private"
+            },
+            "detail": "Table `private.push_devices` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_push_events",
+            "resource": {
+              "type": "table",
+              "name": "push_events",
+              "schema": "private"
+            },
+            "detail": "Table `private.push_events` has RLS enabled, but no policies exist",
+            "severity": "info"
+          }
+        ]
+      },
+      {
+        "id": "unindexed_foreign_keys",
+        "title": "Unindexed foreign keys",
+        "description": "Identifies foreign key constraints without a covering index, which can impact database performance.",
+        "severity": "info",
+        "category": "performance",
+        "source": "lint",
+        "docs_url": "https://supabase.com/docs/guides/database/database-linter?lint=0001_unindexed_foreign_keys",
+        "affected_count": 13,
+        "affected": [
+          {
+            "id": "unindexed_foreign_keys_private_commerce_transactions_commerce_transactions_order_id_fkey",
+            "resource": {
+              "type": "table",
+              "name": "commerce_transactions",
+              "schema": "private"
+            },
+            "detail": "Table `private.commerce_transactions` has a foreign key `commerce_transactions_order_id_fkey` without a covering index. This can lead to suboptimal query performance.",
+            "severity": "info"
+          },
+          {
+            "id": "unindexed_foreign_keys_private_push_deliveries_push_deliveries_batch_id_fkey",
+            "resource": {
+              "type": "table",
+              "name": "push_deliveries",
+              "schema": "private"
+            },
+            "detail": "Table `private.push_deliveries` has a foreign key `push_deliveries_batch_id_fkey` without a covering index. This can lead to suboptimal query performance.",
+            "severity": "info"
+          },
+          {
+            "id": "unindexed_foreign_keys_private_push_deliveries_push_deliveries_device_id_fkey",
+            "resource": {
+              "type": "table",
+              "name": "push_deliveries",
+              "schema": "private"
+            },
+            "detail": "Table `private.push_deliveries` has a foreign key `push_deliveries_device_id_fkey` without a covering index. This can lead to suboptimal query performance.",
+            "severity": "info"
+          },
+          {
+            "id": "unindexed_foreign_keys_private_push_deliveries_push_deliveries_device_version_fkey",
+            "resource": {
+              "type": "table",
+              "name": "push_deliveries",
+              "schema": "private"
+            },
+            "detail": "Table `private.push_deliveries` has a foreign key `push_deliveries_device_version_fkey` without a covering index. This can lead to suboptimal query performance.",
+            "severity": "info"
+          },
+          {
+            "id": "unindexed_foreign_keys_private_push_devices_push_devices_user_id_fkey",
+            "resource": {
+              "type": "table",
+              "name": "push_devices",
+              "schema": "private"
+            },
+            "detail": "Table `private.push_devices` has a foreign key `push_devices_user_id_fkey` without a covering index. This can lead to suboptimal query performance.",
+            "severity": "info"
+          },
+          {
+            "id": "unindexed_foreign_keys_private_push_events_push_events_actor_id_fkey",
+            "resource": {
+              "type": "table",
+              "name": "push_events",
+              "schema": "private"
+            },
+            "detail": "Table `private.push_events` has a foreign key `push_events_actor_id_fkey` without a covering index. This can lead to suboptimal query performance.",
+            "severity": "info"
+          },
+          {
+            "id": "unindexed_foreign_keys_private_push_events_push_events_recipient_id_fkey",
+            "resource": {
+              "type": "table",
+              "name": "push_events",
+              "schema": "private"
+            },
+            "detail": "Table `private.push_events` has a foreign key `push_events_recipient_id_fkey` without a covering index. This can lead to suboptimal query performance.",
+            "severity": "info"
+          },
+          {
+            "id": "unindexed_foreign_keys_private_push_registration_challenges_push_registration_challenges_session_id_fkey",
+            "resource": {
+              "type": "table",
+              "name": "push_registration_challenges",
+              "schema": "private"
+            },
+            "detail": "Table `private.push_registration_challenges` has a foreign key `push_registration_challenges_session_id_fkey` without a covering index. This can lead to suboptimal query performance.",
+            "severity": "info"
+          },
+          {
+            "id": "unindexed_foreign_keys_private_push_registration_challenges_push_registration_challenges_user_id_fkey",
+            "resource": {
+              "type": "table",
+              "name": "push_registration_challenges",
+              "schema": "private"
+            },
+            "detail": "Table `private.push_registration_challenges` has a foreign key `push_registration_challenges_user_id_fkey` without a covering index. This can lead to suboptimal query performance.",
+            "severity": "info"
+          },
+          {
+            "id": "unindexed_foreign_keys_private_social_reads_social_reads_user_id_fkey",
+            "resource": {
+              "type": "table",
+              "name": "social_reads",
+              "schema": "private"
+            },
+            "detail": "Table `private.social_reads` has a foreign key `social_reads_user_id_fkey` without a covering index. This can lead to suboptimal query performance.",
+            "severity": "info"
+          },
+          {
+            "id": "unindexed_foreign_keys_private_social_uploads_social_uploads_conversation_id_fkey",
+            "resource": {
+              "type": "table",
+              "name": "social_uploads",
+              "schema": "private"
+            },
+            "detail": "Table `private.social_uploads` has a foreign key `social_uploads_conversation_id_fkey` without a covering index. This can lead to suboptimal query performance.",
+            "severity": "info"
+          },
+          {
+            "id": "unindexed_foreign_keys_public_social_notifications_social_notifications_actor_id_fkey",
+            "resource": {
+              "type": "table",
+              "name": "social_notifications",
+              "schema": "public"
+            },
+            "detail": "Table `public.social_notifications` has a foreign key `social_notifications_actor_id_fkey` without a covering index. This can lead to suboptimal query performance.",
+            "severity": "info"
+          },
+          {
+            "id": "unindexed_foreign_keys_public_social_notifications_social_notifications_video_id_fkey",
+            "resource": {
+              "type": "table",
+              "name": "social_notifications",
+              "schema": "public"
+            },
+            "detail": "Table `public.social_notifications` has a foreign key `social_notifications_video_id_fkey` without a covering index. This can lead to suboptimal query performance.",
+            "severity": "info"
+          }
+        ]
+      },
+      {
+        "id": "unused_index",
+        "title": "Unused Index",
+        "description": "Detects if an index has never been used and may be a candidate for removal.",
+        "severity": "info",
+        "category": "performance",
+        "source": "lint",
+        "docs_url": "https://supabase.com/docs/guides/database/database-linter?lint=0005_unused_index",
+        "affected_count": 33,
+        "affected": [
+          {
+            "id": "unused_index_private_ai_conversations_ai_conversations_owner_page",
+            "resource": {
+              "type": "table",
+              "name": "ai_conversations",
+              "schema": "private"
+            },
+            "detail": "Index `ai_conversations_owner_page` on table `private.ai_conversations` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_private_ai_requests_ai_requests_history",
+            "resource": {
+              "type": "table",
+              "name": "ai_requests",
+              "schema": "private"
+            },
+            "detail": "Index `ai_requests_history` on table `private.ai_requests` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_private_push_deliveries_push_delivery_due",
+            "resource": {
+              "type": "table",
+              "name": "push_deliveries",
+              "schema": "private"
+            },
+            "detail": "Index `push_delivery_due` on table `private.push_deliveries` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_private_push_devices_push_device_gc",
+            "resource": {
+              "type": "table",
+              "name": "push_devices",
+              "schema": "private"
+            },
+            "detail": "Index `push_device_gc` on table `private.push_devices` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_private_push_events_push_event_gc",
+            "resource": {
+              "type": "table",
+              "name": "push_events",
+              "schema": "private"
+            },
+            "detail": "Index `push_event_gc` on table `private.push_events` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_private_push_registration_challenges_push_challenge_gc",
+            "resource": {
+              "type": "table",
+              "name": "push_registration_challenges",
+              "schema": "private"
+            },
+            "detail": "Index `push_challenge_gc` on table `private.push_registration_challenges` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_private_social_reports_social_reports_rate",
+            "resource": {
+              "type": "table",
+              "name": "social_reports",
+              "schema": "private"
+            },
+            "detail": "Index `social_reports_rate` on table `private.social_reports` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_private_social_reports_support_social_author",
+            "resource": {
+              "type": "table",
+              "name": "social_reports",
+              "schema": "private"
+            },
+            "detail": "Index `support_social_author` on table `private.social_reports` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_private_social_reports_support_social_message",
+            "resource": {
+              "type": "table",
+              "name": "social_reports",
+              "schema": "private"
+            },
+            "detail": "Index `support_social_message` on table `private.social_reports` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_private_social_reports_support_social_owner_page",
+            "resource": {
+              "type": "table",
+              "name": "social_reports",
+              "schema": "private"
+            },
+            "detail": "Index `support_social_owner_page` on table `private.social_reports` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_private_social_uploads_uploads_rate",
+            "resource": {
+              "type": "table",
+              "name": "social_uploads",
+              "schema": "private"
+            },
+            "detail": "Index `uploads_rate` on table `private.social_uploads` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_content_reports_reports_owner_idx",
+            "resource": {
+              "type": "table",
+              "name": "content_reports",
+              "schema": "public"
+            },
+            "detail": "Index `reports_owner_idx` on table `public.content_reports` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_content_reports_reports_video_idx",
+            "resource": {
+              "type": "table",
+              "name": "content_reports",
+              "schema": "public"
+            },
+            "detail": "Index `reports_video_idx` on table `public.content_reports` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_content_reports_support_content_owner_page",
+            "resource": {
+              "type": "table",
+              "name": "content_reports",
+              "schema": "public"
+            },
+            "detail": "Index `support_content_owner_page` on table `public.content_reports` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_short_videos_videos_destination_idx",
+            "resource": {
+              "type": "table",
+              "name": "short_videos",
+              "schema": "public"
+            },
+            "detail": "Index `videos_destination_idx` on table `public.short_videos` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_short_videos_videos_feed_idx",
+            "resource": {
+              "type": "table",
+              "name": "short_videos",
+              "schema": "public"
+            },
+            "detail": "Index `videos_feed_idx` on table `public.short_videos` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_short_videos_videos_owner_idx",
+            "resource": {
+              "type": "table",
+              "name": "short_videos",
+              "schema": "public"
+            },
+            "detail": "Index `videos_owner_idx` on table `public.short_videos` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_social_conversations_conversations_high",
+            "resource": {
+              "type": "table",
+              "name": "social_conversations",
+              "schema": "public"
+            },
+            "detail": "Index `conversations_high` on table `public.social_conversations` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_social_conversations_conversations_low",
+            "resource": {
+              "type": "table",
+              "name": "social_conversations",
+              "schema": "public"
+            },
+            "detail": "Index `conversations_low` on table `public.social_conversations` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_social_events_events_recipient",
+            "resource": {
+              "type": "table",
+              "name": "social_events",
+              "schema": "public"
+            },
+            "detail": "Index `events_recipient` on table `public.social_events` has not been used",
+            "severity": "info"
+          }
+        ]
+      }
+    ],
+    "checks": [
+      {
+        "type": "security",
+        "status": "complete"
+      },
+      {
+        "type": "performance",
+        "status": "complete"
+      },
+      {
+        "type": "health",
+        "status": "complete"
+      }
+    ]
+  },
+  "known_module7_residual": "Cold initial invalid credential refresh returns ordinary Welcome without cannot-confirm deletion notice; not false success.",
+  "sql_source_proof": {
+    "migration_version": "20261203095959",
+    "reviewed_cli_path": "supabase/migrations/20261203084541_push_notifications.sql",
+    "applied_path": "supabase/migrations/20261203095959_push_notifications.sql",
+    "migration_sha256": "2f997f1776f1bf12719c72726a37c82e7832a220c57ead950f932c0578ddc3e3",
+    "new_functions": [
+      {
+        "name": "private.push_live",
+        "sha256": "85614231031a834963e8a2a34cd472c06305b0fba89f581476d475767649db48",
+        "exact_body_equal": true
+      },
+      {
+        "name": "private.push_event_target",
+        "sha256": "b5b4cf3d09a7930c691a68d5489c860abdce6c6e17eabae83f2b6295b74ed20e",
+        "exact_body_equal": true
+      },
+      {
+        "name": "public.push_action",
+        "sha256": "9e3c52d288c1fca576dbe8f04c64a98f62a9bde3c40c4eb631ff545893eba167",
+        "exact_body_equal": true
+      },
+      {
+        "name": "public.push_detach",
+        "sha256": "d933872a0a7ed4464b33edcbfc447827528e50ca608fe3487e43271ef3157d8d",
+        "exact_body_equal": true
+      },
+      {
+        "name": "public.push_configure",
+        "sha256": "4ae4ff49ca16560124d98d93cce5cf08b87a109a4bbf52a719c747cfd9838d9c",
+        "exact_body_equal": true
+      },
+      {
+        "name": "private.push_source_insert",
+        "sha256": "3386ecdfab7831db2ce741c0cd83568c023a1d40e143f061f30383458591d7db",
+        "exact_body_equal": true
+      },
+      {
+        "name": "public.push_claim",
+        "sha256": "73fa42125d14da9d36fdd801b7aa50b26a0d5bc99ecda62d12fb4bc17a2f12aa",
+        "exact_body_equal": true
+      },
+      {
+        "name": "public.push_step",
+        "sha256": "1237d79e6c0b5648b6e2e577302239f019c90a98c1a22e6a05f15e8de3c288f0",
+        "exact_body_equal": true
+      },
+      {
+        "name": "private.push_tick",
+        "sha256": "5a92493bc09a42309c349c4e5cf9168cb4d6243f057200f7085128fabe4f9f16",
+        "exact_body_equal": true
+      }
+    ],
+    "legacy27_exact": true,
+    "old9_edges_unchanged": true,
+    "closed45_RLS": true,
+    "new9_tables_27_role_DML_closed": true,
+    "roles_and_sequence_closed": true,
+    "new5_service_RPC_closed": true,
+    "unique3_crons": true
+  }
+}

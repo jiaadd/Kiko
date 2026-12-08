@@ -1,0 +1,55 @@
+{
+  "sourceReadback": [
+    {
+      "slug": "community",
+      "version": 5,
+      "file": "index.js",
+      "exact": true,
+      "sha256": "95f8820c22cd9f8a213b1493dbd44a48e0aadb34899cd7a0d89bec2d20fdf569"
+    },
+    {
+      "slug": "social",
+      "version": 3,
+      "file": "index.js",
+      "exact": true,
+      "sha256": "6a7532d874395a1f54f263dcbc302b2d1fc7076f0e5e23fd9cb665351a57393e"
+    },
+    {
+      "slug": "privacy",
+      "version": 2,
+      "file": "index.js",
+      "exact": true,
+      "sha256": "b035c45cdcb7cba311470c5d5af6b624089fb3a2de3197bcbfd7ddaa2c5e1b85"
+    },
+    {
+      "slug": "privacy",
+      "version": 2,
+      "file": "core.js",
+      "exact": true,
+      "sha256": "5b16662573965b4c0c354b43cfb53a22f741da8b39127819c7b2f9ad536894d6"
+    },
+    {
+      "slug": "privacy",
+      "version": 2,
+      "file": "documents.js",
+      "exact": true,
+      "sha256": "9a69094871049a7ef9eddcfde392aaebbe04033cfcdf858fed9169f2ad9e2d5b"
+    }
+  ],
+  "publicLegalChecks": [
+    {
+      "route": "",
+      "status": 200,
+      "mentionsPhotos": true,
+      "mentionsRemarks": true,
+      "cacheControl": "no-store"
+    },
+    {
+      "route": "/terms",
+      "status": 200,
+      "mentionsPhotos": true,
+      "mentionsRemarks": false,
+      "cacheControl": "no-store"
+    }
+  ]
+}

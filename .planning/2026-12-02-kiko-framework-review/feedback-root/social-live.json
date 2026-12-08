@@ -1,0 +1,146 @@
+{
+  "actor": "d502af45-1179-40b9-9c7d-ba28035329ed",
+  "peer": "d34a8477-0666-40da-9c16-c15f9815f312",
+  "follow": [
+    200,
+    200
+  ],
+  "set": {
+    "status": 200,
+    "body": {
+      "profile": {
+        "id": "d34a8477-0666-40da-9c16-c15f9815f312",
+        "bio": "",
+        "remark": "Travel friend",
+        "is_self": false,
+        "cover_url": null,
+        "is_friend": true,
+        "avatar_url": null,
+        "display_name": "Traveler",
+        "friend_count": 1,
+        "is_following": true,
+        "follower_count": 1,
+        "following_count": 1
+      }
+    }
+  },
+  "read": {
+    "status": 200,
+    "body": {
+      "profile": {
+        "id": "d34a8477-0666-40da-9c16-c15f9815f312",
+        "bio": "",
+        "remark": "Travel friend",
+        "is_self": false,
+        "cover_url": null,
+        "is_friend": true,
+        "avatar_url": null,
+        "display_name": "Traveler",
+        "friend_count": 1,
+        "is_following": true,
+        "follower_count": 1,
+        "following_count": 1
+      }
+    }
+  },
+  "third_person": {
+    "status": 200,
+    "body": {
+      "profile": {
+        "id": "d34a8477-0666-40da-9c16-c15f9815f312",
+        "bio": "",
+        "remark": null,
+        "is_self": false,
+        "cover_url": null,
+        "is_friend": false,
+        "avatar_url": null,
+        "display_name": "Traveler",
+        "friend_count": 1,
+        "is_following": false,
+        "follower_count": 1,
+        "following_count": 1
+      }
+    }
+  },
+  "edit": {
+    "status": 200,
+    "body": {
+      "profile": {
+        "id": "d34a8477-0666-40da-9c16-c15f9815f312",
+        "bio": "",
+        "remark": "Mountain buddy",
+        "is_self": false,
+        "cover_url": null,
+        "is_friend": true,
+        "avatar_url": null,
+        "display_name": "Traveler",
+        "friend_count": 1,
+        "is_following": true,
+        "follower_count": 1,
+        "following_count": 1
+      }
+    }
+  },
+  "clear": {
+    "status": 200,
+    "body": {
+      "profile": {
+        "id": "d34a8477-0666-40da-9c16-c15f9815f312",
+        "bio": "",
+        "remark": null,
+        "is_self": false,
+        "cover_url": null,
+        "is_friend": true,
+        "avatar_url": null,
+        "display_name": "Traveler",
+        "friend_count": 1,
+        "is_following": true,
+        "follower_count": 1,
+        "following_count": 1
+      }
+    }
+  },
+  "message": {
+    "status": 200,
+    "body": {
+      "message": {
+        "id": "40cfde74-e835-46f3-a855-9fc791b3f617",
+        "body": "Hello from our regression check.",
+        "is_owner": true,
+        "image_url": null,
+        "sender_id": "d34a8477-0666-40da-9c16-c15f9815f312",
+        "created_at": "2026-12-04T06:30:26.019595+00:00",
+        "read_by_peer": false,
+        "conversation_id": "759517c7-8ac3-4a62-8e40-01840de60807"
+      }
+    }
+  },
+  "before": {
+    "status": 200,
+    "body": {
+      "messages": 1,
+      "notifications": 1
+    }
+  },
+  "read_all": {
+    "status": 200,
+    "body": {
+      "ok": true,
+      "updated_count": 1
+    }
+  },
+  "after": {
+    "status": 200,
+    "body": {
+      "messages": 1,
+      "notifications": 0
+    }
+  },
+  "read_again": {
+    "status": 200,
+    "body": {
+      "ok": true,
+      "updated_count": 0
+    }
+  }
+}

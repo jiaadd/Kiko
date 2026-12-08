@@ -1,0 +1,17 @@
+{
+  "user_id": "5b9c5755-5446-4182-8c9d-1d7a2fb52cc4",
+  "email": "reviewer.1208.287d@kiko.invalid",
+  "display_name": "Avery Quinn",
+  "bio": "Weekend bouldering, forest walks and coffee after climbing. Always learning one move at a time. Cover: Cryptic C62, CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/ https://commons.wikimedia.org/wiki/File:Indoor_Bouldering_V3_Rock_Spot.webm",
+  "age": 28,
+  "friends": 10,
+  "available_coins": 500,
+  "reserved_coins": 0,
+  "assets_sha256": {
+    "avatar": "c6dd2d5d02c1bff4dd2891135a91fe3a8fe775290cfb5c008b7bcc8a8c8ac0f2",
+    "cover": "89e3313e1494f4d800a10255c697488b83153b847825b78dc5b9a7a4461b5f9f"
+  },
+  "normal_api_and_media_readback": true,
+  "avatar_origin": "Built-in imagegen square head-and-shoulders edit of project-owned original fictional adult portrait; JPEG format conversion only",
+  "avatar_asset": "content/profile-packaging/avery-avatar-v1.jpg"
+}

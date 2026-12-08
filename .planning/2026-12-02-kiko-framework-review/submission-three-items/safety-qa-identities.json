@@ -1,0 +1,14 @@
+[
+  {
+    "role": "writer",
+    "user_id": "bc8166d8-3d90-47b2-989b-949c537f16b6",
+    "purpose": "owned disposable comment safety check",
+    "cleanup_required": true
+  },
+  {
+    "role": "reporter",
+    "user_id": "9813154d-b34a-4e2b-8399-f027376ea578",
+    "purpose": "owned disposable comment safety check",
+    "cleanup_required": true
+  }
+]

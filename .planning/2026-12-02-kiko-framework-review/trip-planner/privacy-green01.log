@@ -1,0 +1,118 @@
+✔ anonymous support GET serves help without reflecting request credentials or query data (22.735202ms)
+✔ support HEAD has the same public headers as GET and an empty body (0.373534ms)
+✔ support accepts only its canonical or local function path and a single trailing slash (1.615651ms)
+✖ existing legal responses keep their baseline UTF8 bytes and complete headers (1.15568ms)
+✖ anonymous privacy returns the current English body with all 11 sections (1.831308ms)
+✔ terms returns its own body and public crosslink (0.577656ms)
+✔ GET and HEAD disable caching and MIME guessing (0.742629ms)
+✔ write methods cannot modify public documents (2.426276ms)
+✔ unknown document paths fail closed with 404 (1.973874ms)
+✔ query strings and a single trailing slash preserve the selected document (0.748294ms)
+✔ public protocol body remains within native UTF8 response limit (0.155158ms)
+✔ configuration uses this project and the public function is explicitly anonymous (1.038395ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 10
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 175.22643
+
+✖ failing tests:
+
+test at supabase/tests/privacy_test.mjs:50:1
+✖ existing legal responses keep their baseline UTF8 bytes and complete headers (1.15568ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  13499 !== 13031
+  
+      at TestContext.<anonymous> (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/tests/privacy_test.mjs:59:12)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 13499,
+    expected: 13031,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at supabase/tests/privacy_test.mjs:68:1
+✖ anonymous privacy returns the current English body with all 11 sections (1.831308ms)
+  AssertionError [ERR_ASSERTION]: The input did not match the regular expression /Version 1\.1/. Input:
+  
+  'Kiko Privacy Policy\n' +
+    '\n' +
+    'Effective date: December 4, 2026 · Version 1.2\n' +
+    '\n' +
+    'This policy explains how the provider of Kiko (“Kiko,” “we,” “us”) handles information when you use our travel community app and related services. For privacy questions and requests, contact yhxy@kiko.com. Please also read our User Agreement (https://dmbxaalmrqnypjprlwbx.supabase.co/functions/v1/privacy/terms).\n' +
+    '\n' +
+    '1. Information you provide\n' +
+    '\n' +
+    '• Account information: your email address, authentication credentials handled by the authentication service, account identifier, display name, profile image, cover image, and optional biography. Kiko does not save your password on your phone.\n' +
+    '• Content and interactions: uploaded videos and images, captions, selected destination tags, comments, likes, follows, followers, saved-post relationships, private friend remarks, blocks, messages and message images, and read status. Uploaded media can contain information about people or places and embedded metadata; consider this before sharing it.\n' +
+    '• Wallet activity: balance, reservations, spending and release entries, check-in dates and rewards, and Apple transaction/product identifiers and purchase-verification information. Apple processes payment credentials; Kiko does not receive your full payment-card details.\n' +
+    '• AI use: your sharing permission and version, prompts, replies, conversation history, Trip Planner inputs (city, duration, USD budget, travel style and preferences), saved plans, manual edits, packing checklists, request status, and associated Diamond reservations or charges when you use the optional AI feature.\n' +
+    '• Safety and support: reports, report targets and reasons, handling status, and communications you send to support. Contacting us by email also shares information you include with the email service.\n' +
+    '\n' +
+    '2. Technical information and permissions\n' +
+    '\n' +
+    'Requests to our hosting, authentication, storage, and delivery providers involve technical information such as IP address, request time, network and error information, authentication/session identifiers, and service logs. If remote notifications are enabled, we process an Apple push token, app notification environment, session binding, and notification event/delivery status. Some notification processing depends on service availability and your permission.\n' +
+    '\n' +
+    '• Photos and videos: the iOS media picker lets you choose items to upload. We process items you select; Kiko does not require unrestricted access to your entire photo library.\n' +
+    '• Camera: requested when using video controls for your local camera preview. In the current release, Kiko does not record or upload the preview as call media.\n' +
+    '• Microphone: requested by audio/video controls for local audio-session use. In the current release, Kiko does not record or upload call audio.\n' +
+    '• Notifications: optional iOS permission; you can change it in system Settings.\n' +
+    '\n' +
+    'Kiko does not request device GPS location or contacts access. Destination tags are selected by users, not obtained through background location tracking. Location information may still appear in content you choose to upload. The app does not include third-party advertising or analytics SDKs, request an advertising identifier, sell personal information, or share personal information for cross-context behavioral advertising.\n' +
+    '\n' +
+    '3. How we use information\n' +
+    '\n' +
+    'We use information to create and authenticate accounts; display and deliver content; enable social relationships, messaging, saved items, and notifications; process submissions and reviews; maintain balances and verify purchases; provide optional AI assistance; handle reports and support; prevent abuse and fraud; protect the Service; comply with applicable obligations; and respond to your requests. We do not use private messages as public community posts.\n' +
+    '\n' +
+    'Where a legal basis is required, processing relies on providing the service you request, your consent for optional sharing or permissions, legitimate interests such as security and abuse prevention where permitted and balanced against your rights, and compliance with legal obligations. You may contact us about the basis relevant to your information. Optional AI sharing permission is separate from account registration.\n' +
+    '\n' +
+    '4. Who can see your information\n' +
+    '\n' +
+    'Other users can see published photos and videos, comments, your public profile and account identifier, and visible social relationships and counts. Your saved-post collection and friend remarks are private to your account. Message content is delivered to the participants, not published in the feed. Messaging is not end-to-end encrypted; server-side processing is needed to operate messaging and handle safety reports. Authorized personnel may access information as needed for support, security, moderation, and lawful requests. A report may identify the relevant content to those handling it; we do not provide a public list of reporters.\n' +
+    '\n' +
+    'Recipients may independently copy or disclose information you send them. A block restricts app interactions but does not recall content previously seen or independently saved. Avoid putting sensitive information in public profiles, captions, comments, or messages.\n' +
+    '\n' +
+    '5. Service providers and disclosures\n' +
+    '\n' +
+    "• Supabase and its infrastructure providers: authentication, database, file storage, server functions, and real-time delivery. Kiko's primary project is hosted in Singapore. Provider operations such as request routing, support, security, and subprocessors can involve other countries; regional hosting does not mean every processing operation stays in Singapore. See Supabase's privacy policy (https://supabase.com/privacy) and data-location information (https://supabase.com/legal/privacy-resources/data-residency-and-transfers-faq).\n" +
+    "• Apple: App Store purchases, transaction verification, and optional push delivery. Apple handles its own account and payment processing under Apple's privacy policy (https://www.apple.com/legal/privacy/).\n" +
+    '• SiliconFlow (Beijing Siliconflow Technology Co., Ltd.): optional AI processing in China described below, only after your separate sharing permission and when the feature is available.\n' +
+    "• Other necessary disclosures: service providers assisting support and security; valid legal requirements; protection of users' rights and safety; or a business transfer with appropriate notice and applicable safeguards. We limit disclosure to what is appropriate for the purpose and applicable law.\n" +
+    '\n' +
+    '6. Optional AI sharing\n' +
+    '\n' +
+    "The optional AI feature is for adults aged 18 or older. Its separate permission prompt asks you to confirm this age requirement and allow sharing. After you agree, a request sends your current question and at most six recent completed question/reply pairs within a bounded context through Kiko's server to SiliconFlow for processing in China. Trip Planner separately sends only your selected city, duration, USD budget, travel style and optional preferences to the same provider to generate a day-by-day plan and packing list; it does not include your chat history. SiliconFlow runs the Qwen model to generate travel replies and plans. Kiko does not automatically add your email, profile, social messages, media, device location, or entire account history to the AI request. Personal details you type into questions or preferences are included, so do not include passwords, payment details, or unnecessary sensitive information. Previous permission for another AI provider does not authorize sharing with SiliconFlow; your saved chats remain readable.\n" +
+    '\n' +
+    "SiliconFlow's Privacy Policy (https://docs.siliconflow.cn/docs/legals/privacy-policy) (updated July 30, 2026, sections 1.4–1.6 and 7) describes transient inference processing: inputs and outputs are destroyed or made unrecoverable on computing nodes after inference and are not used for pretraining or fine-tuning. It also describes collection of usage metadata and logs, such as connection IP address, model, token usage, request time and status; automated security checks of prompts and replies; and legal, security and troubleshooting exceptions. Personal information is stored in China under that policy. We do not promise zero retention or a fixed retention period for all provider records.\n" +
+    '\n' +
+    'You can revoke sharing permission in the AI screen to stop new AI requests. Revocation does not delete your Kiko AI history or saved trips or recall information already sent to SiliconFlow or a previously used AI provider. Deleting your Kiko account removes its active AI history, saved plans, edit records and packing checklists through the account cleanup process. Contact us about other access or deletion requests; third-party retention is subject to the applicable provider controls and law.\n' +
+    '\n' +
+    '7. Storage, local data, and security\n' +
+    '\n' +
+    "Your account and business records are primarily stored on the service, not as an offline phone database. App networking does not use a persistent business-content cache. Temporary in-memory images and playback buffers, iOS-managed files you select, and provider or operating-system processing may still exist. Authentication credentials are stored in the iOS Keychain to maintain your session; public legal documents are shipped with the app. Logging out clears the app's stored session, but does not erase content from the service.\n" +
+    '\n' +
+    'We use authenticated requests, restricted data access, private storage, and other technical safeguards. No system is completely secure, and we cannot guarantee that unauthorized access or service failures will never occur. Protect your password and device, and contact support if you suspect a problem.\n' +
+    '\n' +
+    '8. Retention and account deletion\n' +
+    '\n' +
+    "We retain active account information and content while needed to provide the Service and the features you use. Retention also depends on the record's purpose, account status, safety issues, legal obligations, and resolving payment or support disputes. We do not promise one universal retention period for all records.\n" +
+    '\n' +
+    'To request deletion, go to Me → Settings → Deletion of account, enter DELETE, and confirm. Once a'... 3454 more characters
+  
+      at TestContext.<anonymous> (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/tests/privacy_test.mjs:74:10)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: "Kiko Privacy Policy\n\nEffective date: December 4, 2026 · Version 1.2\n\nThis policy explains how the provider of Kiko (“Kiko,” “we,” “us”) handles information when you use our travel community app and related services. For privacy questions and requests, contact yhxy@kiko.com. Please also read our User Agreement (https://dmbxaalmrqnypjprlwbx.supabase.co/functions/v1/privacy/terms).\n\n1. Information you provide\n\n• Account information: your email address, authentication credentials handled by the authentication service, account identifier, display name, profile image, cover image, and optional biography. Kiko does not save your password on your phone.\n• Content and interactions: uploaded videos and images, captions, selected destination tags, comments, likes, follows, followers, saved-post relationships, private friend remarks, blocks, messages and message images, and read status. Uploaded media can contain information about people or places and embedded metadata; consider this before sharing it.\n• Wallet activity: balance, reservations, spending and release entries, check-in dates and rewards, and Apple transaction/product identifiers and purchase-verification information. Apple processes payment credentials; Kiko does not receive your full payment-card details.\n• AI use: your sharing permission and version, prompts, replies, conversation history, Trip Planner inputs (city, duration, USD budget, travel style and preferences), saved plans, manual edits, packing checklists, request status, and associated Diamond reservations or charges when you use the optional AI feature.\n• Safety and support: reports, report targets and reasons, handling status, and communications you send to support. Contacting us by email also shares information you include with the email service.\n\n2. Technical information and permissions\n\nRequests to our hosting, authentication, storage, and delivery providers involve technical information such as IP address, request time, network and error information, authentication/session identifiers, and service logs. If remote notifications are enabled, we process an Apple push token, app notification environment, session binding, and notification event/delivery status. Some notification processing depends on service availability and your permission.\n\n• Photos and videos: the iOS media picker lets you choose items to upload. We process items you select; Kiko does not require unrestricted access to your entire photo library.\n• Camera: requested when using video controls for your local camera preview. In the current release, Kiko does not record or upload the preview as call media.\n• Microphone: requested by audio/video controls for local audio-session use. In the current release, Kiko does not record or upload call audio.\n• Notifications: optional iOS permission; you can change it in system Settings.\n\nKiko does not request device GPS location or contacts access. Destination tags are selected by users, not obtained through background location tracking. Location information may still appear in content you choose to upload. The app does not include third-party advertising or analytics SDKs, request an advertising identifier, sell personal information, or share personal information for cross-context behavioral advertising.\n\n3. How we use information\n\nWe use information to create and authenticate accounts; display and deliver content; enable social relationships, messaging, saved items, and notifications; process submissions and reviews; maintain balances and verify purchases; provide optional AI assistance; handle reports and support; prevent abuse and fraud; protect the Service; comply with applicable obligations; and respond to your requests. We do not use private messages as public community posts.\n\nWhere a legal basis is required, processing relies on providing the service you request, your consent for optional sharing or permissions, legitimate interests such as security and abuse prevention where permitted and balanced against your rights, and compliance with legal obligations. You may contact us about the basis relevant to your information. Optional AI sharing permission is separate from account registration.\n\n4. Who can see your information\n\nOther users can see published photos and videos, comments, your public profile and account identifier, and visible social relationships and counts. Your saved-post collection and friend remarks are private to your account. Message content is delivered to the participants, not published in the feed. Messaging is not end-to-end encrypted; server-side processing is needed to operate messaging and handle safety reports. Authorized personnel may access information as needed for support, security, moderation, and lawful requests. A report may identify the relevant content to those handling it; we do not provide a public list of reporters.\n\nRecipients may independently copy or disclose information you send them. A block restricts app interactions but does not recall content previously seen or independently saved. Avoid putting sensitive information in public profiles, captions, comments, or messages.\n\n5. Service providers and disclosures\n\n• Supabase and its infrastructure providers: authentication, database, file storage, server functions, and real-time delivery. Kiko's primary project is hosted in Singapore. Provider operations such as request routing, support, security, and subprocessors can involve other countries; regional hosting does not mean every processing operation stays in Singapore. See Supabase's privacy policy (https://supabase.com/privacy) and data-location information (https://supabase.com/legal/privacy-resources/data-residency-and-transfers-faq).\n• Apple: App Store purchases, transaction verification, and optional push delivery. Apple handles its own account and payment processing under Apple's privacy policy (https://www.apple.com/legal/privacy/).\n• SiliconFlow (Beijing Siliconflow Technology Co., Ltd.): optional AI processing in China described below, only after your separate sharing permission and when the feature is available.\n• Other necessary disclosures: service providers assisting support and security; valid legal requirements; protection of users' rights and safety; or a business transfer with appropriate notice and applicable safeguards. We limit disclosure to what is appropriate for the purpose and applicable law.\n\n6. Optional AI sharing\n\nThe optional AI feature is for adults aged 18 or older. Its separate permission prompt asks you to confirm this age requirement and allow sharing. After you agree, a request sends your current question and at most six recent completed question/reply pairs within a bounded context through Kiko's server to SiliconFlow for processing in China. Trip Planner separately sends only your selected city, duration, USD budget, travel style and optional preferences to the same provider to generate a day-by-day plan and packing list; it does not include your chat history. SiliconFlow runs the Qwen model to generate travel replies and plans. Kiko does not automatically add your email, profile, social messages, media, device location, or entire account history to the AI request. Personal details you type into questions or preferences are included, so do not include passwords, payment details, or unnecessary sensitive information. Previous permission for another AI provider does not authorize sharing with SiliconFlow; your saved chats remain readable.\n\nSiliconFlow's Privacy Policy (https://docs.siliconflow.cn/docs/legals/privacy-policy) (updated July 30, 2026, sections 1.4–1.6 and 7) describes transient inference processing: inputs and outputs are destroyed or made unrecoverable on computing nodes after inference and are not used for pretraining or fine-tuning. It also describes collection of usage metadata and logs, such as connection IP address, model, token usage, request time and status; automated security checks of prompts and replies; and legal, security and troubleshooting exceptions. Personal information is stored in China under that policy. We do not promise zero retention or a fixed retention period for all provider records.\n\nYou can revoke sharing permission in the AI screen to stop new AI requests. Revocation does not delete your Kiko AI history or saved trips or recall information already sent to SiliconFlow or a previously used AI provider. Deleting your Kiko account removes its active AI history, saved plans, edit records and packing checklists through the account cleanup process. Contact us about other access or deletion requests; third-party retention is subject to the applicable provider controls and law.\n\n7. Storage, local data, and security\n\nYour account and business records are primarily stored on the service, not as an offline phone database. App networking does not use a persistent business-content cache. Temporary in-memory images and playback buffers, iOS-managed files you select, and provider or operating-system processing may still exist. Authentication credentials are stored in the iOS Keychain to maintain your session; public legal documents are shipped with the app. Logging out clears the app's stored session, but does not erase content from the service.\n\nWe use authenticated requests, restricted data access, private storage, and other technical safeguards. No system is completely secure, and we cannot guarantee that unauthorized access or service failures will never occur. Protect your password and device, and contact support if you suspect a problem.\n\n8. Retention and account deletion\n\nWe retain active account information and content while needed to provide the Service and the features you use. Retention also depends on the record's purpose, account status, safety issues, legal obligations, and resolving payment or support disputes. We do not promise one universal retention period for all records.\n\nTo request deletion, go to Me → Settings → Deletion of account, enter DELETE, and confirm. Once a"... 3454 more characters,
+    expected: /Version 1\.1/,
+    operator: 'match',
+    diff: 'simple'
+  }

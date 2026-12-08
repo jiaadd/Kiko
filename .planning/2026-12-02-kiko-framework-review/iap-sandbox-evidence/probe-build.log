@@ -1,0 +1,1267 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko.xcodeproj -scheme Kiko -configuration Debug -sdk iphonesimulator -destination "platform=iOS Simulator,id=BD60EEAC-9AD4-4E40-B5B3-EDF4DB996891" -derivedDataPath /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData PRODUCT_BUNDLE_IDENTIFIER=im.seex.sao2 CODE_SIGN_IDENTITY=- CODE_SIGNING_ALLOWED=YES CODE_SIGNING_REQUIRED=YES DEVELOPMENT_TEAM= build
+
+Build settings from command line:
+    CODE_SIGN_IDENTITY = -
+    CODE_SIGNING_ALLOWED = YES
+    CODE_SIGNING_REQUIRED = YES
+    DEVELOPMENT_TEAM = 
+    PRODUCT_BUNDLE_IDENTIFIER = im.seex.sao2
+    SDKROOT = iphonesimulator26.0
+
+note: Using codesigning identity override: -
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (1 target)
+    Target 'Kiko' in project 'Kiko' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Resources/PrototypeAI.xcassets /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Resources/PrototypeArt.xcassets /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Resources/PrototypeSocial.xcassets /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Resources/PrototypeWallet.xcassets
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: 8eb5d4dc5b3d7d90a2e3170eca73f9a6
+Build description path: /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/XCBuildData/8eb5d4dc5b3d7d90a2e3170eca73f9a6.xcbuilddata
+ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/SDKStatCaches.noindex/iphonesimulator26.0-23A339-26257891a6c027eb51374368541b8346.sdkstatcache
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko.xcodeproj
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -o /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/SDKStatCaches.noindex/iphonesimulator26.0-23A339-26257891a6c027eb51374368541b8346.sdkstatcache
+
+CreateBuildDirectory /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko.xcodeproj
+    builtin-create-build-directory /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex
+
+CreateBuildDirectory /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko.xcodeproj
+    builtin-create-build-directory /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products
+
+CreateBuildDirectory /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko.xcodeproj
+    builtin-create-build-directory /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator
+
+CreateBuildDirectory /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko.xcodeproj
+    builtin-create-build-directory /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+CreateBuildDirectory /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko.xcodeproj
+    builtin-create-build-directory /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+CreateBuildDirectory /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko.xcodeproj
+    builtin-create-build-directory /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+
+WriteAuxiliaryFile /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko-522ddf92a29acf14ef1abb2e176ff561-VFS-iphonesimulator/all-product-headers.yaml
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko.xcodeproj
+    write-file /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko-522ddf92a29acf14ef1abb2e176ff561-VFS-iphonesimulator/all-product-headers.yaml
+
+WriteAuxiliaryFile /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-all-target-headers.hmap (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    write-file /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-all-target-headers.hmap
+
+WriteAuxiliaryFile /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.hmap (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    write-file /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.hmap
+
+WriteAuxiliaryFile /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-project-headers.hmap (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    write-file /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-project-headers.hmap
+
+WriteAuxiliaryFile /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-own-target-headers.hmap (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    write-file /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-own-target-headers.hmap
+
+WriteAuxiliaryFile /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-generated-files.hmap (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    write-file /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-generated-files.hmap
+
+WriteAuxiliaryFile /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-DebugDylibInstallName-normal-x86_64.txt (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    write-file /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-DebugDylibInstallName-normal-x86_64.txt
+
+WriteAuxiliaryFile /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-DebugDylibPath-normal-x86_64.txt (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    write-file /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-DebugDylibPath-normal-x86_64.txt
+
+WriteAuxiliaryFile /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-all-non-framework-target-headers.hmap (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    write-file /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko-OutputFileMap.json (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    write-file /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko-OutputFileMap.json
+
+WriteAuxiliaryFile /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko_const_extract_protocols.json (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    write-file /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko_const_extract_protocols.json
+
+WriteAuxiliaryFile /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.LinkFileList (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    write-file /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.LinkFileList
+
+WriteAuxiliaryFile /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.SwiftConstValuesFileList (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    write-file /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.SwiftFileList (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    write-file /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.SwiftFileList
+
+WriteAuxiliaryFile /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.DependencyStaticMetadataFileList (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    write-file /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.DependencyMetadataFileList (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    write-file /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.DependencyMetadataFileList
+
+MkDir /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    /bin/mkdir -p /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app
+
+WriteAuxiliaryFile /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/DerivedSources/Entitlements-Simulated.plist (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    write-file /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/DerivedSources/Entitlements-Simulated.plist
+
+ProcessProductPackaging /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Resources/Kiko.entitlements /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app.xcent (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+    Entitlements:
+    
+    {
+}
+    
+    builtin-productPackagingUtility /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Resources/Kiko.entitlements -entitlements -format xml -o /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app.xcent
+
+ProcessProductPackaging /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Resources/Kiko.entitlements /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app-Simulated.xcent (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+    Entitlements:
+    
+    {
+    "application-identifier" = "JPTS6M4T5B.im.seex.sao2";
+    "aps-environment" = development;
+}
+    
+    builtin-productPackagingUtility /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Resources/Kiko.entitlements -entitlements -format xml -o /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app-Simulated.xcent
+
+ProcessProductPackagingDER /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app.xcent /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app.xcent.der (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    /usr/bin/derq query -f xml -i /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app.xcent -o /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app.xcent.der --raw
+
+ProcessProductPackagingDER /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app-Simulated.xcent /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app-Simulated.xcent.der (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    /usr/bin/derq query -f xml -i /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app-Simulated.xcent -o /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app-Simulated.xcent.der --raw
+
+Ld /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app/__preview.dylib normal (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios16.0-simulator -dynamiclib -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -O0 -L/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator -F/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator -install_name @rpath/Kiko.debug.dylib -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko_dependency_info.dat -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app-Simulated.xcent.der -Xlinker -no_adhoc_codesign -o /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app/__preview.dylib
+
+CpResource /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app/terms.html /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Resources/Legal/terms.html (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Resources/Legal/terms.html /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app
+
+CpResource /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app/privacy.html /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Resources/Legal/privacy.html (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Resources/Legal/privacy.html /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app
+
+GenerateAssetSymbols /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Resources/PrototypeAI.xcassets /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Resources/PrototypeArt.xcassets /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Resources/PrototypeSocial.xcassets /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Resources/PrototypeWallet.xcassets (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    /Applications/Xcode.app/Contents/Developer/usr/bin/actool /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Resources/PrototypeAI.xcassets /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Resources/PrototypeArt.xcassets /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Resources/PrototypeSocial.xcassets /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Resources/PrototypeWallet.xcassets --compile /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app --output-format human-readable-text --notices --warnings --export-dependency-info /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/assetcatalog_dependencies --output-partial-info-plist /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/assetcatalog_generated_info.plist --app-icon AppIcon --accent-color AccentColor --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --minimum-deployment-target 16.0 --platform iphonesimulator --bundle-identifier im.seex.sao2 --generate-swift-asset-symbol-extensions NO --generate-swift-asset-symbols /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/DerivedSources/GeneratedAssetSymbols.swift --generate-objc-asset-symbols /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/DerivedSources/GeneratedAssetSymbols.h --generate-asset-symbol-index /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/* com.apple.actool.compilation-results */
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/DerivedSources/GeneratedAssetSymbols.h
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/DerivedSources/GeneratedAssetSymbols.swift
+
+
+CpResource /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app/PrivacyInfo.xcprivacy /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Resources/PrivacyInfo.xcprivacy (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Resources/PrivacyInfo.xcprivacy /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app
+
+MkDir /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/assetcatalog_output/unthinned (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    /bin/mkdir -p /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/assetcatalog_output/unthinned
+
+CopyPlistFile /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app/AppConfiguration.plist /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Resources/AppConfiguration.plist (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    builtin-copyPlist --convert binary1 --outdir /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app -- /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Resources/AppConfiguration.plist
+
+MkDir /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/assetcatalog_output/thinned (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    /bin/mkdir -p /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/assetcatalog_output/thinned
+
+CompileAssetCatalogVariant thinned /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Resources/PrototypeAI.xcassets /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Resources/PrototypeArt.xcassets /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Resources/PrototypeSocial.xcassets /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Resources/PrototypeWallet.xcassets (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    /Applications/Xcode.app/Contents/Developer/usr/bin/actool /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Resources/PrototypeAI.xcassets /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Resources/PrototypeArt.xcassets /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Resources/PrototypeSocial.xcassets /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Resources/PrototypeWallet.xcassets --compile /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/assetcatalog_dependencies_thinned --output-partial-info-plist /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --accent-color AccentColor --compress-pngs --enable-on-demand-resources YES --filter-for-thinning-device-configuration iPhone18,1 --filter-for-device-os-version 26.0.1 --development-region en --target-device iphone --minimum-deployment-target 16.0 --platform iphonesimulator
+objc[30991]: Class _NoAnimationDelegate is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23A8464/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/Frameworks/SwiftUICore.framework/SwiftUICore (0x1416f8190) and /Library/Developer/CoreSimulator/Volumes/iOS_23A8464/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/UIKitCore.framework/UIKitCore (0x14788df10). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+/* com.apple.actool.compilation-results */
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/assetcatalog_generated_info.plist_thinned
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/assetcatalog_output/thinned/AppIcon60x60@2x.png
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/assetcatalog_output/thinned/AppIcon76x76@2x~ipad.png
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/assetcatalog_output/thinned/Assets.car
+
+
+SwiftDriver Kiko normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    builtin-SwiftDriver -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Kiko -Onone -enforce-exclusivity\=checked @/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.SwiftFileList -DDEBUG -strict-concurrency\=targeted -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -target x86_64-apple-ios16.0-simulator -g -module-cache-path /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator -F /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator -c -j12 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/SDKStatCaches.noindex/iphonesimulator26.0-23A339-26257891a6c027eb51374368541b8346.sdkstatcache -output-file-map /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex -sdk-module-cache-path /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.swiftmodule -validate-clang-modules-once -clang-build-session-file /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko_const_extract_protocols.json -Xcc -iquote -Xcc /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-generated-files.hmap -Xcc -I/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-own-target-headers.hmap -Xcc -I/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-all-target-headers.hmap -Xcc -iquote -Xcc /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-project-headers.hmap -Xcc -I/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/DerivedSources-normal/x86_64 -Xcc -I/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/DerivedSources/x86_64 -Xcc -I/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko-Swift.h -working-directory /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam -experimental-emit-module-separately -disable-cmo
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/_Builtin_stddef-7ISTFC34PS2VBZ05VO3DXISJ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/SwiftShims-2TAHFTYNFP2PG8L0CCIWKTLAK.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/_Builtin_stdarg-D1E97YX9AH4FI6COAHIMAGY0P.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/ptrcheck-DD2DGXRQPPFWEK9L1BTO9AGGP.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/_AvailabilityInternal-AA0DYAZ95SLTTHSJGTGS5Y4OT.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/_Builtin_stdbool-9RKSCGTCEACF40NUWHW0WOYZK.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/DeveloperToolsSupport-85OGTBZNALBLSTJN6QPJU7I77.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/_Builtin_float-62ZHQDIA79YC8PDZE8YZMI6B0.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/_SwiftConcurrencyShims-BHQ95IVRQ6U5APLP46OJL9LDS.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/ptrauth-AJ6Q4SEBAPBLYA3Z1C2JM05MC.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/_DarwinFoundation1-BTVYGPFMUCLRIX0X4DTE4V9TL.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/_Builtin_limits-BTMSAFKJMA3AVQOQ5QLI6CP1V.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/_DarwinFoundation2-9X3V0CV5MRBZ3GGJ1UNEYGGGY.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/ExtensionFoundation-75HAIUPTK9FQWHUZC2X800H36.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/_Builtin_stdint-9RM7GY0E0QMWW7PV3FC6V1SA2.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/sys_types-WNDXDNZZ30SX4SP32F2M7BXX.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/_Builtin_tgmath-CRTBJPDZBUPY8A9X9W0UUKL8U.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/_DarwinFoundation3-D80CRWM9VG56NLGN1CN6TEYVR.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/_Builtin_stdatomic-CMWOAHRJUVIVSGUQXDVX86534.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/_Builtin_inttypes-6Z1ULBDEU6IMWO7ZBGTN0QHLE.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/_Builtin_intrinsics-38KS5FT4Y34N6862XN9IBEFEL.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/Darwin-ALTZ2EMM8EJ8C805PBZOR8GWK.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/ObjectiveC-SG7WJQLX1SW6CA1YGSXBWZWG.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/MachO-CAIB41UT1IBM7Q8440HG62WRS.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/simd-7P18W8UEINDAUF69BUBCOD46H.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/os_object-743QQ8LPMEX31XP1PMFBQM1J1.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/os_workgroup-AF8V6JY0WKD595TKKS4BYIZLM.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/Dispatch-303E2L1LSVVBAZSZAH0HAAN6I.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/XPC-5DB9YNVZQ6MWEP8CRGOKOQNA.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/CoreFoundation-ECNFT03IPZ7TD0D7QI9VOOPA4.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/dnssd-D7OSF2OJBULG4XJIJ6JM3DAGK.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/os-AKHXCSW8Z0TREJ4RT8Y3C43D2.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/CFNetwork-B3LAUN4UTBFTODE8FHWYSWLT9.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/CoreAudioTypes-9EAN28KSROLQN00DMHLHBAHIP.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/Security-8MUSNAKURXHGR6Y82KKMRWBHC.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/CoreGraphics-DV4KRFIAYIELW6MXE7XET7C7M.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/CoreAudio-AF7XQ8KNN3XUCNC95SAZ29969.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/Foundation-B6OQ877HV1XJ1BZWTRV049V7G.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/CoreText-7CR3AYVPOPGS9RF3F5W1VUMFW.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/ImageIO-TD7U6X4SX8JWTR91NVFX2WYB.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/Spatial-3QU15N6QSYPNN4FQFHKEFOO30.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/Symbols-1DH7LSCL4U7HS4GDBZY6WEXY9.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/UIUtilities-DBSJ3WWCM3EZ94X4U988XGQT1.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/Accessibility-1R3FJH60HJRMC32KVV8CJ4598.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/OSLog-4OT5MUU7EOP3MUOGYGXC8GRNE.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/BackgroundAssets-5M8ANFY3BKRM528EZKC8FM0IW.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/UserNotifications-BPRG4PNQVOG4NFOXGO68AXQDB.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/CoreData-AF7U51R3DR0TKLRMQWTQXREEA.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/LocalAuthentication-8W0RHOUV57OK7NDYBXU4DXBB7.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/OpenGLES-2NW4J7EITIAN9ZBL540SCEHH4.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/UniformTypeIdentifiers-8D3VUS0KBZ8TEDKF3YM3UD2T.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/FileProvider-833GTPA9R0VHPIJT6EOC3OOX6.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/IOSurface-5O9W6VIUNSHQ4WK5C6ZDA9KF7.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/DataDetection-A83F5PBRL52T70VF48EK29SSF.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/_LocationEssentials-BAH2YVVQS0C7OIK4GARTDYEHI.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/CoreMIDI-AQ260RXMYXJHQO6YNUNXCHB1B.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/Network-30W9Y0V46PF19KS6EBDAYLIPZ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/CoreTransferable-CM9CDAY9TQZH2WLLYSKQKJACD.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/CoreLocation-AEJK4HJRMJJGZJXAWJLYB7U3O.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/Metal-DAL9ZM0Z908TIQO3R7WEW1FV0.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/AVRouting-B3FDEI9XFN9DEMQJX7NUQ46AX.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/AudioToolbox-3HOOM7TMEX9MKTRTVF39D02LA.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/CoreVideo-EFLKNXFCRWVH82NA451OKY6UC.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/CoreImage-8M6XYUN7X5F7G2X3VC8N68PP0.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/CoreMedia-3ADHOKLWXGPLEM7PJ0CZSM1D2.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/QuartzCore-BDTGJE775XGUIPOK773V9HOWE.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/SwiftUICore-8W6AH37SPCV14EARPDR40OSDC.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/UIKit-BJJXVUBLFM0EVTF7HXEB328LM.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/AVFAudio-BS748SX23V5JOCYCY38HE1YIZ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/MediaToolbox-9EGV9YVOTPEZ4FKW8SAHHBW5H.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/AVFoundation-4O1PUTSV2KQ2HLBBI384M7BU3.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/Photos-5E4REIHSWM9IU88RFATNG71IK.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/SwiftUI-CDYJ1MSN54I0HNMY6PI42ZIPK.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/StoreKit-BGDX5EBGR3OXDEWQO16BIURW2.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/WebKit-9489KTL5TYNG6QPRUW7HRTGIM.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/PhotosUI-AUSI0UIVE90MEYGYO7V7DGZVY.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/SafariServices-DSEDUQE85D7ZAFZIE8K9YM7YZ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/AVKit-BDPG2K27929ZIU2LJKS3C2V.pcm
+
+SwiftEmitModule normal x86_64 Emitting\ module\ for\ Kiko (in target 'Kiko' from project 'Kiko')
+
+EmitSwiftModule normal x86_64 (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/PublishVideoViewController.swift:126:59: warning: conformance of 'PublishVideoViewController' to protocol 'CommunityScreenLifecycle' crosses into main actor-isolated code and can cause data races; this is an error in the Swift 6 language mode
+final class PublishVideoViewController: UIViewController, CommunityScreenLifecycle, PHPickerViewControllerDelegate, UITextViewDelegate {
+                                                          ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/PublishVideoViewController.swift:126:59: note: isolate this conformance to the main actor with '@MainActor'
+final class PublishVideoViewController: UIViewController, CommunityScreenLifecycle, PHPickerViewControllerDelegate, UITextViewDelegate {
+                                                          ^
+                                                          @MainActor 
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/PublishVideoViewController.swift:126:13: note: mark all declarations used in the conformance 'nonisolated'
+final class PublishVideoViewController: UIViewController, CommunityScreenLifecycle, PHPickerViewControllerDelegate, UITextViewDelegate {
+            ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/PublishVideoViewController.swift:126:59: note: turn data races into runtime errors with '@preconcurrency'
+final class PublishVideoViewController: UIViewController, CommunityScreenLifecycle, PHPickerViewControllerDelegate, UITextViewDelegate {
+                                                          ^
+                                                          @preconcurrency 
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/PublishVideoViewController.swift:279:10: note: main actor-isolated instance method 'refreshCommunityScreen()' cannot satisfy nonisolated requirement
+    func refreshCommunityScreen() { guard !ended else { return }; render() }
+         ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/PublishVideoViewController.swift:281:10: note: main actor-isolated instance method 'endCommunitySession()' cannot satisfy nonisolated requirement
+    func endCommunitySession() {
+         ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Social/SocialUI.swift:6:39: warning: conformance of 'SocialScreen' to protocol 'CommunityScreenLifecycle' crosses into main actor-isolated code and can cause data races; this is an error in the Swift 6 language mode
+class SocialScreen: UIViewController, CommunityScreenLifecycle, PHPickerViewControllerDelegate {
+                                      ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Social/SocialUI.swift:6:39: note: isolate this conformance to the main actor with '@MainActor'
+class SocialScreen: UIViewController, CommunityScreenLifecycle, PHPickerViewControllerDelegate {
+                                      ^
+                                      @MainActor 
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Social/SocialUI.swift:6:7: note: mark all declarations used in the conformance 'nonisolated'
+class SocialScreen: UIViewController, CommunityScreenLifecycle, PHPickerViewControllerDelegate {
+      ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Social/SocialUI.swift:6:39: note: turn data races into runtime errors with '@preconcurrency'
+class SocialScreen: UIViewController, CommunityScreenLifecycle, PHPickerViewControllerDelegate {
+                                      ^
+                                      @preconcurrency 
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Social/SocialUI.swift:22:10: note: main actor-isolated instance method 'refreshCommunityScreen()' cannot satisfy nonisolated requirement
+    func refreshCommunityScreen() {}
+         ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Social/SocialUI.swift:32:10: note: main actor-isolated instance method 'endCommunitySession()' cannot satisfy nonisolated requirement
+    func endCommunitySession() {
+         ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Support/SupportUI.swift:4:42: warning: conformance of 'SupportScreen' to protocol 'CommunityScreenLifecycle' crosses into main actor-isolated code and can cause data races; this is an error in the Swift 6 language mode
+class SupportScreen: FormViewController, CommunityScreenLifecycle {
+                                         ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Support/SupportUI.swift:4:42: note: isolate this conformance to the main actor with '@MainActor'
+class SupportScreen: FormViewController, CommunityScreenLifecycle {
+                                         ^
+                                         @MainActor 
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Support/SupportUI.swift:4:7: note: mark all declarations used in the conformance 'nonisolated'
+class SupportScreen: FormViewController, CommunityScreenLifecycle {
+      ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Support/SupportUI.swift:4:42: note: turn data races into runtime errors with '@preconcurrency'
+class SupportScreen: FormViewController, CommunityScreenLifecycle {
+                                         ^
+                                         @preconcurrency 
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Support/SupportUI.swift:30:10: note: main actor-isolated instance method 'refreshCommunityScreen()' cannot satisfy nonisolated requirement
+    func refreshCommunityScreen() {}
+         ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Support/SupportUI.swift:31:10: note: main actor-isolated instance method 'endCommunitySession()' cannot satisfy nonisolated requirement
+    func endCommunitySession() { ended = true; cancelAndScrub(); dismiss(animated: false); viewIfLoaded?.isUserInteractionEnabled = false }
+         ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletHistoryViewController.swift:4:65: warning: conformance of 'WalletHistoryViewController' to protocol 'CommunityScreenLifecycle' crosses into main actor-isolated code and can cause data races; this is an error in the Swift 6 language mode
+final class WalletHistoryViewController: UITableViewController, CommunityScreenLifecycle {
+                                                                ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletHistoryViewController.swift:4:65: note: isolate this conformance to the main actor with '@MainActor'
+final class WalletHistoryViewController: UITableViewController, CommunityScreenLifecycle {
+                                                                ^
+                                                                @MainActor 
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletHistoryViewController.swift:4:13: note: mark all declarations used in the conformance 'nonisolated'
+final class WalletHistoryViewController: UITableViewController, CommunityScreenLifecycle {
+            ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletHistoryViewController.swift:4:65: note: turn data races into runtime errors with '@preconcurrency'
+final class WalletHistoryViewController: UITableViewController, CommunityScreenLifecycle {
+                                                                ^
+                                                                @preconcurrency 
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletHistoryViewController.swift:24:10: note: main actor-isolated instance method 'refreshCommunityScreen()' cannot satisfy nonisolated requirement
+    func refreshCommunityScreen() { fetch(reset: true) }
+         ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletHistoryViewController.swift:63:10: note: main actor-isolated instance method 'endCommunitySession()' cannot satisfy nonisolated requirement
+    func endCommunitySession() { ended = true; generation += 1; operation?.cancel(); items = []; cursor = nil; error = nil; loaded = false; if isViewLoaded { render(); footer.setTitle(nil, for: .normal) } }
+         ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletPayments.swift:58:59: warning: conformance of 'WalletStoreKit' to protocol 'SKPaymentTransactionObserver' crosses into main actor-isolated code and can cause data races; this is an error in the Swift 6 language mode
+final class WalletStoreKit: NSObject, WalletPaymentQueue, SKPaymentTransactionObserver, SKProductsRequestDelegate {
+                                                          ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletPayments.swift:58:59: note: isolate this conformance to the main actor with '@MainActor'
+final class WalletStoreKit: NSObject, WalletPaymentQueue, SKPaymentTransactionObserver, SKProductsRequestDelegate {
+                                                          ^
+                                                          @MainActor 
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletPayments.swift:58:13: note: mark all declarations used in the conformance 'nonisolated'
+final class WalletStoreKit: NSObject, WalletPaymentQueue, SKPaymentTransactionObserver, SKProductsRequestDelegate {
+            ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletPayments.swift:58:59: note: turn data races into runtime errors with '@preconcurrency'
+final class WalletStoreKit: NSObject, WalletPaymentQueue, SKPaymentTransactionObserver, SKProductsRequestDelegate {
+                                                          ^
+                                                          @preconcurrency 
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletPayments.swift:116:10: note: main actor-isolated instance method 'paymentQueue(_:updatedTransactions:)' cannot satisfy nonisolated requirement
+    func paymentQueue(_ queue: SKPaymentQueue, updatedTransactions values: [SKPaymentTransaction]) {
+         ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletPayments.swift:58:89: warning: conformance of 'WalletStoreKit' to protocol 'SKProductsRequestDelegate' crosses into main actor-isolated code and can cause data races; this is an error in the Swift 6 language mode
+final class WalletStoreKit: NSObject, WalletPaymentQueue, SKPaymentTransactionObserver, SKProductsRequestDelegate {
+                                                                                        ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletPayments.swift:58:89: note: isolate this conformance to the main actor with '@MainActor'
+final class WalletStoreKit: NSObject, WalletPaymentQueue, SKPaymentTransactionObserver, SKProductsRequestDelegate {
+                                                                                        ^
+                                                                                        @MainActor 
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletPayments.swift:58:13: note: mark all declarations used in the conformance 'nonisolated'
+final class WalletStoreKit: NSObject, WalletPaymentQueue, SKPaymentTransactionObserver, SKProductsRequestDelegate {
+            ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletPayments.swift:58:89: note: turn data races into runtime errors with '@preconcurrency'
+final class WalletStoreKit: NSObject, WalletPaymentQueue, SKPaymentTransactionObserver, SKProductsRequestDelegate {
+                                                                                        ^
+                                                                                        @preconcurrency 
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletPayments.swift:90:10: note: main actor-isolated instance method 'productsRequest(_:didReceive:)' cannot satisfy nonisolated requirement
+    func productsRequest(_ request: SKProductsRequest, didReceive response: SKProductsResponse) {
+         ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletPayments.swift:58:13: warning: conformance of 'WalletStoreKit' to protocol 'SKRequestDelegate' crosses into main actor-isolated code and can cause data races; this is an error in the Swift 6 language mode
+final class WalletStoreKit: NSObject, WalletPaymentQueue, SKPaymentTransactionObserver, SKProductsRequestDelegate {
+            ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletPayments.swift:58:13: note: isolate this conformance to the main actor with '@MainActor'
+final class WalletStoreKit: NSObject, WalletPaymentQueue, SKPaymentTransactionObserver, SKProductsRequestDelegate {
+            ^
+                                                                                        @MainActor 
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletPayments.swift:58:13: note: mark all declarations used in the conformance 'nonisolated'
+final class WalletStoreKit: NSObject, WalletPaymentQueue, SKPaymentTransactionObserver, SKProductsRequestDelegate {
+            ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletPayments.swift:58:13: note: turn data races into runtime errors with '@preconcurrency'
+final class WalletStoreKit: NSObject, WalletPaymentQueue, SKPaymentTransactionObserver, SKProductsRequestDelegate {
+            ^
+                                                                                        @preconcurrency 
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletPayments.swift:97:10: note: main actor-isolated instance method 'request(_:didFailWithError:)' cannot satisfy nonisolated requirement
+    func request(_ request: SKRequest, didFailWithError error: Error) {
+         ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletViewController.swift:23:53: warning: conformance of 'WalletViewController' to protocol 'CommunityScreenLifecycle' crosses into main actor-isolated code and can cause data races; this is an error in the Swift 6 language mode
+final class WalletViewController: UIViewController, CommunityScreenLifecycle {
+                                                    ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletViewController.swift:23:53: note: isolate this conformance to the main actor with '@MainActor'
+final class WalletViewController: UIViewController, CommunityScreenLifecycle {
+                                                    ^
+                                                    @MainActor 
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletViewController.swift:23:13: note: mark all declarations used in the conformance 'nonisolated'
+final class WalletViewController: UIViewController, CommunityScreenLifecycle {
+            ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletViewController.swift:23:53: note: turn data races into runtime errors with '@preconcurrency'
+final class WalletViewController: UIViewController, CommunityScreenLifecycle {
+                                                    ^
+                                                    @preconcurrency 
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletViewController.swift:122:10: note: main actor-isolated instance method 'refreshCommunityScreen()' cannot satisfy nonisolated requirement
+    func refreshCommunityScreen() {
+         ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletViewController.swift:219:10: note: main actor-isolated instance method 'endCommunitySession()' cannot satisfy nonisolated requirement
+    func endCommunitySession() {
+         ^
+
+SwiftCompile normal x86_64 Compiling\ WalletPayments.swift,\ WalletService.swift,\ WalletUI.swift,\ WalletViewController.swift,\ PrototypeTabIcon.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletPayments.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletService.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletUI.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletViewController.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/UI/PrototypeTabIcon.swift (in target 'Kiko' from project 'Kiko')
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletPayments.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletPayments.swift:58:59: warning: conformance of 'WalletStoreKit' to protocol 'SKPaymentTransactionObserver' crosses into main actor-isolated code and can cause data races; this is an error in the Swift 6 language mode
+final class WalletStoreKit: NSObject, WalletPaymentQueue, SKPaymentTransactionObserver, SKProductsRequestDelegate {
+                                                          ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletPayments.swift:58:59: note: isolate this conformance to the main actor with '@MainActor'
+final class WalletStoreKit: NSObject, WalletPaymentQueue, SKPaymentTransactionObserver, SKProductsRequestDelegate {
+                                                          ^
+                                                          @MainActor 
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletPayments.swift:58:13: note: mark all declarations used in the conformance 'nonisolated'
+final class WalletStoreKit: NSObject, WalletPaymentQueue, SKPaymentTransactionObserver, SKProductsRequestDelegate {
+            ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletPayments.swift:58:59: note: turn data races into runtime errors with '@preconcurrency'
+final class WalletStoreKit: NSObject, WalletPaymentQueue, SKPaymentTransactionObserver, SKProductsRequestDelegate {
+                                                          ^
+                                                          @preconcurrency 
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletPayments.swift:116:10: note: main actor-isolated instance method 'paymentQueue(_:updatedTransactions:)' cannot satisfy nonisolated requirement
+    func paymentQueue(_ queue: SKPaymentQueue, updatedTransactions values: [SKPaymentTransaction]) {
+         ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletPayments.swift:58:89: warning: conformance of 'WalletStoreKit' to protocol 'SKProductsRequestDelegate' crosses into main actor-isolated code and can cause data races; this is an error in the Swift 6 language mode
+final class WalletStoreKit: NSObject, WalletPaymentQueue, SKPaymentTransactionObserver, SKProductsRequestDelegate {
+                                                                                        ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletPayments.swift:58:89: note: isolate this conformance to the main actor with '@MainActor'
+final class WalletStoreKit: NSObject, WalletPaymentQueue, SKPaymentTransactionObserver, SKProductsRequestDelegate {
+                                                                                        ^
+                                                                                        @MainActor 
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletPayments.swift:58:13: note: mark all declarations used in the conformance 'nonisolated'
+final class WalletStoreKit: NSObject, WalletPaymentQueue, SKPaymentTransactionObserver, SKProductsRequestDelegate {
+            ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletPayments.swift:58:89: note: turn data races into runtime errors with '@preconcurrency'
+final class WalletStoreKit: NSObject, WalletPaymentQueue, SKPaymentTransactionObserver, SKProductsRequestDelegate {
+                                                                                        ^
+                                                                                        @preconcurrency 
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletPayments.swift:90:10: note: main actor-isolated instance method 'productsRequest(_:didReceive:)' cannot satisfy nonisolated requirement
+    func productsRequest(_ request: SKProductsRequest, didReceive response: SKProductsResponse) {
+         ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletPayments.swift:58:13: warning: conformance of 'WalletStoreKit' to protocol 'SKRequestDelegate' crosses into main actor-isolated code and can cause data races; this is an error in the Swift 6 language mode
+final class WalletStoreKit: NSObject, WalletPaymentQueue, SKPaymentTransactionObserver, SKProductsRequestDelegate {
+            ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletPayments.swift:58:13: note: isolate this conformance to the main actor with '@MainActor'
+final class WalletStoreKit: NSObject, WalletPaymentQueue, SKPaymentTransactionObserver, SKProductsRequestDelegate {
+            ^
+                                                                                        @MainActor 
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletPayments.swift:58:13: note: mark all declarations used in the conformance 'nonisolated'
+final class WalletStoreKit: NSObject, WalletPaymentQueue, SKPaymentTransactionObserver, SKProductsRequestDelegate {
+            ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletPayments.swift:58:13: note: turn data races into runtime errors with '@preconcurrency'
+final class WalletStoreKit: NSObject, WalletPaymentQueue, SKPaymentTransactionObserver, SKProductsRequestDelegate {
+            ^
+                                                                                        @preconcurrency 
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletPayments.swift:97:10: note: main actor-isolated instance method 'request(_:didFailWithError:)' cannot satisfy nonisolated requirement
+    func request(_ request: SKRequest, didFailWithError error: Error) {
+         ^
+<unknown>:0: warning: cannot form key path that captures non-Sendable type 'KeyPath<AttributeScopes.UIKitAttributes, AttributeScopes.UIKitAttributes.FontAttribute>'; this is an error in the Swift 6 language mode
+Swift.KeyPath:1:14: note: generic class 'KeyPath' does not conform to the 'Sendable' protocol
+public class KeyPath<Root, Value> : PartialKeyPath<Root> {
+             ^
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletService.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+<unknown>:0: warning: cannot form key path that captures non-Sendable type 'KeyPath<AttributeScopes.UIKitAttributes, AttributeScopes.UIKitAttributes.FontAttribute>'; this is an error in the Swift 6 language mode
+Swift.KeyPath:1:14: note: generic class 'KeyPath' does not conform to the 'Sendable' protocol
+public class KeyPath<Root, Value> : PartialKeyPath<Root> {
+             ^
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletUI.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+<unknown>:0: warning: cannot form key path that captures non-Sendable type 'KeyPath<AttributeScopes.UIKitAttributes, AttributeScopes.UIKitAttributes.FontAttribute>'; this is an error in the Swift 6 language mode
+Swift.KeyPath:1:14: note: generic class 'KeyPath' does not conform to the 'Sendable' protocol
+public class KeyPath<Root, Value> : PartialKeyPath<Root> {
+             ^
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletViewController.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletViewController.swift:23:53: warning: conformance of 'WalletViewController' to protocol 'CommunityScreenLifecycle' crosses into main actor-isolated code and can cause data races; this is an error in the Swift 6 language mode
+final class WalletViewController: UIViewController, CommunityScreenLifecycle {
+                                                    ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletViewController.swift:23:53: note: isolate this conformance to the main actor with '@MainActor'
+final class WalletViewController: UIViewController, CommunityScreenLifecycle {
+                                                    ^
+                                                    @MainActor 
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletViewController.swift:23:13: note: mark all declarations used in the conformance 'nonisolated'
+final class WalletViewController: UIViewController, CommunityScreenLifecycle {
+            ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletViewController.swift:23:53: note: turn data races into runtime errors with '@preconcurrency'
+final class WalletViewController: UIViewController, CommunityScreenLifecycle {
+                                                    ^
+                                                    @preconcurrency 
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletViewController.swift:122:10: note: main actor-isolated instance method 'refreshCommunityScreen()' cannot satisfy nonisolated requirement
+    func refreshCommunityScreen() {
+         ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletViewController.swift:219:10: note: main actor-isolated instance method 'endCommunitySession()' cannot satisfy nonisolated requirement
+    func endCommunitySession() {
+         ^
+<unknown>:0: warning: cannot form key path that captures non-Sendable type 'KeyPath<AttributeScopes.UIKitAttributes, AttributeScopes.UIKitAttributes.FontAttribute>'; this is an error in the Swift 6 language mode
+Swift.KeyPath:1:14: note: generic class 'KeyPath' does not conform to the 'Sendable' protocol
+public class KeyPath<Root, Value> : PartialKeyPath<Root> {
+             ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletViewController.swift:177:17: warning: 'contentEdgeInsets' was deprecated in iOS 15.0: This property is ignored when using UIButtonConfiguration
+            get.contentEdgeInsets = .init(top: 8, left: 10, bottom: 8, right: 10)
+                ^
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/UI/PrototypeTabIcon.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+<unknown>:0: warning: cannot form key path that captures non-Sendable type 'KeyPath<AttributeScopes.UIKitAttributes, AttributeScopes.UIKitAttributes.FontAttribute>'; this is an error in the Swift 6 language mode
+Swift.KeyPath:1:14: note: generic class 'KeyPath' does not conform to the 'Sendable' protocol
+public class KeyPath<Root, Value> : PartialKeyPath<Root> {
+             ^
+
+SwiftCompile normal x86_64 Compiling\ SupportModels.swift,\ SupportReportsState.swift,\ SupportService.swift,\ SupportUI.swift,\ WalletHistoryViewController.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Support/SupportModels.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Support/SupportReportsState.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Support/SupportService.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Support/SupportUI.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletHistoryViewController.swift (in target 'Kiko' from project 'Kiko')
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Support/SupportModels.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Support/SupportReportsState.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Support/SupportService.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Support/SupportUI.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Support/SupportUI.swift:4:42: warning: conformance of 'SupportScreen' to protocol 'CommunityScreenLifecycle' crosses into main actor-isolated code and can cause data races; this is an error in the Swift 6 language mode
+class SupportScreen: FormViewController, CommunityScreenLifecycle {
+                                         ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Support/SupportUI.swift:4:42: note: isolate this conformance to the main actor with '@MainActor'
+class SupportScreen: FormViewController, CommunityScreenLifecycle {
+                                         ^
+                                         @MainActor 
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Support/SupportUI.swift:4:7: note: mark all declarations used in the conformance 'nonisolated'
+class SupportScreen: FormViewController, CommunityScreenLifecycle {
+      ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Support/SupportUI.swift:4:42: note: turn data races into runtime errors with '@preconcurrency'
+class SupportScreen: FormViewController, CommunityScreenLifecycle {
+                                         ^
+                                         @preconcurrency 
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Support/SupportUI.swift:30:10: note: main actor-isolated instance method 'refreshCommunityScreen()' cannot satisfy nonisolated requirement
+    func refreshCommunityScreen() {}
+         ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Support/SupportUI.swift:31:10: note: main actor-isolated instance method 'endCommunitySession()' cannot satisfy nonisolated requirement
+    func endCommunitySession() { ended = true; cancelAndScrub(); dismiss(animated: false); viewIfLoaded?.isUserInteractionEnabled = false }
+         ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Support/SupportUI.swift:47:11: warning: 'contentEdgeInsets' was deprecated in iOS 15.0: This property is ignored when using UIButtonConfiguration
+        b.contentEdgeInsets = .init(top: 18, left: 24, bottom: 18, right: 18); b.backgroundColor = .white; b.layer.cornerRadius = 11; b.layer.borderWidth = 0.5; b.layer.borderColor = PrototypeUI.text.cgColor
+          ^
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletHistoryViewController.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletHistoryViewController.swift:4:65: warning: conformance of 'WalletHistoryViewController' to protocol 'CommunityScreenLifecycle' crosses into main actor-isolated code and can cause data races; this is an error in the Swift 6 language mode
+final class WalletHistoryViewController: UITableViewController, CommunityScreenLifecycle {
+                                                                ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletHistoryViewController.swift:4:65: note: isolate this conformance to the main actor with '@MainActor'
+final class WalletHistoryViewController: UITableViewController, CommunityScreenLifecycle {
+                                                                ^
+                                                                @MainActor 
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletHistoryViewController.swift:4:13: note: mark all declarations used in the conformance 'nonisolated'
+final class WalletHistoryViewController: UITableViewController, CommunityScreenLifecycle {
+            ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletHistoryViewController.swift:4:65: note: turn data races into runtime errors with '@preconcurrency'
+final class WalletHistoryViewController: UITableViewController, CommunityScreenLifecycle {
+                                                                ^
+                                                                @preconcurrency 
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletHistoryViewController.swift:24:10: note: main actor-isolated instance method 'refreshCommunityScreen()' cannot satisfy nonisolated requirement
+    func refreshCommunityScreen() { fetch(reset: true) }
+         ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Wallet/WalletHistoryViewController.swift:63:10: note: main actor-isolated instance method 'endCommunitySession()' cannot satisfy nonisolated requirement
+    func endCommunitySession() { ended = true; generation += 1; operation?.cancel(); items = []; cursor = nil; error = nil; loaded = false; if isViewLoaded { render(); footer.setTitle(nil, for: .normal) } }
+         ^
+
+SwiftCompile normal x86_64 Compiling\ PrototypeUI.swift,\ PrototypeVideoScope.swift,\ Theme.swift,\ LegalDocumentViewController.swift,\ GeneratedAssetSymbols.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/UI/PrototypeUI.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/UI/PrototypeVideoScope.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/UI/Theme.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/UI/LegalDocumentViewController.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'Kiko' from project 'Kiko')
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/UI/PrototypeUI.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/UI/PrototypeUI.swift:50:9: warning: 'contentEdgeInsets' was deprecated in iOS 15.0: This property is ignored when using UIButtonConfiguration
+        contentEdgeInsets = UIEdgeInsets(top: 8, left: 20, bottom: 8, right: 20)
+        ^
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/UI/PrototypeVideoScope.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/UI/Theme.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/UI/LegalDocumentViewController.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+
+SwiftCompile normal x86_64 Compiling\ SocialRealtime.swift,\ SocialService.swift,\ SocialUI.swift,\ HelpSupportViewController.swift,\ MyReportsViewController.swift,\ ReportDetailViewController.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Social/SocialRealtime.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Social/SocialService.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Social/SocialUI.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Support/HelpSupportViewController.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Support/MyReportsViewController.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Support/ReportDetailViewController.swift (in target 'Kiko' from project 'Kiko')
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Social/SocialRealtime.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Social/SocialService.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Social/SocialUI.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Social/SocialUI.swift:6:39: warning: conformance of 'SocialScreen' to protocol 'CommunityScreenLifecycle' crosses into main actor-isolated code and can cause data races; this is an error in the Swift 6 language mode
+class SocialScreen: UIViewController, CommunityScreenLifecycle, PHPickerViewControllerDelegate {
+                                      ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Social/SocialUI.swift:6:39: note: isolate this conformance to the main actor with '@MainActor'
+class SocialScreen: UIViewController, CommunityScreenLifecycle, PHPickerViewControllerDelegate {
+                                      ^
+                                      @MainActor 
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Social/SocialUI.swift:6:7: note: mark all declarations used in the conformance 'nonisolated'
+class SocialScreen: UIViewController, CommunityScreenLifecycle, PHPickerViewControllerDelegate {
+      ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Social/SocialUI.swift:6:39: note: turn data races into runtime errors with '@preconcurrency'
+class SocialScreen: UIViewController, CommunityScreenLifecycle, PHPickerViewControllerDelegate {
+                                      ^
+                                      @preconcurrency 
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Social/SocialUI.swift:22:10: note: main actor-isolated instance method 'refreshCommunityScreen()' cannot satisfy nonisolated requirement
+    func refreshCommunityScreen() {}
+         ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Social/SocialUI.swift:32:10: note: main actor-isolated instance method 'endCommunitySession()' cannot satisfy nonisolated requirement
+    func endCommunitySession() {
+         ^
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Support/HelpSupportViewController.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Support/MyReportsViewController.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Support/ReportDetailViewController.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+
+SwiftCompile normal x86_64 Compiling\ ChatViewController.swift,\ ConversationsViewController.swift,\ SocialModels.swift,\ SocialNotificationsViewController.swift,\ SocialPeopleViewController.swift,\ SocialProfileViewController.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Social/ChatViewController.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Social/ConversationsViewController.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Social/SocialModels.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Social/SocialNotificationsViewController.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Social/SocialPeopleViewController.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Social/SocialProfileViewController.swift (in target 'Kiko' from project 'Kiko')
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Social/ChatViewController.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Social/ConversationsViewController.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Social/SocialModels.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Social/SocialNotificationsViewController.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Social/SocialPeopleViewController.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Social/SocialProfileViewController.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+
+SwiftCompile normal x86_64 Compiling\ SocialRouter.swift,\ TravelAssistantViewController.swift,\ VideoCommentsViewController.swift,\ VideoDetailViewController.swift,\ VideoFeedViewController.swift,\ PushModels.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/SocialRouter.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/TravelAssistantViewController.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/VideoCommentsViewController.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/VideoDetailViewController.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/VideoFeedViewController.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Push/PushModels.swift (in target 'Kiko' from project 'Kiko')
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/SocialRouter.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/TravelAssistantViewController.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/VideoCommentsViewController.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/VideoCommentsViewController.swift:56:14: warning: 'contentEdgeInsets' was deprecated in iOS 15.0: This property is ignored when using UIButtonConfiguration
+        send.contentEdgeInsets = .init(top: 6, left: 6, bottom: 6, right: 6)
+             ^
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/VideoDetailViewController.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/VideoFeedViewController.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Push/PushModels.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+
+SwiftCompile normal x86_64 Compiling\ PushNavigation.swift,\ PushNotificationsViewController.swift,\ PushRegistration.swift,\ PushRuntime.swift,\ PushService.swift,\ CallViewController.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Push/PushNavigation.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Push/PushNotificationsViewController.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Push/PushRegistration.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Push/PushRuntime.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Push/PushService.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Social/CallViewController.swift (in target 'Kiko' from project 'Kiko')
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Push/PushNavigation.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Push/PushNavigation.swift:99:34: warning: capture of 'tick' with non-Sendable type '() -> Void' in a '@Sendable' closure
+            Task { @MainActor in tick() }
+                                 ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Push/PushNavigation.swift:99:34: note: a function type must be marked '@Sendable' to conform to 'Sendable'
+            Task { @MainActor in tick() }
+                                 ^
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Push/PushNotificationsViewController.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Push/PushRegistration.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Push/PushRuntime.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Push/PushService.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Social/CallViewController.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Social/CallViewController.swift:389:80: warning: 'allowBluetooth' was deprecated in iOS 8.0: renamed to 'AVAudioSession.CategoryOptions.allowBluetoothHFP'
+            try audio.setCategory(.playAndRecord, mode: .voiceChat, options: [.allowBluetooth])
+                                                                               ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Social/CallViewController.swift:389:80: note: use 'AVAudioSession.CategoryOptions.allowBluetoothHFP' instead
+            try audio.setCategory(.playAndRecord, mode: .voiceChat, options: [.allowBluetooth])
+                                                                               ^~~~~~~~~~~~~~
+                                                                               AVAudioSession.CategoryOptions.allowBluetoothHFP
+
+SwiftCompile normal x86_64 Compiling\ AccountDeletionModels.swift,\ AccountDeletionService.swift,\ AccountDeletionViewController.swift,\ CommunityMeViewController.swift,\ CommunityModels.swift,\ CommunityService.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/AccountDeletion/AccountDeletionModels.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/AccountDeletion/AccountDeletionService.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/AccountDeletion/AccountDeletionViewController.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/CommunityMeViewController.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/CommunityModels.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/CommunityService.swift (in target 'Kiko' from project 'Kiko')
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/AccountDeletion/AccountDeletionModels.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/AccountDeletion/AccountDeletionService.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/AccountDeletion/AccountDeletionViewController.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/CommunityMeViewController.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/CommunityMeViewController.swift:87:18: warning: 'contentEdgeInsets' was deprecated in iOS 15.0: This property is ignored when using UIButtonConfiguration
+        recharge.contentEdgeInsets = .init(top: 6, left: 10, bottom: 6, right: 10)
+                 ^
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/CommunityModels.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/CommunityService.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+
+SwiftCompile normal x86_64 Compiling\ CommunityTabBarController.swift,\ CommunityUI.swift,\ DestinationPickerViewController.swift,\ MediaPreparation.swift,\ PublishVideoViewController.swift,\ SettingsViewController.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/CommunityTabBarController.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/CommunityUI.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/DestinationPickerViewController.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/MediaPreparation.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/PublishVideoViewController.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/SettingsViewController.swift (in target 'Kiko' from project 'Kiko')
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/CommunityTabBarController.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/MediaPreparation.swift:63:24: warning: capture of 'exporter' with non-Sendable type 'AVAssetExportSession' in a '@Sendable' closure
+                    if exporter.status == .completed { continuation.resume() }
+                       ^
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetExportSession.h:159:12: note: class 'AVAssetExportSession' does not conform to the 'Sendable' protocol
+@interface AVAssetExportSession : NSObject
+           ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/MediaPreparation.swift:68:24: warning: capture of 'exporter' with non-Sendable type 'AVAssetExportSession' in a '@Sendable' closure; this is an error in the Swift 6 language mode
+        }, onCancel: { exporter.cancelExport() })
+                       ^
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetExportSession.h:159:12: note: class 'AVAssetExportSession' does not conform to the 'Sendable' protocol
+@interface AVAssetExportSession : NSObject
+           ^
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/CommunityUI.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/MediaPreparation.swift:63:24: warning: capture of 'exporter' with non-Sendable type 'AVAssetExportSession' in a '@Sendable' closure
+                    if exporter.status == .completed { continuation.resume() }
+                       ^
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetExportSession.h:159:12: note: class 'AVAssetExportSession' does not conform to the 'Sendable' protocol
+@interface AVAssetExportSession : NSObject
+           ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/MediaPreparation.swift:68:24: warning: capture of 'exporter' with non-Sendable type 'AVAssetExportSession' in a '@Sendable' closure; this is an error in the Swift 6 language mode
+        }, onCancel: { exporter.cancelExport() })
+                       ^
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetExportSession.h:159:12: note: class 'AVAssetExportSession' does not conform to the 'Sendable' protocol
+@interface AVAssetExportSession : NSObject
+           ^
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/DestinationPickerViewController.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/MediaPreparation.swift:63:24: warning: capture of 'exporter' with non-Sendable type 'AVAssetExportSession' in a '@Sendable' closure
+                    if exporter.status == .completed { continuation.resume() }
+                       ^
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetExportSession.h:159:12: note: class 'AVAssetExportSession' does not conform to the 'Sendable' protocol
+@interface AVAssetExportSession : NSObject
+           ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/MediaPreparation.swift:68:24: warning: capture of 'exporter' with non-Sendable type 'AVAssetExportSession' in a '@Sendable' closure; this is an error in the Swift 6 language mode
+        }, onCancel: { exporter.cancelExport() })
+                       ^
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetExportSession.h:159:12: note: class 'AVAssetExportSession' does not conform to the 'Sendable' protocol
+@interface AVAssetExportSession : NSObject
+           ^
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/MediaPreparation.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/MediaPreparation.swift:63:24: warning: capture of 'exporter' with non-Sendable type 'AVAssetExportSession' in a '@Sendable' closure
+                    if exporter.status == .completed { continuation.resume() }
+                       ^
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetExportSession.h:159:12: note: class 'AVAssetExportSession' does not conform to the 'Sendable' protocol
+@interface AVAssetExportSession : NSObject
+           ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/MediaPreparation.swift:68:24: warning: capture of 'exporter' with non-Sendable type 'AVAssetExportSession' in a '@Sendable' closure; this is an error in the Swift 6 language mode
+        }, onCancel: { exporter.cancelExport() })
+                       ^
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetExportSession.h:159:12: note: class 'AVAssetExportSession' does not conform to the 'Sendable' protocol
+@interface AVAssetExportSession : NSObject
+           ^
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/PublishVideoViewController.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/MediaPreparation.swift:63:24: warning: capture of 'exporter' with non-Sendable type 'AVAssetExportSession' in a '@Sendable' closure
+                    if exporter.status == .completed { continuation.resume() }
+                       ^
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetExportSession.h:159:12: note: class 'AVAssetExportSession' does not conform to the 'Sendable' protocol
+@interface AVAssetExportSession : NSObject
+           ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/MediaPreparation.swift:68:24: warning: capture of 'exporter' with non-Sendable type 'AVAssetExportSession' in a '@Sendable' closure; this is an error in the Swift 6 language mode
+        }, onCancel: { exporter.cancelExport() })
+                       ^
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetExportSession.h:159:12: note: class 'AVAssetExportSession' does not conform to the 'Sendable' protocol
+@interface AVAssetExportSession : NSObject
+           ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/PublishVideoViewController.swift:126:59: warning: conformance of 'PublishVideoViewController' to protocol 'CommunityScreenLifecycle' crosses into main actor-isolated code and can cause data races; this is an error in the Swift 6 language mode
+final class PublishVideoViewController: UIViewController, CommunityScreenLifecycle, PHPickerViewControllerDelegate, UITextViewDelegate {
+                                                          ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/PublishVideoViewController.swift:126:59: note: isolate this conformance to the main actor with '@MainActor'
+final class PublishVideoViewController: UIViewController, CommunityScreenLifecycle, PHPickerViewControllerDelegate, UITextViewDelegate {
+                                                          ^
+                                                          @MainActor 
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/PublishVideoViewController.swift:126:13: note: mark all declarations used in the conformance 'nonisolated'
+final class PublishVideoViewController: UIViewController, CommunityScreenLifecycle, PHPickerViewControllerDelegate, UITextViewDelegate {
+            ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/PublishVideoViewController.swift:126:59: note: turn data races into runtime errors with '@preconcurrency'
+final class PublishVideoViewController: UIViewController, CommunityScreenLifecycle, PHPickerViewControllerDelegate, UITextViewDelegate {
+                                                          ^
+                                                          @preconcurrency 
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/PublishVideoViewController.swift:279:10: note: main actor-isolated instance method 'refreshCommunityScreen()' cannot satisfy nonisolated requirement
+    func refreshCommunityScreen() { guard !ended else { return }; render() }
+         ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/PublishVideoViewController.swift:281:10: note: main actor-isolated instance method 'endCommunitySession()' cannot satisfy nonisolated requirement
+    func endCommunitySession() {
+         ^
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/SettingsViewController.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/MediaPreparation.swift:63:24: warning: capture of 'exporter' with non-Sendable type 'AVAssetExportSession' in a '@Sendable' closure
+                    if exporter.status == .completed { continuation.resume() }
+                       ^
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetExportSession.h:159:12: note: class 'AVAssetExportSession' does not conform to the 'Sendable' protocol
+@interface AVAssetExportSession : NSObject
+           ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/MediaPreparation.swift:68:24: warning: capture of 'exporter' with non-Sendable type 'AVAssetExportSession' in a '@Sendable' closure; this is an error in the Swift 6 language mode
+        }, onCancel: { exporter.cancelExport() })
+                       ^
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetExportSession.h:159:12: note: class 'AVAssetExportSession' does not conform to the 'Sendable' protocol
+@interface AVAssetExportSession : NSObject
+           ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Community/SettingsViewController.swift:49:252: warning: 'contentEdgeInsets' was deprecated in iOS 15.0: This property is ignored when using UIButtonConfiguration
+        let button = UIButton(type: .system); button.setTitle(title, for: .normal); button.setTitleColor(PrototypeUI.text, for: .normal); button.titleLabel?.font = PrototypeUI.font(16, bold: true); button.contentHorizontalAlignment = .leading; button.contentEdgeInsets = .init(top: 15, left: 24, bottom: 15, right: 15); button.backgroundColor = .white; button.layer.cornerRadius = 11; button.layer.borderColor = PrototypeUI.text.cgColor; button.layer.borderWidth = 0.5; button.heightAnchor.constraint(greaterThanOrEqualToConstant: 60).isActive = true; return button
+                                                                                                                                                                                                                                                           ^
+
+SwiftCompile normal x86_64 Compiling\ AppCoordinator.swift,\ AppDelegate.swift,\ SceneDelegate.swift,\ APITransport.swift,\ AccountAPI.swift,\ AccountModels.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/App/AppCoordinator.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/App/AppDelegate.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/App/SceneDelegate.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Core/APITransport.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Core/AccountAPI.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Core/AccountModels.swift (in target 'Kiko' from project 'Kiko')
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/App/AppCoordinator.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/App/AppDelegate.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/App/SceneDelegate.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/App/SceneDelegate.swift:83:74: warning: reference to property 'sku' in closure requires explicit use of 'self' to make capture semantics explicit; this is an error in the Swift 6 language mode
+                loadedProduct = products.first { $0.productIdentifier == sku }
+                                                                         ^
+/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/App/SceneDelegate.swift:16:9: warning: code after 'return' will never be executed
+        do {
+        ^
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Core/APITransport.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Core/AccountAPI.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Core/AccountModels.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+
+SwiftCompile normal x86_64 Compiling\ AIModels.swift,\ AIService.swift,\ LoginViewController.swift,\ ProfileViewController.swift,\ RecoveryViewControllers.swift,\ WelcomeViewController.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/AI/AIModels.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/AI/AIService.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Account/LoginViewController.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Account/ProfileViewController.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Account/RecoveryViewControllers.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Account/WelcomeViewController.swift (in target 'Kiko' from project 'Kiko')
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/AI/AIModels.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+<unknown>:0: warning: cannot form key path that captures non-Sendable type 'KeyPath<AttributeScopes.UIKitAttributes, AttributeScopes.UIKitAttributes.FontAttribute>'; this is an error in the Swift 6 language mode
+Swift.KeyPath:1:14: note: generic class 'KeyPath' does not conform to the 'Sendable' protocol
+public class KeyPath<Root, Value> : PartialKeyPath<Root> {
+             ^
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/AI/AIService.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+<unknown>:0: warning: cannot form key path that captures non-Sendable type 'KeyPath<AttributeScopes.UIKitAttributes, AttributeScopes.UIKitAttributes.FontAttribute>'; this is an error in the Swift 6 language mode
+Swift.KeyPath:1:14: note: generic class 'KeyPath' does not conform to the 'Sendable' protocol
+public class KeyPath<Root, Value> : PartialKeyPath<Root> {
+             ^
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Account/LoginViewController.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+<unknown>:0: warning: cannot form key path that captures non-Sendable type 'KeyPath<AttributeScopes.UIKitAttributes, AttributeScopes.UIKitAttributes.FontAttribute>'; this is an error in the Swift 6 language mode
+Swift.KeyPath:1:14: note: generic class 'KeyPath' does not conform to the 'Sendable' protocol
+public class KeyPath<Root, Value> : PartialKeyPath<Root> {
+             ^
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Account/ProfileViewController.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+<unknown>:0: warning: cannot form key path that captures non-Sendable type 'KeyPath<AttributeScopes.UIKitAttributes, AttributeScopes.UIKitAttributes.FontAttribute>'; this is an error in the Swift 6 language mode
+Swift.KeyPath:1:14: note: generic class 'KeyPath' does not conform to the 'Sendable' protocol
+public class KeyPath<Root, Value> : PartialKeyPath<Root> {
+             ^
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Account/RecoveryViewControllers.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+<unknown>:0: warning: cannot form key path that captures non-Sendable type 'KeyPath<AttributeScopes.UIKitAttributes, AttributeScopes.UIKitAttributes.FontAttribute>'; this is an error in the Swift 6 language mode
+Swift.KeyPath:1:14: note: generic class 'KeyPath' does not conform to the 'Sendable' protocol
+public class KeyPath<Root, Value> : PartialKeyPath<Root> {
+             ^
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/Account/WelcomeViewController.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+<unknown>:0: warning: cannot form key path that captures non-Sendable type 'KeyPath<AttributeScopes.UIKitAttributes, AttributeScopes.UIKitAttributes.FontAttribute>'; this is an error in the Swift 6 language mode
+Swift.KeyPath:1:14: note: generic class 'KeyPath' does not conform to the 'Sendable' protocol
+public class KeyPath<Root, Value> : PartialKeyPath<Root> {
+             ^
+
+SwiftDriverJobDiscovery normal x86_64 Emitting module for Kiko (in target 'Kiko' from project 'Kiko')
+
+SwiftDriver\ Compilation\ Requirements Kiko normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Kiko -Onone -enforce-exclusivity\=checked @/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.SwiftFileList -DDEBUG -strict-concurrency\=targeted -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -target x86_64-apple-ios16.0-simulator -g -module-cache-path /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator -F /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator -c -j12 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/SDKStatCaches.noindex/iphonesimulator26.0-23A339-26257891a6c027eb51374368541b8346.sdkstatcache -output-file-map /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex -sdk-module-cache-path /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.swiftmodule -validate-clang-modules-once -clang-build-session-file /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko_const_extract_protocols.json -Xcc -iquote -Xcc /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-generated-files.hmap -Xcc -I/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-own-target-headers.hmap -Xcc -I/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-all-target-headers.hmap -Xcc -iquote -Xcc /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-project-headers.hmap -Xcc -I/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/DerivedSources-normal/x86_64 -Xcc -I/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/DerivedSources/x86_64 -Xcc -I/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko-Swift.h -working-directory /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam -experimental-emit-module-separately -disable-cmo
+
+LinkAssetCatalog /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Resources/PrototypeAI.xcassets /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Resources/PrototypeArt.xcassets /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Resources/PrototypeSocial.xcassets /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Resources/PrototypeWallet.xcassets (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    builtin-linkAssetCatalog --thinned /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/assetcatalog_output/thinned --thinned-dependencies /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/assetcatalog_generated_info.plist_thinned --unthinned /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/assetcatalog_output/unthinned --unthinned-dependencies /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/assetcatalog_generated_info.plist_unthinned --output /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app --plist-output /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/assetcatalog_generated_info.plist
+note: Emplaced /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app/AppIcon60x60@2x.png (in target 'Kiko' from project 'Kiko')
+note: Emplaced /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app/Assets.car (in target 'Kiko' from project 'Kiko')
+note: Emplaced /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app/AppIcon76x76@2x~ipad.png (in target 'Kiko' from project 'Kiko')
+
+SwiftCompile normal x86_64 Compiling\ AccountStore.swift,\ AppConfiguration.swift,\ CredentialStore.swift,\ AIChatUI.swift,\ AIConversationState.swift,\ AIHistoryViewController.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Core/AccountStore.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Core/AppConfiguration.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Core/CredentialStore.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/AI/AIChatUI.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/AI/AIConversationState.swift /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/AI/AIHistoryViewController.swift (in target 'Kiko' from project 'Kiko')
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Core/AccountStore.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Core/AppConfiguration.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Core/CredentialStore.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/AI/AIChatUI.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/AI/AIConversationState.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+
+SwiftCompile normal x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Features/AI/AIHistoryViewController.swift (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+
+SwiftMergeGeneratedHeaders /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/DerivedSources/Kiko-Swift.h /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko-Swift.h (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    builtin-swiftHeaderTool -arch x86_64 /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko-Swift.h -o /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/DerivedSources/Kiko-Swift.h
+
+SwiftDriverJobDiscovery normal x86_64 Compiling SupportModels.swift, SupportReportsState.swift, SupportService.swift, SupportUI.swift, WalletHistoryViewController.swift (in target 'Kiko' from project 'Kiko')
+
+Copy /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.swiftmodule/x86_64-apple-ios-simulator.swiftmodule /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.swiftmodule (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.swiftmodule /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.swiftmodule/x86_64-apple-ios-simulator.swiftmodule
+
+Copy /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.swiftmodule/x86_64-apple-ios-simulator.swiftdoc /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.swiftdoc (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.swiftdoc /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.swiftmodule/x86_64-apple-ios-simulator.swiftdoc
+
+Copy /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.swiftmodule/x86_64-apple-ios-simulator.abi.json /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.abi.json (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.abi.json /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.swiftmodule/x86_64-apple-ios-simulator.abi.json
+
+Copy /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.swiftsourceinfo (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.swiftsourceinfo /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo
+
+ProcessInfoPlistFile /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app/Info.plist /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Resources/Info.plist (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    builtin-infoPlistUtility /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/Kiko/Resources/Info.plist -producttype com.apple.product-type.application -genpkginfo /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/assetcatalog_generated_info.plist -o /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app/Info.plist
+
+SwiftDriverJobDiscovery normal x86_64 Compiling WalletPayments.swift, WalletService.swift, WalletUI.swift, WalletViewController.swift, PrototypeTabIcon.swift (in target 'Kiko' from project 'Kiko')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling AppCoordinator.swift, AppDelegate.swift, SceneDelegate.swift, APITransport.swift, AccountAPI.swift, AccountModels.swift (in target 'Kiko' from project 'Kiko')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling AccountDeletionModels.swift, AccountDeletionService.swift, AccountDeletionViewController.swift, CommunityMeViewController.swift, CommunityModels.swift, CommunityService.swift (in target 'Kiko' from project 'Kiko')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling AIModels.swift, AIService.swift, LoginViewController.swift, ProfileViewController.swift, RecoveryViewControllers.swift, WelcomeViewController.swift (in target 'Kiko' from project 'Kiko')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling ChatViewController.swift, ConversationsViewController.swift, SocialModels.swift, SocialNotificationsViewController.swift, SocialPeopleViewController.swift, SocialProfileViewController.swift (in target 'Kiko' from project 'Kiko')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling SocialRealtime.swift, SocialService.swift, SocialUI.swift, HelpSupportViewController.swift, MyReportsViewController.swift, ReportDetailViewController.swift (in target 'Kiko' from project 'Kiko')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling PushNavigation.swift, PushNotificationsViewController.swift, PushRegistration.swift, PushRuntime.swift, PushService.swift, CallViewController.swift (in target 'Kiko' from project 'Kiko')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling SocialRouter.swift, TravelAssistantViewController.swift, VideoCommentsViewController.swift, VideoDetailViewController.swift, VideoFeedViewController.swift, PushModels.swift (in target 'Kiko' from project 'Kiko')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling PrototypeUI.swift, PrototypeVideoScope.swift, Theme.swift, LegalDocumentViewController.swift, GeneratedAssetSymbols.swift (in target 'Kiko' from project 'Kiko')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling CommunityTabBarController.swift, CommunityUI.swift, DestinationPickerViewController.swift, MediaPreparation.swift, PublishVideoViewController.swift, SettingsViewController.swift (in target 'Kiko' from project 'Kiko')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling AccountStore.swift, AppConfiguration.swift, CredentialStore.swift, AIChatUI.swift, AIConversationState.swift, AIHistoryViewController.swift (in target 'Kiko' from project 'Kiko')
+
+SwiftDriver\ Compilation Kiko normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    builtin-Swift-Compilation -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Kiko -Onone -enforce-exclusivity\=checked @/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.SwiftFileList -DDEBUG -strict-concurrency\=targeted -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -target x86_64-apple-ios16.0-simulator -g -module-cache-path /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator -F /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator -c -j12 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/SDKStatCaches.noindex/iphonesimulator26.0-23A339-26257891a6c027eb51374368541b8346.sdkstatcache -output-file-map /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex -sdk-module-cache-path /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.swiftmodule -validate-clang-modules-once -clang-build-session-file /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko_const_extract_protocols.json -Xcc -iquote -Xcc /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-generated-files.hmap -Xcc -I/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-own-target-headers.hmap -Xcc -I/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-all-target-headers.hmap -Xcc -iquote -Xcc /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-project-headers.hmap -Xcc -I/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/DerivedSources-normal/x86_64 -Xcc -I/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/DerivedSources/x86_64 -Xcc -I/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko-Swift.h -working-directory /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam -experimental-emit-module-separately -disable-cmo
+
+Ld /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko.debug.dylib normal (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios16.0-simulator -dynamiclib -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -O0 -L/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator -F/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator -filelist /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.LinkFileList -install_name @rpath/Kiko.debug.dylib -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -dead_strip -Xlinker -object_path_lto -Xlinker /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.swiftmodule @/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko-linker-args.resp -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -framework Foundation -Xlinker -no_adhoc_codesign -o /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko.debug.dylib
+
+ConstructStubExecutorLinkFileList /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-ExecutorLinkFileList-normal-x86_64.txt (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    construct-stub-executor-link-file-list /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko.debug.dylib /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-ExecutorLinkFileList-normal-x86_64.txt
+note: Using stub executor library with Swift entry point. (in target 'Kiko' from project 'Kiko')
+
+Ld /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko normal (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios16.0-simulator -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -O0 -L/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator -F/var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-DebugDylibPath-normal-x86_64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-DebugDylibInstallName-normal-x86_64.txt -Xlinker -filelist -Xlinker /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-ExecutorLinkFileList-normal-x86_64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app-Simulated.xcent.der /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko.debug.dylib -Xlinker -no_adhoc_codesign -o /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko
+
+CopySwiftLibs /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko.debug.dylib --scan-folder /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app/Frameworks --scan-folder /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app/PlugIns --scan-folder /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app/SystemExtensions --scan-folder /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app/Extensions --scan-folder /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk/System/Library/Frameworks/Foundation.framework --platform iphonesimulator --toolchain /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+
+ExtractAppIntentsMetadata (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name Kiko --sdk-root /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk --xcode-version 17A400 --platform-family iOS --deployment-target 16.0 --bundle-identifier im.seex.sao2 --output /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app --target-triple x86_64-apple-ios16.0-simulator --binary-file /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko --dependency-file /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko_dependency_info.dat --stringsdata-file /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.SwiftFileList --metadata-file-list /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.DependencyMetadataFileList --static-metadata-file-list /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.DependencyStaticMetadataFileList --swift-const-vals-list /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-04 09:53:44.060 appintentsmetadataprocessor[31124:4088040] Starting appintentsmetadataprocessor export
+2026-12-04 09:53:44.071 appintentsmetadataprocessor[31124:4088040] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+AppIntentsSSUTraining (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app/Info.plist --temp-dir-path /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/ssu --bundle-id im.seex.sao2 --product-path /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app --extracted-metadata-path /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app/Metadata.appintents --metadata-file-list /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.DependencyMetadataFileList --archive-ssu-assets
+2026-12-04 09:53:44.153 appintentsnltrainingprocessor[31125:4088042] Parsing options for appintentsnltrainingprocessor
+2026-12-04 09:53:44.155 appintentsnltrainingprocessor[31125:4088042] No AppShortcuts found - Skipping.
+
+CodeSign /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko.debug.dylib (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko.debug.dylib
+
+CodeSign /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app/__preview.dylib (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app/__preview.dylib
+
+CodeSign /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --entitlements /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app.xcent --timestamp\=none --generate-entitlement-der /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app
+
+RegisterExecutionPolicyException /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    builtin-RegisterExecutionPolicyException /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app
+
+Validate /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    builtin-validationUtility /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app -shallow-bundle -infoplist-subpath Info.plist
+
+Touch /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app (in target 'Kiko' from project 'Kiko')
+    cd /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam
+    /usr/bin/touch -c /var/folders/yk/9x9nl5sx1ks7vv88wjhk2mtr0000gn/T/kiko-iap-sandbox-pipdiyam/DerivedData/Build/Products/Debug-iphonesimulator/Kiko.app
+
+** BUILD SUCCEEDED **
+

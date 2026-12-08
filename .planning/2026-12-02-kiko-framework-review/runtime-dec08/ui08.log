@@ -1,0 +1,128 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -xctestrun /tmp/kiko-runtime-dec08-dd/Build/Products/KikoLiveAcceptance-private.xctestrun -destination "platform=iOS Simulator,id=3419437A-FE5C-44A4-8204-CA2D2C6D87DC" -parallel-testing-enabled NO -resultBundlePath /tmp/kiko-live-ui08.xcresult "-only-testing:KikoLiveUITests/KikoLiveAcceptanceUITests/test05NativePhotoSavedWalletAndDeletion" test-without-building
+
+2026-12-08 12:11:29.959 xcodebuild[38860:393175] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+Writing result bundle at path:
+	/tmp/kiko-live-ui08.xcresult
+
+2026-12-08 12:11:29.971 xcodebuild[38860:393175] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-08 12:11:30.262 xcodebuild[38860:393175] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-08 12:11:32.981156+0800 KikoLiveUITests-Runner[38866:393464] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-08 12:11:34.003.
+Test Suite 'KikoLiveUITests.xctest' started at 2026-12-08 12:11:34.004.
+Test Suite 'KikoLiveAcceptanceUITests' started at 2026-12-08 12:11:34.004.
+Test Case '-[KikoLiveUITests.KikoLiveAcceptanceUITests test05NativePhotoSavedWalletAndDeletion]' started.
+    t =     0.00s Start Test at 2026-12-08 12:11:34.006
+    t =     0.10s Set Up
+    t =     0.10s Open com.kiko.app
+    t =     0.10s     Launch com.kiko.app
+    t =     1.95s         Setting up automation session
+    t =     3.33s         Wait for com.kiko.app to idle
+    t =     4.73s Waiting 20.0s for "kiko.tab.1" Button to exist
+    t =     5.75s     Checking `Expect predicate `existsNoRetry == 1` for object "kiko.tab.1" Button`
+    t =     5.75s         Checking existence of `"kiko.tab.1" Button`
+    t =     5.80s         Capturing element debug description
+    t =     6.81s     Checking `Expect predicate `existsNoRetry == 1` for object "kiko.tab.1" Button`
+    t =     6.81s         Checking existence of `"kiko.tab.1" Button`
+    t =     7.06s Tap "kiko.tab.1" Button
+    t =     7.06s     Wait for com.kiko.app to idle
+    t =     7.07s     Find the "kiko.tab.1" Button
+    t =     7.14s     Check for interrupting elements affecting "kiko.tab.1" Button
+    t =     7.22s     Synthesize event
+    t =     7.55s     Wait for com.kiko.app to idle
+    t =     8.32s Waiting 20.0s for Cell (First Match) to exist
+    t =     9.42s     Checking `Expect predicate `existsNoRetry == 1` for object Cell (First Match)`
+    t =     9.42s         Checking existence of `Cell (First Match)`
+    t =     9.50s         Capturing element debug description
+    t =    10.42s     Checking `Expect predicate `existsNoRetry == 1` for object Cell (First Match)`
+    t =    10.42s         Checking existence of `Cell (First Match)`
+    t =    10.47s Tap Cell (First Match)
+    t =    10.47s     Wait for com.kiko.app to idle
+    t =    10.48s     Find the Cell (First Match)
+    t =    10.53s     Check for interrupting elements affecting Cell
+    t =    10.57s     Synthesize event
+    t =    10.87s     Wait for com.kiko.app to idle
+    t =    11.28s Waiting 20.0s for "Message" TextView to exist
+    t =    12.30s     Checking `Expect predicate `existsNoRetry == 1` for object "Message" TextView`
+    t =    12.30s         Checking existence of `"Message" TextView`
+    t =    12.37s Tap "Attach photo" Button
+    t =    12.37s     Wait for com.kiko.app to idle
+    t =    12.37s     Find the "Attach photo" Button
+    t =    12.41s     Check for interrupting elements affecting "Attach photo" Button
+    t =    12.45s     Synthesize event
+    t =    12.76s     Wait for com.kiko.app to idle
+    t =    13.06s Waiting 20.0s for "PXGGridLayout-Info" Image to exist
+    t =    14.08s     Checking `Expect predicate `existsNoRetry == 1` for object "PXGGridLayout-Info" Image`
+    t =    14.08s         Checking existence of `"PXGGridLayout-Info" Image`
+    t =    14.17s         Capturing element debug description
+    t =    15.09s     Checking `Expect predicate `existsNoRetry == 1` for object "PXGGridLayout-Info" Image`
+    t =    15.09s         Checking existence of `"PXGGridLayout-Info" Image`
+    t =    17.55s Tap "PXGGridLayout-Info" Image[0.50, 0.50]
+    t =    17.56s     Wait for com.kiko.app to idle
+    t =    17.56s     Find the "PXGGridLayout-Info" Image
+    t =    18.12s     Check for interrupting elements affecting "PXGGridLayout-Info" Image
+    t =    18.48s     Synthesize event
+    t =    18.48s         Find the "PXGGridLayout-Info" Image
+    t =    19.12s         Find the "PXGGridLayout-Info" Image
+    t =    19.86s         Find the "PXGGridLayout-Info" Image
+    t =    20.74s     Wait for com.kiko.app to idle
+    t =    20.75s Waiting 2.0s for "完成" Button to exist
+    t =    21.76s     Checking `Expect predicate `existsNoRetry == 1` for object "完成" Button`
+    t =    21.76s         Checking existence of `"完成" Button`
+    t =    21.81s         Capturing element debug description
+    t =    22.75s     Checking `Expect predicate `existsNoRetry == 1` for object "完成" Button`
+    t =    22.75s         Checking existence of `"完成" Button`
+    t =    22.79s         Capturing element debug description
+    t =    22.79s     Checking existence of `"完成" Button`
+    t =    22.83s Collecting debug information to assist test failure triage
+    t =    22.83s     Requesting snapshot of accessibility hierarchy for app with pid 38874
+    t =    22.89s Checking existence of `"Add" Button`
+    t =    22.93s Waiting 20.0s for "Photo attached • Tap to remove" Button to exist
+    t =    23.95s     Checking `Expect predicate `existsNoRetry == 1` for object "Photo attached • Tap to remove" Button`
+    t =    23.95s         Checking existence of `"Photo attached • Tap to remove" Button`
+    t =    24.00s Waiting 20.0s for "Message" TextView to exist
+    t =    25.01s     Checking `Expect predicate `existsNoRetry == 1` for object "Message" TextView`
+    t =    25.01s         Checking existence of `"Message" TextView`
+    t =    25.06s Tap "Message" TextView
+    t =    25.06s     Wait for com.kiko.app to idle
+    t =    25.06s     Find the "Message" TextView
+    t =    25.11s     Check for interrupting elements affecting "Message" TextView
+    t =    25.15s     Synthesize event
+    t =    25.46s     Wait for com.kiko.app to idle
+    t =    25.90s Type 'Native photo from ...' into "Message" TextView
+    t =    25.90s     Wait for com.kiko.app to idle
+    t =    26.27s     Find the "Message" TextView
+    t =    26.41s     Check for interrupting elements affecting "Message" TextView
+    t =    26.49s     Synthesize event
+    t =    27.06s     Wait for com.kiko.app to idle
+    t =    27.07s Tap "Send message" Button
+    t =    27.07s     Wait for com.kiko.app to idle
+    t =    27.07s     Find the "Send message" Button
+    t =    27.18s     Check for interrupting elements affecting "Send message" Button
+    t =    27.25s     Synthesize event
+    t =    27.56s     Wait for com.kiko.app to idle
+    t =    27.88s Waiting 20.0s for "Native photo from iOS" StaticText to exist
+    t =    28.91s     Checking `Expect predicate `existsNoRetry == 1` for object "Native photo from iOS" StaticText`
+    t =    28.91s         Checking existence of `"Native photo from iOS" StaticText`
+/tmp/KikoLiveAcceptanceUITests.swift:14: error: -[KikoLiveUITests.KikoLiveAcceptanceUITests test05NativePhotoSavedWalletAndDeletion] : Failed to get matching snapshots: Lost connection to the application (pid 38874). (Underlying Error: 无法与帮助程序通信。. 请重试操作。若失败，请退出并重新启动该应用程序，然后重试。. connection to service created from an endpoint)
+    t =    29.47s         Capturing element debug description
+    t =    29.48s Tear Down
+    t =    29.65s     Checking for crash reports corresponding to unexpected termination of com.kiko.app
+Test Case '-[KikoLiveUITests.KikoLiveAcceptanceUITests test05NativePhotoSavedWalletAndDeletion]' failed (49.668 seconds).
+Test Suite 'KikoLiveAcceptanceUITests' failed at 2026-12-08 12:12:23.674.
+	 Executed 1 test, with 1 failure (0 unexpected) in 49.668 (49.670) seconds
+Test Suite 'KikoLiveUITests.xctest' failed at 2026-12-08 12:12:23.675.
+	 Executed 1 test, with 1 failure (0 unexpected) in 49.668 (49.672) seconds
+Test Suite 'Selected tests' failed at 2026-12-08 12:12:23.676.
+	 Executed 1 test, with 1 failure (0 unexpected) in 49.668 (49.674) seconds
+2026-12-08 12:12:50.345 xcodebuild[38860:393175] [MT] IDETestOperationsObserverDebug: 79.988 elapsed -- Testing started completed.
+2026-12-08 12:12:50.345 xcodebuild[38860:393175] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-08 12:12:50.345 xcodebuild[38860:393175] [MT] IDETestOperationsObserverDebug: 79.988 sec, +79.988 sec -- end
+
+Test session results, code coverage, and logs:
+	/tmp/kiko-live-ui08.xcresult
+
+** TEST EXECUTE FAILED **
+
+Testing started

@@ -1,0 +1,912 @@
+{
+  "recorded_at": "2026-12-03T10:04:33.066112+00:00",
+  "scope": "Module8 source-phase snapshot only; not build/native identity. Excludes evidence JSONs/self, historical module docs, plans/review copies/cache/xcuserdata. Subsequent user-authorized runtime changes use separate evidence.",
+  "file_count": 181,
+  "files": [
+    {
+      "path": "Kiko/App/AppCoordinator.swift",
+      "bytes": 15835,
+      "sha256": "52077557d8ec3b8ad63aaab87f0fbed89b8c3ed60d92db25154981d2c1d2ba6a"
+    },
+    {
+      "path": "Kiko/App/AppDelegate.swift",
+      "bytes": 1033,
+      "sha256": "6e1bb9492f176c2b3154c6456f2255f798039f24bf8e55fa1d5455d7442b0601"
+    },
+    {
+      "path": "Kiko/App/SceneDelegate.swift",
+      "bytes": 1534,
+      "sha256": "fa6de84b42c67299b7d5144ee6a5361054e306604763c391af65bd5de76c3d7b"
+    },
+    {
+      "path": "Kiko/Core/APITransport.swift",
+      "bytes": 4130,
+      "sha256": "02ac70fc08d87ce29faa380dbcb691a94ba6a8af37d54034e34dd231b4a9725a"
+    },
+    {
+      "path": "Kiko/Core/AccountAPI.swift",
+      "bytes": 3435,
+      "sha256": "b4308c923b60e21b8c94bdaad99627e2aade9931dad84049e57884257250bb64"
+    },
+    {
+      "path": "Kiko/Core/AccountModels.swift",
+      "bytes": 5839,
+      "sha256": "f2fa0b218377a31a99135787a7f86591cc98e85a136b8122726b820de4b58447"
+    },
+    {
+      "path": "Kiko/Core/AccountStore.swift",
+      "bytes": 12830,
+      "sha256": "0922b91b12d3f34bf14f3b693b842a3eb2ae740148515b4bd3ea3e40ea271cfd"
+    },
+    {
+      "path": "Kiko/Core/AppConfiguration.swift",
+      "bytes": 1108,
+      "sha256": "5db5341d1536437b84fb3017981a50ec527758fcb0d003ee30ba58a308f16ed9"
+    },
+    {
+      "path": "Kiko/Core/CredentialStore.swift",
+      "bytes": 2185,
+      "sha256": "98a5676f756edc61890951fa23a15d5fd7e5fd7791ff5ceb7111f0fb892ba165"
+    },
+    {
+      "path": "Kiko/Features/AI/AIChatUI.swift",
+      "bytes": 3730,
+      "sha256": "70bd90e1804ba42c23ef8e69d44d99cdc35ab349cd50153a2f51c36ea2ae0ebf"
+    },
+    {
+      "path": "Kiko/Features/AI/AIConversationState.swift",
+      "bytes": 13227,
+      "sha256": "95863dc809dbdbf463a09ba1800e24de3619f53fe7de9c841a44940649c5bb6e"
+    },
+    {
+      "path": "Kiko/Features/AI/AIHistoryViewController.swift",
+      "bytes": 5496,
+      "sha256": "8d9bf98d4b1fb67fec582fdf036a3ca78d799f85f8be72995a726f9812d39531"
+    },
+    {
+      "path": "Kiko/Features/AI/AIModels.swift",
+      "bytes": 5109,
+      "sha256": "8e8216269bccd5a91a9c0301552ad7b37fbb0e6cf54618f2bc2adffaae3b2031"
+    },
+    {
+      "path": "Kiko/Features/AI/AIService.swift",
+      "bytes": 3058,
+      "sha256": "bfed731fcfc5d79d077d2f7a2a13d84ed195c3ac90f973ec8be605709507895c"
+    },
+    {
+      "path": "Kiko/Features/Account/LoginViewController.swift",
+      "bytes": 5728,
+      "sha256": "18f75ecec1fd458a7d03eedd554b163cd7f0466be69a5878a6555ba06a79d838"
+    },
+    {
+      "path": "Kiko/Features/Account/ProfileViewController.swift",
+      "bytes": 3329,
+      "sha256": "3b80ed54eec86f161cd2c3e6860f3b92b5c52f4f7dc22e369d12220c42bff97a"
+    },
+    {
+      "path": "Kiko/Features/Account/RecoveryViewControllers.swift",
+      "bytes": 3657,
+      "sha256": "9f0efeec8d509fd27cda2bd3c4eed72cf8103cc9d2c503906cf5bae2257304d6"
+    },
+    {
+      "path": "Kiko/Features/Account/WelcomeViewController.swift",
+      "bytes": 21328,
+      "sha256": "1d029ae6cf3893c9576ee7ef26f6f3f941d61a4a43919794883122db8a6855ab"
+    },
+    {
+      "path": "Kiko/Features/AccountDeletion/AccountDeletionModels.swift",
+      "bytes": 1596,
+      "sha256": "586ce69f7f88b774d7c1e9d98351e99be65eb7e2fc09581bf070f253168e9794"
+    },
+    {
+      "path": "Kiko/Features/AccountDeletion/AccountDeletionService.swift",
+      "bytes": 3061,
+      "sha256": "9b4b5bbb65bcaf26ae99bd9532c0a1322096cf0a4048ebe3054ca6c87227eb1a"
+    },
+    {
+      "path": "Kiko/Features/AccountDeletion/AccountDeletionViewController.swift",
+      "bytes": 6690,
+      "sha256": "945f7580e0c604ae3c21a1836d4a9e5597d435ed4f83360f768ff8c3e39941a7"
+    },
+    {
+      "path": "Kiko/Features/Community/CommunityMeViewController.swift",
+      "bytes": 28037,
+      "sha256": "9adc7ac34bf5ca0b1d2e8e18b223a7129f102d1d5a2e65fb06cd7de89ff3971d"
+    },
+    {
+      "path": "Kiko/Features/Community/CommunityModels.swift",
+      "bytes": 7371,
+      "sha256": "355fc4eb967562b131fa564f13ce73463979ffab54a90d6aafa30442b2cab3ac"
+    },
+    {
+      "path": "Kiko/Features/Community/CommunityService.swift",
+      "bytes": 5239,
+      "sha256": "bf05f16ce34848340ed9627315cc7398aab641ddfc62d6d46262b681cd187d83"
+    },
+    {
+      "path": "Kiko/Features/Community/CommunityTabBarController.swift",
+      "bytes": 18162,
+      "sha256": "06de55cc7a9a57f73baf632aba5d6d196941f30fe5eef124a4b9c9ace7abcd2f"
+    },
+    {
+      "path": "Kiko/Features/Community/CommunityUI.swift",
+      "bytes": 6639,
+      "sha256": "afea8841e11077ef85dd012a107f2a409c1f22a3f05be93533595b736ce0c21f"
+    },
+    {
+      "path": "Kiko/Features/Community/DestinationPickerViewController.swift",
+      "bytes": 3880,
+      "sha256": "4eaf28a91a30dd176fc8dbb15b0fcc4121434963e7b50f96db6510bbcf06b5bf"
+    },
+    {
+      "path": "Kiko/Features/Community/MediaPreparation.swift",
+      "bytes": 8367,
+      "sha256": "6eb90ac0dba87c032966f4d8f500ad61461c619616081603c13502afa6444faa"
+    },
+    {
+      "path": "Kiko/Features/Community/PublishVideoViewController.swift",
+      "bytes": 30431,
+      "sha256": "7ac10005f14084355ab5e39f8528c1269d18f5b7c6f3bcb77cda401ee8ac29c8"
+    },
+    {
+      "path": "Kiko/Features/Community/SettingsViewController.swift",
+      "bytes": 4332,
+      "sha256": "e703231113cc46fc025611ed80afaca78a3e67f239dcf0a91107b9ec40a0a8e6"
+    },
+    {
+      "path": "Kiko/Features/Community/SocialRouter.swift",
+      "bytes": 7406,
+      "sha256": "3b9e2173c15e06d08675bc61f5c1d69a0531247922d4465db2ac9aba4e35a38c"
+    },
+    {
+      "path": "Kiko/Features/Community/TravelAssistantViewController.swift",
+      "bytes": 21349,
+      "sha256": "3ba4a7c27e359ee8c73d1f063ff8a1b3ff1c9f443880bf8308a1241ea49aca04"
+    },
+    {
+      "path": "Kiko/Features/Community/VideoCommentsViewController.swift",
+      "bytes": 22120,
+      "sha256": "682a30a3612b3aea03fff03ac85dae0f7f28b26f728441cd508fb0162daa6938"
+    },
+    {
+      "path": "Kiko/Features/Community/VideoDetailViewController.swift",
+      "bytes": 23880,
+      "sha256": "39f6ff996a1a5131a1ae11b15eefd76db9ad29a89828d2a3bce7c653a35c98a1"
+    },
+    {
+      "path": "Kiko/Features/Community/VideoFeedViewController.swift",
+      "bytes": 15796,
+      "sha256": "9f4acaab0daec7fccabace9853b0b0dcb72fc68f12a7790b97d7c3422b36b0c5"
+    },
+    {
+      "path": "Kiko/Features/Push/PushModels.swift",
+      "bytes": 3005,
+      "sha256": "428671ee523cb36fb80e3b7e423ad436cf8d748ac377a4b739a243484e660015"
+    },
+    {
+      "path": "Kiko/Features/Push/PushNavigation.swift",
+      "bytes": 4917,
+      "sha256": "2ce6a35b32ce03673416d7a465c5d83b8533f0d8b4b0f875dda71dc67b371b2d"
+    },
+    {
+      "path": "Kiko/Features/Push/PushNotificationsViewController.swift",
+      "bytes": 2633,
+      "sha256": "ac98005cc37942b6d9ef657151c01c1d81565edf5ad9453bf196699e219cbf10"
+    },
+    {
+      "path": "Kiko/Features/Push/PushRegistration.swift",
+      "bytes": 5076,
+      "sha256": "d7468634fa0c9e21f7be00f2137cde8d80e89a952e1485fa52e33785e78cc468"
+    },
+    {
+      "path": "Kiko/Features/Push/PushRuntime.swift",
+      "bytes": 4543,
+      "sha256": "9c417a010ad2f4eace10a724b01781dfe1a48316e33d847dc78d0db7e6ca9d5b"
+    },
+    {
+      "path": "Kiko/Features/Push/PushService.swift",
+      "bytes": 4312,
+      "sha256": "92ee2bce4a17c74c868495776f98c9fd686d60920497f625c9592242b336e854"
+    },
+    {
+      "path": "Kiko/Features/Social/CallViewController.swift",
+      "bytes": 24627,
+      "sha256": "e1761709f215f750e3128daebee4af1fec247ba194acf2097619254e839d7903"
+    },
+    {
+      "path": "Kiko/Features/Social/ChatViewController.swift",
+      "bytes": 33804,
+      "sha256": "d9148c0450dba125905735a18c191e5aa9c650c4ae2d2b81f12d6fd9d4739565"
+    },
+    {
+      "path": "Kiko/Features/Social/ConversationsViewController.swift",
+      "bytes": 8908,
+      "sha256": "77a067958505bd57d4e000ac9204678ece567088516125ddfb35c7a1f6c0c2b2"
+    },
+    {
+      "path": "Kiko/Features/Social/SocialModels.swift",
+      "bytes": 6598,
+      "sha256": "f0030000c4ea2eafbec2bb7c35d47e4da7558206ad0710c56f6d9ba56619b6ad"
+    },
+    {
+      "path": "Kiko/Features/Social/SocialNotificationsViewController.swift",
+      "bytes": 6179,
+      "sha256": "fb9d7201bdc3d54b7007fcee4318cd63677601676ca420319c3fa5f7fb22527d"
+    },
+    {
+      "path": "Kiko/Features/Social/SocialPeopleViewController.swift",
+      "bytes": 3904,
+      "sha256": "0eacbff0bfdd634bf5114c87d9bd2c7ad9f6ce8ee851629d97f6f125f8465540"
+    },
+    {
+      "path": "Kiko/Features/Social/SocialProfileViewController.swift",
+      "bytes": 23022,
+      "sha256": "f5f4c660d7bd6deb878dac30a49b124b39deac5ac6098fafa150019b7a7d3fa3"
+    },
+    {
+      "path": "Kiko/Features/Social/SocialRealtime.swift",
+      "bytes": 10526,
+      "sha256": "e0fb1be2c468d0d9a09d463e71d01d8254576d5a1b1600da2788f2bc9ce23f34"
+    },
+    {
+      "path": "Kiko/Features/Social/SocialService.swift",
+      "bytes": 6261,
+      "sha256": "92b8fefadd28b64f050a6d67a951265f99e0526e3a67f8c1f2881313d7772ca0"
+    },
+    {
+      "path": "Kiko/Features/Social/SocialUI.swift",
+      "bytes": 13459,
+      "sha256": "fa9af0d3bacccda45f48adda7670fe109e96ce912a2befa60ab7d833c312b9ff"
+    },
+    {
+      "path": "Kiko/Features/Support/HelpSupportViewController.swift",
+      "bytes": 2140,
+      "sha256": "1258a79d350e771817606201307b49ca276fc6c00f426a3946a741dc31dfffac"
+    },
+    {
+      "path": "Kiko/Features/Support/MyReportsViewController.swift",
+      "bytes": 2386,
+      "sha256": "df2189429b9296d2860d9257f16896b303e991c53bba699944527638b96b54b4"
+    },
+    {
+      "path": "Kiko/Features/Support/ReportDetailViewController.swift",
+      "bytes": 1186,
+      "sha256": "56145303d509785c8691c78a97a01bf604889cf69a96d7834dbebf1c008f74fe"
+    },
+    {
+      "path": "Kiko/Features/Support/SupportModels.swift",
+      "bytes": 2554,
+      "sha256": "0902f87912287e63774fd101ad589aab9435f304eea59cb13dfc1d8adda08b28"
+    },
+    {
+      "path": "Kiko/Features/Support/SupportReportsState.swift",
+      "bytes": 2217,
+      "sha256": "cc9a63cfd5ad6af08b2e768fc10f72aa77b28d68eef3a2c1150850f74a58bfd6"
+    },
+    {
+      "path": "Kiko/Features/Support/SupportService.swift",
+      "bytes": 2190,
+      "sha256": "70d14701307689e7b47ecb42dab6304e5c3d03e64df5c3a0336d75df9f7dfef0"
+    },
+    {
+      "path": "Kiko/Features/Support/SupportUI.swift",
+      "bytes": 3576,
+      "sha256": "85dfac6c74d3371ba5a06034e98623919cce91102bbbb534f95b8ccff0d99bac"
+    },
+    {
+      "path": "Kiko/Features/Wallet/WalletHistoryViewController.swift",
+      "bytes": 5002,
+      "sha256": "fb39019c904f4809fd214cde21254b372835b9831e8bb7e14237731255957adc"
+    },
+    {
+      "path": "Kiko/Features/Wallet/WalletPayments.swift",
+      "bytes": 14461,
+      "sha256": "638fb8edd5a73a98a09ac7248ae53e0dd6cea60d390bb422fff0cd0e6cbddbf7"
+    },
+    {
+      "path": "Kiko/Features/Wallet/WalletService.swift",
+      "bytes": 5072,
+      "sha256": "f65e958413e5f9a85b0b1ebe19a938870f63301ffed657b5633ad7d629cb4955"
+    },
+    {
+      "path": "Kiko/Features/Wallet/WalletUI.swift",
+      "bytes": 4800,
+      "sha256": "0d0cb54f25602dfe0c93c48963fb4c63b9508d13478bf5e23f356bbef8b28972"
+    },
+    {
+      "path": "Kiko/Features/Wallet/WalletViewController.swift",
+      "bytes": 15459,
+      "sha256": "c4b6f81dd916efc64c43bb49c7d723ebf7cad572e81fe5a189e3b3ce10443b12"
+    },
+    {
+      "path": "Kiko/Resources/AppConfiguration.plist",
+      "bytes": 439,
+      "sha256": "44c2afab60d40d43f0d94f967973f18b97ea541b23112753be9a37f5020b66f3"
+    },
+    {
+      "path": "Kiko/Resources/Info.plist",
+      "bytes": 2029,
+      "sha256": "c874c0c707e15a82f45bbcc022fb16590ff523120fe66d266f81d28e12f27522"
+    },
+    {
+      "path": "Kiko/Resources/Kiko.entitlements",
+      "bytes": 258,
+      "sha256": "1ce1d5318b6b651120900344f31e9f35046590a422b902fb95c26d61789f06d2"
+    },
+    {
+      "path": "Kiko/Resources/PrivacyInfo.xcprivacy",
+      "bytes": 557,
+      "sha256": "23249b5313bbdb618710beb8629d2162b42165baf5225d95c32e61c9cc9b9c0c"
+    },
+    {
+      "path": "Kiko/Resources/PrototypeAI.xcassets/AIPrototype.imageset/Contents.json",
+      "bytes": 156,
+      "sha256": "a528bbcd5051278c2e81f703e0937ffb5d5be1e0bead0614296aa4988094c4ed"
+    },
+    {
+      "path": "Kiko/Resources/PrototypeAI.xcassets/AIPrototype.imageset/ai-prototype.png",
+      "bytes": 264810,
+      "sha256": "a1f46aaccdbb8933766da6a34590ad57caba6a0acdfbcafec236708367667fdd"
+    },
+    {
+      "path": "Kiko/Resources/PrototypeAI.xcassets/Contents.json",
+      "bytes": 60,
+      "sha256": "f5fb0e1f3a8142892ed092efb5955c1c2cc537003a89ad7bbdb9dade7fe8985f"
+    },
+    {
+      "path": "Kiko/Resources/PrototypeArt.xcassets/AccountOnboarding1.imageset/Contents.json",
+      "bytes": 192,
+      "sha256": "bd7eeeefaf68e5c85692a4807e6004231b36d8170465504e705e08e7ad3015f7"
+    },
+    {
+      "path": "Kiko/Resources/PrototypeArt.xcassets/AccountOnboarding1.imageset/account-onboarding-1-source.png",
+      "bytes": 1658803,
+      "sha256": "85c75ead33ec6de938dc85587915846a42d6c6eb0900c64306386955f8bb64cc"
+    },
+    {
+      "path": "Kiko/Resources/PrototypeArt.xcassets/AccountOnboarding2.imageset/Contents.json",
+      "bytes": 192,
+      "sha256": "9fc18e6280581e43675bca8d180ddd7bfd6d83e61e3d3b20ca0f0c48c00df8f5"
+    },
+    {
+      "path": "Kiko/Resources/PrototypeArt.xcassets/AccountOnboarding2.imageset/account-onboarding-2-source.png",
+      "bytes": 1961146,
+      "sha256": "47abe745a445c67ea2a5b9c1fe38fba829624aef996a48b592fadf69237beeef"
+    },
+    {
+      "path": "Kiko/Resources/PrototypeArt.xcassets/AccountOnboarding3.imageset/Contents.json",
+      "bytes": 192,
+      "sha256": "7241afaf4f8665dd3f73967b0a79276d50bc20fee0147c5cb11c7caa34ec39eb"
+    },
+    {
+      "path": "Kiko/Resources/PrototypeArt.xcassets/AccountOnboarding3.imageset/account-onboarding-3-source.png",
+      "bytes": 1424852,
+      "sha256": "4e9734605e2957ccb3885f1bd31142f8ded536caa355946cb79d79870d868bff"
+    },
+    {
+      "path": "Kiko/Resources/PrototypeArt.xcassets/AccountWelcomePlanet.imageset/Contents.json",
+      "bytes": 187,
+      "sha256": "567f6c5ba3dbdefb3b26f0ddb9d1d3f232da651e1e4e9ea529c497981640ed44"
+    },
+    {
+      "path": "Kiko/Resources/PrototypeArt.xcassets/AccountWelcomePlanet.imageset/account-welcome-source.png",
+      "bytes": 711099,
+      "sha256": "7fba4d53502fa4e4772b68dad7782892641e12cbd713d5ab0581d7da5604fce9"
+    },
+    {
+      "path": "Kiko/Resources/PrototypeArt.xcassets/Contents.json",
+      "bytes": 40,
+      "sha256": "10e3b5dc202f1cd9fad1f688c8fc9fe9e9669bf3f8295e67d216b10fd99b6f49"
+    },
+    {
+      "path": "Kiko/Resources/PrototypeSocial.xcassets/Contents.json",
+      "bytes": 60,
+      "sha256": "f5fb0e1f3a8142892ed092efb5955c1c2cc537003a89ad7bbdb9dade7fe8985f"
+    },
+    {
+      "path": "Kiko/Resources/PrototypeSocial.xcassets/me_calendar_source.imageset/Contents.json",
+      "bytes": 162,
+      "sha256": "3a6750ee86ec915bf536d43e7280150bc37be61994bf10666d6ac7f755a00911"
+    },
+    {
+      "path": "Kiko/Resources/PrototypeSocial.xcassets/me_calendar_source.imageset/me_calendar_source.png",
+      "bytes": 1347019,
+      "sha256": "d48b38d63936570a2a54669e983cc29e995aa65867b29a719d44e499c5e162c4"
+    },
+    {
+      "path": "Kiko/Resources/PrototypeWallet.xcassets/Contents.json",
+      "bytes": 60,
+      "sha256": "f5fb0e1f3a8142892ed092efb5955c1c2cc537003a89ad7bbdb9dade7fe8985f"
+    },
+    {
+      "path": "Kiko/Resources/PrototypeWallet.xcassets/wallet_recharge_source.imageset/Contents.json",
+      "bytes": 166,
+      "sha256": "4d8463b9de9f4b19fdbd87ffbcc74e171238764a363a9e28c95bdba1b1b8286f"
+    },
+    {
+      "path": "Kiko/Resources/PrototypeWallet.xcassets/wallet_recharge_source.imageset/wallet_recharge_source.png",
+      "bytes": 372605,
+      "sha256": "94408dea7d23935b717723bfd10891c22787ecef8e8516fc53e4f8ceb7ad236c"
+    },
+    {
+      "path": "Kiko/UI/PrototypeTabIcon.swift",
+      "bytes": 3525,
+      "sha256": "d4bb2142b8b943c9b1f501ac745be04d570bff9b8c6373771405c3c0df2aeed6"
+    },
+    {
+      "path": "Kiko/UI/PrototypeUI.swift",
+      "bytes": 3728,
+      "sha256": "eec56d999e42d7228f66639711005705a726b8b6382f6c35b1a834ab67093735"
+    },
+    {
+      "path": "Kiko/UI/PrototypeVideoScope.swift",
+      "bytes": 2327,
+      "sha256": "99a8e8a5cf10a5fdd7f93a2d95456c8538d7edcc2591a8d5e98f5a2bc34fb17d"
+    },
+    {
+      "path": "Kiko/UI/Theme.swift",
+      "bytes": 6956,
+      "sha256": "847e797ed0ff7b9b4ce35a6a696d400f7f71a5e8821696d76f2931adcf1c8eb0"
+    },
+    {
+      "path": "Kiko.xcodeproj/project.pbxproj",
+      "bytes": 66496,
+      "sha256": "a708543cd6b7e06e5d2eb33fd01cbc6e3684aa2593dbbc9814185cdf1c63c349"
+    },
+    {
+      "path": "Kiko.xcodeproj/project.xcworkspace/contents.xcworkspacedata",
+      "bytes": 135,
+      "sha256": "7f3b00b5c3fdb45242d7b87e1e5c4e25d1fa8129a16c94295ecc4e8ea2235c5f"
+    },
+    {
+      "path": "Kiko.xcodeproj/xcshareddata/xcschemes/Kiko.xcscheme",
+      "bytes": 3622,
+      "sha256": "d81b0a1ba744c894be40d424729406d42c6a3f7d9fb7cc5ae494ea3d5165e852"
+    },
+    {
+      "path": "KikoTests/AIConversationTests.swift",
+      "bytes": 25498,
+      "sha256": "9d7fdd57758c08ef38b24befd56143943287d3fb72444e89047051951967db2a"
+    },
+    {
+      "path": "KikoTests/AccountDeletionTests.swift",
+      "bytes": 13264,
+      "sha256": "fe3503915e34b4ab1ac005f212993671ac2e43457ba22a1bee9d0c4f63190047"
+    },
+    {
+      "path": "KikoTests/AccountFlowTests.swift",
+      "bytes": 3715,
+      "sha256": "46aab54ceecf01ac32c86e5a0909b44f29978fd1027d42356c9d0e8124a5cb3a"
+    },
+    {
+      "path": "KikoTests/AccountStoreTests.swift",
+      "bytes": 9202,
+      "sha256": "94497272822da3bed584d785b1518ccfe7dce210e40dadf654a713f6d17a59f0"
+    },
+    {
+      "path": "KikoTests/CommunityFlowTests.swift",
+      "bytes": 14910,
+      "sha256": "b53e1e663db6b10dc5c1e9cb4bc0d84384aefbb5c0c7eeb66e3ddbbf59d07707"
+    },
+    {
+      "path": "KikoTests/CommunityModelTests.swift",
+      "bytes": 3359,
+      "sha256": "97e41769cff73470b15a4106504e3cbdb142987e0abf3cd1cd6fbab05312e249"
+    },
+    {
+      "path": "KikoTests/PushNavigationTests.swift",
+      "bytes": 8074,
+      "sha256": "1d7c8860619a1e12b94fd25dcec82d09d235a7f70f98c0f785d3b3f73567a933"
+    },
+    {
+      "path": "KikoTests/PushRegistrationTests.swift",
+      "bytes": 10467,
+      "sha256": "8c4a5562d880d9e0b0e451fe325344f0ba3bc1bc935f36e71787298a3240a0aa"
+    },
+    {
+      "path": "KikoTests/RecoveryLifecycleTests.swift",
+      "bytes": 2126,
+      "sha256": "ac84a22446bc06f73970cec47e81126919ae8891b95e149f0bbb81ce84e3ed20"
+    },
+    {
+      "path": "KikoTests/SocialAuthorizationTests.swift",
+      "bytes": 3899,
+      "sha256": "a5b61812ab4d0d811567ed2e34633dc6165b9cf7a1d9279b8733461f13a9eef5"
+    },
+    {
+      "path": "KikoTests/SocialModelTests.swift",
+      "bytes": 11573,
+      "sha256": "e6bef3e554ea3251faf8df3d38f166d272c8780b32c59552476bbc4ee87ed79f"
+    },
+    {
+      "path": "KikoTests/SocialRealtimeTests.swift",
+      "bytes": 1115,
+      "sha256": "86df57b5decf4b5c4cc84accd3bdef9ba3de0ff98af52f762ed3640fbab4545a"
+    },
+    {
+      "path": "KikoTests/SupportTests.swift",
+      "bytes": 4606,
+      "sha256": "82dc5a660786bc5e4c9da1e4fa24d8c3cfa54596a633e0f619992c57e1c7f440"
+    },
+    {
+      "path": "KikoTests/WalletTransactionTests.swift",
+      "bytes": 22959,
+      "sha256": "e2c16623d2c72ca2eb07f2d02a253743ebbe937d55f72de9a857f9835c50874a"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6683,
+      "sha256": "26e5385cb56633ef370d0a2a971d053ea41ea7752632661b89036c8332cc46e5"
+    },
+    {
+      "path": "config/commerce/diamond-economy.json",
+      "bytes": 2914,
+      "sha256": "094fa327d683bc761ab200742ac03e034f4208260277d0963704f49f35cae645"
+    },
+    {
+      "path": "config/commerce/diamond-products.json",
+      "bytes": 1583,
+      "sha256": "f0900c6635b46a1b239a221050eee583b21a16fe1c36846f34ae49ec89a2c24f"
+    },
+    {
+      "path": "docs/apns-setup.md",
+      "bytes": 3945,
+      "sha256": "73ef00648878232921af3746ede3f0236db1db3af2477e7182a8b3d741ffe309"
+    },
+    {
+      "path": "docs/push-api.md",
+      "bytes": 6759,
+      "sha256": "bfd4838d0749e2355ad0c93b1d7d62fb2b92fc67766ff2b148a6215a88d40ffb"
+    },
+    {
+      "path": "docs/push-operator.md",
+      "bytes": 7519,
+      "sha256": "124e465e2c0ec7db7954d46c47d5cab2d16dcdd234f6563c2be2cd81321f55ad"
+    },
+    {
+      "path": "docs/\u7b2c\u516b\u6a21\u5757-\u540e\u53f0\u901a\u77e5.md",
+      "bytes": 5723,
+      "sha256": "79375494d851071dee02ea416ac4eeac8eda04cdae59559588957d21e6852a6d"
+    },
+    {
+      "path": "docs/\u9879\u76ee\u6846\u67b6\u4e0e\u529f\u80fd\u76d8\u70b9.md",
+      "bytes": 31508,
+      "sha256": "24dede6fb94aa3d36f519c4313e4c004a98a615ca5316456210783db2fa393de"
+    },
+    {
+      "path": "scripts/check_project.rb",
+      "bytes": 4660,
+      "sha256": "b952f5b2b0b02876d4a1062204bb4ae388cc2be3862ec3938c0e738a1b58bd84"
+    },
+    {
+      "path": "scripts/generate_project.rb",
+      "bytes": 5182,
+      "sha256": "c51b3458a0fe58efede1e4f92c64d4cb6d7e70ec52ee5bd4e57d4de82e00bba9"
+    },
+    {
+      "path": "scripts/probe_account.mjs",
+      "bytes": 3452,
+      "sha256": "56cfa6a9317503a2ee1adf0a126ca81a4dcf54bee383f0f04e9b715426585a18"
+    },
+    {
+      "path": "scripts/probe_account_deletion.mjs",
+      "bytes": 2330,
+      "sha256": "c24ab6d276969f7f48d7b6521a12f30c18a1ddd92379e42bf425e31f09b9ea56"
+    },
+    {
+      "path": "scripts/probe_assistant.mjs",
+      "bytes": 4651,
+      "sha256": "61069cd036e4493449f71c6bee6c815bbff88a244f8f5790d2503f0ea25748b7"
+    },
+    {
+      "path": "scripts/probe_commerce.mjs",
+      "bytes": 3568,
+      "sha256": "1c3ccdffa1ff45c648b4162baa025836bac060b410dd3776109d7aeed1b5b6d4"
+    },
+    {
+      "path": "scripts/probe_community.mjs",
+      "bytes": 2645,
+      "sha256": "9e04d2fb5f26c8ea1ea92cba0e757ba3c69991ffbdea2afd7dfdc766d41eae46"
+    },
+    {
+      "path": "scripts/probe_push.mjs",
+      "bytes": 2791,
+      "sha256": "e32e565fa312b930b22c7f8d14419522824d22066b6de92186a5707bf441fb28"
+    },
+    {
+      "path": "scripts/probe_social.mjs",
+      "bytes": 3065,
+      "sha256": "6c5cee27d830f30aa79984f88ac661279fd905b091e4cc553fb96843e0140fe0"
+    },
+    {
+      "path": "scripts/probe_support.mjs",
+      "bytes": 4245,
+      "sha256": "77d47e205887a48c461b9e287da63937dc6f1fd24ead072d356a2fcb76d365cc"
+    },
+    {
+      "path": "supabase/config.toml",
+      "bytes": 1338,
+      "sha256": "f22ec8033d254035451e0fd91428e0d31d26988dfb4a7f0be6d011371a9e4a80"
+    },
+    {
+      "path": "supabase/functions/account/index.js",
+      "bytes": 13540,
+      "sha256": "aee3364d0724c01fdef39c65bd488c9c4db6d875f40b12f9ed08504234a125ee"
+    },
+    {
+      "path": "supabase/functions/account/index_test.js",
+      "bytes": 15334,
+      "sha256": "af822bce45c74c50b96d4867e1a1d1711d7e03a7f82695ea4d88ac566f0e9112"
+    },
+    {
+      "path": "supabase/functions/account-deletion/core.js",
+      "bytes": 2279,
+      "sha256": "272767869d68c6b691a7b775393c9401f811fd725ad162865ef76d67f8a1bc55"
+    },
+    {
+      "path": "supabase/functions/account-deletion/index.js",
+      "bytes": 70,
+      "sha256": "b69b62285dee9f42da097c6bef4d9214da3ee7913bd44e72ca7ab9f62b6c9d2b"
+    },
+    {
+      "path": "supabase/functions/account-deletion/transport.js",
+      "bytes": 4681,
+      "sha256": "323f5e25feaa3f021bc8f62be1b7a9a47ebb490d0397e489c86e6a479fd13edc"
+    },
+    {
+      "path": "supabase/functions/account-deletion/worker.js",
+      "bytes": 2738,
+      "sha256": "a0c652baadf759172350c6b8f8ec126bf4f379b0c7a4d0d2a9f4bc56b27ab293"
+    },
+    {
+      "path": "supabase/functions/account-deletion-worker/index.js",
+      "bytes": 102,
+      "sha256": "da1175b31a70707fb2fb414993e39adfd7509a22cb66279f74819bbdc23dace0"
+    },
+    {
+      "path": "supabase/functions/assistant/core.js",
+      "bytes": 7471,
+      "sha256": "01946d482fbff0fec28ff7084571237d5baf6999e386a0ff6e9cbb8181c91daa"
+    },
+    {
+      "path": "supabase/functions/assistant/index.js",
+      "bytes": 167,
+      "sha256": "fcae2d9b0a9632d21c4d69a04bf131b18f4776395e09aaf9b167861d103d01f5"
+    },
+    {
+      "path": "supabase/functions/assistant/provider.js",
+      "bytes": 2834,
+      "sha256": "8546d3b116002af68ea6389e504b31958723ed0daf14000d2d7ef9caadc73332"
+    },
+    {
+      "path": "supabase/functions/commerce/apple.js",
+      "bytes": 4090,
+      "sha256": "5f0832d67d042aff8b8dffd1e04aa6b971ffd22d4fd125edeac0880fcd76dabd"
+    },
+    {
+      "path": "supabase/functions/commerce/certificates/AppleRootCA-G2.cer",
+      "bytes": 1430,
+      "sha256": "c2b9b042dd57830e7d117dac55ac8ae19407d38e41d88f3215bc3a890444a050"
+    },
+    {
+      "path": "supabase/functions/commerce/certificates/AppleRootCA-G3.cer",
+      "bytes": 583,
+      "sha256": "63343abfb89a6a03ebb57e9b3f5fa7be7c4f5c756f3017b3a8c488c3653e9179"
+    },
+    {
+      "path": "supabase/functions/commerce/core.js",
+      "bytes": 7406,
+      "sha256": "66df37fca87b0506ec4980248d8a54e67ed41fd03d8983d2b3b6ed2945dc932d"
+    },
+    {
+      "path": "supabase/functions/commerce/deno.json",
+      "bytes": 111,
+      "sha256": "1efe19203c32a232e5f4a6b0713f4cc09a4a559df5271477fcea44a7212a5b29"
+    },
+    {
+      "path": "supabase/functions/commerce/deno.lock",
+      "bytes": 9778,
+      "sha256": "1dfd2c7253dea67031cbde1ae31b5ade1334469f3debc761343eec3a8ee71680"
+    },
+    {
+      "path": "supabase/functions/commerce/index.js",
+      "bytes": 165,
+      "sha256": "0b3efaa237d77bf36b33db933532383771aa40ffd67940b31207bda281a44f64"
+    },
+    {
+      "path": "supabase/functions/commerce/roots.js",
+      "bytes": 3180,
+      "sha256": "9565e3ba0935eb45398d77e8e013d779b4916aa948b1f6e37f604e5f08498f73"
+    },
+    {
+      "path": "supabase/functions/commerce-notifications/deno.json",
+      "bytes": 111,
+      "sha256": "1efe19203c32a232e5f4a6b0713f4cc09a4a559df5271477fcea44a7212a5b29"
+    },
+    {
+      "path": "supabase/functions/commerce-notifications/deno.lock",
+      "bytes": 9778,
+      "sha256": "1dfd2c7253dea67031cbde1ae31b5ade1334469f3debc761343eec3a8ee71680"
+    },
+    {
+      "path": "supabase/functions/commerce-notifications/index.js",
+      "bytes": 204,
+      "sha256": "ee25cc2fbc4bfec392caa15bbc12a5d3d6274d191fc6d4da44490b635d44966b"
+    },
+    {
+      "path": "supabase/functions/community/deletion_regression_test.js",
+      "bytes": 4501,
+      "sha256": "46ccdbe8d3b5b396dfbf2e6dfa0d1be015b6d6115ed161e266837002551a6133"
+    },
+    {
+      "path": "supabase/functions/community/index.js",
+      "bytes": 16599,
+      "sha256": "922bf8035e353a3ac2ebc31cec105cef86839ba3c97be1e7280f032d5ca2f236"
+    },
+    {
+      "path": "supabase/functions/community/index_test.js",
+      "bytes": 9420,
+      "sha256": "8d89b0752047ffd83c2660c885cd2c50e5c0b875056148a3da65d26070ba8a62"
+    },
+    {
+      "path": "supabase/functions/community/integration_test.js",
+      "bytes": 4208,
+      "sha256": "9aa5846818bb59c913277520729c735662ce1f86047b1827c5a2d280dc9308e3"
+    },
+    {
+      "path": "supabase/functions/community/locking_regression_test.js",
+      "bytes": 3297,
+      "sha256": "cc594693006c39e19c6f5f2cf0a5dc1517117da72e05557007bbbe65ba46dc35"
+    },
+    {
+      "path": "supabase/functions/push/core.js",
+      "bytes": 4122,
+      "sha256": "15cbce0b31b601a3730b64ae8904e4af39d8d4fd52acbaf96cf8f242780efb37"
+    },
+    {
+      "path": "supabase/functions/push/index.js",
+      "bytes": 70,
+      "sha256": "b69b62285dee9f42da097c6bef4d9214da3ee7913bd44e72ca7ab9f62b6c9d2b"
+    },
+    {
+      "path": "supabase/functions/push/provider.js",
+      "bytes": 4256,
+      "sha256": "e1fdd9952b7bbb3479ada2c6a600a399abd110dbd822941328314d70726d0af9"
+    },
+    {
+      "path": "supabase/functions/push/transport.js",
+      "bytes": 5032,
+      "sha256": "9f92f997ca30e7d1f1003b8d4828dc68d5ec49be06c25929e3b0de179fb4c701"
+    },
+    {
+      "path": "supabase/functions/push/worker.js",
+      "bytes": 2580,
+      "sha256": "912d58dc836fd0dd13840ac8e6d3c8b8fa067298c59ecb4d050bbd742f7cd2a7"
+    },
+    {
+      "path": "supabase/functions/push-detach/index.js",
+      "bytes": 88,
+      "sha256": "6f1803e44f009b9ea621e0eb65316882eb2dc4d8e3003d92c5b79044760bf553"
+    },
+    {
+      "path": "supabase/functions/push-worker/index.js",
+      "bytes": 76,
+      "sha256": "edb9b88387f88ce8429b0c8b3d96952f81c6d73e0f186f1ba0e5c6c18f178711"
+    },
+    {
+      "path": "supabase/functions/social/index.js",
+      "bytes": 14416,
+      "sha256": "4fe237ecc558c988d61ff6815856f58189c93235ea73752892154adeea585cbc"
+    },
+    {
+      "path": "supabase/functions/social/index.test.js",
+      "bytes": 5751,
+      "sha256": "93881c01c09f9cc7513387c6d2ff0082d0a617d62cd28fd2cc7c04c0c4ba95fd"
+    },
+    {
+      "path": "supabase/functions/social/regression.sql",
+      "bytes": 17811,
+      "sha256": "82b172afa6457f8ba6597e18b50e67c208ba6b47cd3252dffcbd5b30119de558"
+    },
+    {
+      "path": "supabase/functions/support/core.js",
+      "bytes": 5537,
+      "sha256": "e086db87e36625f72b7fc410fc595f939d5866a38151107e27a5b976f1538da0"
+    },
+    {
+      "path": "supabase/functions/support/index.js",
+      "bytes": 70,
+      "sha256": "b69b62285dee9f42da097c6bef4d9214da3ee7913bd44e72ca7ab9f62b6c9d2b"
+    },
+    {
+      "path": "supabase/migrations/20261202091410_account_foundation.sql",
+      "bytes": 5861,
+      "sha256": "2ded133d2238e0ea64b891e45e87c17a9dc1451efe10c7a42bf244b958f9f01f"
+    },
+    {
+      "path": "supabase/migrations/20261202101335_community_media.sql",
+      "bytes": 27962,
+      "sha256": "52ae665a984fe083896509bc7eab9acd152cf2b0eec0f5c03297f10a2bce7b5d"
+    },
+    {
+      "path": "supabase/migrations/20261203030026_social_messages.sql",
+      "bytes": 34778,
+      "sha256": "3ce37fc292fdb812d872d406a157b1c848adcf93df69b7e548d670a4fb8cef00"
+    },
+    {
+      "path": "supabase/migrations/20261203042413_commerce_wallet.sql",
+      "bytes": 10309,
+      "sha256": "93f01a46d3790b06241da0a750860ffd85436a22d3da4e6ebb12ab567f0a47dc"
+    },
+    {
+      "path": "supabase/migrations/20261203052933_ai_assistant.sql",
+      "bytes": 15194,
+      "sha256": "3ef7f21edc70e27adf6f1b13b76a6d34f99cd80630433a08b33d8f4566a14600"
+    },
+    {
+      "path": "supabase/migrations/20261203063655_support_reports.sql",
+      "bytes": 15937,
+      "sha256": "462286f8c38c56aa151e2a294ff9ef689928960449e92e9c3d1a0be808f986f9"
+    },
+    {
+      "path": "supabase/migrations/20261203082036_account_deletion.sql",
+      "bytes": 30492,
+      "sha256": "82be117e9c31002c25ca3f1866358c1a33133d1cec1c06188f81fba072716b50"
+    },
+    {
+      "path": "supabase/migrations/20261203095959_push_notifications.sql",
+      "bytes": 25519,
+      "sha256": "2f997f1776f1bf12719c72726a37c82e7832a220c57ead950f932c0578ddc3e3"
+    },
+    {
+      "path": "supabase/tests/account_deletion_regression.sql",
+      "bytes": 11245,
+      "sha256": "d109a3eeac04964f8cc09b57b99d010f9319461fef6249e114892cc288ea7fc6"
+    },
+    {
+      "path": "supabase/tests/account_deletion_test.js",
+      "bytes": 5819,
+      "sha256": "8f38f35c0ca31ad32dc1c01c5864308623bbdd1428eb3e2900a546f1a0e34b91"
+    },
+    {
+      "path": "supabase/tests/assistant_regression.sql",
+      "bytes": 6932,
+      "sha256": "e68f919ea86ca4d6b88baadf3a30f54da0878397f001d04e6ad51939409a1e8b"
+    },
+    {
+      "path": "supabase/tests/assistant_test.js",
+      "bytes": 9851,
+      "sha256": "7fb00ba020b0009c23b2da4fd6df1bf0215efea6df8e047daeeb3cded45f4f50"
+    },
+    {
+      "path": "supabase/tests/commerce_regression.sql",
+      "bytes": 3990,
+      "sha256": "a036dccb594f9bda4486bd076edac0095b0c9044be582916994d05774bc10f7a"
+    },
+    {
+      "path": "supabase/tests/commerce_test.js",
+      "bytes": 10931,
+      "sha256": "aaddd7beb60dba768ba3ecaaebf72fb82ffb8cde776d46efccd8728e62c8fab0"
+    },
+    {
+      "path": "supabase/tests/push_regression.sql",
+      "bytes": 11455,
+      "sha256": "f8e22ff942be9959c68abb99c5365980f930c1a6b72c74abd1fda02db7891a39"
+    },
+    {
+      "path": "supabase/tests/push_test.js",
+      "bytes": 12086,
+      "sha256": "43e77fbe7f8e6ba1d55afc6dddf0c029b333ca106a13f87573617daf44278c11"
+    },
+    {
+      "path": "supabase/tests/support_regression.sql",
+      "bytes": 22607,
+      "sha256": "36d9f0f3a0624e1eb555e546a89cc0e57ad99383642ade6230a599d12d143b45"
+    },
+    {
+      "path": "supabase/tests/support_test.js",
+      "bytes": 2731,
+      "sha256": "b5b282c438ced38acee1dd287890354405819eb4aed2430afd74ac1827ae95b7"
+    }
+  ]
+}

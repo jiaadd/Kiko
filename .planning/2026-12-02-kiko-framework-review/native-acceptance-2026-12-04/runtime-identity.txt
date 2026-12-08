@@ -1,0 +1,2 @@
+Final native UI process PID 46895, sampled after tests04 and relaunch. Business runtime UUID verified; this sample does not claim test-bundle runtime loading.
+       0x103b1c000 -        0x103ecfacf +Kiko.debug.dylib (0) <E1C3F5F7-CA8E-3523-A7F0-46433C6208B8> /Users/*/Library/Developer/CoreSimulator/Devices/BD60EEAC-9AD4-4E40-B5B3-EDF4DB996891/data/Containers/Bundle/Application/D7721449-2CC9-401C-9F92-69252BC57FBD/Kiko.app/Kiko.debug.dylib

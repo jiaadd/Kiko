@@ -1,0 +1,46 @@
+[
+  {
+    "path": "Kiko/Core/AccountStore.swift",
+    "sha256": "15fe8810281dbd65b15d0707d6a592a5998bf34fa8130399d34a2a3657bcef88"
+  },
+  {
+    "path": "Kiko/Features/Account/LoginViewController.swift",
+    "sha256": "e31e9eedc39fa3c767e3a3321e6ce2217e236a1b72b44b6cbe2cb610431d4083"
+  },
+  {
+    "path": "Kiko/App/AppCoordinator.swift",
+    "sha256": "ee6976d9be70af7aef9f955a7d80cdc962ea80937cf9a9e686e2f2eaf933aa86"
+  },
+  {
+    "path": "KikoTests/AccountStoreTests.swift",
+    "sha256": "94497272822da3bed584d785b1518ccfe7dce210e40dadf654a713f6d17a59f0"
+  },
+  {
+    "path": "Kiko/Resources/Legal/terms.html",
+    "sha256": "1fd01c8b49c74f17800e01cf9092eacbb3d59b91eeafa75e1912ca872f58d472"
+  },
+  {
+    "path": "Kiko/Resources/Legal/privacy.html",
+    "sha256": "94fb43a1db519572c950070520e96d1c9476793b03385b9421044b4c317415e8"
+  },
+  {
+    "path": "supabase/functions/privacy/documents.js",
+    "sha256": "e9af912fb79b1b52685264cf3884be37e5eef365da8df414635ca2d6f06ea456"
+  },
+  {
+    "path": "supabase/functions/privacy/index.js",
+    "sha256": "b035c45cdcb7cba311470c5d5af6b624089fb3a2de3197bcbfd7ddaa2c5e1b85"
+  },
+  {
+    "path": "supabase/functions/privacy/core.js",
+    "sha256": "070496768d4be91bec67aecab517a6d59633a1bf3f2b40db7d7fa6337fda10d3"
+  },
+  {
+    "path": "supabase/functions/privacy/support.js",
+    "sha256": "f85b1eaeff97dd3ec8272c4bce07dd3a0af52f80bdb0aefd7ef7b25e2504c1af"
+  },
+  {
+    "path": "Kiko.xcodeproj/project.pbxproj",
+    "sha256": "03461e6aa2ea45bf424c2bff92f0353fb8413638c20f05ab57e50da039973407"
+  }
+]

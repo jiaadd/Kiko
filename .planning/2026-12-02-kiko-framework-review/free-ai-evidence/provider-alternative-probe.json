@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-04",
+  "calls": [
+    {
+      "model": "Qwen/Qwen3.5-4B",
+      "url": "https://api.siliconflow.cn/v1/chat/completions",
+      "status": 200
+    }
+  ],
+  "elapsed_ms": 10186,
+  "result": {
+    "ok": true,
+    "answer": "Hello! Here is a relaxed two-day Kyoto itinerary.\n\nDay 1: Start with **Kiyomizu-dera** (Kiyomizudera Temple). Explore the surrounding Kamo River gorge for lunch. Afterward, wander into the artisan district in **Sannenzaka** to browse shops at **Dotonbori** stalls (note: Dotonbori is Osaka; visit Kiyomizu-dera Artisan Village instead in Kyoto). Head to **Arashiyama** in the afternoon for bamboo groves and the Monkey Park. Reserve accommodation nearby with morning departure.\n\nDay 2: Visit **Ginkaku-ji** (Silver Pavilion) for serene gardening views. Continue to **Ryoan-ji** for its famous stone garden. For dinner, enjoy traditional kaiseki in **Gion**, noting it is a separate district from the night performances.\n\nEnsure you verify opening hours and visa requirements officially. Enjoy your trip!"
+  },
+  "synthetic_input": true,
+  "manual_comparison_only": true,
+  "application_model_unchanged": true,
+  "secret_persisted": false
+}

@@ -1,0 +1,48 @@
+import XCTest
+final class KikoInboxAcceptanceUITests: XCTestCase {
+ let app = XCUIApplication(bundleIdentifier: "com.kiko.app")
+ override func setUp() { continueAfterFailure = false }
+ func wait(_ element: XCUIElement, _ timeout: TimeInterval = 30) { XCTAssertTrue(element.waitForExistence(timeout: timeout), element.description) }
+ func shot(_ name: String) { let a = XCTAttachment(screenshot: app.screenshot()); a.name = name; a.lifetime = .keepAlways; add(a) }
+ func peer(_ action: String, _ fields: [String: Any] = [:]) async throws -> [String: Any] {
+  let e = ProcessInfo.processInfo.environment
+  var r = URLRequest(url: URL(string: "https://dmbxaalmrqnypjprlwbx.supabase.co/functions/v1/social")!); r.httpMethod = "POST"
+  r.setValue(e["KIKO_PUBLIC_KEY"]!, forHTTPHeaderField: "apikey"); r.setValue("Bearer " + e["KIKO_PEER_TOKEN"]!, forHTTPHeaderField: "Authorization"); r.setValue("application/json", forHTTPHeaderField: "Content-Type")
+  r.httpBody = try JSONSerialization.data(withJSONObject: fields.merging(["action": action]) { _, b in b })
+  let (d, response) = try await URLSession.shared.data(for: r); XCTAssertEqual((response as? HTTPURLResponse)?.statusCode, 200)
+  return try JSONSerialization.jsonObject(with: d) as! [String: Any]
+ }
+ @MainActor func testRepeatedConversationBackKeepsInboxAndUpdatesLatestMessage() async throws {
+  app.launch()
+  if !app.buttons["kiko.tab.1"].waitForExistence(timeout: 4) {
+  if app.buttons["Next"].waitForExistence(timeout: 8) { app.buttons["Next"].tap(); app.buttons["Next"].tap(); app.buttons["Get Start"].tap() }
+  wait(app.buttons["Log In"]); app.buttons["Log In"].tap()
+  let e = ProcessInfo.processInfo.environment
+  wait(app.textFields["Email address"]); app.textFields["Email address"].tap(); app.textFields["Email address"].typeText(e["KIKO_QA_EMAIL"]!)
+  app.secureTextFields["Password"].tap(); app.secureTextFields["Password"].typeText(e["KIKO_QA_PASSWORD"]!); app.buttons["Continue"].tap()
+  }
+  wait(app.buttons["kiko.tab.1"], 40); app.buttons["kiko.tab.1"].tap(); app.buttons["Chats"].tap()
+  wait(app.staticTexts["Inbox QA Partner"]); shot("01-inbox-before-return")
+  let e = ProcessInfo.processInfo.environment
+  let marker = String(UUID().uuidString.prefix(6))
+  let y = app.tables.cells.firstMatch.frame.minY
+  var timings: [Double] = []
+  for i in 0..<5 {
+   app.staticTexts["Inbox QA Partner"].tap(); wait(app.textViews["Message"])
+   let text = "Inbox \(marker) return latest message \(i)"
+   _ = try await peer("send_message", ["conversation_id": e["KIKO_CONVERSATION"]!, "id": UUID().uuidString, "body": text])
+   wait(app.staticTexts[text])
+   let start = Date(); app.buttons["Back"].tap(); wait(app.buttons["Chats"], 5); wait(app.staticTexts["Inbox QA Partner"], 5)
+   timings.append(Date().timeIntervalSince(start))
+   XCTAssertFalse(app.tables.activityIndicators.firstMatch.exists, "Returning must not start an inbox footer spinner")
+   wait(app.staticTexts[text], 20)
+   XCTAssertEqual(app.tables.cells.firstMatch.frame.minY, y, accuracy: 2)
+   XCTAssertEqual(app.tables.cells.count, 1, "One friend must produce one conversation row")
+   if i == 0 || i == 4 { shot("02-inbox-return-\(i)") }
+  }
+  app.buttons["Notification"].tap(); app.buttons["All"].tap(); wait(app.staticTexts["Inbox QA Partner"])
+  app.terminate(); app.launch(); wait(app.buttons["kiko.tab.1"]); app.buttons["kiko.tab.1"].tap(); app.buttons["Chats"].tap(); wait(app.staticTexts["Inbox \(marker) return latest message 4"])
+  shot("03-inbox-relaunch-fresh-data")
+  let a = XCTAttachment(string: "XCUITest back tap to visible list (automation overhead included): \(timings)"); a.name = "back-navigation-timings"; a.lifetime = .keepAlways; add(a)
+ }
+}

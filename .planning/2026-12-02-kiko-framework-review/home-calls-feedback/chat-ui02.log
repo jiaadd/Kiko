@@ -1,0 +1,334 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -xctestrun /tmp/kiko-chat-ui-dd/Build/Products/KikoFeedbackAcceptance-private.xctestrun -destination "platform=iOS Simulator,id=98E0F23F-8448-48A6-AD45-C65F8702E033" -parallel-testing-enabled NO -resultBundlePath /tmp/kiko-chat-ui-private/chat-ui02.xcresult test-without-building
+
+2026-12-08 14:19:17.029 xcodebuild[57953:685311] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+Writing result bundle at path:
+	/tmp/kiko-chat-ui-private/chat-ui02.xcresult
+
+2026-12-08 14:19:17.040 xcodebuild[57953:685311] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-08 14:19:17.319 xcodebuild[57953:685311] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-08 14:19:19.760093+0800 KikoFeedbackUITests-Runner[57963:685640] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'All tests' started at 2026-12-08 14:19:24.668.
+Test Suite 'KikoFeedbackUITests.xctest' started at 2026-12-08 14:19:24.669.
+Test Suite 'KikoFeedbackAcceptanceUITests' started at 2026-12-08 14:19:24.670.
+Test Case '-[KikoFeedbackUITests.KikoFeedbackAcceptanceUITests testChatInteractionsRealtimeDraftAndCalls]' started.
+    t =     0.00s Start Test at 2026-12-08 14:19:24.672
+    t =     0.82s Set Up
+    t =     0.82s Open com.kiko.app
+    t =     0.82s     Launch com.kiko.app
+    t =     2.79s         Setting up automation session
+    t =     4.77s         Wait for com.kiko.app to idle
+    t =     6.44s Waiting 8.0s for "Next" Button to exist
+    t =     7.48s     Checking `Expect predicate `existsNoRetry == 1` for object "Next" Button`
+    t =     7.49s         Checking existence of `"Next" Button`
+    t =     7.55s Tap "Next" Button
+    t =     7.55s     Wait for com.kiko.app to idle
+    t =     7.56s     Find the "Next" Button
+    t =     7.58s     Check for interrupting elements affecting "Next" Button
+    t =     7.62s     Synthesize event
+    t =     8.04s     Wait for com.kiko.app to idle
+    t =     8.05s Tap "Next" Button
+    t =     8.05s     Wait for com.kiko.app to idle
+    t =     8.06s     Find the "Next" Button
+    t =     8.08s     Check for interrupting elements affecting "Next" Button
+    t =     8.12s     Synthesize event
+    t =     8.43s     Wait for com.kiko.app to idle
+    t =     8.44s Tap "Get Start" Button
+    t =     8.44s     Wait for com.kiko.app to idle
+    t =     8.45s     Find the "Get Start" Button
+    t =     8.47s     Check for interrupting elements affecting "Get Start" Button
+    t =     8.51s     Synthesize event
+    t =     8.81s     Wait for com.kiko.app to idle
+    t =     8.81s Waiting 30.0s for "Log In" Button to exist
+    t =     9.83s     Checking `Expect predicate `existsNoRetry == 1` for object "Log In" Button`
+    t =     9.83s         Checking existence of `"Log In" Button`
+    t =     9.86s Tap "Log In" Button
+    t =     9.86s     Wait for com.kiko.app to idle
+    t =     9.87s     Find the "Log In" Button
+    t =     9.90s     Check for interrupting elements affecting "Log In" Button
+    t =     9.94s     Synthesize event
+    t =    10.24s     Wait for com.kiko.app to idle
+    t =    10.66s Waiting 30.0s for "Email address" TextField to exist
+    t =    11.72s     Checking `Expect predicate `existsNoRetry == 1` for object "Email address" TextField`
+    t =    11.72s         Checking existence of `"Email address" TextField`
+    t =    11.77s Tap "Email address" TextField
+    t =    11.77s     Wait for com.kiko.app to idle
+    t =    11.77s     Find the "Email address" TextField
+    t =    11.80s     Check for interrupting elements affecting "Email address" TextField
+    t =    11.83s     Synthesize event
+    t =    12.13s     Wait for com.kiko.app to idle
+    t =    13.53s Type 'kiko-chat-qa-a-c15...' into "Email address" TextField
+    t =    13.53s     Wait for com.kiko.app to idle
+    t =    13.87s     Find the "Email address" TextField
+    t =    13.98s     Check for interrupting elements affecting "Email address" TextField
+    t =    14.03s     Synthesize event
+    t =    14.87s     Wait for com.kiko.app to idle
+    t =    15.33s Tap "Password" SecureTextField
+    t =    15.33s     Wait for com.kiko.app to idle
+    t =    15.34s     Find the "Password" SecureTextField
+    t =    15.42s     Check for interrupting elements affecting "Password" SecureTextField
+    t =    15.49s     Synthesize event
+    t =    15.81s     Wait for com.kiko.app to idle
+    t =    16.09s Type '<redacted>O...' into "Password" SecureTextField
+    t =    16.09s     Wait for com.kiko.app to idle
+    t =    16.49s     Find the "Password" SecureTextField
+    t =    16.57s     Check for interrupting elements affecting "Password" SecureTextField
+    t =    16.65s     Synthesize event
+    t =    17.31s     Wait for com.kiko.app to idle
+    t =    17.31s Tap "Continue" Button
+    t =    17.31s     Wait for com.kiko.app to idle
+    t =    17.32s     Find the "Continue" Button
+    t =    17.38s     Check for interrupting elements affecting "Continue" Button
+    t =    17.44s     Synthesize event
+    t =    17.46s         Scroll element to visible
+    t =    17.46s         Find the "Continue" Button
+    t =    17.53s         Computed hit point {201, 420.33333333333326} after scrolling to visible
+    t =    17.82s     Wait for com.kiko.app to idle
+    t =    18.08s Waiting 40.0s for "kiko.tab.1" Button to exist
+    t =    19.10s     Checking `Expect predicate `existsNoRetry == 1` for object "kiko.tab.1" Button`
+    t =    19.10s         Checking existence of `"kiko.tab.1" Button`
+    t =    19.13s         Capturing element debug description
+    t =    20.09s     Checking `Expect predicate `existsNoRetry == 1` for object "kiko.tab.1" Button`
+    t =    20.09s         Checking existence of `"kiko.tab.1" Button`
+    t =    20.11s         Capturing element debug description
+    t =    21.08s     Checking `Expect predicate `existsNoRetry == 1` for object "kiko.tab.1" Button`
+    t =    21.08s         Checking existence of `"kiko.tab.1" Button`
+    t =    21.13s Tap "kiko.tab.1" Button
+    t =    21.13s     Wait for com.kiko.app to idle
+    t =    21.14s     Find the "kiko.tab.1" Button
+    t =    21.19s     Check for interrupting elements affecting "kiko.tab.1" Button
+    t =    21.25s     Synthesize event
+    t =    21.55s     Wait for com.kiko.app to idle
+    t =    22.42s Tap "Chats" Button
+    t =    22.42s     Wait for com.kiko.app to idle
+    t =    22.45s     Find the "Chats" Button
+    t =    22.52s     Check for interrupting elements affecting "Chats" Button
+    t =    22.59s     Synthesize event
+    t =    22.91s     Wait for com.kiko.app to idle
+    t =    22.93s Waiting 30.0s for Cell (First Match) to exist
+    t =    23.99s     Checking `Expect predicate `existsNoRetry == 1` for object Cell (First Match)`
+    t =    23.99s         Checking existence of `Cell (First Match)`
+    t =    24.06s Tap Cell (First Match)
+    t =    24.06s     Wait for com.kiko.app to idle
+    t =    24.07s     Find the Cell (First Match)
+    t =    24.14s     Check for interrupting elements affecting Cell
+    t =    24.18s     Synthesize event
+    t =    24.49s     Wait for com.kiko.app to idle
+    t =    24.91s Waiting 30.0s for "Message" TextView to exist
+    t =    25.97s     Checking `Expect predicate `existsNoRetry == 1` for object "Message" TextView`
+    t =    25.97s         Checking existence of `"Message" TextView`
+    t =    26.02s Waiting 30.0s for "Tap and scroll without clearing history" StaticText to exist
+    t =    27.08s     Checking `Expect predicate `existsNoRetry == 1` for object "Tap and scroll without clearing history" StaticText`
+    t =    27.08s         Checking existence of `"Tap and scroll without clearing history" StaticText`
+    t =    27.12s Tap "Message" TextView
+    t =    27.12s     Wait for com.kiko.app to idle
+    t =    27.13s     Find the "Message" TextView
+    t =    27.17s     Check for interrupting elements affecting "Message" TextView
+    t =    27.21s     Synthesize event
+    t =    27.54s     Wait for com.kiko.app to idle
+    t =    27.75s Type 'Draft survives rea...' into "Message" TextView
+    t =    27.75s     Wait for com.kiko.app to idle
+    t =    28.02s     Find the "Message" TextView
+    t =    28.15s     Check for interrupting elements affecting "Message" TextView
+    t =    28.23s     Synthesize event
+    t =    28.81s     Wait for com.kiko.app to idle
+2026-12-08 14:19:53.627261+0800 KikoFeedbackUITests-Runner[57963:685727] [connection] nw_socket_set_connection_idle [C1.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-08 14:19:53.932596+0800 KikoFeedbackUITests-Runner[57963:685733] [connection] nw_socket_set_connection_idle [C1.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+    t =    29.27s Waiting 30.0s for "Realtime incoming without page reset" StaticText to exist
+    t =    30.33s     Checking `Expect predicate `existsNoRetry == 1` for object "Realtime incoming without page reset" StaticText`
+    t =    30.33s         Checking existence of `"Realtime incoming without page reset" StaticText`
+    t =    30.43s Find the "Message" TextView
+    t =    30.52s Checking existence of `Keyboard (First Match)`
+    t =    30.55s Find the "Realtime incoming without page reset" StaticText
+2026-12-08 14:19:55.345418+0800 KikoFeedbackUITests-Runner[57963:685730] [connection] nw_socket_set_connection_idle [C1.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-08 14:19:55.650003+0800 KikoFeedbackUITests-Runner[57963:685730] [connection] nw_socket_set_connection_idle [C1.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-08 14:19:55.653023+0800 KikoFeedbackUITests-Runner[57963:685727] [connection] nw_socket_set_connection_idle [C1.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-08 14:19:55.949663+0800 KikoFeedbackUITests-Runner[57963:685730] [connection] nw_socket_set_connection_idle [C1.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+    t =    33.31s Find the "Realtime incoming without page reset" StaticText
+    t =    33.41s Find the "Message" TextView
+    t =    33.50s Get number of matches for: Descendants matching type Cell
+    t =    33.58s Checking existence of `"Loading…" StaticText`
+    t =    33.68s Find the Target Application 'com.kiko.app'
+    t =    33.97s Added attachment named '11-chat-read-realtime-kept-draft-and-position'
+    t =    33.98s Tap "Realtime incoming without page reset" StaticText
+    t =    33.98s     Wait for com.kiko.app to idle
+    t =    33.99s     Find the "Realtime incoming without page reset" StaticText
+    t =    34.07s     Check for interrupting elements affecting "Realtime incoming without page reset" StaticText
+    t =    34.14s     Synthesize event
+    t =    34.44s     Wait for com.kiko.app to idle
+    t =    34.45s Tap "Message" TextView
+    t =    34.45s     Wait for com.kiko.app to idle
+    t =    34.46s     Find the "Message" TextView
+    t =    34.56s     Check for interrupting elements affecting "Message" TextView
+    t =    34.64s     Synthesize event
+    t =    34.96s     Wait for com.kiko.app to idle
+    t =    35.01s Type ' and still sends' into "Message" TextView
+    t =    35.01s     Wait for com.kiko.app to idle
+    t =    35.01s     Find the "Message" TextView
+    t =    35.27s     Check for interrupting elements affecting "Message" TextView
+    t =    35.38s     Synthesize event
+    t =    35.87s     Wait for com.kiko.app to idle
+    t =    35.89s Tap "Send message" Button
+    t =    35.89s     Wait for com.kiko.app to idle
+    t =    35.89s     Find the "Send message" Button
+    t =    36.00s     Check for interrupting elements affecting "Send message" Button
+    t =    36.07s     Synthesize event
+    t =    36.37s     Wait for com.kiko.app to idle
+    t =    36.71s Waiting 30.0s for "Draft survives realtime and still sends" StaticText to exist
+    t =    37.74s     Checking `Expect predicate `existsNoRetry == 1` for object "Draft survives realtime and still sends" StaticText`
+    t =    37.74s         Checking existence of `"Draft survives realtime and still sends" StaticText`
+    t =    37.85s Find the Target Application 'com.kiko.app'
+    t =    38.15s Added attachment named '12-chat-send-after-interactions'
+2026-12-08 14:20:02.825847+0800 KikoFeedbackUITests-Runner[57963:685733] [connection] nw_socket_set_connection_idle [C1.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-08 14:20:03.712719+0800 KikoFeedbackUITests-Runner[57963:685727] [connection] nw_socket_set_connection_idle [C1.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+    t =    39.04s Tap "Audio call" Button
+    t =    39.04s     Wait for com.kiko.app to idle
+    t =    39.05s     Find the "Audio call" Button
+    t =    39.15s     Check for interrupting elements affecting "Audio call" Button
+    t =    39.23s     Synthesize event
+    t =    39.54s     Wait for com.kiko.app to idle
+    t =    39.87s Checking existence of `Alert (First Match)`
+    t =    40.21s Checking existence of `Alert (First Match)`
+    t =    40.36s Checking existence of `"Allow" Button`
+    t =    40.46s Checking existence of `"OK" Button`
+    t =    40.52s Checking existence of `"允许" Button`
+    t =    40.59s Tap "允许" Button
+    t =    40.59s     Wait for com.apple.springboard to idle
+    t =    40.60s     Find the "允许" Button
+    t =    40.65s     Check for interrupting elements affecting "允许" Button
+    t =    40.77s     Synthesize event
+    t =    41.07s     Wait for com.apple.springboard to idle
+    t =    41.32s Checking existence of `"End call" Button`
+    t =    41.47s Tap Target Application 'com.kiko.app'
+    t =    41.47s     Wait for com.kiko.app to idle
+    t =    41.99s     Find the Target Application 'com.kiko.app'
+    t =    42.03s     Check for interrupting elements affecting "Kiko" Application
+    t =    42.07s     Synthesize event
+    t =    42.38s     Wait for com.kiko.app to idle
+    t =    42.96s Checking existence of `Alert (First Match)`
+    t =    43.00s Checking existence of `Alert (First Match)`
+    t =    43.11s Checking existence of `"End call" Button`
+    t =    43.13s Waiting 30.0s for "End call" Button to exist
+    t =    44.18s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    44.18s         Checking existence of `"End call" Button`
+    t =    44.20s Tap "End call" Button
+    t =    44.20s     Wait for com.kiko.app to idle
+    t =    44.21s     Find the "End call" Button
+    t =    44.23s     Check for interrupting elements affecting "End call" Button
+    t =    44.27s     Synthesize event
+    t =    44.58s     Wait for com.kiko.app to idle
+    t =    44.95s Waiting 30.0s for "Outgoing voice call · Canceled" StaticText to exist
+    t =    45.99s     Checking `Expect predicate `existsNoRetry == 1` for object "Outgoing voice call · Canceled" StaticText`
+    t =    45.99s         Checking existence of `"Outgoing voice call · Canceled" StaticText`
+    t =    46.03s Tap "Video call" Button
+    t =    46.03s     Wait for com.kiko.app to idle
+    t =    46.04s     Find the "Video call" Button
+    t =    46.09s     Check for interrupting elements affecting "Video call" Button
+    t =    46.13s     Synthesize event
+    t =    46.44s     Wait for com.kiko.app to idle
+    t =    46.71s Checking existence of `Alert (First Match)`
+    t =    46.82s Checking existence of `Alert (First Match)`
+    t =    46.86s Checking existence of `"Allow" Button`
+    t =    46.93s Checking existence of `"OK" Button`
+    t =    46.98s Checking existence of `"允许" Button`
+    t =    47.06s Tap "允许" Button
+    t =    47.06s     Wait for com.apple.springboard to idle
+    t =    47.07s     Find the "允许" Button
+    t =    47.12s     Check for interrupting elements affecting "允许" Button
+    t =    47.21s     Synthesize event
+    t =    47.51s     Wait for com.apple.springboard to idle
+    t =    47.75s Checking existence of `"End call" Button`
+    t =    47.81s Tap Target Application 'com.kiko.app'
+    t =    47.81s     Wait for com.kiko.app to idle
+    t =    47.94s     Find the Target Application 'com.kiko.app'
+    t =    47.98s     Check for interrupting elements affecting "Kiko" Application
+    t =    48.02s     Synthesize event
+    t =    48.34s     Wait for com.kiko.app to idle
+    t =    48.35s Checking existence of `Alert (First Match)`
+    t =    48.42s Checking existence of `Alert (First Match)`
+    t =    48.55s Checking existence of `"End call" Button`
+    t =    48.60s Tap Target Application 'com.kiko.app'
+    t =    48.60s     Wait for com.kiko.app to idle
+    t =    48.68s     Find the Target Application 'com.kiko.app'
+    t =    48.71s     Check for interrupting elements affecting "Kiko" Application
+    t =    48.76s     Synthesize event
+    t =    49.06s     Wait for com.kiko.app to idle
+    t =    49.07s Checking existence of `Alert (First Match)`
+    t =    49.14s Checking existence of `Alert (First Match)`
+    t =    49.26s Checking existence of `"End call" Button`
+    t =    49.31s Tap Target Application 'com.kiko.app'
+    t =    49.31s     Wait for com.kiko.app to idle
+    t =    49.38s     Find the Target Application 'com.kiko.app'
+    t =    49.42s     Check for interrupting elements affecting "Kiko" Application
+    t =    49.46s     Synthesize event
+    t =    49.76s     Wait for com.kiko.app to idle
+    t =    50.12s Checking existence of `Alert (First Match)`
+    t =    50.19s Checking existence of `Alert (First Match)`
+    t =    50.30s Checking existence of `"End call" Button`
+    t =    50.32s Waiting 30.0s for "End call" Button to exist
+    t =    51.37s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    51.37s         Checking existence of `"End call" Button`
+    t =    51.39s Tap "End call" Button
+    t =    51.40s     Wait for com.kiko.app to idle
+    t =    51.40s     Find the "End call" Button
+    t =    51.43s     Check for interrupting elements affecting "End call" Button
+    t =    51.46s     Synthesize event
+    t =    51.77s     Wait for com.kiko.app to idle
+    t =    52.14s Waiting 30.0s for "Outgoing video call · Canceled" StaticText to exist
+    t =    53.18s     Checking `Expect predicate `existsNoRetry == 1` for object "Outgoing video call · Canceled" StaticText`
+    t =    53.18s         Checking existence of `"Outgoing video call · Canceled" StaticText`
+    t =    53.23s Find the Target Application 'com.kiko.app'
+    t =    53.47s Added attachment named '13-chat-calls-after-soft-refresh'
+    t =    53.48s Terminate com.kiko.app:57977
+    t =    54.57s Open com.kiko.app
+    t =    54.57s     Launch com.kiko.app
+    t =    54.79s         Setting up automation session
+    t =    56.15s         Wait for com.kiko.app to idle
+    t =    57.51s Waiting 30.0s for "kiko.tab.1" Button to exist
+    t =    58.53s     Checking `Expect predicate `existsNoRetry == 1` for object "kiko.tab.1" Button`
+    t =    58.54s         Checking existence of `"kiko.tab.1" Button`
+    t =    58.61s Tap "kiko.tab.1" Button
+    t =    58.61s     Wait for com.kiko.app to idle
+    t =    58.62s     Find the "kiko.tab.1" Button
+    t =    58.66s     Check for interrupting elements affecting "kiko.tab.1" Button
+    t =    58.70s     Synthesize event
+    t =    59.00s     Wait for com.kiko.app to idle
+    t =    59.78s Tap "Chats" Button
+    t =    59.78s     Wait for com.kiko.app to idle
+    t =    59.79s     Find the "Chats" Button
+    t =    59.84s     Check for interrupting elements affecting "Chats" Button
+    t =    59.88s     Synthesize event
+    t =    60.21s     Wait for com.kiko.app to idle
+    t =    60.21s Waiting 30.0s for Cell (First Match) to exist
+    t =    61.25s     Checking `Expect predicate `existsNoRetry == 1` for object Cell (First Match)`
+    t =    61.25s         Checking existence of `Cell (First Match)`
+    t =    61.32s Tap Cell (First Match)
+    t =    61.32s     Wait for com.kiko.app to idle
+    t =    61.32s     Find the Cell (First Match)
+    t =    61.36s     Check for interrupting elements affecting Cell
+    t =    61.40s     Synthesize event
+    t =    61.71s     Wait for com.kiko.app to idle
+    t =    62.11s Waiting 30.0s for "Outgoing video call · Canceled" StaticText to exist
+    t =    63.13s     Checking `Expect predicate `existsNoRetry == 1` for object "Outgoing video call · Canceled" StaticText`
+    t =    63.13s         Checking existence of `"Outgoing video call · Canceled" StaticText`
+    t =    63.21s Find the Target Application 'com.kiko.app'
+    t =    63.47s Added attachment named '14-chat-history-reopened'
+    t =    63.47s Tear Down
+Test Case '-[KikoFeedbackUITests.KikoFeedbackAcceptanceUITests testChatInteractionsRealtimeDraftAndCalls]' passed (63.932 seconds).
+Test Suite 'KikoFeedbackAcceptanceUITests' passed at 2026-12-08 14:20:28.604.
+	 Executed 1 test, with 0 failures (0 unexpected) in 63.932 (63.935) seconds
+Test Suite 'KikoFeedbackUITests.xctest' passed at 2026-12-08 14:20:28.606.
+	 Executed 1 test, with 0 failures (0 unexpected) in 63.932 (63.936) seconds
+Test Suite 'All tests' passed at 2026-12-08 14:20:28.607.
+	 Executed 1 test, with 0 failures (0 unexpected) in 63.932 (63.938) seconds
+2026-12-08 14:20:29.002 xcodebuild[57953:685311] [MT] IDETestOperationsObserverDebug: 71.586 elapsed -- Testing started completed.
+2026-12-08 14:20:29.002 xcodebuild[57953:685311] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-08 14:20:29.002 xcodebuild[57953:685311] [MT] IDETestOperationsObserverDebug: 71.586 sec, +71.586 sec -- end
+
+Test session results, code coverage, and logs:
+	/tmp/kiko-chat-ui-private/chat-ui02.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

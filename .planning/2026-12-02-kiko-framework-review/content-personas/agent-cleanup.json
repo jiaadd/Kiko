@@ -1,0 +1,9 @@
+{
+  "localAgentSessionsRevoked": 2,
+  "statuses": [
+    204,
+    204
+  ],
+  "ownedContentSessionsUntouched": true,
+  "accountsRetained": true
+}

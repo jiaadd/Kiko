@@ -1,0 +1,416 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -xctestrun /tmp/kiko-runtime-dec08-dd/Build/Products/KikoLiveAcceptance-private.xctestrun -destination "platform=iOS Simulator,id=3419437A-FE5C-44A4-8204-CA2D2C6D87DC" -parallel-testing-enabled NO -resultBundlePath /tmp/kiko-live-ui02.xcresult test-without-building
+
+2026-12-08 11:57:36.159 xcodebuild[36966:348788] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+Writing result bundle at path:
+	/tmp/kiko-live-ui02.xcresult
+
+2026-12-08 11:57:36.171 xcodebuild[36966:348788] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-08 11:57:36.537 xcodebuild[36966:348788] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-08 11:57:39.178002+0800 KikoLiveUITests-Runner[36981:349105] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'All tests' started at 2026-12-08 11:57:40.271.
+Test Suite 'KikoLiveUITests.xctest' started at 2026-12-08 11:57:40.272.
+Test Suite 'KikoLiveAcceptanceUITests' started at 2026-12-08 11:57:40.273.
+Test Case '-[KikoLiveUITests.KikoLiveAcceptanceUITests test01FreshRegistrationChatPermissionsRemarkAndBlacklist]' started.
+    t =     0.00s Start Test at 2026-12-08 11:57:40.275
+    t =     0.12s Set Up
+    t =     0.12s Open com.kiko.app
+    t =     0.12s     Launch com.kiko.app
+    t =     1.96s         Setting up automation session
+    t =     3.35s         Wait for com.kiko.app to idle
+    t =     4.99s Waiting 20.0s for "Next" Button to exist
+    t =     6.02s     Checking `Expect predicate `existsNoRetry == 1` for object "Next" Button`
+    t =     6.02s         Checking existence of `"Next" Button`
+    t =     6.35s Added attachment named '01-onboarding'
+    t =     6.36s Waiting 2.0s for "Next" Button to exist
+    t =     7.39s     Checking `Expect predicate `existsNoRetry == 1` for object "Next" Button`
+    t =     7.40s         Checking existence of `"Next" Button`
+    t =     7.42s Tap "Next" Button
+    t =     7.42s     Wait for com.kiko.app to idle
+    t =     7.43s     Find the "Next" Button
+    t =     7.45s     Check for interrupting elements affecting "Next" Button
+    t =     7.48s     Synthesize event
+    t =     7.79s     Wait for com.kiko.app to idle
+    t =     7.80s Waiting 2.0s for "Next" Button to exist
+    t =     8.81s     Checking `Expect predicate `existsNoRetry == 1` for object "Next" Button`
+    t =     8.81s         Checking existence of `"Next" Button`
+    t =     8.84s Tap "Next" Button
+    t =     8.84s     Wait for com.kiko.app to idle
+    t =     8.84s     Find the "Next" Button
+    t =     8.86s     Check for interrupting elements affecting "Next" Button
+    t =     8.89s     Synthesize event
+    t =     9.19s     Wait for com.kiko.app to idle
+    t =     9.20s Waiting 2.0s for "Next" Button to exist
+    t =    10.21s     Checking `Expect predicate `existsNoRetry == 1` for object "Next" Button`
+    t =    10.21s         Checking existence of `"Next" Button`
+    t =    10.23s         Capturing element debug description
+    t =    11.20s     Checking `Expect predicate `existsNoRetry == 1` for object "Next" Button`
+    t =    11.20s         Checking existence of `"Next" Button`
+    t =    11.22s         Capturing element debug description
+    t =    11.23s     Checking existence of `"Next" Button`
+    t =    11.24s Collecting debug information to assist test failure triage
+    t =    11.24s     Requesting snapshot of accessibility hierarchy for app with pid 36987
+    t =    11.27s Checking existence of `"Get Start" Button`
+    t =    11.29s Tap "Get Start" Button
+    t =    11.29s     Wait for com.kiko.app to idle
+    t =    11.30s     Find the "Get Start" Button
+    t =    11.32s     Check for interrupting elements affecting "Get Start" Button
+    t =    11.34s     Synthesize event
+    t =    11.65s     Wait for com.kiko.app to idle
+    t =    11.66s Waiting 20.0s for "Log In" Button to exist
+    t =    12.68s     Checking `Expect predicate `existsNoRetry == 1` for object "Log In" Button`
+    t =    12.68s         Checking existence of `"Log In" Button`
+    t =    12.99s Added attachment named '02-welcome'
+    t =    12.99s Tap "User agreement" Button
+    t =    12.99s     Wait for com.kiko.app to idle
+    t =    13.00s     Find the "User agreement" Button
+    t =    13.03s     Check for interrupting elements affecting "User agreement" Button
+    t =    13.06s     Synthesize event
+    t =    13.36s     Wait for com.kiko.app to idle
+    t =    13.39s Waiting 20.0s for "Close" Button to exist
+    t =    14.40s     Checking `Expect predicate `existsNoRetry == 1` for object "Close" Button`
+    t =    14.40s         Checking existence of `"Close" Button`
+    t =    14.77s Added attachment named '03-terms'
+    t =    14.77s Tap "Close" Button
+    t =    14.78s     Wait for com.kiko.app to idle
+    t =    14.78s     Find the "Close" Button
+    t =    14.87s     Check for interrupting elements affecting "Close" Button
+    t =    14.93s     Synthesize event
+    t =    15.25s     Wait for com.kiko.app to idle
+    t =    15.58s Tap "Privacy agreement" Button
+    t =    15.58s     Wait for com.kiko.app to idle
+    t =    15.59s     Find the "Privacy agreement" Button
+    t =    15.63s     Check for interrupting elements affecting "Privacy agreement" Button
+    t =    15.66s     Synthesize event
+    t =    15.98s     Wait for com.kiko.app to idle
+    t =    16.39s Waiting 20.0s for "Close" Button to exist
+    t =    17.41s     Checking `Expect predicate `existsNoRetry == 1` for object "Close" Button`
+    t =    17.41s         Checking existence of `"Close" Button`
+    t =    17.75s Added attachment named '04-privacy'
+    t =    17.76s Tap "Close" Button
+    t =    17.76s     Wait for com.kiko.app to idle
+    t =    17.76s     Find the "Close" Button
+    t =    17.85s     Check for interrupting elements affecting "Close" Button
+    t =    17.91s     Synthesize event
+    t =    18.24s     Wait for com.kiko.app to idle
+    t =    18.56s Tap "Sign up" Button
+    t =    18.56s     Wait for com.kiko.app to idle
+    t =    18.57s     Find the "Sign up" Button
+    t =    18.60s     Check for interrupting elements affecting "Sign up" Button
+    t =    18.64s     Synthesize event
+    t =    18.94s     Wait for com.kiko.app to idle
+    t =    19.29s Waiting 20.0s for "Continue" Button to exist
+    t =    20.32s     Checking `Expect predicate `existsNoRetry == 1` for object "Continue" Button`
+    t =    20.32s         Checking existence of `"Continue" Button`
+    t =    20.35s Waiting 20.0s for "Email address" TextField to exist
+    t =    21.39s     Checking `Expect predicate `existsNoRetry == 1` for object "Email address" TextField`
+    t =    21.39s         Checking existence of `"Email address" TextField`
+    t =    21.42s Tap "Email address" TextField
+    t =    21.42s     Wait for com.kiko.app to idle
+    t =    21.42s     Find the "Email address" TextField
+    t =    21.45s     Check for interrupting elements affecting "Email address" TextField
+    t =    21.48s     Synthesize event
+    t =    21.78s     Wait for com.kiko.app to idle
+    t =    22.09s Type 'kiko-runtime-qa-b-...' into "Email address" TextField
+    t =    22.09s     Wait for com.kiko.app to idle
+    t =    22.46s     Find the "Email address" TextField
+    t =    22.54s     Check for interrupting elements affecting "Email address" TextField
+    t =    22.59s     Synthesize event
+    t =    23.49s     Wait for com.kiko.app to idle
+    t =    23.50s Waiting 20.0s for "Password" SecureTextField to exist
+    t =    24.52s     Checking `Expect predicate `existsNoRetry == 1` for object "Password" SecureTextField`
+    t =    24.52s         Checking existence of `"Password" SecureTextField`
+    t =    24.59s Tap "Password" SecureTextField
+    t =    24.59s     Wait for com.kiko.app to idle
+    t =    24.59s     Find the "Password" SecureTextField
+    t =    24.65s     Check for interrupting elements affecting "Password" SecureTextField
+    t =    24.70s     Synthesize event
+    t =    25.01s     Wait for com.kiko.app to idle
+    t =    25.16s Type '<redacted>' into "Password" SecureTextField
+    t =    25.16s     Wait for com.kiko.app to idle
+    t =    25.59s     Find the "Password" SecureTextField
+    t =    25.65s     Check for interrupting elements affecting "Password" SecureTextField
+    t =    25.70s     Synthesize event
+    t =    26.35s     Wait for com.kiko.app to idle
+    t =    26.36s Tap "Continue" Button
+    t =    26.36s     Wait for com.kiko.app to idle
+    t =    26.37s     Find the "Continue" Button
+    t =    26.43s     Check for interrupting elements affecting "Continue" Button
+    t =    26.47s     Synthesize event
+    t =    26.49s         Scroll element to visible
+    t =    26.50s         Find the "Continue" Button
+    t =    26.56s         Computed hit point {201, 420.33333333333326} after scrolling to visible
+    t =    26.85s     Wait for com.kiko.app to idle
+    t =    27.11s Waiting 20.0s for Alert (First Match) to exist
+    t =    28.13s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    28.13s         Checking existence of `Alert (First Match)`
+    t =    28.37s Added attachment named '05-wrong-password'
+    t =    28.37s Tap "OK" Button
+    t =    28.37s     Wait for com.kiko.app to idle
+    t =    28.38s     Find the "OK" Button
+    t =    28.43s     Check for interrupting elements affecting "OK" Button
+    t =    28.49s     Synthesize event
+    t =    28.80s     Wait for com.kiko.app to idle
+    t =    29.06s Tap "Back" Button
+    t =    29.06s     Wait for com.kiko.app to idle
+    t =    29.07s     Find the "Back" Button
+    t =    29.10s     Check for interrupting elements affecting "Back" Button
+    t =    29.14s     Synthesize event
+    t =    29.44s     Wait for com.kiko.app to idle
+    t =    29.79s Waiting 20.0s for "Log In" Button to exist
+    t =    30.80s     Checking `Expect predicate `existsNoRetry == 1` for object "Log In" Button`
+    t =    30.80s         Checking existence of `"Log In" Button`
+    t =    30.85s Tap "Log In" Button
+    t =    30.85s     Wait for com.kiko.app to idle
+    t =    30.85s     Find the "Log In" Button
+    t =    30.88s     Check for interrupting elements affecting "Log In" Button
+    t =    30.92s     Synthesize event
+    t =    31.24s     Wait for com.kiko.app to idle
+    t =    31.56s Waiting 20.0s for "Email address" TextField to exist
+    t =    32.59s     Checking `Expect predicate `existsNoRetry == 1` for object "Email address" TextField`
+    t =    32.59s         Checking existence of `"Email address" TextField`
+    t =    32.62s Tap "Email address" TextField
+    t =    32.62s     Wait for com.kiko.app to idle
+    t =    32.62s     Find the "Email address" TextField
+    t =    32.65s     Check for interrupting elements affecting "Email address" TextField
+    t =    32.68s     Synthesize event
+    t =    32.98s     Wait for com.kiko.app to idle
+    t =    33.07s Type 'kiko-runtime-qa-a-...' into "Email address" TextField
+    t =    33.07s     Wait for com.kiko.app to idle
+    t =    33.41s     Find the "Email address" TextField
+    t =    33.48s     Check for interrupting elements affecting "Email address" TextField
+    t =    33.54s     Synthesize event
+    t =    34.43s     Wait for com.kiko.app to idle
+    t =    34.44s Waiting 20.0s for "Password" SecureTextField to exist
+    t =    35.47s     Checking `Expect predicate `existsNoRetry == 1` for object "Password" SecureTextField`
+    t =    35.47s         Checking existence of `"Password" SecureTextField`
+    t =    35.54s Tap "Password" SecureTextField
+    t =    35.54s     Wait for com.kiko.app to idle
+    t =    35.55s     Find the "Password" SecureTextField
+    t =    35.61s     Check for interrupting elements affecting "Password" SecureTextField
+    t =    35.66s     Synthesize event
+    t =    35.97s     Wait for com.kiko.app to idle
+    t =    36.10s Type '<redacted>' into "Password" SecureTextField
+    t =    36.10s     Wait for com.kiko.app to idle
+    t =    36.52s     Find the "Password" SecureTextField
+    t =    36.58s     Check for interrupting elements affecting "Password" SecureTextField
+    t =    36.63s     Synthesize event
+    t =    37.26s     Wait for com.kiko.app to idle
+    t =    37.27s Double tap "Continue" Button
+    t =    37.27s     Wait for com.kiko.app to idle
+    t =    37.27s     Find the "Continue" Button
+    t =    37.34s     Check for interrupting elements affecting "Continue" Button
+    t =    37.39s     Synthesize event
+    t =    37.41s         Scroll element to visible
+    t =    37.41s         Find the "Continue" Button
+    t =    37.48s         Computed hit point {201, 420.33333333333326} after scrolling to visible
+    t =    37.82s     Wait for com.kiko.app to idle
+    t =    38.03s Waiting 45.0s for "kiko.tab.0" Button to exist
+    t =    39.04s     Checking `Expect predicate `existsNoRetry == 1` for object "kiko.tab.0" Button`
+    t =    39.04s         Checking existence of `"kiko.tab.0" Button`
+    t =    39.07s         Capturing element debug description
+    t =    40.09s     Checking `Expect predicate `existsNoRetry == 1` for object "kiko.tab.0" Button`
+    t =    40.09s         Checking existence of `"kiko.tab.0" Button`
+    t =    40.12s         Capturing element debug description
+    t =    41.04s     Checking `Expect predicate `existsNoRetry == 1` for object "kiko.tab.0" Button`
+    t =    41.04s         Checking existence of `"kiko.tab.0" Button`
+    t =    41.36s Added attachment named '06-new-account-home'
+2026-12-08 11:58:21.636448+0800 KikoLiveUITests-Runner[36981:349105] KIKO_STAGE:registered
+    t =    41.36s Waiting 20.0s for "kiko.tab.1" Button to exist
+    t =    42.38s     Checking `Expect predicate `existsNoRetry == 1` for object "kiko.tab.1" Button`
+    t =    42.38s         Checking existence of `"kiko.tab.1" Button`
+    t =    42.55s Tap "kiko.tab.1" Button
+    t =    42.55s     Wait for com.kiko.app to idle
+    t =    42.56s     Find the "kiko.tab.1" Button
+    t =    42.71s     Check for interrupting elements affecting "kiko.tab.1" Button
+    t =    42.90s     Synthesize event
+    t =    43.22s     Wait for com.kiko.app to idle
+    t =    44.00s Waiting 100.0s for Cell (First Match) to exist
+    t =    45.01s     Checking `Expect predicate `existsNoRetry == 1` for object Cell (First Match)`
+    t =    45.01s         Checking existence of `Cell (First Match)`
+    t =    45.08s         Capturing element debug description
+    t =    46.08s     Checking `Expect predicate `existsNoRetry == 1` for object Cell (First Match)`
+    t =    46.08s         Checking existence of `Cell (First Match)`
+    t =    46.15s         Capturing element debug description
+    t =    47.07s     Checking `Expect predicate `existsNoRetry == 1` for object Cell (First Match)`
+    t =    47.07s         Checking existence of `Cell (First Match)`
+    t =    47.15s         Capturing element debug description
+    t =    48.06s     Checking `Expect predicate `existsNoRetry == 1` for object Cell (First Match)`
+    t =    48.06s         Checking existence of `Cell (First Match)`
+    t =    48.13s Get number of matches for: Descendants matching type Cell
+    t =    48.42s Added attachment named '07-message-one-row'
+2026-12-08 11:58:28.695338+0800 KikoLiveUITests-Runner[36981:349105] KIKO_STAGE:message_level_entered
+    t =    48.42s Tap Cell (First Match)
+    t =    48.42s     Wait for com.kiko.app to idle
+    t =    48.43s     Find the Cell (First Match)
+    t =    48.47s     Check for interrupting elements affecting Cell
+    t =    48.50s     Synthesize event
+    t =    48.81s     Wait for com.kiko.app to idle
+    t =    49.23s Waiting 20.0s for "Message" TextView to exist
+    t =    50.24s     Checking `Expect predicate `existsNoRetry == 1` for object "Message" TextView`
+    t =    50.25s         Checking existence of `"Message" TextView`
+    t =    50.29s Waiting 20.0s for "Message" TextView to exist
+    t =    51.31s     Checking `Expect predicate `existsNoRetry == 1` for object "Message" TextView`
+    t =    51.31s         Checking existence of `"Message" TextView`
+    t =    51.35s Tap "Message" TextView
+    t =    51.35s     Wait for com.kiko.app to idle
+    t =    51.36s     Find the "Message" TextView
+    t =    51.40s     Check for interrupting elements affecting "Message" TextView
+    t =    51.43s     Synthesize event
+    t =    51.74s     Wait for com.kiko.app to idle
+    t =    51.94s Type 'Native QA hello' into "Message" TextView
+    t =    51.94s     Wait for com.kiko.app to idle
+    t =    52.20s     Find the "Message" TextView
+    t =    52.33s     Check for interrupting elements affecting "Message" TextView
+    t =    52.40s     Synthesize event
+    t =    52.87s     Wait for com.kiko.app to idle
+    t =    52.87s Tap "Send message" Button
+    t =    52.87s     Wait for com.kiko.app to idle
+    t =    52.88s     Find the "Send message" Button
+    t =    52.97s     Check for interrupting elements affecting "Send message" Button
+    t =    53.04s     Synthesize event
+    t =    53.34s     Wait for com.kiko.app to idle
+    t =    53.65s Waiting 70.0s for "Reply from QA partner" StaticText to exist
+    t =    54.67s     Checking `Expect predicate `existsNoRetry == 1` for object "Reply from QA partner" StaticText`
+    t =    54.67s         Checking existence of `"Reply from QA partner" StaticText`
+    t =    54.71s         Capturing element debug description
+    t =    55.73s     Checking `Expect predicate `existsNoRetry == 1` for object "Reply from QA partner" StaticText`
+    t =    55.73s         Checking existence of `"Reply from QA partner" StaticText`
+    t =    56.02s Added attachment named '08-bidirectional-chat'
+2026-12-08 11:58:36.299353+0800 KikoLiveUITests-Runner[36981:349105] KIKO_STAGE:chat_reply_visible
+    t =    56.03s Tap "Audio call" Button
+    t =    56.03s     Wait for com.kiko.app to idle
+    t =    56.03s     Find the "Audio call" Button
+    t =    56.07s     Check for interrupting elements affecting "Audio call" Button
+    t =    56.11s     Synthesize event
+    t =    56.41s     Wait for com.kiko.app to idle
+    t =    56.72s Waiting 8.0s for Alert (First Match) to exist
+    t =    57.74s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    57.74s         Checking existence of `Alert (First Match)`
+    t =    58.01s         Capturing element debug description
+    t =    58.72s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    58.73s         Checking existence of `Alert (First Match)`
+    t =    58.83s         Capturing element debug description
+    t =    59.74s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    59.75s         Checking existence of `Alert (First Match)`
+    t =    59.85s         Capturing element debug description
+    t =    60.76s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    60.76s         Checking existence of `Alert (First Match)`
+    t =    60.86s         Capturing element debug description
+    t =    61.78s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    61.78s         Checking existence of `Alert (First Match)`
+    t =    61.88s         Capturing element debug description
+    t =    62.81s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    62.81s         Checking existence of `Alert (First Match)`
+    t =    62.92s         Capturing element debug description
+    t =    63.73s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    63.73s         Checking existence of `Alert (First Match)`
+    t =    63.83s         Capturing element debug description
+    t =    64.73s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    64.73s         Checking existence of `Alert (First Match)`
+    t =    64.82s         Capturing element debug description
+    t =    64.83s     Checking existence of `Alert (First Match)`
+    t =    64.92s Collecting debug information to assist test failure triage
+    t =    64.92s     Requesting snapshot of accessibility hierarchy for app with pid 34354
+2026-12-08 11:58:45.338068+0800 KikoLiveUITests-Runner[36981:349105] KIKO_CHECK:microphone_no_system_prompt_observed
+    t =    65.07s Waiting 20.0s for "End call" Button to exist
+    t =    66.08s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    66.08s         Checking existence of `"End call" Button`
+    t =    66.12s         Capturing element debug description
+    t =    67.14s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    67.14s         Checking existence of `"End call" Button`
+    t =    67.18s         Capturing element debug description
+    t =    68.10s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    68.10s         Checking existence of `"End call" Button`
+    t =    68.14s         Capturing element debug description
+    t =    69.07s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    69.07s         Checking existence of `"End call" Button`
+    t =    69.11s         Capturing element debug description
+    t =    70.14s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    70.14s         Checking existence of `"End call" Button`
+    t =    70.18s         Capturing element debug description
+    t =    71.10s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    71.10s         Checking existence of `"End call" Button`
+    t =    71.14s         Capturing element debug description
+    t =    72.15s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    72.15s         Checking existence of `"End call" Button`
+    t =    72.19s         Capturing element debug description
+    t =    73.10s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    73.10s         Checking existence of `"End call" Button`
+    t =    73.14s         Capturing element debug description
+    t =    74.15s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    74.15s         Checking existence of `"End call" Button`
+    t =    74.19s         Capturing element debug description
+    t =    75.12s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    75.12s         Checking existence of `"End call" Button`
+    t =    75.16s         Capturing element debug description
+    t =    76.07s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    76.07s         Checking existence of `"End call" Button`
+    t =    76.11s         Capturing element debug description
+    t =    77.13s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    77.13s         Checking existence of `"End call" Button`
+    t =    77.17s         Capturing element debug description
+    t =    78.10s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    78.10s         Checking existence of `"End call" Button`
+    t =    78.14s         Capturing element debug description
+    t =    79.16s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    79.16s         Checking existence of `"End call" Button`
+    t =    79.19s         Capturing element debug description
+    t =    80.12s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    80.12s         Checking existence of `"End call" Button`
+    t =    80.15s         Capturing element debug description
+    t =    81.07s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    81.07s         Checking existence of `"End call" Button`
+    t =    81.11s         Capturing element debug description
+    t =    82.15s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    82.15s         Checking existence of `"End call" Button`
+    t =    82.18s         Capturing element debug description
+    t =    83.10s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    83.10s         Checking existence of `"End call" Button`
+    t =    83.14s         Capturing element debug description
+    t =    84.15s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    84.15s         Checking existence of `"End call" Button`
+    t =    84.19s         Capturing element debug description
+    t =    85.07s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    85.07s         Checking existence of `"End call" Button`
+    t =    85.11s         Capturing element debug description
+    t =    85.11s     Checking existence of `"End call" Button`
+    t =    85.15s Collecting debug information to assist test failure triage
+    t =    85.15s     Requesting snapshot of accessibility hierarchy for app with pid 36987
+    t =    85.20s Find the "End call" Button
+    t =    86.23s     Find the "End call" Button (retry 1)
+    t =    87.28s     Find the "End call" Button (retry 2)
+    t =    87.32s     Collecting debug information to assist test failure triage
+    t =    87.32s         Requesting snapshot of accessibility hierarchy for app with pid 36987
+    t =    87.37s     Requesting snapshot of accessibility hierarchy for app with pid 36987
+    t =    87.41s     Find: Descendants matching type Button
+    t =    87.42s     Find: Elements matching predicate '"End call" IN identifiers'
+    t =    87.42s     Requesting snapshot of accessibility hierarchy for app with pid 36987
+/tmp/KikoLiveAcceptanceUITests.swift:14: error: -[KikoLiveUITests.KikoLiveAcceptanceUITests test01FreshRegistrationChatPermissionsRemarkAndBlacklist] : Failed to get matching snapshot: No matches found for Elements matching predicate '"End call" IN identifiers' from input {(
+    Button, label: 'Back',
+    Button, label: 'Audio call',
+    Button, label: 'Video call',
+    Button, label: 'Conversation options',
+    Button, label: 'Open profile',
+    Button, label: 'Attach photo',
+    Button, label: 'Send message'
+)}
+    t =    87.73s Tear Down
+Test Case '-[KikoLiveUITests.KikoLiveAcceptanceUITests test01FreshRegistrationChatPermissionsRemarkAndBlacklist]' failed (88.180 seconds).
+Test Suite 'KikoLiveAcceptanceUITests' failed at 2026-12-08 11:59:08.455.
+	 Executed 1 test, with 1 failure (0 unexpected) in 88.180 (88.182) seconds
+Test Suite 'KikoLiveUITests.xctest' failed at 2026-12-08 11:59:08.456.
+	 Executed 1 test, with 1 failure (0 unexpected) in 88.180 (88.183) seconds
+Test Suite 'All tests' failed at 2026-12-08 11:59:08.457.
+	 Executed 1 test, with 1 failure (0 unexpected) in 88.180 (88.185) seconds
+2026-12-08 11:59:33.980 xcodebuild[36966:348788] [MT] IDETestOperationsObserverDebug: 117.344 elapsed -- Testing started completed.
+2026-12-08 11:59:33.980 xcodebuild[36966:348788] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-08 11:59:33.980 xcodebuild[36966:348788] [MT] IDETestOperationsObserverDebug: 117.344 sec, +117.343 sec -- end
+
+Test session results, code coverage, and logs:
+	/tmp/kiko-live-ui02.xcresult
+
+** TEST EXECUTE FAILED **
+
+Testing started

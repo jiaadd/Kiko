@@ -1,0 +1,88 @@
+{
+  "recorded_at": "2026-12-03T10:12:58.636Z",
+  "status": "Candidates only: exact files/visual/rights checks and download/posting pending. Instagram reuse grant not established; these are publicly licensed author-source alternatives, no claim of Instagram permission.",
+  "license_url": "https://www.pexels.com/license/",
+  "terms_url": "https://www.pexels.com/terms-of-service/",
+  "entries": [
+    {
+      "destination": "Kyoto",
+      "country": "Japan",
+      "url": "https://www.pexels.com/video/kyoto-tower-against-clear-blue-sky-40692168/",
+      "author": "Duokay Hyta",
+      "license_free_on_page": true,
+      "reference": "turn101view0"
+    },
+    {
+      "destination": "Bali",
+      "country": "Indonesia",
+      "url": "https://www.pexels.com/video/people-on-beach-on-bali-10839582/",
+      "author": "Ibrahim Bennett",
+      "license_free_on_page": true,
+      "reference": "turn107view0"
+    },
+    {
+      "destination": "Swiss Alps",
+      "country": "Switzerland",
+      "url": "https://www.pexels.com/video/scenic-drone-footage-of-swiss-alpine-landscape-33819313/",
+      "author": "Oskar Gross",
+      "license_free_on_page": true,
+      "reference": "turn106view0"
+    },
+    {
+      "destination": "Paris",
+      "country": "France",
+      "url": "https://www.pexels.com/video/iconic-eiffel-tower-view-with-clear-sky-37243132/",
+      "author": "Memory Lane",
+      "license_free_on_page": true,
+      "reference": "turn103view0"
+    },
+    {
+      "destination": "Santorini",
+      "country": "Greece",
+      "url": "https://www.pexels.com/video/aerial-shot-of-santorini-6192496/",
+      "author": "Dimitris Mourousiadis",
+      "license_free_on_page": true,
+      "reference": "turn104view0"
+    },
+    {
+      "destination": "Cappadocia",
+      "country": "Turkey",
+      "url": "https://www.pexels.com/video/majestic-hot-air-balloons-over-cappadocia-31911761/",
+      "author": "hayriyenur .",
+      "license_free_on_page": true,
+      "reference": "turn109view0"
+    },
+    {
+      "destination": "Waterfalls",
+      "country": "Iceland",
+      "url": "https://www.pexels.com/video/iceland-waterfall-drone-17706154/",
+      "author": "Edgaras Mascinskas",
+      "license_free_on_page": true,
+      "reference": "turn108view0"
+    },
+    {
+      "destination": "Venice",
+      "country": "Italy",
+      "url": "https://www.pexels.com/video/venice-canal-scene-with-gondolas-and-historic-buildings-36844979/",
+      "author": "Jesús Agudelo Martínez",
+      "license_free_on_page": true,
+      "reference": "turn105view0"
+    },
+    {
+      "destination": "New York",
+      "country": "United States",
+      "url": "https://www.pexels.com/video/stunning-timelapse-of-new-york-city-skyline-at-sunset-33027616/",
+      "author": "Shane Richards",
+      "license_free_on_page": true,
+      "reference": "turn110view0"
+    },
+    {
+      "destination": "Sahara",
+      "country": "Morocco",
+      "url": "https://www.pexels.com/video/aerial-view-of-a-landscape-at-sunset-3015516/",
+      "author": null,
+      "license_free_on_page": true,
+      "reference": "turn102view0"
+    }
+  ]
+}

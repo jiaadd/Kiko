@@ -1,0 +1,127 @@
+{
+  "initial_wallet": {
+    "next_day": 2,
+    "reserved": 0,
+    "available": 495,
+    "next_reward": 10,
+    "refund_debt": 0,
+    "server_time": "2026-12-04T06:17:16.488176+00:00",
+    "claimed_today": true,
+    "next_reset_at": "2026-12-05T00:00:00+00:00"
+  },
+  "conversation_id": "27840f38-8371-43b6-92a2-5cb84cbaf343",
+  "results": [
+    {
+      "question": "How to find hidden travel spots?",
+      "request_id": "2e5b1d6b-5aa7-4a65-98ca-014c7fd39c78",
+      "elapsed_ms": 8050,
+      "status": 200,
+      "body": {
+        "wallet": {
+          "next_day": 2,
+          "reserved": 0,
+          "available": 490,
+          "next_reward": 10,
+          "refund_debt": 0,
+          "server_time": "2026-12-04T06:19:13.005801+00:00",
+          "claimed_today": true,
+          "next_reset_at": "2026-12-05T00:00:00+00:00"
+        },
+        "request": {
+          "answer": "To find hidden travel spots, consider these practical tips:\n\n1. **Ask Locals**: Talk to residents, hotel staff, or street vendors—they often know better places than guidebooks.\n2. **Explore Neighborhoods**: Focus on lesser-known areas like old towns, markets, or residential streets. For example, in Paris, try Le Marais or Belleville instead of the main tourist hubs.\n3. **Follow the Food Trail**: Hidden gems are often found in local markets or family-run restaurants.\n4. **Check Online Platforms**: Use apps like Google Maps, Foursquare, or social media for user reviews and real-time insights.\n5. **Visit Unusual Hours**: Visit museums or places during off-peak times for a more peaceful and sometimes unique experience.\n6. **Take a Walking Tour**: Join a local-led walking tour for a personalized and insider perspective.\n\nAlways verify opening hours and accessibility through official sources before visiting.",
+          "status": "completed",
+          "question": "How to find hidden travel spots?",
+          "created_at": "2026-12-04T06:19:05.456587+00:00",
+          "error_code": null,
+          "request_id": "2e5b1d6b-5aa7-4a65-98ca-014c7fd39c78",
+          "completed_at": "2026-12-04T06:19:12.938713+00:00",
+          "conversation_id": "27840f38-8371-43b6-92a2-5cb84cbaf343"
+        }
+      }
+    },
+    {
+      "question": "How to pack light for a trip?",
+      "request_id": "1d6c75f5-1ec0-4195-b79f-5e9cbecfb27b",
+      "elapsed_ms": 9432,
+      "status": 200,
+      "body": {
+        "wallet": {
+          "next_day": 2,
+          "reserved": 0,
+          "available": 485,
+          "next_reward": 10,
+          "refund_debt": 0,
+          "server_time": "2026-12-04T06:21:41.908846+00:00",
+          "claimed_today": true,
+          "next_reset_at": "2026-12-05T00:00:00+00:00"
+        },
+        "request": {
+          "answer": "Packing light for a trip involves planning and prioritizing. Here's how to do it effectively:\n\n1. **List Essentials**: Make a checklist of must-have items like clothing, toiletries, and documents. Stick to it.\n2. **Layer Clothing**: Pack versatile, wrinkle-resistant pieces that can be mixed and matched.\n3. **Use Compression Bags**: These help save space and keep items organized.\n4. **Travel-Sized Toiletries**: Opt for travel-sized bottles or bring minimal quantities.\n5. **Leave Non-Essentials at Home**: Avoid bringing unnecessary items like extra chargers or books.\n6. **Choose Lightweight Gear**: Use a lightweight backpack or suitcase and select travel-friendly shoes and clothing.\n\nFor example, in a 2-week trip, you might pack:\n- 4-5 tops\n- 3-4 bottoms\n- 2-3 dresses or skirts\n- 1-2 jackets\n- Shoes for walking and one for formal events\n- A couple of toiletry bags\n\nCheck baggage allowances and security rules of your airline or transport method before packing.",
+          "status": "completed",
+          "question": "How to pack light for a trip?",
+          "created_at": "2026-12-04T06:21:33.212093+00:00",
+          "error_code": null,
+          "request_id": "1d6c75f5-1ec0-4195-b79f-5e9cbecfb27b",
+          "completed_at": "2026-12-04T06:21:41.841402+00:00",
+          "conversation_id": "27840f38-8371-43b6-92a2-5cb84cbaf343"
+        }
+      }
+    },
+    {
+      "question": "How to take great travel photos?",
+      "request_id": "335c7d65-fd37-436a-a3ad-68f769f5c8a9",
+      "elapsed_ms": 10133,
+      "status": 200,
+      "body": {
+        "wallet": {
+          "next_day": 2,
+          "reserved": 0,
+          "available": 480,
+          "next_reward": 10,
+          "refund_debt": 0,
+          "server_time": "2026-12-04T06:21:52.059067+00:00",
+          "claimed_today": true,
+          "next_reset_at": "2026-12-05T00:00:00+00:00"
+        },
+        "request": {
+          "answer": "Taking great travel photos requires a mix of preparation, technique, and creativity. Here’s a concise guide:\n\n1. **Know Your Camera Settings**: Set your camera to aperture priority (A or Av) for better depth of field. Use a slower shutter speed for motion blur or a faster one for action shots.\n2. **Use Natural Light**: Shoot during the golden hour (sunrise or sunset) for warm, soft lighting. Avoid harsh midday sun by using shade or a reflector.\n3. **Get Close to Your Subject**: Don’t rely on zoom—move closer for more authentic and detailed shots.\n4. **Tell a Story**: Capture scenes that evoke emotion or highlight the essence of a place, like local markets, public art, or street performers.\n5. **Check Your Composition**: Use the rule of thirds, lead lines, and frame your shots to add visual interest.\n6. **Learn the Basics of Framing and Angles**: Try low angles, high angles, or street-level shots to make your photos unique.\n7. **Be Respectful and Patient**: Ask for permission before photographing people, especially in cultural settings. Wait for the right moment to capture a candid shot.\n\nFor example, in a city like Barcelona, try photographing the mosaic tiles in La Rambla or the architecture of Park Güell during golden hour for stunning results.\n\nAlways check local photography rules and respect privacy. Cheap camera accessories like a tripod or lens filter can enhance your photos without adding much weight.",
+          "status": "completed",
+          "question": "How to take great travel photos?",
+          "created_at": "2026-12-04T06:21:42.204575+00:00",
+          "error_code": null,
+          "request_id": "335c7d65-fd37-436a-a3ad-68f769f5c8a9",
+          "completed_at": "2026-12-04T06:21:52.0148+00:00",
+          "conversation_id": "27840f38-8371-43b6-92a2-5cb84cbaf343"
+        }
+      }
+    },
+    {
+      "question": "Plan a relaxed two-day Kyoto itinerary with public transport and two vegetarian food ideas.",
+      "request_id": "1c1cd1e8-70ec-4df1-9e42-f2b2aaa44ace",
+      "elapsed_ms": 18783,
+      "status": 200,
+      "body": {
+        "wallet": {
+          "next_day": 2,
+          "reserved": 0,
+          "available": 475,
+          "next_reward": 10,
+          "refund_debt": 0,
+          "server_time": "2026-12-04T06:22:10.838895+00:00",
+          "claimed_today": true,
+          "next_reset_at": "2026-12-05T00:00:00+00:00"
+        },
+        "request": {
+          "answer": "**Relaxed Two-Day Kyoto Itinerary (Public Transport Friendly)**\n\n**Day 1: Cultural Exploration**  \n- **Morning**: Start at **Fushimi Inari Taisha** (Kyoto's iconic torii gate pathway). Take the **Karasuma Line** to **Fushimi Station** and walk 15–20 minutes to the shrine.  \n- **Lunch**: Try **Shokudo Nishikiyokuando** for a casual, all-you-can-eat vegetarian ramen bowl in Higashiyama district.  \n- **Afternoon**: Visit **Gion** district. Explore traditional machiya townhouses and maybe take a **geiko (maiko) tour**. Walk from **Shijo Kawara Station** to **Gion** (10–15 minutes).  \n- **Dinner**: Dine at **Ishikawa Kiko** in **Nishihonganji** area for a refined vegetarian kaiseki meal.  \n\n**Day 2: Nature & Temple Strolls**  \n- **Morning**: Head to **Arashiyama**. Take the **Arashiyama Line** to **Arashiyama Station**, then walk to **Tenryu-ji Temple** and **Katsura Imperial Villa**.  \n- **Lunch**: Grab a vegetarian bento box at **Kikunoi** (a Michelin-starred restaurant with vegetarian options) or a simple tofu and vegetable bowl at **Yanagibashi Tofu** in **Yasaka Park** area.  \n- **Afternoon**: Visit **Kyoto Imperial Palace** and **Philosopher’s Path** (a scenic walk along a canal with cherry blossom views in spring). Take the **Tozai Line** to **Shijo Station**, then walk 10–15 minutes.  \n- **Dinner**: Try **Harai Tofu** for a cozy vegetarian set meal with tofu, vegetables, and seasonal sides.  \n\n**Transport Tips**:  \n- Use a **Kyoto Subway Ticket** for unlimited travel on subways and trams.  \n- Walking is the best way to explore small neighborhoods like Gion and Higashiyama.  \n- Allow at least 30–45 minutes between destinations for transfers and walking.  \n\n**Optional Side Trip**:  \n- If you have extra time, consider a **day trip to Nara** (about 1 hour by train) for the famous Nara Park and Todai-ji Temple. \n\nEnjoy your travel! Always check the latest transport schedules and temple opening times before visiting.",
+          "status": "completed",
+          "question": "Plan a relaxed two-day Kyoto itinerary with public transport and two vegetarian food ideas.",
+          "created_at": "2026-12-04T06:21:52.340692+00:00",
+          "error_code": null,
+          "request_id": "1c1cd1e8-70ec-4df1-9e42-f2b2aaa44ace",
+          "completed_at": "2026-12-04T06:22:10.77798+00:00",
+          "conversation_id": "27840f38-8371-43b6-92a2-5cb84cbaf343"
+        }
+      }
+    }
+  ]
+}

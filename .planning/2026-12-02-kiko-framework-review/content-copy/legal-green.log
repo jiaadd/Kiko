@@ -1,0 +1,22 @@
+✔ anonymous support GET serves help without reflecting request credentials or query data (29.968545ms)
+✔ support HEAD has the same public headers as GET and an empty body (0.506933ms)
+✔ support accepts only its canonical or local function path and a single trailing slash (2.283002ms)
+✔ current climbing legal responses keep their published UTF8 bytes and complete headers (1.858001ms)
+✔ anonymous privacy returns the current English climbing policy with all 9 sections (0.664733ms)
+✔ terms returns its own body and public crosslink (0.492239ms)
+✔ terms describe email Continue and automatic registration without a second confirmation screen (0.16221ms)
+✔ GET and HEAD disable caching and MIME guessing (0.709553ms)
+✔ write methods cannot modify public documents (2.475476ms)
+✔ unknown document paths fail closed with 404 (1.940453ms)
+✔ query strings and a single trailing slash preserve the selected document (1.44075ms)
+✔ public protocol body remains within native UTF8 response limit (0.131596ms)
+✔ configuration uses this project and the public function is explicitly anonymous (0.472231ms)
+✔ media credits stay publicly available outside post captions and retain immutable attribution (0.928138ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 167.245878

@@ -1,0 +1,13 @@
+{
+  "recipient": "2350398216@qq.com",
+  "user_id": "b63bc32c-bbc8-471a-88a1-f9bd5e69f1ee",
+  "requested_at": "2026-12-04T08:22:36.496Z",
+  "response_status": 200,
+  "error_code": null,
+  "error_message": null,
+  "receipt_confirmed": true,
+  "link_clicked_confirmed": true,
+  "password_form_shown": false,
+  "full_reset_and_login_verified": false,
+  "user_acceptance": "User explicitly accepted receipt/click scope and ended further password-reset assistance."
+}

@@ -1,0 +1,27 @@
+PASS trip RPC is installed at the real SQL boundary
+PASS bootstrap fixed20 and permission blocks generation without reserve
+PASS one20 reservation and same UUID exact retry never returns another work lease
+PASS save plus20commit is atomic and finish retry never double charges
+PASS other owner cannot read, edit, delete or inspect the request
+PASS free CAS edit exact replay returns latest trip without reapplying older content
+PASS invalid complete document releases reservation without creating trip
+PASS delete is idempotent and generation retry cannot restore deleted document or draft
+PASS expiry and stale fence release once and reject late results
+PASS consent withdrawal invalidates pending trip and releases on status
+PASS shared consent revoke then reaccept cannot revive or charge the old trip
+PASS session invalidation cannot save plan and reaper releases the reservation
+PASS failure release repays real existing wallet refund debt first
+PASS malformed SQL payload and false provider readiness cannot reserve money
+PASS keyset pages return each owned trip once and insufficient funds never reserve
+PASS private tables and RPCs reject ordinary roles
+PASS profile cascade erases requests, documents and edit identities only for deleted owner
+{"passed":17,"failed":0,"cloudCalls":0,"scope":"Real new SQL state machine and existing refund-debt trigger; fixture Auth/profile/session."}
+✔ supabase/tests/trip_planner_sql_test.mjs (2585.918703ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2596.475217

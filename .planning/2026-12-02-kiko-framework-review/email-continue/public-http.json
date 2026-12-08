@@ -1,0 +1,56 @@
+[
+  {
+    "document": "privacy",
+    "method": "GET",
+    "status": 200,
+    "no_store": true,
+    "byte_exact": true,
+    "bytes": 7040,
+    "sha256": "925fd4f42c5ce6646dc0ae1c682a00c6799137e4187b28b0abe1e6d3c136b69d"
+  },
+  {
+    "document": "privacy",
+    "method": "HEAD",
+    "status": 200,
+    "no_store": true,
+    "byte_exact": true,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "document": "terms",
+    "method": "GET",
+    "status": 200,
+    "no_store": true,
+    "byte_exact": true,
+    "bytes": 6786,
+    "sha256": "383768a4ce1dd88fc30531dc4e045c5712da309dcc8371f35b3c34c9e9cbc1f9"
+  },
+  {
+    "document": "terms",
+    "method": "HEAD",
+    "status": 200,
+    "no_store": true,
+    "byte_exact": true,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "document": "support",
+    "method": "GET",
+    "status": 200,
+    "no_store": true,
+    "byte_exact": true,
+    "bytes": 1152,
+    "sha256": "1fb56c489683468da1c941a8ad38ed5bfb1d204649680e5c335505999b0db70b"
+  },
+  {
+    "document": "support",
+    "method": "HEAD",
+    "status": 200,
+    "no_store": true,
+    "byte_exact": true,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+]

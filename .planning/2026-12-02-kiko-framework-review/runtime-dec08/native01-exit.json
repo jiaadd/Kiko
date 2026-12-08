@@ -1,0 +1,21 @@
+{
+  "exit_code": 0,
+  "command": [
+    "xcodebuild",
+    "-project",
+    "Kiko.xcodeproj",
+    "-scheme",
+    "Kiko",
+    "-configuration",
+    "Debug",
+    "-destination",
+    "platform=iOS Simulator,id=3419437A-FE5C-44A4-8204-CA2D2C6D87DC",
+    "-derivedDataPath",
+    "/tmp/kiko-runtime-dec08-dd",
+    "-parallel-testing-enabled",
+    "NO",
+    "-resultBundlePath",
+    "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/runtime-dec08/native01.xcresult",
+    "test"
+  ]
+}

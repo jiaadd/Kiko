@@ -1,0 +1,16 @@
+[
+  {
+    "path": "privacy",
+    "status": 200,
+    "bytes": 13031,
+    "sha256": "eae9f12fbd21e1ebcaa61faef373a45be7fee540b76553f362afe784651095b2",
+    "cache_control": "no-store"
+  },
+  {
+    "path": "privacy/terms",
+    "status": 200,
+    "bytes": 11015,
+    "sha256": "ae6d65fe0695a2e42ecbd101be4e939529b3f9be86b3c74c0f814bcb0da5ec26",
+    "cache_control": "no-store"
+  }
+]

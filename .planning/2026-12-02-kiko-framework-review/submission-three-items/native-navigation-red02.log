@@ -1,0 +1,283 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild test -project Kiko.xcodeproj -scheme Kiko -configuration Debug -destination "platform=iOS Simulator,id=BD60EEAC-9AD4-4E40-B5B3-EDF4DB996891" -derivedDataPath /tmp/kiko-feedback-20261204-derived -resultBundlePath /tmp/kiko-submission-nav-red02.xcresult "-only-testing:KikoTests/CommentSafetyTests/testCommentReportProgressNavigationShowsSupportBarAndRestoresCommentsHeaderOnBack" CODE_SIGNING_ALLOWED=YES CODE_SIGN_IDENTITY=- DEVELOPMENT_TEAM= CODE_SIGN_ENTITLEMENTS=/tmp/kiko-simulator-only.entitlements
+
+Build settings from command line:
+    CODE_SIGN_ENTITLEMENTS = /tmp/kiko-simulator-only.entitlements
+    CODE_SIGN_IDENTITY = -
+    CODE_SIGNING_ALLOWED = YES
+    DEVELOPMENT_TEAM = 
+
+Writing result bundle at path:
+	/tmp/kiko-submission-nav-red02.xcresult
+
+note: Using codesigning identity override: -
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (2 targets)
+    Target 'KikoTests' in project 'Kiko'
+        ➜ Explicit dependency on target 'Kiko' in project 'Kiko'
+    Target 'Kiko' in project 'Kiko' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/ibtool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/shangbao666/Desktop/Project/Kiko/Kiko/Resources/PrototypeAI.xcassets /Users/shangbao666/Desktop/Project/Kiko/Kiko/Resources/PrototypeArt.xcassets /Users/shangbao666/Desktop/Project/Kiko/Kiko/Resources/PrototypeSocial.xcassets /Users/shangbao666/Desktop/Project/Kiko/Kiko/Resources/PrototypeWallet.xcassets
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+Build description signature: a60f663cad7246ad075d8cbfe0f219a0
+Build description path: /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/XCBuildData/a60f663cad7246ad075d8cbfe0f219a0.xcbuilddata
+ProcessProductPackaging /tmp/kiko-simulator-only.entitlements /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app-Simulated.xcent (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    
+    Entitlements:
+    
+    {
+    "application-identifier" = "com.kiko.app";
+    "keychain-access-groups" =     (
+        "com.kiko.app"
+    );
+}
+    
+    builtin-productPackagingUtility /tmp/kiko-simulator-only.entitlements -entitlements -format xml -o /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app-Simulated.xcent
+
+ProcessProductPackaging /tmp/kiko-simulator-only.entitlements /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app.xcent (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    
+    Entitlements:
+    
+    {
+}
+    
+    builtin-productPackagingUtility /tmp/kiko-simulator-only.entitlements -entitlements -format xml -o /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app.xcent
+
+ProcessProductPackagingDER /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app-Simulated.xcent /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app-Simulated.xcent.der (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    /usr/bin/derq query -f xml -i /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app-Simulated.xcent -o /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app-Simulated.xcent.der --raw
+
+ProcessProductPackagingDER /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app.xcent /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app.xcent.der (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    /usr/bin/derq query -f xml -i /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app.xcent -o /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app.xcent.der --raw
+
+ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk /tmp/kiko-feedback-20261204-derived/SDKStatCaches.noindex/iphonesimulator26.0-23A339-26257891a6c027eb51374368541b8346.sdkstatcache
+    cd /Users/shangbao666/Desktop/Project/Kiko/Kiko.xcodeproj
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -o /tmp/kiko-feedback-20261204-derived/SDKStatCaches.noindex/iphonesimulator26.0-23A339-26257891a6c027eb51374368541b8346.sdkstatcache
+
+Ld /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko.debug.dylib normal (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios16.0-simulator -dynamiclib -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -O0 -L/tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator -F/tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator -filelist /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.LinkFileList -install_name @rpath/Kiko.debug.dylib -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -dead_strip -Xlinker -object_path_lto -Xlinker /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.swiftmodule @/tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko-linker-args.resp -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -framework Foundation -Xlinker -no_adhoc_codesign -o /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko.debug.dylib
+
+ConstructStubExecutorLinkFileList /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-ExecutorLinkFileList-normal-x86_64.txt (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    construct-stub-executor-link-file-list /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko.debug.dylib /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-ExecutorLinkFileList-normal-x86_64.txt
+note: Using stub executor library with Swift entry point. (in target 'Kiko' from project 'Kiko')
+
+Ld /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko normal (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios16.0-simulator -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -O0 -L/tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator -F/tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-DebugDylibPath-normal-x86_64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-DebugDylibInstallName-normal-x86_64.txt -Xlinker -filelist -Xlinker /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-ExecutorLinkFileList-normal-x86_64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app-Simulated.xcent.der /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko.debug.dylib -Xlinker -no_adhoc_codesign -o /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko
+
+ExtractAppIntentsMetadata (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name Kiko --sdk-root /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk --xcode-version 17A400 --platform-family iOS --deployment-target 16.0 --bundle-identifier com.kiko.app --output /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/Kiko.app --target-triple x86_64-apple-ios16.0-simulator --binary-file /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko --dependency-file /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko_dependency_info.dat --stringsdata-file /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.SwiftFileList --metadata-file-list /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.DependencyMetadataFileList --static-metadata-file-list /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.DependencyStaticMetadataFileList --swift-const-vals-list /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-04 16:46:21.055 appintentsmetadataprocessor[81041:4750527] Starting appintentsmetadataprocessor export
+2026-12-04 16:46:21.059 appintentsmetadataprocessor[81041:4750527] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+ProcessInfoPlistFile /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/Kiko.app/Info.plist /Users/shangbao666/Desktop/Project/Kiko/Kiko/Resources/Info.plist (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    builtin-infoPlistUtility /Users/shangbao666/Desktop/Project/Kiko/Kiko/Resources/Info.plist -producttype com.apple.product-type.application -genpkginfo /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/Kiko.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/LaunchScreen-SBPartialInfo.plist -additionalcontentfile /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/assetcatalog_generated_info.plist -o /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/Kiko.app/Info.plist
+
+CopySwiftLibs /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/Kiko.app (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko.debug.dylib --scan-folder /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/Kiko.app/Frameworks --scan-folder /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/Kiko.app/PlugIns --scan-folder /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/Kiko.app/SystemExtensions --scan-folder /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/Kiko.app/Extensions --scan-folder /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk/System/Library/Frameworks/Foundation.framework --platform iphonesimulator --toolchain /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/Kiko.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+
+ProcessProductPackaging /tmp/kiko-simulator-only.entitlements /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/KikoTests.xctest-Simulated.xcent (in target 'KikoTests' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    
+    Entitlements:
+    
+    {
+    "application-identifier" = "com.kiko.app";
+    "keychain-access-groups" =     (
+        "com.kiko.app"
+    );
+}
+    
+    builtin-productPackagingUtility /tmp/kiko-simulator-only.entitlements -entitlements -format xml -o /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/KikoTests.xctest-Simulated.xcent
+
+ProcessProductPackaging /tmp/kiko-simulator-only.entitlements /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/KikoTests.xctest.xcent (in target 'KikoTests' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    
+    Entitlements:
+    
+    {
+}
+    
+    builtin-productPackagingUtility /tmp/kiko-simulator-only.entitlements -entitlements -format xml -o /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/KikoTests.xctest.xcent
+
+ProcessProductPackagingDER /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/KikoTests.xctest-Simulated.xcent /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/KikoTests.xctest-Simulated.xcent.der (in target 'KikoTests' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    /usr/bin/derq query -f xml -i /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/KikoTests.xctest-Simulated.xcent -o /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/KikoTests.xctest-Simulated.xcent.der --raw
+
+ProcessProductPackagingDER /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/KikoTests.xctest.xcent /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/KikoTests.xctest.xcent.der (in target 'KikoTests' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    /usr/bin/derq query -f xml -i /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/KikoTests.xctest.xcent -o /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/KikoTests.xctest.xcent.der --raw
+
+SwiftDriver KikoTests normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'KikoTests' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    builtin-SwiftDriver -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name KikoTests -Onone -enforce-exclusivity\=checked @/tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/Objects-normal/x86_64/KikoTests.SwiftFileList -DDEBUG -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -strict-concurrency\=targeted -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -target x86_64-apple-ios16.0-simulator -g -module-cache-path /tmp/kiko-feedback-20261204-derived/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /tmp/kiko-feedback-20261204-derived/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk/Developer/Library/Frameworks -c -j12 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/kiko-feedback-20261204-derived/SDKStatCaches.noindex/iphonesimulator26.0-23A339-26257891a6c027eb51374368541b8346.sdkstatcache -output-file-map /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/Objects-normal/x86_64/KikoTests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/kiko-feedback-20261204-derived/ModuleCache.noindex -sdk-module-cache-path /tmp/kiko-feedback-20261204-derived/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/Objects-normal/x86_64/KikoTests.swiftmodule -validate-clang-modules-once -clang-build-session-file /tmp/kiko-feedback-20261204-derived/ModuleCache.noindex/Session.modulevalidation -Xcc -I/tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/Objects-normal/x86_64/KikoTests_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/KikoTests-generated-files.hmap -Xcc -I/tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/KikoTests-own-target-headers.hmap -Xcc -I/tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/KikoTests-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/KikoTests-project-headers.hmap -Xcc -I/tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/DerivedSources-normal/x86_64 -Xcc -I/tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/DerivedSources/x86_64 -Xcc -I/tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/Objects-normal/x86_64/KikoTests-Swift.h -working-directory /Users/shangbao666/Desktop/Project/Kiko -experimental-emit-module-separately -disable-cmo
+
+ProcessInfoPlistFile /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/Kiko.app/PlugIns/KikoTests.xctest/Info.plist /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/empty-KikoTests.plist (in target 'KikoTests' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    builtin-infoPlistUtility /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/empty-KikoTests.plist -producttype com.apple.product-type.bundle.unit-test -expandbuildsettings -format binary -platform iphonesimulator -o /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/Kiko.app/PlugIns/KikoTests.xctest/Info.plist
+
+SwiftEmitModule normal x86_64 Emitting\ module\ for\ KikoTests (in target 'KikoTests' from project 'Kiko')
+
+EmitSwiftModule normal x86_64 (in target 'KikoTests' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    
+/Users/shangbao666/Desktop/Project/Kiko/KikoTests/WalletTransactionTests.swift:493:21: warning: class 'WalletSelectionProduct' must restate inherited '@unchecked Sendable' conformance
+private final class WalletSelectionProduct: SKProduct {
+                    ^
+                                                     , @unchecked Sendable
+
+SwiftCompile normal x86_64 Compiling\ CommunityFlowTests.swift /Users/shangbao666/Desktop/Project/Kiko/KikoTests/CommunityFlowTests.swift (in target 'KikoTests' from project 'Kiko')
+SwiftCompile normal x86_64 /Users/shangbao666/Desktop/Project/Kiko/KikoTests/CommunityFlowTests.swift (in target 'KikoTests' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    
+
+SwiftDriverJobDiscovery normal x86_64 Emitting module for KikoTests (in target 'KikoTests' from project 'Kiko')
+
+SwiftDriver\ Compilation\ Requirements KikoTests normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'KikoTests' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name KikoTests -Onone -enforce-exclusivity\=checked @/tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/Objects-normal/x86_64/KikoTests.SwiftFileList -DDEBUG -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -strict-concurrency\=targeted -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -target x86_64-apple-ios16.0-simulator -g -module-cache-path /tmp/kiko-feedback-20261204-derived/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /tmp/kiko-feedback-20261204-derived/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk/Developer/Library/Frameworks -c -j12 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/kiko-feedback-20261204-derived/SDKStatCaches.noindex/iphonesimulator26.0-23A339-26257891a6c027eb51374368541b8346.sdkstatcache -output-file-map /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/Objects-normal/x86_64/KikoTests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/kiko-feedback-20261204-derived/ModuleCache.noindex -sdk-module-cache-path /tmp/kiko-feedback-20261204-derived/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/Objects-normal/x86_64/KikoTests.swiftmodule -validate-clang-modules-once -clang-build-session-file /tmp/kiko-feedback-20261204-derived/ModuleCache.noindex/Session.modulevalidation -Xcc -I/tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/Objects-normal/x86_64/KikoTests_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/KikoTests-generated-files.hmap -Xcc -I/tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/KikoTests-own-target-headers.hmap -Xcc -I/tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/KikoTests-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/KikoTests-project-headers.hmap -Xcc -I/tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/DerivedSources-normal/x86_64 -Xcc -I/tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/DerivedSources/x86_64 -Xcc -I/tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/Objects-normal/x86_64/KikoTests-Swift.h -working-directory /Users/shangbao666/Desktop/Project/Kiko -experimental-emit-module-separately -disable-cmo
+
+Copy /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/KikoTests.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/Objects-normal/x86_64/KikoTests.swiftsourceinfo (in target 'KikoTests' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/Objects-normal/x86_64/KikoTests.swiftsourceinfo /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/KikoTests.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo
+
+Copy /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/KikoTests.swiftmodule/x86_64-apple-ios-simulator.swiftmodule /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/Objects-normal/x86_64/KikoTests.swiftmodule (in target 'KikoTests' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/Objects-normal/x86_64/KikoTests.swiftmodule /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/KikoTests.swiftmodule/x86_64-apple-ios-simulator.swiftmodule
+
+Copy /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/KikoTests.swiftmodule/x86_64-apple-ios-simulator.abi.json /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/Objects-normal/x86_64/KikoTests.abi.json (in target 'KikoTests' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/Objects-normal/x86_64/KikoTests.abi.json /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/KikoTests.swiftmodule/x86_64-apple-ios-simulator.abi.json
+
+SwiftDriverJobDiscovery normal x86_64 Compiling CommunityFlowTests.swift (in target 'KikoTests' from project 'Kiko')
+
+SwiftDriver\ Compilation KikoTests normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'KikoTests' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    builtin-Swift-Compilation -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name KikoTests -Onone -enforce-exclusivity\=checked @/tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/Objects-normal/x86_64/KikoTests.SwiftFileList -DDEBUG -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -strict-concurrency\=targeted -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -target x86_64-apple-ios16.0-simulator -g -module-cache-path /tmp/kiko-feedback-20261204-derived/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /tmp/kiko-feedback-20261204-derived/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk/Developer/Library/Frameworks -c -j12 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/kiko-feedback-20261204-derived/SDKStatCaches.noindex/iphonesimulator26.0-23A339-26257891a6c027eb51374368541b8346.sdkstatcache -output-file-map /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/Objects-normal/x86_64/KikoTests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/kiko-feedback-20261204-derived/ModuleCache.noindex -sdk-module-cache-path /tmp/kiko-feedback-20261204-derived/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/Objects-normal/x86_64/KikoTests.swiftmodule -validate-clang-modules-once -clang-build-session-file /tmp/kiko-feedback-20261204-derived/ModuleCache.noindex/Session.modulevalidation -Xcc -I/tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/Objects-normal/x86_64/KikoTests_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/KikoTests-generated-files.hmap -Xcc -I/tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/KikoTests-own-target-headers.hmap -Xcc -I/tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/KikoTests-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/KikoTests-project-headers.hmap -Xcc -I/tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/DerivedSources-normal/x86_64 -Xcc -I/tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/DerivedSources/x86_64 -Xcc -I/tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/Objects-normal/x86_64/KikoTests-Swift.h -working-directory /Users/shangbao666/Desktop/Project/Kiko -experimental-emit-module-separately -disable-cmo
+
+Ld /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/Kiko.app/PlugIns/KikoTests.xctest/KikoTests normal (in target 'KikoTests' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios16.0-simulator -bundle -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -O0 -L/tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator -L/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F/tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator -iframework /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -iframework /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk/Developer/Library/Frameworks -filelist /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/Objects-normal/x86_64/KikoTests.LinkFileList -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @loader_path/Frameworks -Xlinker -rpath -Xlinker @executable_path/Frameworks -dead_strip -bundle_loader /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko -Xlinker -object_path_lto -Xlinker /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/Objects-normal/x86_64/KikoTests_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/Objects-normal/x86_64/KikoTests_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/Objects-normal/x86_64/KikoTests.swiftmodule @/tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/Objects-normal/x86_64/KikoTests-linker-args.resp -Xlinker -needed_framework -Xlinker XCTest -framework XCTest -Xlinker -needed-lXCTestSwiftSupport -lXCTestSwiftSupport -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/KikoTests.xctest-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/KikoTests.xctest-Simulated.xcent.der -framework Foundation /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko.debug.dylib -Xlinker -no_adhoc_codesign -o /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/Kiko.app/PlugIns/KikoTests.xctest/KikoTests
+
+CopySwiftLibs /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/Kiko.app/PlugIns/KikoTests.xctest (in target 'KikoTests' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/Kiko.app/PlugIns/KikoTests.xctest/KikoTests --scan-folder /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/Kiko.app/PlugIns/KikoTests.xctest/Frameworks --scan-folder /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/Kiko.app/PlugIns/KikoTests.xctest/PlugIns --scan-folder /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/Kiko.app/PlugIns/KikoTests.xctest/SystemExtensions --scan-folder /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/Kiko.app/PlugIns/KikoTests.xctest/Extensions --scan-folder /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk/System/Library/Frameworks/Foundation.framework --platform iphonesimulator --toolchain /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/Kiko.app/PlugIns/KikoTests.xctest/Frameworks --strip-bitcode --scan-executable /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib --strip-bitcode-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+
+ExtractAppIntentsMetadata (in target 'KikoTests' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name KikoTests --sdk-root /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk --xcode-version 17A400 --platform-family iOS --deployment-target 16.0 --bundle-identifier com.kiko.app.tests --output /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/Kiko.app/PlugIns/KikoTests.xctest --target-triple x86_64-apple-ios16.0-simulator --binary-file /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/Kiko.app/PlugIns/KikoTests.xctest/KikoTests --dependency-file /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/Objects-normal/x86_64/KikoTests_dependency_info.dat --stringsdata-file /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/Objects-normal/x86_64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/Objects-normal/x86_64/KikoTests.SwiftFileList --metadata-file-list /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/KikoTests.DependencyMetadataFileList --static-metadata-file-list /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/KikoTests.DependencyStaticMetadataFileList --swift-const-vals-list /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/Objects-normal/x86_64/KikoTests.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-04 16:46:27.856 appintentsmetadataprocessor[81059:4750862] Starting appintentsmetadataprocessor export
+2026-12-04 16:46:27.861 appintentsmetadataprocessor[81059:4750862] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+CodeSign /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/Kiko.app/PlugIns/KikoTests.xctest (in target 'KikoTests' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --entitlements /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/KikoTests.xctest.xcent --timestamp\=none --generate-entitlement-der /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/Kiko.app/PlugIns/KikoTests.xctest
+
+CodeSign /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko.debug.dylib (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko.debug.dylib
+
+CodeSign /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/Kiko.app/__preview.dylib (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/Kiko.app/__preview.dylib
+/tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/Kiko.app/__preview.dylib: replacing existing signature
+
+CodeSign /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/Kiko.app (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --entitlements /tmp/kiko-feedback-20261204-derived/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app.xcent --timestamp\=none --generate-entitlement-der /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/Kiko.app
+
+Validate /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/Kiko.app (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    builtin-validationUtility /tmp/kiko-feedback-20261204-derived/Build/Products/Debug-iphonesimulator/Kiko.app -shallow-bundle -infoplist-subpath Info.plist
+
+Test Suite 'Selected tests' started at 2026-12-04 16:46:35.018.
+Test Suite 'KikoTests.xctest' started at 2026-12-04 16:46:35.019.
+Test Suite 'CommentSafetyTests' started at 2026-12-04 16:46:35.019.
+Test Case '-[KikoTests.CommentSafetyTests testCommentReportProgressNavigationShowsSupportBarAndRestoresCommentsHeaderOnBack]' started.
+2026-12-04 16:46:35.237054+0800 Kiko[81064:4751316] [connection] nw_socket_set_connection_idle [C1.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-04 16:46:35.816167+0800 Kiko[81064:4751311] [connection] nw_socket_set_connection_idle [C1.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-04 16:46:35.890282+0800 Kiko[81064:4751315] [connection] nw_socket_set_connection_idle [C1.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-04 16:46:36.533985+0800 Kiko[81064:4751311] [connection] nw_socket_set_connection_idle [C1.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-04 16:46:36.563313+0800 Kiko[81064:4751311] [connection] nw_socket_set_connection_idle [C1.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-04 16:46:36.718826+0800 Kiko[81064:4751311] [connection] nw_socket_set_connection_idle [C1.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-04 16:46:36.748549+0800 Kiko[81064:4751322] [connection] nw_socket_set_connection_idle [C1.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-04 16:46:36.906077+0800 Kiko[81064:4751306] [connection] nw_socket_set_connection_idle [C1.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-04 16:46:37.779614+0800 Kiko[81064:4751316] [connection] nw_socket_set_connection_idle [C5.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-04 16:46:37.791079+0800 Kiko[81064:4751311] [connection] nw_socket_set_connection_idle [C3.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-04 16:46:37.796120+0800 Kiko[81064:4751311] [connection] nw_socket_set_connection_idle [C4.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-04 16:46:38.244927+0800 Kiko[81064:4751316] [connection] nw_socket_set_connection_idle [C5.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-04 16:46:38.418885+0800 Kiko[81064:4751322] [connection] nw_socket_set_connection_idle [C3.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-04 16:46:38.487477+0800 Kiko[81064:4751315] [connection] nw_socket_set_connection_idle [C3.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-04 16:46:38.578218+0800 Kiko[81064:4751315] [connection] nw_socket_set_connection_idle [C6.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+/Users/shangbao666/Desktop/Project/Kiko/KikoTests/CommunityFlowTests.swift:576: error: -[KikoTests.CommentSafetyTests testCommentReportProgressNavigationShowsSupportBarAndRestoresCommentsHeaderOnBack] : Asynchronous wait failed: Exceeded timeout of 3 seconds, with unfulfilled expectations: "Comments initial appearance completed".
+/Users/shangbao666/Desktop/Project/Kiko/KikoTests/CommunityFlowTests.swift:579: error: -[KikoTests.CommentSafetyTests testCommentReportProgressNavigationShowsSupportBarAndRestoresCommentsHeaderOnBack] : XCTAssertNotNil failed
+2026-12-04 16:46:39.028938+0800 Kiko[81064:4751307] [connection] nw_socket_set_connection_idle [C3.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-04 16:46:39.065486+0800 Kiko[81064:4751307] [connection] nw_socket_set_connection_idle [C4.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-04 16:46:39.760841+0800 Kiko[81064:4751319] [connection] nw_socket_set_connection_idle [C6.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+/Users/shangbao666/Desktop/Project/Kiko/KikoTests/CommunityFlowTests.swift:586: error: -[KikoTests.CommentSafetyTests testCommentReportProgressNavigationShowsSupportBarAndRestoresCommentsHeaderOnBack] : Asynchronous wait failed: Exceeded timeout of 3 seconds, with unfulfilled expectations: "My Reports push completed".
+/Users/shangbao666/Desktop/Project/Kiko/KikoTests/CommunityFlowTests.swift:589: error: -[KikoTests.CommentSafetyTests testCommentReportProgressNavigationShowsSupportBarAndRestoresCommentsHeaderOnBack] : XCTAssertNotNil failed
+/Users/shangbao666/Desktop/Project/Kiko/KikoTests/CommunityFlowTests.swift:591: error: -[KikoTests.CommentSafetyTests testCommentReportProgressNavigationShowsSupportBarAndRestoresCommentsHeaderOnBack] : XCTAssertFalse failed - Report progress must expose its title and back control
+/Users/shangbao666/Desktop/Project/Kiko/KikoTests/CommunityFlowTests.swift:592: error: -[KikoTests.CommentSafetyTests testCommentReportProgressNavigationShowsSupportBarAndRestoresCommentsHeaderOnBack] : XCTAssertEqual failed: ("Optional("DISCUSS")") is not equal to ("Optional("My Reports")")
+/Users/shangbao666/Desktop/Project/Kiko/KikoTests/CommunityFlowTests.swift:593: error: -[KikoTests.CommentSafetyTests testCommentReportProgressNavigationShowsSupportBarAndRestoresCommentsHeaderOnBack] : XCTUnwrap failed: expected non-nil value of type "UIButton"
+Test Case '-[KikoTests.CommentSafetyTests testCommentReportProgressNavigationShowsSupportBarAndRestoresCommentsHeaderOnBack]' failed (8.956 seconds).
+Test Suite 'CommentSafetyTests' failed at 2026-12-04 16:46:43.978.
+	 Executed 1 test, with 7 failures (0 unexpected) in 8.956 (8.959) seconds
+Test Suite 'KikoTests.xctest' failed at 2026-12-04 16:46:43.979.
+	 Executed 1 test, with 7 failures (0 unexpected) in 8.956 (8.960) seconds
+Test Suite 'Selected tests' failed at 2026-12-04 16:46:43.980.
+	 Executed 1 test, with 7 failures (0 unexpected) in 8.956 (8.961) seconds
+2026-12-04 16:47:14.912 xcodebuild[81014:4750204] [MT] IDETestOperationsObserverDebug: 46.506 elapsed -- Testing started completed.
+2026-12-04 16:47:14.912 xcodebuild[81014:4750204] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-04 16:47:14.912 xcodebuild[81014:4750204] [MT] IDETestOperationsObserverDebug: 46.506 sec, +46.506 sec -- end
+
+Test session results, code coverage, and logs:
+	/tmp/kiko-submission-nav-red02.xcresult
+
+** TEST FAILED **
+
+Testing started

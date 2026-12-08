@@ -1,0 +1,117 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project Kiko.xcodeproj -scheme Kiko -configuration Debug -destination "platform=iOS Simulator,id=98E0F23F-8448-48A6-AD45-C65F8702E033" -derivedDataPath /tmp/kiko-chat-ui-dd build
+
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (1 target)
+    Target 'Kiko' in project 'Kiko' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/ibtool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/shangbao666/Desktop/Project/Kiko/Kiko/Resources/PrototypeArt.xcassets /Users/shangbao666/Desktop/Project/Kiko/Kiko/Resources/Climbing.xcassets
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: b0f081b4165140b07963fc741644f29c
+Build description path: /tmp/kiko-chat-ui-dd/Build/Intermediates.noindex/XCBuildData/b0f081b4165140b07963fc741644f29c.xcbuilddata
+ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk /tmp/kiko-chat-ui-dd/SDKStatCaches.noindex/iphonesimulator26.0-23A339-26257891a6c027eb51374368541b8346.sdkstatcache
+    cd /Users/shangbao666/Desktop/Project/Kiko/Kiko.xcodeproj
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -o /tmp/kiko-chat-ui-dd/SDKStatCaches.noindex/iphonesimulator26.0-23A339-26257891a6c027eb51374368541b8346.sdkstatcache
+
+ProcessProductPackaging /Users/shangbao666/Desktop/Project/Kiko/Kiko/Resources/Kiko.entitlements /tmp/kiko-chat-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app.xcent (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    
+    Entitlements:
+    
+    {
+}
+    
+    builtin-productPackagingUtility /Users/shangbao666/Desktop/Project/Kiko/Kiko/Resources/Kiko.entitlements -entitlements -format xml -o /tmp/kiko-chat-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app.xcent
+
+ProcessProductPackaging /Users/shangbao666/Desktop/Project/Kiko/Kiko/Resources/Kiko.entitlements /tmp/kiko-chat-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app-Simulated.xcent (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    
+    Entitlements:
+    
+    {
+    "application-identifier" = "JPTS6M4T5B.com.kiko.app";
+    "aps-environment" = development;
+}
+    
+    builtin-productPackagingUtility /Users/shangbao666/Desktop/Project/Kiko/Kiko/Resources/Kiko.entitlements -entitlements -format xml -o /tmp/kiko-chat-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app-Simulated.xcent
+
+ProcessProductPackagingDER /tmp/kiko-chat-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app.xcent /tmp/kiko-chat-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app.xcent.der (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    /usr/bin/derq query -f xml -i /tmp/kiko-chat-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app.xcent -o /tmp/kiko-chat-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app.xcent.der --raw
+
+ProcessProductPackagingDER /tmp/kiko-chat-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app-Simulated.xcent /tmp/kiko-chat-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app-Simulated.xcent.der (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    /usr/bin/derq query -f xml -i /tmp/kiko-chat-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app-Simulated.xcent -o /tmp/kiko-chat-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app-Simulated.xcent.der --raw
+
+ProcessInfoPlistFile /tmp/kiko-chat-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Info.plist /Users/shangbao666/Desktop/Project/Kiko/Kiko/Resources/Info.plist (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    builtin-infoPlistUtility /Users/shangbao666/Desktop/Project/Kiko/Kiko/Resources/Info.plist -producttype com.apple.product-type.application -genpkginfo /tmp/kiko-chat-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /tmp/kiko-chat-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/LaunchScreen-SBPartialInfo.plist -additionalcontentfile /tmp/kiko-chat-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/assetcatalog_generated_info.plist -o /tmp/kiko-chat-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Info.plist
+
+Ld /tmp/kiko-chat-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko.debug.dylib normal (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios16.0-simulator -dynamiclib -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -O0 -L/tmp/kiko-chat-ui-dd/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/tmp/kiko-chat-ui-dd/Build/Products/Debug-iphonesimulator -F/tmp/kiko-chat-ui-dd/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/tmp/kiko-chat-ui-dd/Build/Products/Debug-iphonesimulator -filelist /tmp/kiko-chat-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.LinkFileList -install_name @rpath/Kiko.debug.dylib -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -dead_strip -Xlinker -object_path_lto -Xlinker /tmp/kiko-chat-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /tmp/kiko-chat-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /tmp/kiko-chat-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.swiftmodule @/tmp/kiko-chat-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko-linker-args.resp -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -framework Foundation -Xlinker -no_adhoc_codesign -o /tmp/kiko-chat-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko.debug.dylib
+
+ConstructStubExecutorLinkFileList /tmp/kiko-chat-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-ExecutorLinkFileList-normal-x86_64.txt (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    construct-stub-executor-link-file-list /tmp/kiko-chat-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko.debug.dylib /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /tmp/kiko-chat-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-ExecutorLinkFileList-normal-x86_64.txt
+note: Using stub executor library with Swift entry point. (in target 'Kiko' from project 'Kiko')
+
+Ld /tmp/kiko-chat-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko normal (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios16.0-simulator -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -O0 -L/tmp/kiko-chat-ui-dd/Build/Products/Debug-iphonesimulator -F/tmp/kiko-chat-ui-dd/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /tmp/kiko-chat-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-DebugDylibPath-normal-x86_64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /tmp/kiko-chat-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-DebugDylibInstallName-normal-x86_64.txt -Xlinker -filelist -Xlinker /tmp/kiko-chat-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-ExecutorLinkFileList-normal-x86_64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /tmp/kiko-chat-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /tmp/kiko-chat-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app-Simulated.xcent.der /tmp/kiko-chat-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko.debug.dylib -Xlinker -no_adhoc_codesign -o /tmp/kiko-chat-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko
+
+CopySwiftLibs /tmp/kiko-chat-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /tmp/kiko-chat-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko.debug.dylib --scan-folder /tmp/kiko-chat-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Frameworks --scan-folder /tmp/kiko-chat-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app/PlugIns --scan-folder /tmp/kiko-chat-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app/SystemExtensions --scan-folder /tmp/kiko-chat-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Extensions --scan-folder /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk/System/Library/Frameworks/Foundation.framework --platform iphonesimulator --toolchain /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /tmp/kiko-chat-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /tmp/kiko-chat-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+
+ExtractAppIntentsMetadata (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name Kiko --sdk-root /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk --xcode-version 17A400 --platform-family iOS --deployment-target 16.0 --bundle-identifier com.kiko.app --output /tmp/kiko-chat-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app --target-triple x86_64-apple-ios16.0-simulator --binary-file /tmp/kiko-chat-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko --dependency-file /tmp/kiko-chat-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko_dependency_info.dat --stringsdata-file /tmp/kiko-chat-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /tmp/kiko-chat-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.SwiftFileList --metadata-file-list /tmp/kiko-chat-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.DependencyMetadataFileList --static-metadata-file-list /tmp/kiko-chat-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.DependencyStaticMetadataFileList --swift-const-vals-list /tmp/kiko-chat-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-08 14:21:01.696 appintentsmetadataprocessor[58144:689761] Starting appintentsmetadataprocessor export
+2026-12-08 14:21:01.700 appintentsmetadataprocessor[58144:689761] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+CodeSign /tmp/kiko-chat-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko.debug.dylib (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /tmp/kiko-chat-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko.debug.dylib
+
+CodeSign /tmp/kiko-chat-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --entitlements /tmp/kiko-chat-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app.xcent --timestamp\=none --generate-entitlement-der /tmp/kiko-chat-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app
+
+Validate /tmp/kiko-chat-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    builtin-validationUtility /tmp/kiko-chat-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app -shallow-bundle -infoplist-subpath Info.plist
+
+** BUILD SUCCEEDED **
+

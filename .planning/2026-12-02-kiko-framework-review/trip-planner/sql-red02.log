@@ -1,0 +1,20 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert((await sql("select to_regprocedure('public.trip_action(uuid,uuid,text,jsonb,boolean,timestamptz)')::text r"))[0].r)
+
+    at file:///Users/shangbao666/Desktop/Project/Kiko/supabase/tests/trip_planner_sql_test.mjs:22:72
+    at async check (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/tests/trip_planner_sql_test.mjs:10:33)
+    at async file:///Users/shangbao666/Desktop/Project/Kiko/supabase/tests/trip_planner_sql_test.mjs:22:2 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: null,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.22.3

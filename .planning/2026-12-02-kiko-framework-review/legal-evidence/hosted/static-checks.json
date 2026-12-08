@@ -1,0 +1,8 @@
+{
+  "swift": "frontend parse only, three affected route files",
+  "project": "68 app/14 test file membership",
+  "plist": "valid",
+  "generator": "exact repeatability",
+  "preservedBuildSigningMetadata": true,
+  "nativeBuildOrRun": false
+}

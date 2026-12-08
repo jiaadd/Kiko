@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-04",
+  "model": "Qwen/Qwen3-8B",
+  "calls": [
+    {
+      "url": "https://api.siliconflow.cn/v1/chat/completions",
+      "status": 200
+    }
+  ],
+  "elapsed_ms": 6585,
+  "source_sha256": "be2c337fa71de4d9aa9b8df5ee39b362a79b67dc1443e57aae330ba32d93ba9d",
+  "synthetic_input": true,
+  "result": {
+    "ok": true,
+    "answer": "Day 1: Start at Fushimi Inari Taisha, famous for its red torii gates, then stroll through the nearby Arashiyama district. Visit the Bamboo Grove and Tenryu-ji Temple. In the evening, enjoy a riverside walk along the Kamo River and dine at a traditional waraji (thatched restaurant) in Higashiyama.\n\nDay 2: Begin with a morning visit to Kinkaku-ji (Golden Pavilion) and Ryōan-ji (Rock Garden). Head to the Gion district for a relaxed walk, exploring machiya townhouses and maybe a tea house. End your trip with a visit to the Nishiki Market for local snacks and souvenirs. \n\nOptional: A day trip to Arashiyama or Hōryū-ji Temple would add more depth but requires travel time and planning. Always check official sources for any changes."
+  },
+  "secret_persisted": false,
+  "cloud_secret_configured": false,
+  "initial_probe_quality": "Earlier prompt returned duplicate attraction aliases and Todaiji without disclosing Nara; prompt refined for geographic coherence. AI suggestions still require verification."
+}

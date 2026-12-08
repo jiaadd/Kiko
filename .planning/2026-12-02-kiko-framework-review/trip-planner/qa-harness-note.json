@@ -1,0 +1,3 @@
+{
+  "issue": "First concurrent revocation probe correctly got consent_required because B had never granted permission; no B generation was accepted. Granting permission then retrying that same request ID. Seven-day A request already running is retained, never regenerated."
+}

@@ -1,0 +1,104 @@
+[
+  {
+    "role_id": "luna",
+    "slug": "bookshop",
+    "title": "Morning at the bookshop",
+    "tags": {
+      "wearing": "Lavender cardigan",
+      "where": "Bookshop",
+      "when": "Morning",
+      "mood": "Cheerful",
+      "hair": "Wavy brunette"
+    },
+    "preview_asset": "companion_preview_luna_1",
+    "storage_path": "luna/bookshop.jpg",
+    "source": "content/companion/private/luna_bookshop.jpg",
+    "sha256": "b7beccff725e7865d2b014e952c6e0fea5a53c296a211b5ba7ee4eb56520cf28",
+    "sort_order": 1
+  },
+  {
+    "role_id": "luna",
+    "slug": "lakeside",
+    "title": "A quiet lakeside afternoon",
+    "tags": {
+      "wearing": "Green sweater",
+      "where": "Park",
+      "when": "Afternoon",
+      "mood": "Relaxed",
+      "hair": "Wavy brunette"
+    },
+    "preview_asset": "companion_preview_luna_2",
+    "storage_path": "luna/lakeside.jpg",
+    "source": "content/companion/private/luna_lakeside.jpg",
+    "sha256": "505662f1d1fb8d1bcd145f556a5d050fd9fe37a479753fc935ca6212a8c1fce8",
+    "sort_order": 2
+  },
+  {
+    "role_id": "sophie",
+    "slug": "garden",
+    "title": "An afternoon among flowers",
+    "tags": {
+      "wearing": "Pink blouse",
+      "where": "Garden",
+      "when": "Afternoon",
+      "mood": "Cheerful",
+      "hair": "Wavy blonde"
+    },
+    "preview_asset": "companion_preview_sophie_1",
+    "storage_path": "sophie/garden.jpg",
+    "source": "content/companion/private/sophie_garden.jpg",
+    "sha256": "2725233b20fe0286a764f92bfac93f2794a222638aabbd6fbde697600aa51b38",
+    "sort_order": 1
+  },
+  {
+    "role_id": "sophie",
+    "slug": "home",
+    "title": "A gentle evening at home",
+    "tags": {
+      "wearing": "Lavender cardigan",
+      "where": "Home",
+      "when": "Evening",
+      "mood": "Calm",
+      "hair": "Wavy blonde"
+    },
+    "preview_asset": "companion_preview_sophie_2",
+    "storage_path": "sophie/home.jpg",
+    "source": "content/companion/private/sophie_home.jpg",
+    "sha256": "f40ea9602e73d058e1305853dbf8975a4d303f421a277039e1999a6d5b2ea1d9",
+    "sort_order": 2
+  },
+  {
+    "role_id": "ava",
+    "slug": "cafe",
+    "title": "Evening coffee and conversation",
+    "tags": {
+      "wearing": "Navy sweater",
+      "where": "Cafe",
+      "when": "Evening",
+      "mood": "Thoughtful",
+      "hair": "Black bob"
+    },
+    "preview_asset": "companion_preview_ava_1",
+    "storage_path": "ava/cafe.jpg",
+    "source": "content/companion/private/ava_cafe.jpg",
+    "sha256": "b65c85c890ad9353a095a45e2fb49b055c9a61cd5359d7a0c5ae78143e09a9d7",
+    "sort_order": 1
+  },
+  {
+    "role_id": "ava",
+    "slug": "gallery",
+    "title": "A morning full of color",
+    "tags": {
+      "wearing": "Blue shirt",
+      "where": "Art gallery",
+      "when": "Morning",
+      "mood": "Cheerful",
+      "hair": "Black bob"
+    },
+    "preview_asset": "companion_preview_ava_2",
+    "storage_path": "ava/gallery.jpg",
+    "source": "content/companion/private/ava_gallery.jpg",
+    "sha256": "03f4ccd3158ade67e99388e821d97e56c1af90c5e4c6afe5e25cee1301aa6b6d",
+    "sort_order": 2
+  }
+]

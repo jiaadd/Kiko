@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-07",
+  "snapshot_recorded_utc": "2026-12-07T09:29:11.934354+00:00",
+  "project_root": "/Users/shangbao666/Desktop/Project/Kiko",
+  "scope": "Approved Kiko climbing community implementation, backend and static handover; no new iOS build/run",
+  "prototype_pages_reviewed": 32,
+  "product_name": "Kiko",
+  "bundle_id": "com.kiko.app",
+  "publication_fee_coins": 99,
+  "live_streaming": false,
+  "existing_storekit_products_preserved": 8,
+  "node": {
+    "tests": 37,
+    "passed": 37,
+    "failed": 0,
+    "skipped": 0,
+    "log": "node37-final.log",
+    "log_sha256": "d20fe6e48e473feda1a13963bcc8f4f38f2c44cea24d43dd30a676f8fcee0dd8"
+  },
+  "postgresql": {
+    "rollback_checks_passed": 32,
+    "artifact": "sql-verification.json",
+    "sha256": "6443ec584916317efd5d61c3e3202e96fcb7bc5c108c3d40b90d5093bffa8ec6",
+    "scope": "Actual company-project rollback transactions; no native Storage upload covered"
+  },
+  "static": {
+    "artifact": "static-checks.json",
+    "sha256": "c0807d14f764d230921a1c738ff4902f13747e7f345ca466ff01fbbe1927844d",
+    "swift_syntax_files": 111,
+    "app_sources": 92,
+    "test_sources": 19,
+    "target_build_settings_match_before": true
+  },
+  "new_native_regressions": {
+    "written": 5,
+    "executed": 0,
+    "file": "KikoTests/ClimbingFlowTests.swift"
+  },
+  "deployment_source": {
+    "artifact": "deployed-source.json",
+    "sha256": "e68ce1a9a7977c2796cb52666ffe72fbd7cecbe46522e9ed206f13ea997506c8",
+    "local_hashes_still_match_readback": true
+  },
+  "media": {
+    "hosted_objects": 8,
+    "range_response": 206,
+    "local_h264_full_decode_checks": 4,
+    "evidence": "content/climbing/http-verification.json"
+  },
+  "independent_review": {
+    "rounds": 1,
+    "important_findings": 4,
+    "fix_passes": 1,
+    "deferred_minor_findings": 0,
+    "record": "review-and-fixes.md"
+  },
+  "source_snapshot": {
+    "artifact": "source-final.json",
+    "files": 237,
+    "sha256": "2ef5235c8831e61710063a29099c516eb02341f6cdabfedabb86651600399500"
+  },
+  "ios": {
+    "typechecked": false,
+    "built": false,
+    "run": false,
+    "new_native_tests_executed": false,
+    "rendered_pixel_parity_verified": false
+  },
+  "accepted_scopes": {
+    "calls": "UI, actual permissions and local camera preview",
+    "purchases": "Existing Apple system-sheet acceptance; no new payment or settlement test"
+  },
+  "old_pglite_suites": {
+    "executed": false,
+    "reason": "Existing optional package @electric-sql/pglite unavailable; not counted as passed"
+  }
+}

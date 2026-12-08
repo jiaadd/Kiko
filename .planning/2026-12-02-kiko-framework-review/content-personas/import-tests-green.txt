@@ -1,0 +1,16 @@
+✔ denies missing capability before mutation (29.228744ms)
+✔ denies expired job (0.722636ms)
+✔ denies another requester (2.125008ms)
+✔ denies unknown target and kind (2.467947ms)
+✔ denies mismatched image and extra fields (2.74603ms)
+✔ denies oversized declared or streamed body (5.931997ms)
+✔ imports only exact approved image (1.930988ms)
+✔ upstream failures return safe error without secrets (1.041026ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 163.663566

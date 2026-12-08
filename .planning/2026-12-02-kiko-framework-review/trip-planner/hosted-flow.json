@@ -1,0 +1,156 @@
+{
+  "checks": [
+    "exact generation retry no charge",
+    "changed draft conflict",
+    "saved complete plan read/list",
+    "owner read/status/edit denied",
+    "checklist persisted revision2",
+    "free edit revision3",
+    "old edit replay returns latest3",
+    "stale edit409",
+    "other owner opaque delete leaves original",
+    "own delete",
+    "deleted generation remains terminal with no personal draft"
+  ],
+  "calls": [
+    {
+      "path": "functions/v1/account",
+      "action": "login",
+      "status": 200,
+      "code": null
+    },
+    {
+      "path": "functions/v1/account",
+      "action": "register",
+      "status": 200,
+      "code": null
+    },
+    {
+      "path": "functions/v1/account",
+      "action": "login",
+      "status": 200,
+      "code": null
+    },
+    {
+      "path": "functions/v1/account",
+      "action": "register",
+      "status": 200,
+      "code": null
+    },
+    {
+      "path": "functions/v1/trip-planner",
+      "action": "bootstrap",
+      "status": 401,
+      "code": "invalid_session"
+    },
+    {
+      "path": "functions/v1/trip-planner",
+      "action": "bootstrap",
+      "status": 200,
+      "code": null
+    },
+    {
+      "path": "functions/v1/assistant",
+      "action": "accept_consent",
+      "status": 200,
+      "code": null
+    },
+    {
+      "path": "functions/v1/trip-planner",
+      "action": "generate",
+      "status": 200,
+      "code": null
+    },
+    {
+      "path": "functions/v1/trip-planner",
+      "action": "generate",
+      "status": 200,
+      "code": null
+    },
+    {
+      "path": "functions/v1/trip-planner",
+      "action": "generate",
+      "status": 409,
+      "code": "request_conflict"
+    },
+    {
+      "path": "functions/v1/trip-planner",
+      "action": "trip",
+      "status": 200,
+      "code": null
+    },
+    {
+      "path": "functions/v1/trip-planner",
+      "action": "trips",
+      "status": 200,
+      "code": null
+    },
+    {
+      "path": "functions/v1/trip-planner",
+      "action": "trip",
+      "status": 404,
+      "code": "not_found"
+    },
+    {
+      "path": "functions/v1/trip-planner",
+      "action": "status",
+      "status": 404,
+      "code": "not_found"
+    },
+    {
+      "path": "functions/v1/trip-planner",
+      "action": "update_trip",
+      "status": 200,
+      "code": null
+    },
+    {
+      "path": "functions/v1/trip-planner",
+      "action": "update_trip",
+      "status": 200,
+      "code": null
+    },
+    {
+      "path": "functions/v1/trip-planner",
+      "action": "update_trip",
+      "status": 200,
+      "code": null
+    },
+    {
+      "path": "functions/v1/trip-planner",
+      "action": "update_trip",
+      "status": 409,
+      "code": "revision_conflict"
+    },
+    {
+      "path": "functions/v1/trip-planner",
+      "action": "update_trip",
+      "status": 404,
+      "code": "not_found"
+    },
+    {
+      "path": "functions/v1/trip-planner",
+      "action": "delete_trip",
+      "status": 200,
+      "code": null
+    },
+    {
+      "path": "functions/v1/trip-planner",
+      "action": "trip",
+      "status": 200,
+      "code": null
+    },
+    {
+      "path": "functions/v1/trip-planner",
+      "action": "delete_trip",
+      "status": 200,
+      "code": null
+    },
+    {
+      "path": "functions/v1/trip-planner",
+      "action": "generate",
+      "status": 200,
+      "code": null
+    }
+  ],
+  "finalAvailable": 40
+}

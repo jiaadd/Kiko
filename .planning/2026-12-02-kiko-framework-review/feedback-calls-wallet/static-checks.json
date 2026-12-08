@@ -1,0 +1,17 @@
+{
+  "scope": "grammar/static only; native execution owned by root",
+  "swift_parse_files": 6,
+  "plist_lint": "PASS",
+  "unchanged_protected_files": 4,
+  "new_native_test_cases": 11,
+  "native_tests_executed": false,
+  "build_run_simulator_payments_performed": false,
+  "changedfiles": [
+    "Kiko/Features/Social/CallViewController.swift",
+    "Kiko/Features/Social/ChatViewController.swift",
+    "Kiko/Features/Wallet/WalletPayments.swift",
+    "Kiko/Features/Wallet/WalletViewController.swift",
+    "KikoTests/WalletTransactionTests.swift",
+    "KikoTests/CallPresentationTests.swift"
+  ]
+}

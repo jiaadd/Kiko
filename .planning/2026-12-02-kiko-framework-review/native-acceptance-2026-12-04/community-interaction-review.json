@@ -1,0 +1,434 @@
+{
+  "started_at": "2026-12-04T03:25:39.057Z",
+  "accounts": [
+    {
+      "label": "Publisher",
+      "user_id": "a03275cb-7381-457a-9947-4539b59fc0de"
+    },
+    {
+      "label": "Interactor",
+      "user_id": "72969fbc-1aa2-4d3c-b5d4-751d3bf7b6dc"
+    }
+  ],
+  "ids": {
+    "avatar": "9b392df6-3a50-4d2b-80f7-8b3d75230b9a",
+    "cover": "92d63de6-8b9c-4f75-8b2c-9ab7cec43001",
+    "video": "27fdd494-7463-4036-aeba-fd406cd8473c",
+    "comment": "27f9a564-2246-4e42-a777-adbda8207d81",
+    "likeNotification": "32ac22bd-9771-4a01-99c8-60dc3e1e60b4",
+    "commentNotification": "3abc0828-2aab-41ce-a6c6-3d0f846345f2",
+    "comment2": "e3661fdc-77da-4ccf-8394-32eaa00176c8",
+    "commentNotification2": "e7be9583-78ca-48ca-8bdc-9d3d93d77982"
+  },
+  "checks": [
+    {
+      "name": "register_Publisher",
+      "pass": true,
+      "status": 200,
+      "user_id": "a03275cb-7381-457a-9947-4539b59fc0de"
+    },
+    {
+      "name": "register_Interactor",
+      "pass": true,
+      "status": 200,
+      "user_id": "72969fbc-1aa2-4d3c-b5d4-751d3bf7b6dc"
+    },
+    {
+      "name": "setup_profiles",
+      "pass": true,
+      "statuses": [
+        200,
+        200
+      ]
+    },
+    {
+      "name": "licensed_source_bytes_match",
+      "pass": true,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Timelapse_of_Swiss_mountains.webm",
+      "license": "CC BY 3.0",
+      "video_bytes": 1266608
+    },
+    {
+      "name": "avatar_cover_update_and_authoritative_reread",
+      "pass": true,
+      "statuses": [
+        200,
+        200,
+        200,
+        200
+      ],
+      "avatar_present": true,
+      "cover_present": true
+    },
+    {
+      "name": "avatar_url_real_storage_bytes",
+      "pass": true,
+      "status": 200,
+      "bytes": 26707,
+      "sha256": "ab5141ce822162409de2c91ad67e3b79d1c74d295250eb0eb266035518567b62"
+    },
+    {
+      "name": "cover_url_real_storage_bytes",
+      "pass": true,
+      "status": 200,
+      "bytes": 26707,
+      "sha256": "ab5141ce822162409de2c91ad67e3b79d1c74d295250eb0eb266035518567b62"
+    },
+    {
+      "name": "publisher_funds_from_normal_checkin",
+      "pass": true,
+      "status": 200,
+      "available": 10
+    },
+    {
+      "name": "video_prepare",
+      "pass": true,
+      "status": 200,
+      "video_id": "27fdd494-7463-4036-aeba-fd406cd8473c"
+    },
+    {
+      "name": "real_uploaded_video_submitted_pending",
+      "pass": true,
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "video_status": "pending",
+      "reserved": 10
+    },
+    {
+      "name": "approved_video_in_real_feed",
+      "pass": true,
+      "statuses": [
+        200,
+        200
+      ],
+      "video_status": "published",
+      "feed_contains_video": true
+    },
+    {
+      "name": "notification_baseline_empty",
+      "pass": true,
+      "status": 200,
+      "notifications": 0
+    },
+    {
+      "name": "like_duplicate_and_cancel",
+      "pass": true,
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "counts": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "save_saved_page_and_cancel",
+      "pass": true,
+      "statuses": [
+        200,
+        200,
+        200,
+        200
+      ],
+      "saved_before": 1,
+      "saved_after": 0
+    },
+    {
+      "name": "comment_create_retry_read_foreign_delete_denied",
+      "pass": true,
+      "statuses": [
+        200,
+        200,
+        200,
+        403
+      ],
+      "count": 1,
+      "foreign_code": "forbidden"
+    },
+    {
+      "name": "real_notifications_no_duplicate_like_or_comment",
+      "pass": true,
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "count": 2,
+      "kinds": [
+        "comment",
+        "like"
+      ],
+      "unread": 2,
+      "likes_count": 1
+    },
+    {
+      "name": "notification_read_owner_and_unread_decrement",
+      "pass": false,
+      "statuses": [
+        200,
+        200,
+        200,
+        200
+      ],
+      "unread": 1,
+      "classification": "incorrect_test_expectation",
+      "explanation": "Foreign notification UUID is an intentional HTTP200 {ok:true} no-op, not403; scoped WHERE user_id=u at social_typed_row_reads.sql111-112. Original assertion retained; fresh unread notification below verifies no cross-owner state mutation."
+    },
+    {
+      "name": "notification_delete_owner_and_reload",
+      "pass": false,
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "remaining": 1,
+      "classification": "incorrect_test_expectation",
+      "explanation": "Foreign notification UUID is an intentional HTTP200 {ok:true} no-op, not403; scoped WHERE user_id=u at social_typed_row_reads.sql111-112. Original assertion retained; fresh unread notification below verifies no cross-owner state mutation."
+    },
+    {
+      "name": "all_notifications_read_clears_unread",
+      "pass": true,
+      "statuses": [
+        200,
+        200
+      ],
+      "unread": 0
+    },
+    {
+      "name": "foreign_notification_actions_are_noops_with_owner_isolation",
+      "pass": true,
+      "statuses": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "owner_unread_after_foreign_read": 1,
+      "target_still_unread": true,
+      "target_still_present": true
+    },
+    {
+      "name": "owner_notification_read_unread_delete_reload",
+      "pass": true,
+      "statuses": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "unread": 0,
+      "remaining_count": 1
+    },
+    {
+      "name": "block_filters_feed_detail_and_all_video_interactions",
+      "pass": true,
+      "statuses": {
+        "block": 200,
+        "feed": 200,
+        "detail": 404,
+        "like": 404,
+        "save": 404,
+        "comments": 404,
+        "create_comment": 404
+      },
+      "feed_contains_video": false
+    },
+    {
+      "name": "block_hides_saved_metadata_counts_comments_and_notifications",
+      "pass": true,
+      "statuses": [
+        200,
+        200,
+        200,
+        200
+      ],
+      "saved_tombstone": {
+        "id": "27fdd494-7463-4036-aeba-fd406cd8473c",
+        "available": false
+      },
+      "like_count": 0,
+      "comment_count": 0,
+      "comments": 0,
+      "notifications": 0
+    },
+    {
+      "name": "unsave_unavailable_video_succeeds",
+      "pass": true,
+      "statuses": [
+        200,
+        200
+      ],
+      "saved_count": 0
+    },
+    {
+      "name": "unblock_restores_video_and_real_interactions",
+      "pass": true,
+      "statuses": [
+        200,
+        200
+      ],
+      "like_count": 1,
+      "comment_count": 2
+    },
+    {
+      "name": "own_comment_delete_removes_read_count_and_notification",
+      "pass": true,
+      "statuses": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "comments": 0,
+      "comment_count": 0,
+      "notifications": 0
+    },
+    {
+      "name": "normal_delete_Publisher",
+      "pass": true,
+      "status": 200,
+      "request_id": "a3c65e60-3352-4f01-b398-1a19c406a980",
+      "receipt_status": "accepted"
+    },
+    {
+      "name": "normal_delete_Interactor",
+      "pass": true,
+      "status": 200,
+      "request_id": "9b33f15b-e34f-4bc3-a224-e607b8ad956d",
+      "receipt_status": "accepted"
+    },
+    {
+      "name": "normal_deletion_purged_both_and_all_test_data_erased",
+      "pass": true,
+      "accounts": [
+        {
+          "auth": 0,
+          "label": "Publisher",
+          "likes": 0,
+          "saves": 0,
+          "blocks": 0,
+          "events": 0,
+          "ledger": 0,
+          "videos": 0,
+          "storage": 0,
+          "wallets": 0,
+          "checkins": 0,
+          "comments": 0,
+          "profiles": 0,
+          "sessions": 0,
+          "notifications": 0,
+          "deletion_phase": "purged",
+          "social_uploads": 0
+        },
+        {
+          "auth": 0,
+          "label": "Interactor",
+          "likes": 0,
+          "saves": 0,
+          "blocks": 0,
+          "events": 0,
+          "ledger": 0,
+          "videos": 0,
+          "storage": 0,
+          "wallets": 0,
+          "checkins": 0,
+          "comments": 0,
+          "profiles": 0,
+          "sessions": 0,
+          "notifications": 0,
+          "deletion_phase": "purged",
+          "social_uploads": 0
+        }
+      ]
+    }
+  ],
+  "cleanup": {
+    "Publisher": {
+      "request_id": "a3c65e60-3352-4f01-b398-1a19c406a980",
+      "receipt": {
+        "status": "accepted",
+        "request_id": "a3c65e60-3352-4f01-b398-1a19c406a980",
+        "requested_at": "2026-12-04T03:29:32.905988+00:00"
+      }
+    },
+    "Interactor": {
+      "request_id": "9b33f15b-e34f-4bc3-a224-e607b8ad956d",
+      "receipt": {
+        "status": "accepted",
+        "request_id": "9b33f15b-e34f-4bc3-a224-e607b8ad956d",
+        "requested_at": "2026-12-04T03:29:33.105296+00:00"
+      }
+    },
+    "final": [
+      {
+        "auth": 0,
+        "label": "Publisher",
+        "likes": 0,
+        "saves": 0,
+        "blocks": 0,
+        "events": 0,
+        "ledger": 0,
+        "videos": 0,
+        "storage": 0,
+        "wallets": 0,
+        "checkins": 0,
+        "comments": 0,
+        "profiles": 0,
+        "sessions": 0,
+        "notifications": 0,
+        "deletion_phase": "purged",
+        "social_uploads": 0
+      },
+      {
+        "auth": 0,
+        "label": "Interactor",
+        "likes": 0,
+        "saves": 0,
+        "blocks": 0,
+        "events": 0,
+        "ledger": 0,
+        "videos": 0,
+        "storage": 0,
+        "wallets": 0,
+        "checkins": 0,
+        "comments": 0,
+        "profiles": 0,
+        "sessions": 0,
+        "notifications": 0,
+        "deletion_phase": "purged",
+        "social_uploads": 0
+      }
+    ]
+  },
+  "limitations": [
+    "No simultaneous concurrency, pagination boundary, cross-device Realtime delivery or APNs delivery was exercised in this focused API pass.",
+    "One authorized approved video only; AI/chat and reject/expiry charging were not repeated.",
+    "purged is expected before the conservative three-hour late-upload margin; finished or permanent absence of later uploads is not claimed."
+  ],
+  "provenance": {
+    "project": "dmbxaalmrqnypjprlwbx",
+    "account_link": "company",
+    "mutations": "Two newly created QA users only. Authenticated product APIs for all mutations except exact community_moderate approve on their one new video; normal account-deletion and natural minute worker for cleanup. No direct business table DML, root/peer/official identity mutation, simulator or build."
+  },
+  "summary": {
+    "business_checks": 27,
+    "business_passed": 27,
+    "business_failed": 0,
+    "incorrect_expectation_probes_retained": 2
+  },
+  "completed_at": "2026-12-04T03:32:22.371Z",
+  "notes": [
+    "Two original assertions expected403 for a foreign notification UUID and are retained as failed assertions with incorrect_test_expectation classification. The implementation deliberately returns200 {ok:true} after owner-scoped UPDATE/DELETE. A new unread notification verified that foreign read left owner unread=1 and is_read=false, and foreign delete left the record intact; owner read/delete then changed the actual state."
+  ],
+  "updated_at": "2026-12-04T03:32:22.371Z"
+}

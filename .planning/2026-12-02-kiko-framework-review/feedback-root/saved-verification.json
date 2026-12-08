@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-04T06:18:12.177Z",
+  "actor": "2e35f25f-6335-4600-a7ee-7fadb22631e8",
+  "writes": [
+    {
+      "id": "ad0e1846-77f4-41e7-b256-5b8d52d7b81e",
+      "status": 200,
+      "saved": true
+    },
+    {
+      "id": "ac6a5d25-35ca-4919-9480-5e7ccc98616e",
+      "status": 200,
+      "saved": true
+    },
+    {
+      "id": "a4ce84b1-2f6b-442a-80fc-a7ff55d25aed",
+      "status": 200,
+      "saved": true
+    },
+    {
+      "id": "a335fecb-a153-4412-811a-7406201fdd07",
+      "status": 200,
+      "saved": true
+    },
+    {
+      "id": "728cc5a6-be37-4ba1-adaf-105b52269751",
+      "status": 200,
+      "saved": true
+    },
+    {
+      "id": "5a0df4d3-2c12-45cb-aedd-3f6b36e2bb7c",
+      "status": 200,
+      "saved": true
+    }
+  ],
+  "readback": {
+    "status": 200,
+    "items": [
+      {
+        "id": "5a0df4d3-2c12-45cb-aedd-3f6b36e2bb7c",
+        "available": true,
+        "is_saved": true,
+        "caption": "Waves roll around Tanah Lot, Bali.\nFilm: Mutante, CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0 https://commons.wikimedia.org/?curid=21584160 (edited, muted).\nProfile cover: The uploader on Wikimedia Commons received this from the author/copyright holder., CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ https://commons.wikimedia.org/?curid=80500452 (resized)."
+      },
+      {
+        "id": "728cc5a6-be37-4ba1-adaf-105b52269751",
+        "available": true,
+        "is_saved": true,
+        "caption": "A riverside moment along the Seine in Paris.\nFilm: Quahadi, CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 https://commons.wikimedia.org/?curid=169175518 (edited, muted).\nProfile cover: eclicks_by_bunny, CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ https://commons.wikimedia.org/?curid=87148325 (resized)."
+      },
+      {
+        "id": "a335fecb-a153-4412-811a-7406201fdd07",
+        "available": true,
+        "is_saved": true,
+        "caption": "An archival view of Tower Bridge from the River Thames.\nFilm: FASTILY, CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0 https://commons.wikimedia.org/?curid=27124299 (edited, muted).\nProfile cover: iMahesh, CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ https://commons.wikimedia.org/?curid=82663802 (resized)."
+      },
+      {
+        "id": "a4ce84b1-2f6b-442a-80fc-a7ff55d25aed",
+        "available": true,
+        "is_saved": true,
+        "caption": "A night ride through Lisbon aboard tram 28.\nFilm: laurentiun, CC BY 3.0 https://creativecommons.org/licenses/by/3.0 https://commons.wikimedia.org/?curid=79462738 (edited, muted).\nProfile cover: Steven Pavlov, CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ https://commons.wikimedia.org/?curid=37968561 (resized)."
+      },
+      {
+        "id": "ac6a5d25-35ca-4919-9480-5e7ccc98616e",
+        "available": true,
+        "is_saved": true,
+        "caption": "Evening lights along Venice's Grand Canal.\nFilm: Deror avi, CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 https://commons.wikimedia.org/?curid=57071359 (edited, muted).\nProfile cover: eclicks_by_bunny, CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ https://commons.wikimedia.org/?curid=87148317 (resized)."
+      },
+      {
+        "id": "ad0e1846-77f4-41e7-b256-5b8d52d7b81e",
+        "available": true,
+        "is_saved": true,
+        "caption": "Clouds race across the Swiss Alps in this mountain timelapse.\nFilm: jendall, CC BY 3.0 https://creativecommons.org/licenses/by/3.0 https://commons.wikimedia.org/?curid=44585217 (edited, muted).\nProfile cover: Mohanrangaphotography, CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ https://commons.wikimedia.org/?curid=152052846 (resized)."
+      }
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "user_id": "2e35f25f-6335-4600-a7ee-7fadb22631e8",
+  "checked_at": "2026-12-04T05:41:46.208Z",
+  "profile": {
+    "avatar_bytes_verified": true,
+    "cover_bytes_verified": true,
+    "name": "Alex Rivers",
+    "bio": "Slow mornings, mountain trails and city sunsets. Collecting places for the next adventure. Sharing travel inspiration with creator credits.",
+    "followers": 3,
+    "following": 3,
+    "friends": 3
+  },
+  "posts": [
+    {
+      "slug": "cappadocia",
+      "id": "6739b5ef-1878-4e55-94e2-da369f2b3266",
+      "status": "published",
+      "likes": 4,
+      "comments": 3,
+      "video_bytes_verified": true,
+      "cover_bytes_verified": true
+    },
+    {
+      "slug": "kyoto",
+      "id": "08ec1d16-bfa3-47e4-bcda-82578f08636e",
+      "status": "published",
+      "likes": 3,
+      "comments": 3,
+      "video_bytes_verified": true,
+      "cover_bytes_verified": true
+    },
+    {
+      "slug": "new-york",
+      "id": "d06ff324-67ea-4c3e-9996-814f7799a3fb",
+      "status": "published",
+      "likes": 3,
+      "comments": 3,
+      "video_bytes_verified": true,
+      "cover_bytes_verified": true
+    }
+  ],
+  "friends": [
+    {
+      "id": "919f773c-1712-4f5c-8726-4b2766f634e1",
+      "name": "Kiko Alps"
+    },
+    {
+      "id": "e5598155-1c22-4aba-af26-155639694181",
+      "name": "Kiko Bali"
+    },
+    {
+      "id": "6da221e8-c3dd-4b24-bc2e-3e73051c842a",
+      "name": "Kiko Paris"
+    }
+  ],
+  "wallet": {
+    "available": 0,
+    "reserved": 0,
+    "gift": 20,
+    "checkin": 10,
+    "committed_posts": 3
+  },
+  "native_run": false,
+  "readback_note": "Initial exact-three-likes assertion observed an additional like; legitimate existing interactions are retained. Minimum-three plus explicit actor checks replace an exact-total expectation."
+}

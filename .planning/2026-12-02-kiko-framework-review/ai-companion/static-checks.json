@@ -1,0 +1,19 @@
+{
+  "swiftSyntaxFiles": 103,
+  "plists": 3,
+  "assetJSON": 30,
+  "storyboardXML": 1,
+  "baselineUnchanged": [
+    "Kiko/Features/Wallet/WalletPayments.swift",
+    "config/commerce/diamond-products.json",
+    "Kiko/Core/AccountAPI.swift",
+    "Kiko/Core/AccountStore.swift",
+    "Kiko/Resources/AppConfiguration.plist"
+  ],
+  "gallerySourceHashes": 6,
+  "nativeBuild": false,
+  "nativeTestsRun": false,
+  "sharedSchemeXML": 1,
+  "projectPlistLint": true,
+  "sourceManifestFiles": 302
+}

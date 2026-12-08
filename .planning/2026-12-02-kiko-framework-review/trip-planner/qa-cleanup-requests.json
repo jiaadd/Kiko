@@ -1,0 +1,22 @@
+[
+  {
+    "owner_id": "c9302f07-b59d-45a0-99b7-faef284a489f",
+    "request_id": "f543668d-bd13-42bd-b707-ec5b373fa7f5",
+    "status": 200,
+    "receipt": {
+      "status": "accepted",
+      "request_id": "f543668d-bd13-42bd-b707-ec5b373fa7f5",
+      "requested_at": "2026-12-04T10:15:06.790124+00:00"
+    }
+  },
+  {
+    "owner_id": "77ea3fac-c471-4a70-b0f3-723556b3a1b5",
+    "request_id": "77bd2723-2e5e-42d3-b1ea-b7cdc3c0c2eb",
+    "status": 200,
+    "receipt": {
+      "status": "accepted",
+      "request_id": "77bd2723-2e5e-42d3-b1ea-b7cdc3c0c2eb",
+      "requested_at": "2026-12-04T10:15:07.096471+00:00"
+    }
+  }
+]

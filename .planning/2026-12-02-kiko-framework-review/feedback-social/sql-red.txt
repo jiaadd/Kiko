@@ -1,0 +1,23 @@
+FAIL friends contains mutual follows only and pages by pair formation time: invalid_action
+FAIL owner remark persists separately, edits and clears without public-name mutation: invalid_action
+FAIL third-party and peer viewers never receive the owner private remark: invalid_action
+FAIL all person projections use the current viewer remark: invalid_action
+FAIL remark updates hint only the owner and duplicate values emit no event: invalid_action
+FAIL one-way follows and self remarks are rejected without writing: The input did not match the regular expression /forbidden/. Input:
+
+'error: invalid_action'
+
+FAIL SQL bounds and control validation match the Edge contract: The input did not match the regular expression /invalid_input/. Input:
+
+'error: invalid_action'
+
+FAIL unfollow removes both private remarks and never resurrects them on refollow: invalid_action
+FAIL block removes remarks, suppresses people and preserves strict block redaction: invalid_action
+FAIL new APIs reject removed and expired sessions and banned peers: invalid_action
+FAIL account deletion cascades owner and target remarks and keeps own-only history: invalid_action
+FAIL activity read is one owner batch, preserves private chat unread and emits one hint: Expected values to be strictly equal:
+
+undefined !== 3
+
+FAIL new tables and helpers have no direct client grants and public RPC stays service only: relation "private.friend_remarks" does not exist
+{"passed":0,"failed":13,"cloudCalls":0,"scope":"Real social SQL with isolated minimal Auth/session/community fixtures; no hosted Auth, realtime delivery or concurrency proof."}

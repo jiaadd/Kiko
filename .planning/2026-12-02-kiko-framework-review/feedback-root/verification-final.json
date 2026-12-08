@@ -1,0 +1,14 @@
+{
+  "at": "2026-12-04T07:00:03.056Z",
+  "nativeTestCount": 163,
+  "nativeFailureCount": 0,
+  "successMarker": true,
+  "countMarker": true,
+  "sourceFiles": 188,
+  "sourceDrift": [],
+  "builtInstalledFilesMatch": true,
+  "publicLegal200": true,
+  "deployedFilesExact": true,
+  "agentLocalLogoutStatus": 204,
+  "discardedDraftFolderExists": false
+}

@@ -1,0 +1,470 @@
+{
+  "actor": "d502af45-1179-40b9-9c7d-ba28035329ed",
+  "id": "39fd111d-c06d-40bc-bfa4-366e9a36c45e",
+  "files": [
+    {
+      "slug": "cappadocia",
+      "bytes": 42195,
+      "width": 406,
+      "height": 720
+    },
+    {
+      "slug": "kyoto",
+      "bytes": 32851,
+      "width": 406,
+      "height": 720
+    },
+    {
+      "slug": "new-york",
+      "bytes": 19490,
+      "width": 720,
+      "height": 406
+    }
+  ],
+  "checkin": {
+    "status": 200,
+    "body": {
+      "reward": 10,
+      "next_day": 2,
+      "reserved": 0,
+      "available": 10,
+      "next_reward": 10,
+      "refund_debt": 0,
+      "server_time": "2026-12-04T06:31:13.508899+00:00",
+      "claimed_today": true,
+      "next_reset_at": "2026-12-05T00:00:00+00:00"
+    }
+  },
+  "prepare": {
+    "status": 200,
+    "body": {
+      "id": "39fd111d-c06d-40bc-bfa4-366e9a36c45e",
+      "media_type": "image",
+      "image_uploads": [
+        {
+          "method": "PUT",
+          "headers": {
+            "content-type": "image/jpeg",
+            "x-upsert": "false"
+          }
+        },
+        {
+          "method": "PUT",
+          "headers": {
+            "content-type": "image/jpeg",
+            "x-upsert": "false"
+          }
+        },
+        {
+          "method": "PUT",
+          "headers": {
+            "content-type": "image/jpeg",
+            "x-upsert": "false"
+          }
+        }
+      ],
+      "image_uploaded": [
+        false,
+        false,
+        false
+      ]
+    }
+  },
+  "uploads": [
+    {
+      "index": 0,
+      "status": 200
+    },
+    {
+      "index": 1,
+      "status": 200
+    },
+    {
+      "index": 2,
+      "status": 200
+    }
+  ],
+  "submit": {
+    "status": 200,
+    "body": {
+      "video": {
+        "id": "39fd111d-c06d-40bc-bfa4-366e9a36c45e",
+        "author": {
+          "id": "d502af45-1179-40b9-9c7d-ba28035329ed",
+          "avatar_url": null,
+          "display_name": "Traveler"
+        },
+        "status": "pending",
+        "caption": "A travel mood board: Cappadocia, Kyoto and New York. Licensed Pexels film stills; source credits retained in the media register.",
+        "is_liked": false,
+        "is_owner": true,
+        "is_saved": false,
+        "available": true,
+        "cover_url": "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/sign/kiko-videos/d502af45-1179-40b9-9c7d-ba28035329ed/39fd111d-c06d-40bc-bfa4-366e9a36c45e/image-1.jpg?token=eyJraWQiOiJlYzEzZjA3NC1iNGViLTRhZjktYjM5NS1kMTgwNGRhNzYyNGMiLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJraWtvLXZpZGVvcy9kNTAyYWY0NS0xMTc5LTQwYjktOWM3ZC1iYTI4MDM1MzI5ZWQvMzlmZDExMWQtYzA2ZC00MGJjLWJmYTQtMzY2ZTlhMzZjNDVlL2ltYWdlLTEuanBnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjM2NTg3NiwiZXhwIjoxNzk2MzY1OTM2fQ.A3OF6Pw6km6eXeU9-8jHYghyB5wSuAACYAWejN6FmJgyUy8twSdxLbGK1ky17sZj288nXzdl9IYZNVm56wBrtA",
+        "video_url": null,
+        "created_at": "2026-12-04T06:31:13.775588+00:00",
+        "image_urls": [
+          "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/sign/kiko-videos/d502af45-1179-40b9-9c7d-ba28035329ed/39fd111d-c06d-40bc-bfa4-366e9a36c45e/image-1.jpg?token=eyJraWQiOiJlYzEzZjA3NC1iNGViLTRhZjktYjM5NS1kMTgwNGRhNzYyNGMiLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJraWtvLXZpZGVvcy9kNTAyYWY0NS0xMTc5LTQwYjktOWM3ZC1iYTI4MDM1MzI5ZWQvMzlmZDExMWQtYzA2ZC00MGJjLWJmYTQtMzY2ZTlhMzZjNDVlL2ltYWdlLTEuanBnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjM2NTg3NiwiZXhwIjoxNzk2MzY1OTM2fQ.A3OF6Pw6km6eXeU9-8jHYghyB5wSuAACYAWejN6FmJgyUy8twSdxLbGK1ky17sZj288nXzdl9IYZNVm56wBrtA",
+          "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/sign/kiko-videos/d502af45-1179-40b9-9c7d-ba28035329ed/39fd111d-c06d-40bc-bfa4-366e9a36c45e/image-2.jpg?token=eyJraWQiOiJlYzEzZjA3NC1iNGViLTRhZjktYjM5NS1kMTgwNGRhNzYyNGMiLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJraWtvLXZpZGVvcy9kNTAyYWY0NS0xMTc5LTQwYjktOWM3ZC1iYTI4MDM1MzI5ZWQvMzlmZDExMWQtYzA2ZC00MGJjLWJmYTQtMzY2ZTlhMzZjNDVlL2ltYWdlLTIuanBnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjM2NTg3NiwiZXhwIjoxNzk2MzY1OTM2fQ.RhrDo_MVip7_JQBC7Bnu7IKEKzq9c9vxoYlvbW8NilQ37CGijNHbQJBsdD9uyYy8k6F1z86nIGCAs-iv0zDRvQ",
+          "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/sign/kiko-videos/d502af45-1179-40b9-9c7d-ba28035329ed/39fd111d-c06d-40bc-bfa4-366e9a36c45e/image-3.jpg?token=eyJraWQiOiJlYzEzZjA3NC1iNGViLTRhZjktYjM5NS1kMTgwNGRhNzYyNGMiLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJraWtvLXZpZGVvcy9kNTAyYWY0NS0xMTc5LTQwYjktOWM3ZC1iYTI4MDM1MzI5ZWQvMzlmZDExMWQtYzA2ZC00MGJjLWJmYTQtMzY2ZTlhMzZjNDVlL2ltYWdlLTMuanBnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjM2NTg3NywiZXhwIjoxNzk2MzY1OTM3fQ.uaSEExnFPb7eog7g_9VTcfAnV-hACfGDtWZUmy6_u4RPwYSeiSlxVy0g_ZzxTGaneqslpy5bzPxrWBUeotJAtw"
+        ],
+        "like_count": 0,
+        "media_type": "image",
+        "destination": null,
+        "is_following": false,
+        "published_at": null,
+        "comment_count": 0,
+        "duration_seconds": 0,
+        "rejection_reason": null
+      },
+      "wallet": {
+        "next_day": 2,
+        "reserved": 10,
+        "available": 0,
+        "next_reward": 10,
+        "refund_debt": 0,
+        "server_time": "2026-12-04T06:31:16.900422+00:00",
+        "claimed_today": true,
+        "next_reset_at": "2026-12-05T00:00:00+00:00"
+      }
+    }
+  },
+  "duplicate": {
+    "status": 200,
+    "body": {
+      "video": {
+        "id": "39fd111d-c06d-40bc-bfa4-366e9a36c45e",
+        "author": {
+          "id": "d502af45-1179-40b9-9c7d-ba28035329ed",
+          "avatar_url": null,
+          "display_name": "Traveler"
+        },
+        "status": "pending",
+        "caption": "A travel mood board: Cappadocia, Kyoto and New York. Licensed Pexels film stills; source credits retained in the media register.",
+        "is_liked": false,
+        "is_owner": true,
+        "is_saved": false,
+        "available": true,
+        "cover_url": "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/sign/kiko-videos/d502af45-1179-40b9-9c7d-ba28035329ed/39fd111d-c06d-40bc-bfa4-366e9a36c45e/image-1.jpg?token=eyJraWQiOiJlYzEzZjA3NC1iNGViLTRhZjktYjM5NS1kMTgwNGRhNzYyNGMiLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJraWtvLXZpZGVvcy9kNTAyYWY0NS0xMTc5LTQwYjktOWM3ZC1iYTI4MDM1MzI5ZWQvMzlmZDExMWQtYzA2ZC00MGJjLWJmYTQtMzY2ZTlhMzZjNDVlL2ltYWdlLTEuanBnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjM2NTg3NywiZXhwIjoxNzk2MzY1OTM3fQ.2Jv5gOkpoa4hTDStAXmZqAynIm9bxcie4G9EEqcQld57KcpWgNSDDLTZbswMMQiHztlnwHuaG5s1yAS9Ww6WQw",
+        "video_url": null,
+        "created_at": "2026-12-04T06:31:13.775588+00:00",
+        "image_urls": [
+          "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/sign/kiko-videos/d502af45-1179-40b9-9c7d-ba28035329ed/39fd111d-c06d-40bc-bfa4-366e9a36c45e/image-1.jpg?token=eyJraWQiOiJlYzEzZjA3NC1iNGViLTRhZjktYjM5NS1kMTgwNGRhNzYyNGMiLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJraWtvLXZpZGVvcy9kNTAyYWY0NS0xMTc5LTQwYjktOWM3ZC1iYTI4MDM1MzI5ZWQvMzlmZDExMWQtYzA2ZC00MGJjLWJmYTQtMzY2ZTlhMzZjNDVlL2ltYWdlLTEuanBnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjM2NTg3NywiZXhwIjoxNzk2MzY1OTM3fQ.2Jv5gOkpoa4hTDStAXmZqAynIm9bxcie4G9EEqcQld57KcpWgNSDDLTZbswMMQiHztlnwHuaG5s1yAS9Ww6WQw",
+          "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/sign/kiko-videos/d502af45-1179-40b9-9c7d-ba28035329ed/39fd111d-c06d-40bc-bfa4-366e9a36c45e/image-2.jpg?token=eyJraWQiOiJlYzEzZjA3NC1iNGViLTRhZjktYjM5NS1kMTgwNGRhNzYyNGMiLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJraWtvLXZpZGVvcy9kNTAyYWY0NS0xMTc5LTQwYjktOWM3ZC1iYTI4MDM1MzI5ZWQvMzlmZDExMWQtYzA2ZC00MGJjLWJmYTQtMzY2ZTlhMzZjNDVlL2ltYWdlLTIuanBnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjM2NTg3NywiZXhwIjoxNzk2MzY1OTM3fQ.9sfwoCaKO2iyQ1L0ygeFlolIyYqFZat2UzvCB92k_oy9Ozc_AENsXvcioves9JI5AbazKB1gPGZGG0G-rntbCg",
+          "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/sign/kiko-videos/d502af45-1179-40b9-9c7d-ba28035329ed/39fd111d-c06d-40bc-bfa4-366e9a36c45e/image-3.jpg?token=eyJraWQiOiJlYzEzZjA3NC1iNGViLTRhZjktYjM5NS1kMTgwNGRhNzYyNGMiLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJraWtvLXZpZGVvcy9kNTAyYWY0NS0xMTc5LTQwYjktOWM3ZC1iYTI4MDM1MzI5ZWQvMzlmZDExMWQtYzA2ZC00MGJjLWJmYTQtMzY2ZTlhMzZjNDVlL2ltYWdlLTMuanBnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjM2NTg3NywiZXhwIjoxNzk2MzY1OTM3fQ.kqibFVyq79od0UQfcj6nB9SssPbos33GKoOtVINnh0MlVAiwF7WwZyXt-ROyDrsVxQxBR5u4KwbhgQhdeUoSIw"
+        ],
+        "like_count": 0,
+        "media_type": "image",
+        "destination": null,
+        "is_following": false,
+        "published_at": null,
+        "comment_count": 0,
+        "duration_seconds": 0,
+        "rejection_reason": null
+      },
+      "wallet": {
+        "next_day": 2,
+        "reserved": 10,
+        "available": 0,
+        "next_reward": 10,
+        "refund_debt": 0,
+        "server_time": "2026-12-04T06:31:17.455897+00:00",
+        "claimed_today": true,
+        "next_reset_at": "2026-12-05T00:00:00+00:00"
+      }
+    }
+  },
+  "detail": {
+    "status": 200,
+    "body": {
+      "video": {
+        "id": "39fd111d-c06d-40bc-bfa4-366e9a36c45e",
+        "author": {
+          "id": "d502af45-1179-40b9-9c7d-ba28035329ed",
+          "avatar_url": null,
+          "display_name": "Traveler"
+        },
+        "status": "published",
+        "caption": "Cappadocia, Kyoto and New York on the travel wish list.\nPexels film stills: hayriyenur . (31911761), Duco Videos (40692168), Shane Richards (33027616). https://www.pexels.com/license/ (resized still frames).",
+        "is_liked": false,
+        "is_owner": false,
+        "is_saved": false,
+        "available": true,
+        "cover_url": "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/sign/kiko-videos/d502af45-1179-40b9-9c7d-ba28035329ed/39fd111d-c06d-40bc-bfa4-366e9a36c45e/image-1.jpg?token=eyJraWQiOiJlYzEzZjA3NC1iNGViLTRhZjktYjM5NS1kMTgwNGRhNzYyNGMiLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJraWtvLXZpZGVvcy9kNTAyYWY0NS0xMTc5LTQwYjktOWM3ZC1iYTI4MDM1MzI5ZWQvMzlmZDExMWQtYzA2ZC00MGJjLWJmYTQtMzY2ZTlhMzZjNDVlL2ltYWdlLTEuanBnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjM2NTk1NiwiZXhwIjoxNzk2MzY2MDE2fQ.nsLNP_qxVeNvK-T4H0Tv3qJykeT5cCxuEHzurF2oBiaBBzeV4TbXYmYxV2c118CGVCMYGVrMa4RHB1eW-nMG5g",
+        "video_url": null,
+        "created_at": "2026-12-04T06:31:13.775588+00:00",
+        "image_urls": [
+          "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/sign/kiko-videos/d502af45-1179-40b9-9c7d-ba28035329ed/39fd111d-c06d-40bc-bfa4-366e9a36c45e/image-1.jpg?token=eyJraWQiOiJlYzEzZjA3NC1iNGViLTRhZjktYjM5NS1kMTgwNGRhNzYyNGMiLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJraWtvLXZpZGVvcy9kNTAyYWY0NS0xMTc5LTQwYjktOWM3ZC1iYTI4MDM1MzI5ZWQvMzlmZDExMWQtYzA2ZC00MGJjLWJmYTQtMzY2ZTlhMzZjNDVlL2ltYWdlLTEuanBnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjM2NTk1NiwiZXhwIjoxNzk2MzY2MDE2fQ.nsLNP_qxVeNvK-T4H0Tv3qJykeT5cCxuEHzurF2oBiaBBzeV4TbXYmYxV2c118CGVCMYGVrMa4RHB1eW-nMG5g",
+          "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/sign/kiko-videos/d502af45-1179-40b9-9c7d-ba28035329ed/39fd111d-c06d-40bc-bfa4-366e9a36c45e/image-2.jpg?token=eyJraWQiOiJlYzEzZjA3NC1iNGViLTRhZjktYjM5NS1kMTgwNGRhNzYyNGMiLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJraWtvLXZpZGVvcy9kNTAyYWY0NS0xMTc5LTQwYjktOWM3ZC1iYTI4MDM1MzI5ZWQvMzlmZDExMWQtYzA2ZC00MGJjLWJmYTQtMzY2ZTlhMzZjNDVlL2ltYWdlLTIuanBnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjM2NTk1NiwiZXhwIjoxNzk2MzY2MDE2fQ.azX5-Ah2OWxgdgvhdHoO3JbZEXmYpX8QSVZA_SQeEzgaDkZDbKcpzuUwLLz0chvn74qEsGHI6HxRwhVcv_25ZA",
+          "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/sign/kiko-videos/d502af45-1179-40b9-9c7d-ba28035329ed/39fd111d-c06d-40bc-bfa4-366e9a36c45e/image-3.jpg?token=eyJraWQiOiJlYzEzZjA3NC1iNGViLTRhZjktYjM5NS1kMTgwNGRhNzYyNGMiLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJraWtvLXZpZGVvcy9kNTAyYWY0NS0xMTc5LTQwYjktOWM3ZC1iYTI4MDM1MzI5ZWQvMzlmZDExMWQtYzA2ZC00MGJjLWJmYTQtMzY2ZTlhMzZjNDVlL2ltYWdlLTMuanBnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjM2NTk1NiwiZXhwIjoxNzk2MzY2MDE2fQ.btn-A-cBdh7X8NJVf1UcRsToZE2WTOn2uNdwpRehCR6Fc_9ZX_KBMtIzT7aR4qmgSn2yqMXbVbVedSUSlL6UZQ"
+        ],
+        "like_count": 0,
+        "media_type": "image",
+        "destination": null,
+        "is_following": true,
+        "published_at": "2026-12-04T06:32:15.187231+00:00",
+        "comment_count": 0,
+        "duration_seconds": 0,
+        "rejection_reason": null
+      }
+    }
+  },
+  "reads": [
+    {
+      "status": 200,
+      "bytes": 42195,
+      "jpeg": true
+    },
+    {
+      "status": 200,
+      "bytes": 32851,
+      "jpeg": true
+    },
+    {
+      "status": 200,
+      "bytes": 19490,
+      "jpeg": true
+    }
+  ],
+  "like": {
+    "status": 200,
+    "body": {
+      "video": {
+        "id": "39fd111d-c06d-40bc-bfa4-366e9a36c45e",
+        "author": {
+          "id": "d502af45-1179-40b9-9c7d-ba28035329ed",
+          "avatar_url": null,
+          "display_name": "Traveler"
+        },
+        "status": "published",
+        "caption": "Cappadocia, Kyoto and New York on the travel wish list.\nPexels film stills: hayriyenur . (31911761), Duco Videos (40692168), Shane Richards (33027616). https://www.pexels.com/license/ (resized still frames).",
+        "is_liked": true,
+        "is_owner": false,
+        "is_saved": false,
+        "available": true,
+        "cover_url": "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/sign/kiko-videos/d502af45-1179-40b9-9c7d-ba28035329ed/39fd111d-c06d-40bc-bfa4-366e9a36c45e/image-1.jpg?token=eyJraWQiOiJlYzEzZjA3NC1iNGViLTRhZjktYjM5NS1kMTgwNGRhNzYyNGMiLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJraWtvLXZpZGVvcy9kNTAyYWY0NS0xMTc5LTQwYjktOWM3ZC1iYTI4MDM1MzI5ZWQvMzlmZDExMWQtYzA2ZC00MGJjLWJmYTQtMzY2ZTlhMzZjNDVlL2ltYWdlLTEuanBnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjM2NTk1OCwiZXhwIjoxNzk2MzY2MDE4fQ._92HV-gAYplVUK8cegpNY-Xrg-B6OpPSvymlwphewuB_z2z6wp2FynuOHkkydEkXi8IqG4NOdzAxTmFCInWiyg",
+        "video_url": null,
+        "created_at": "2026-12-04T06:31:13.775588+00:00",
+        "image_urls": [
+          "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/sign/kiko-videos/d502af45-1179-40b9-9c7d-ba28035329ed/39fd111d-c06d-40bc-bfa4-366e9a36c45e/image-1.jpg?token=eyJraWQiOiJlYzEzZjA3NC1iNGViLTRhZjktYjM5NS1kMTgwNGRhNzYyNGMiLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJraWtvLXZpZGVvcy9kNTAyYWY0NS0xMTc5LTQwYjktOWM3ZC1iYTI4MDM1MzI5ZWQvMzlmZDExMWQtYzA2ZC00MGJjLWJmYTQtMzY2ZTlhMzZjNDVlL2ltYWdlLTEuanBnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjM2NTk1OCwiZXhwIjoxNzk2MzY2MDE4fQ._92HV-gAYplVUK8cegpNY-Xrg-B6OpPSvymlwphewuB_z2z6wp2FynuOHkkydEkXi8IqG4NOdzAxTmFCInWiyg",
+          "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/sign/kiko-videos/d502af45-1179-40b9-9c7d-ba28035329ed/39fd111d-c06d-40bc-bfa4-366e9a36c45e/image-2.jpg?token=eyJraWQiOiJlYzEzZjA3NC1iNGViLTRhZjktYjM5NS1kMTgwNGRhNzYyNGMiLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJraWtvLXZpZGVvcy9kNTAyYWY0NS0xMTc5LTQwYjktOWM3ZC1iYTI4MDM1MzI5ZWQvMzlmZDExMWQtYzA2ZC00MGJjLWJmYTQtMzY2ZTlhMzZjNDVlL2ltYWdlLTIuanBnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjM2NTk1OCwiZXhwIjoxNzk2MzY2MDE4fQ.scU2m5ZnF1cGI-iahjc2dl4Ez4cEy8YltF8rqRM2lkU_g6EvHFpEYp9RsIVnIfv_HCppgIkxPeWT9xXq6E3PuQ",
+          "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/sign/kiko-videos/d502af45-1179-40b9-9c7d-ba28035329ed/39fd111d-c06d-40bc-bfa4-366e9a36c45e/image-3.jpg?token=eyJraWQiOiJlYzEzZjA3NC1iNGViLTRhZjktYjM5NS1kMTgwNGRhNzYyNGMiLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJraWtvLXZpZGVvcy9kNTAyYWY0NS0xMTc5LTQwYjktOWM3ZC1iYTI4MDM1MzI5ZWQvMzlmZDExMWQtYzA2ZC00MGJjLWJmYTQtMzY2ZTlhMzZjNDVlL2ltYWdlLTMuanBnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjM2NTk1OCwiZXhwIjoxNzk2MzY2MDE4fQ.tDbB6TaNzQ5hdm0MRBwNiXgvHKEeJYpGt5UD9y6UG1vXF6itTdcFftrUq0O5HQ6_-4acglDzznTReiCBA3RYSQ"
+        ],
+        "like_count": 1,
+        "media_type": "image",
+        "destination": null,
+        "is_following": true,
+        "published_at": "2026-12-04T06:32:15.187231+00:00",
+        "comment_count": 0,
+        "duration_seconds": 0,
+        "rejection_reason": null
+      }
+    }
+  },
+  "save": {
+    "status": 200,
+    "body": {
+      "video": {
+        "id": "39fd111d-c06d-40bc-bfa4-366e9a36c45e",
+        "author": {
+          "id": "d502af45-1179-40b9-9c7d-ba28035329ed",
+          "avatar_url": null,
+          "display_name": "Traveler"
+        },
+        "status": "published",
+        "caption": "Cappadocia, Kyoto and New York on the travel wish list.\nPexels film stills: hayriyenur . (31911761), Duco Videos (40692168), Shane Richards (33027616). https://www.pexels.com/license/ (resized still frames).",
+        "is_liked": true,
+        "is_owner": false,
+        "is_saved": true,
+        "available": true,
+        "cover_url": "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/sign/kiko-videos/d502af45-1179-40b9-9c7d-ba28035329ed/39fd111d-c06d-40bc-bfa4-366e9a36c45e/image-1.jpg?token=eyJraWQiOiJlYzEzZjA3NC1iNGViLTRhZjktYjM5NS1kMTgwNGRhNzYyNGMiLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJraWtvLXZpZGVvcy9kNTAyYWY0NS0xMTc5LTQwYjktOWM3ZC1iYTI4MDM1MzI5ZWQvMzlmZDExMWQtYzA2ZC00MGJjLWJmYTQtMzY2ZTlhMzZjNDVlL2ltYWdlLTEuanBnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjM2NTk1OSwiZXhwIjoxNzk2MzY2MDE5fQ.PbYoEbkEuYX2t70mJkLene1HrK_7bxeFI6BaysjoctKsJ9n8dTF0NK8vE8NIqig86hUm2d2wzBf94BewN2OILA",
+        "video_url": null,
+        "created_at": "2026-12-04T06:31:13.775588+00:00",
+        "image_urls": [
+          "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/sign/kiko-videos/d502af45-1179-40b9-9c7d-ba28035329ed/39fd111d-c06d-40bc-bfa4-366e9a36c45e/image-1.jpg?token=eyJraWQiOiJlYzEzZjA3NC1iNGViLTRhZjktYjM5NS1kMTgwNGRhNzYyNGMiLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJraWtvLXZpZGVvcy9kNTAyYWY0NS0xMTc5LTQwYjktOWM3ZC1iYTI4MDM1MzI5ZWQvMzlmZDExMWQtYzA2ZC00MGJjLWJmYTQtMzY2ZTlhMzZjNDVlL2ltYWdlLTEuanBnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjM2NTk1OSwiZXhwIjoxNzk2MzY2MDE5fQ.PbYoEbkEuYX2t70mJkLene1HrK_7bxeFI6BaysjoctKsJ9n8dTF0NK8vE8NIqig86hUm2d2wzBf94BewN2OILA",
+          "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/sign/kiko-videos/d502af45-1179-40b9-9c7d-ba28035329ed/39fd111d-c06d-40bc-bfa4-366e9a36c45e/image-2.jpg?token=eyJraWQiOiJlYzEzZjA3NC1iNGViLTRhZjktYjM5NS1kMTgwNGRhNzYyNGMiLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJraWtvLXZpZGVvcy9kNTAyYWY0NS0xMTc5LTQwYjktOWM3ZC1iYTI4MDM1MzI5ZWQvMzlmZDExMWQtYzA2ZC00MGJjLWJmYTQtMzY2ZTlhMzZjNDVlL2ltYWdlLTIuanBnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjM2NTk1OSwiZXhwIjoxNzk2MzY2MDE5fQ.TVYod0R61RXJsPIr56Blb35GegpNppAefOO7gzsugLjraRcCNJg9Znima2T_vdL2248liIb13sacif55VNu6KA",
+          "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/sign/kiko-videos/d502af45-1179-40b9-9c7d-ba28035329ed/39fd111d-c06d-40bc-bfa4-366e9a36c45e/image-3.jpg?token=eyJraWQiOiJlYzEzZjA3NC1iNGViLTRhZjktYjM5NS1kMTgwNGRhNzYyNGMiLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJraWtvLXZpZGVvcy9kNTAyYWY0NS0xMTc5LTQwYjktOWM3ZC1iYTI4MDM1MzI5ZWQvMzlmZDExMWQtYzA2ZC00MGJjLWJmYTQtMzY2ZTlhMzZjNDVlL2ltYWdlLTMuanBnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjM2NTk1OSwiZXhwIjoxNzk2MzY2MDE5fQ.sjhXyxn8i8N1DBbPZ3iRQoXjoW1kchoss_oRR4IuzbCA56LyD0jsttebwfdx4Jx8AMjexaq8jlT42lsC_gAgKA"
+        ],
+        "like_count": 1,
+        "media_type": "image",
+        "destination": null,
+        "is_following": true,
+        "published_at": "2026-12-04T06:32:15.187231+00:00",
+        "comment_count": 0,
+        "duration_seconds": 0,
+        "rejection_reason": null
+      }
+    }
+  },
+  "comment": {
+    "status": 400,
+    "body": {
+      "code": "invalid_input",
+      "message": "Check the request fields."
+    }
+  },
+  "social": {
+    "status": 400,
+    "body": {
+      "code": "invalid_action",
+      "message": "Unknown social action."
+    }
+  },
+  "saved": {
+    "status": 200,
+    "body": {
+      "items": [
+        {
+          "id": "39fd111d-c06d-40bc-bfa4-366e9a36c45e",
+          "author": {
+            "id": "d502af45-1179-40b9-9c7d-ba28035329ed",
+            "avatar_url": null,
+            "display_name": "Traveler"
+          },
+          "status": "published",
+          "caption": "Cappadocia, Kyoto and New York on the travel wish list.\nPexels film stills: hayriyenur . (31911761), Duco Videos (40692168), Shane Richards (33027616). https://www.pexels.com/license/ (resized still frames).",
+          "is_liked": true,
+          "is_owner": false,
+          "is_saved": true,
+          "available": true,
+          "cover_url": "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/sign/kiko-videos/d502af45-1179-40b9-9c7d-ba28035329ed/39fd111d-c06d-40bc-bfa4-366e9a36c45e/image-1.jpg?token=eyJraWQiOiJlYzEzZjA3NC1iNGViLTRhZjktYjM5NS1kMTgwNGRhNzYyNGMiLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJraWtvLXZpZGVvcy9kNTAyYWY0NS0xMTc5LTQwYjktOWM3ZC1iYTI4MDM1MzI5ZWQvMzlmZDExMWQtYzA2ZC00MGJjLWJmYTQtMzY2ZTlhMzZjNDVlL2ltYWdlLTEuanBnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjM2NTk1OSwiZXhwIjoxNzk2MzY2MDE5fQ.HpIa-8cQ8SXbYadtaD65NM3YGNFsQRAWj1mClmKSaKaN17XXN0cdmkRPuQzV3Jzzrs7qWM2en4Fbn1_aEDyRTw",
+          "video_url": null,
+          "created_at": "2026-12-04T06:31:13.775588+00:00",
+          "image_urls": [
+            "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/sign/kiko-videos/d502af45-1179-40b9-9c7d-ba28035329ed/39fd111d-c06d-40bc-bfa4-366e9a36c45e/image-1.jpg?token=eyJraWQiOiJlYzEzZjA3NC1iNGViLTRhZjktYjM5NS1kMTgwNGRhNzYyNGMiLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJraWtvLXZpZGVvcy9kNTAyYWY0NS0xMTc5LTQwYjktOWM3ZC1iYTI4MDM1MzI5ZWQvMzlmZDExMWQtYzA2ZC00MGJjLWJmYTQtMzY2ZTlhMzZjNDVlL2ltYWdlLTEuanBnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjM2NTk1OSwiZXhwIjoxNzk2MzY2MDE5fQ.HpIa-8cQ8SXbYadtaD65NM3YGNFsQRAWj1mClmKSaKaN17XXN0cdmkRPuQzV3Jzzrs7qWM2en4Fbn1_aEDyRTw",
+            "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/sign/kiko-videos/d502af45-1179-40b9-9c7d-ba28035329ed/39fd111d-c06d-40bc-bfa4-366e9a36c45e/image-2.jpg?token=eyJraWQiOiJlYzEzZjA3NC1iNGViLTRhZjktYjM5NS1kMTgwNGRhNzYyNGMiLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJraWtvLXZpZGVvcy9kNTAyYWY0NS0xMTc5LTQwYjktOWM3ZC1iYTI4MDM1MzI5ZWQvMzlmZDExMWQtYzA2ZC00MGJjLWJmYTQtMzY2ZTlhMzZjNDVlL2ltYWdlLTIuanBnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjM2NTk1OSwiZXhwIjoxNzk2MzY2MDE5fQ.Kofr4aR5uVd0Lcky_gXtuYweVRRdLCPWzA-dPblcRHdgCm8vTDZ6F7TgAQR1o-5HihpRfaeUVcqFjceew_WRHQ",
+            "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/sign/kiko-videos/d502af45-1179-40b9-9c7d-ba28035329ed/39fd111d-c06d-40bc-bfa4-366e9a36c45e/image-3.jpg?token=eyJraWQiOiJlYzEzZjA3NC1iNGViLTRhZjktYjM5NS1kMTgwNGRhNzYyNGMiLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJraWtvLXZpZGVvcy9kNTAyYWY0NS0xMTc5LTQwYjktOWM3ZC1iYTI4MDM1MzI5ZWQvMzlmZDExMWQtYzA2ZC00MGJjLWJmYTQtMzY2ZTlhMzZjNDVlL2ltYWdlLTMuanBnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjM2NTk1OSwiZXhwIjoxNzk2MzY2MDE5fQ.Ug90S7UGaGU2d2Y2c6qGsTZwAHZrfhW7Uy7p-0mTGMVc_3mc7cerMK73z3LX_PAfPpXuQ4Zt9b7ON454vgfsTw"
+          ],
+          "like_count": 1,
+          "media_type": "image",
+          "destination": null,
+          "is_following": true,
+          "published_at": "2026-12-04T06:32:15.187231+00:00",
+          "comment_count": 0,
+          "duration_seconds": 0,
+          "rejection_reason": null
+        }
+      ],
+      "next_cursor": null
+    }
+  },
+  "mine": {
+    "status": 200,
+    "body": {
+      "items": [
+        {
+          "id": "39fd111d-c06d-40bc-bfa4-366e9a36c45e",
+          "author": {
+            "id": "d502af45-1179-40b9-9c7d-ba28035329ed",
+            "avatar_url": null,
+            "display_name": "Traveler"
+          },
+          "status": "published",
+          "caption": "Cappadocia, Kyoto and New York on the travel wish list.\nPexels film stills: hayriyenur . (31911761), Duco Videos (40692168), Shane Richards (33027616). https://www.pexels.com/license/ (resized still frames).",
+          "is_liked": false,
+          "is_owner": true,
+          "is_saved": false,
+          "available": true,
+          "cover_url": "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/sign/kiko-videos/d502af45-1179-40b9-9c7d-ba28035329ed/39fd111d-c06d-40bc-bfa4-366e9a36c45e/image-1.jpg?token=eyJraWQiOiJlYzEzZjA3NC1iNGViLTRhZjktYjM5NS1kMTgwNGRhNzYyNGMiLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJraWtvLXZpZGVvcy9kNTAyYWY0NS0xMTc5LTQwYjktOWM3ZC1iYTI4MDM1MzI5ZWQvMzlmZDExMWQtYzA2ZC00MGJjLWJmYTQtMzY2ZTlhMzZjNDVlL2ltYWdlLTEuanBnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjM2NTk2MCwiZXhwIjoxNzk2MzY2MDIwfQ.QnoAsGmVzipNU5DWw3SS1BcXw2z4fQuJHMGjWzJ3nDG0L0aQOziI4HQ2fr8CcM_drOFcZRtRx8bDyrCM7K1bfA",
+          "video_url": null,
+          "created_at": "2026-12-04T06:31:13.775588+00:00",
+          "image_urls": [
+            "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/sign/kiko-videos/d502af45-1179-40b9-9c7d-ba28035329ed/39fd111d-c06d-40bc-bfa4-366e9a36c45e/image-1.jpg?token=eyJraWQiOiJlYzEzZjA3NC1iNGViLTRhZjktYjM5NS1kMTgwNGRhNzYyNGMiLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJraWtvLXZpZGVvcy9kNTAyYWY0NS0xMTc5LTQwYjktOWM3ZC1iYTI4MDM1MzI5ZWQvMzlmZDExMWQtYzA2ZC00MGJjLWJmYTQtMzY2ZTlhMzZjNDVlL2ltYWdlLTEuanBnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjM2NTk2MCwiZXhwIjoxNzk2MzY2MDIwfQ.QnoAsGmVzipNU5DWw3SS1BcXw2z4fQuJHMGjWzJ3nDG0L0aQOziI4HQ2fr8CcM_drOFcZRtRx8bDyrCM7K1bfA",
+            "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/sign/kiko-videos/d502af45-1179-40b9-9c7d-ba28035329ed/39fd111d-c06d-40bc-bfa4-366e9a36c45e/image-2.jpg?token=eyJraWQiOiJlYzEzZjA3NC1iNGViLTRhZjktYjM5NS1kMTgwNGRhNzYyNGMiLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJraWtvLXZpZGVvcy9kNTAyYWY0NS0xMTc5LTQwYjktOWM3ZC1iYTI4MDM1MzI5ZWQvMzlmZDExMWQtYzA2ZC00MGJjLWJmYTQtMzY2ZTlhMzZjNDVlL2ltYWdlLTIuanBnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjM2NTk2MCwiZXhwIjoxNzk2MzY2MDIwfQ.QfQ99FLYfMVQ7qXW8yH1Mk2XKNt52ZGWi8pZyqoWu1GKg7pV_6mQWSq7RXF91jGoZbpXqeSlsPDJc9eH1TbqEg",
+            "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/sign/kiko-videos/d502af45-1179-40b9-9c7d-ba28035329ed/39fd111d-c06d-40bc-bfa4-366e9a36c45e/image-3.jpg?token=eyJraWQiOiJlYzEzZjA3NC1iNGViLTRhZjktYjM5NS1kMTgwNGRhNzYyNGMiLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJraWtvLXZpZGVvcy9kNTAyYWY0NS0xMTc5LTQwYjktOWM3ZC1iYTI4MDM1MzI5ZWQvMzlmZDExMWQtYzA2ZC00MGJjLWJmYTQtMzY2ZTlhMzZjNDVlL2ltYWdlLTMuanBnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjM2NTk2MCwiZXhwIjoxNzk2MzY2MDIwfQ.-k-EvOyhAjEgmFKbxw1zMI_yoxgzsRIz0mDwM1YkWA1NAt_hoDvSFjqXfbvGoMc9YcYIDCo5e1m6OA7XAvQJow"
+          ],
+          "like_count": 1,
+          "media_type": "image",
+          "destination": null,
+          "is_following": false,
+          "published_at": "2026-12-04T06:32:15.187231+00:00",
+          "comment_count": 0,
+          "duration_seconds": 0,
+          "rejection_reason": null
+        }
+      ],
+      "next_cursor": null
+    }
+  },
+  "approved_wallet": {
+    "status": 200,
+    "body": {
+      "next_day": 2,
+      "reserved": 0,
+      "available": 0,
+      "next_reward": 10,
+      "refund_debt": 0,
+      "server_time": "2026-12-04T06:32:40.432151+00:00",
+      "claimed_today": true,
+      "next_reset_at": "2026-12-05T00:00:00+00:00"
+    }
+  },
+  "comment_corrected": {
+    "status": 200,
+    "body": {
+      "comment": {
+        "id": "2a68f238-c68e-450c-b395-3ed485c5c5b4",
+        "body": "Love this travel mood board.",
+        "author": {
+          "id": "d34a8477-0666-40da-9c16-c15f9815f312",
+          "avatar_url": null,
+          "display_name": "Traveler"
+        },
+        "is_owner": true,
+        "video_id": "39fd111d-c06d-40bc-bfa4-366e9a36c45e",
+        "created_at": "2026-12-04T06:33:19.64923+00:00"
+      }
+    }
+  },
+  "social_corrected": {
+    "status": 200,
+    "body": {
+      "items": [
+        {
+          "id": "39fd111d-c06d-40bc-bfa4-366e9a36c45e",
+          "author": {
+            "id": "d502af45-1179-40b9-9c7d-ba28035329ed",
+            "avatar_url": null,
+            "display_name": "Traveler"
+          },
+          "status": "published",
+          "caption": "Cappadocia, Kyoto and New York on the travel wish list.\nPexels film stills: hayriyenur . (31911761), Duco Videos (40692168), Shane Richards (33027616). https://www.pexels.com/license/ (resized still frames).",
+          "is_liked": true,
+          "is_owner": false,
+          "is_saved": true,
+          "available": true,
+          "cover_url": "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/sign/kiko-videos/d502af45-1179-40b9-9c7d-ba28035329ed/39fd111d-c06d-40bc-bfa4-366e9a36c45e/image-1.jpg?token=eyJraWQiOiJlYzEzZjA3NC1iNGViLTRhZjktYjM5NS1kMTgwNGRhNzYyNGMiLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJraWtvLXZpZGVvcy9kNTAyYWY0NS0xMTc5LTQwYjktOWM3ZC1iYTI4MDM1MzI5ZWQvMzlmZDExMWQtYzA2ZC00MGJjLWJmYTQtMzY2ZTlhMzZjNDVlL2ltYWdlLTEuanBnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjM2NTk5OSwiZXhwIjoxNzk2MzY2MDU5fQ.GCt7INFZbW8PzzzUJwbdV96IAGSt31wG9II3SnkWKmB82Q4OTvkVSx4gifqb5seGv3K1VxCQcQ7olzFC9GT_LA",
+          "video_url": null,
+          "created_at": "2026-12-04T06:31:13.775588+00:00",
+          "image_urls": [
+            "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/sign/kiko-videos/d502af45-1179-40b9-9c7d-ba28035329ed/39fd111d-c06d-40bc-bfa4-366e9a36c45e/image-1.jpg?token=eyJraWQiOiJlYzEzZjA3NC1iNGViLTRhZjktYjM5NS1kMTgwNGRhNzYyNGMiLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJraWtvLXZpZGVvcy9kNTAyYWY0NS0xMTc5LTQwYjktOWM3ZC1iYTI4MDM1MzI5ZWQvMzlmZDExMWQtYzA2ZC00MGJjLWJmYTQtMzY2ZTlhMzZjNDVlL2ltYWdlLTEuanBnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjM2NjAwMCwiZXhwIjoxNzk2MzY2MDYwfQ.QHPrd9sSb8ZiHnB8ta8LULuU8yOSHfOAu1q9lc8rb5htkP36zOFNMU-aZQaFphAoPFC1NK4h9cufBXxyR_OYSQ",
+            "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/sign/kiko-videos/d502af45-1179-40b9-9c7d-ba28035329ed/39fd111d-c06d-40bc-bfa4-366e9a36c45e/image-2.jpg?token=eyJraWQiOiJlYzEzZjA3NC1iNGViLTRhZjktYjM5NS1kMTgwNGRhNzYyNGMiLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJraWtvLXZpZGVvcy9kNTAyYWY0NS0xMTc5LTQwYjktOWM3ZC1iYTI4MDM1MzI5ZWQvMzlmZDExMWQtYzA2ZC00MGJjLWJmYTQtMzY2ZTlhMzZjNDVlL2ltYWdlLTIuanBnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjM2NjAwMCwiZXhwIjoxNzk2MzY2MDYwfQ.V5Bv-rDaE2OcJBBGvfm3F12jYx1yl9Kmh68IxkzXwlOLbb2H81kMSJ9dDI8V7aYYTtp5OzevAGdbvBwPJ2-eMQ",
+            "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/sign/kiko-videos/d502af45-1179-40b9-9c7d-ba28035329ed/39fd111d-c06d-40bc-bfa4-366e9a36c45e/image-3.jpg?token=eyJraWQiOiJlYzEzZjA3NC1iNGViLTRhZjktYjM5NS1kMTgwNGRhNzYyNGMiLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJraWtvLXZpZGVvcy9kNTAyYWY0NS0xMTc5LTQwYjktOWM3ZC1iYTI4MDM1MzI5ZWQvMzlmZDExMWQtYzA2ZC00MGJjLWJmYTQtMzY2ZTlhMzZjNDVlL2ltYWdlLTMuanBnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjM2NjAwMCwiZXhwIjoxNzk2MzY2MDYwfQ.zc_r4hoEPtQQi93U8ov_d22T7UWyKJW_2_qpxQ4w1opV4s70fMn9aHfDtF83UmCGjylWAMF6YfgnqQtOkRvvWg"
+          ],
+          "like_count": 1,
+          "media_type": "image",
+          "destination": null,
+          "is_following": true,
+          "published_at": "2026-12-04T06:32:15.187231+00:00",
+          "comment_count": 1,
+          "duration_seconds": 0,
+          "rejection_reason": null
+        }
+      ],
+      "next_cursor": null
+    }
+  },
+  "report": {
+    "status": 200,
+    "body": {
+      "ok": true
+    }
+  },
+  "report_duplicate": {
+    "status": 200,
+    "body": {
+      "ok": true
+    }
+  },
+  "probe_note": "Initial comment/video list probes used wrong request field/action and were rejected; corrected to native contract, retained above."
+}

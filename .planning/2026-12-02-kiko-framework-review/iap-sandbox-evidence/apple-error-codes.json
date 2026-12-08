@@ -1,0 +1,18 @@
+[
+  {
+    "time": "2026-12-04 09:54:20.647172+0800",
+    "error_domain_codes": [
+      "LSApplicationWorkspaceErrorDomain/113"
+    ],
+    "descriptions": []
+  },
+  {
+    "time": "2026-12-04 09:54:50.489022+0800",
+    "error_domain_codes": [
+      "AMSErrorDomain/0",
+      "AMSErrorDomain/100",
+      "AMSErrorDomain/2"
+    ],
+    "descriptions": []
+  }
+]

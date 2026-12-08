@@ -1,0 +1,639 @@
+{
+  "started_at": "2026-12-04T03:12:46.222Z",
+  "accounts": [
+    {
+      "label": "A",
+      "user_id": "9a4ffc55-da0e-4890-bc50-999d77bdbae5"
+    },
+    {
+      "label": "B",
+      "user_id": "2a67049f-8fc9-4ebd-9baa-3eb3c092ec04"
+    }
+  ],
+  "checks": [
+    {
+      "name": "register_A",
+      "pass": true,
+      "status": 200,
+      "user_id": "9a4ffc55-da0e-4890-bc50-999d77bdbae5"
+    },
+    {
+      "name": "register_B",
+      "pass": true,
+      "status": 200,
+      "user_id": "2a67049f-8fc9-4ebd-9baa-3eb3c092ec04"
+    },
+    {
+      "name": "licensed_media_integrity",
+      "pass": true,
+      "place": "Alps",
+      "video_bytes": 1266608,
+      "source_page": "https://commons.wikimedia.org/wiki/File:Timelapse_of_Swiss_mountains.webm",
+      "license": "CC BY 3.0"
+    },
+    {
+      "name": "profile_update_A",
+      "pass": true,
+      "status": 200,
+      "data": {
+        "display_name": "QA Backend A"
+      }
+    },
+    {
+      "name": "profile_update_B",
+      "pass": true,
+      "status": 200,
+      "data": {
+        "display_name": "QA Backend B"
+      }
+    },
+    {
+      "name": "checkin_A_10",
+      "pass": true,
+      "status": 200,
+      "data": {
+        "reward": 10,
+        "next_day": 2,
+        "reserved": 0,
+        "available": 10,
+        "next_reward": 10,
+        "refund_debt": 0,
+        "server_time": "2026-12-04T03:13:20.045808+00:00",
+        "claimed_today": true,
+        "next_reset_at": "2026-12-05T00:00:00+00:00"
+      }
+    },
+    {
+      "name": "checkin_B_10",
+      "pass": true,
+      "status": 200,
+      "data": {
+        "reward": 10,
+        "next_day": 2,
+        "reserved": 0,
+        "available": 10,
+        "next_reward": 10,
+        "refund_debt": 0,
+        "server_time": "2026-12-04T03:13:20.054705+00:00",
+        "claimed_today": true,
+        "next_reset_at": "2026-12-05T00:00:00+00:00"
+      }
+    },
+    {
+      "name": "checkin_duplicate_no_credit",
+      "pass": true,
+      "status": 200,
+      "available": 10,
+      "reserved": 0
+    },
+    {
+      "name": "mutual_follow_and_followers",
+      "pass": true,
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "B_follower_count": 1,
+      "A_present": true
+    },
+    {
+      "name": "canonical_conversation",
+      "pass": true,
+      "statuses": [
+        200,
+        200
+      ],
+      "conversation_id": "52364c2c-60c7-4627-bc70-c284b1ccb397"
+    },
+    {
+      "name": "text_message_retry_idempotency",
+      "pass": true,
+      "statuses": [
+        200,
+        200,
+        409
+      ],
+      "message_id": "fae23def-1622-41ca-912c-118143cd3dc5",
+      "conflict_code": "immutable_conflict"
+    },
+    {
+      "name": "bidirectional_text_and_image_retry",
+      "pass": true,
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "image_url_present": true
+    },
+    {
+      "name": "peer_reads_real_messages",
+      "pass": true,
+      "status": 200,
+      "count": 3
+    },
+    {
+      "name": "peer_sends_image",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "name": "report_and_owner_only_progress",
+      "pass": true,
+      "statuses": [
+        200,
+        200,
+        200,
+        404
+      ],
+      "report_status": "pending",
+      "foreign_code": "not_found"
+    },
+    {
+      "name": "block_denies_peer_and_preserves_own_report",
+      "pass": true,
+      "statuses": [
+        200,
+        404,
+        404,
+        200,
+        200
+      ],
+      "send_code": "unavailable"
+    },
+    {
+      "name": "unblock_restores_access_without_follows",
+      "pass": true,
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "followers": 0,
+      "following": 0
+    },
+    {
+      "name": "ai_current_provider_and_no_initial_consent",
+      "pass": true,
+      "status": 200,
+      "provider": "SiliconFlow",
+      "consent_version": "siliconflow-v1",
+      "provider_ready": true
+    },
+    {
+      "name": "ai_legacy_missing_recipient_rejected",
+      "pass": true,
+      "status": 400,
+      "code": "invalid_request"
+    },
+    {
+      "name": "ai_new_consent_and_conversation",
+      "pass": true,
+      "statuses": [
+        200,
+        200
+      ],
+      "conversation_id": "27858264-4535-4c9c-996d-9180a5af2e12"
+    },
+    {
+      "name": "ai_real_reply_costs_exactly_5",
+      "pass": true,
+      "http": 200,
+      "status": "completed",
+      "answer_characters": 287,
+      "available": 5,
+      "reserved": 0
+    },
+    {
+      "name": "ai_retry_and_history_free",
+      "pass": true,
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "history_count": 1,
+      "available": 5,
+      "reserved": 0
+    },
+    {
+      "name": "ai_revoke_denies_new_send_keeps_history",
+      "pass": true,
+      "statuses": [
+        200,
+        403,
+        200
+      ],
+      "code": "consent_required"
+    },
+    {
+      "name": "moderated_report_progress_no_private_fields",
+      "pass": true,
+      "status": 200,
+      "report_status": "resolved",
+      "outcome": "reviewed"
+    },
+    {
+      "name": "video_prepare_no_charge",
+      "pass": true,
+      "status": 200,
+      "video_id": "0a72e393-f29b-4a91-9e38-f58b9f89fda3"
+    },
+    {
+      "name": "real_video_cover_upload",
+      "pass": true,
+      "statuses": [
+        200,
+        200
+      ]
+    },
+    {
+      "name": "uploaded_prepare_retry_and_free_preparation",
+      "pass": true,
+      "status": 200,
+      "video_uploaded": true,
+      "cover_uploaded": true,
+      "available": 10,
+      "reserved": 0
+    },
+    {
+      "name": "video_submit_reserves_once",
+      "pass": true,
+      "statuses": [
+        200,
+        200
+      ],
+      "video_status": "pending",
+      "available": 0,
+      "reserved": 10
+    },
+    {
+      "name": "video_approved_commit_and_peer_visible",
+      "pass": true,
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "video_status": "published",
+      "available": 0,
+      "reserved": 0,
+      "playback_url_present": true
+    },
+    {
+      "name": "video_owner_edit_and_foreign_denial",
+      "pass": true,
+      "statuses": [
+        200,
+        403
+      ],
+      "foreign_code": "forbidden"
+    },
+    {
+      "name": "video_owner_delete_hides_without_refund",
+      "pass": true,
+      "statuses": [
+        200,
+        404,
+        200
+      ],
+      "available": 0,
+      "reserved": 0
+    },
+    {
+      "name": "account_A_normal_delete_accepted",
+      "pass": true,
+      "status": 200,
+      "receipt_status": "accepted",
+      "request_id": "14a1d846-cba3-498a-89cd-a4d23fa8bd90"
+    },
+    {
+      "name": "deletion_retry_canonical_and_access_closed",
+      "pass": true,
+      "statuses": [
+        200,
+        401
+      ],
+      "code": "invalid_session"
+    },
+    {
+      "name": "chat_image_storage_read_matches_source",
+      "pass": false,
+      "status": 400,
+      "bytes": 110,
+      "classification": "test_procedure",
+      "explanation": "Attempted previously issued 60-second signed URL after its TTL; retain original 400 and verify fresh URL separately after deletion purge."
+    },
+    {
+      "name": "deleted_peer_read_only_retains_only_survivor_messages",
+      "pass": true,
+      "status": 200,
+      "read_only": true,
+      "peer_null": true,
+      "count": 3,
+      "all_owned_by_B": true
+    },
+    {
+      "name": "fresh_chat_image_matches_licensed_source",
+      "pass": true,
+      "status": 200,
+      "bytes": 26707,
+      "sha256": "ab5141ce822162409de2c91ad67e3b79d1c74d295250eb0eb266035518567b62"
+    },
+    {
+      "name": "erased_peer_cannot_send_and_own_report_retained",
+      "pass": true,
+      "statuses": [
+        404,
+        200
+      ],
+      "send_code": "unavailable",
+      "report_target_type": "user"
+    },
+    {
+      "name": "video_exactly_one_reserve_and_commit",
+      "pass": true,
+      "ledger": [
+        {
+          "kind": "checkin",
+          "amount": 10,
+          "entries": 1,
+          "user_id": "2a67049f-8fc9-4ebd-9baa-3eb3c092ec04"
+        },
+        {
+          "kind": "commit",
+          "amount": 10,
+          "entries": 1,
+          "user_id": "2a67049f-8fc9-4ebd-9baa-3eb3c092ec04"
+        },
+        {
+          "kind": "reserve",
+          "amount": 10,
+          "entries": 1,
+          "user_id": "2a67049f-8fc9-4ebd-9baa-3eb3c092ec04"
+        }
+      ]
+    },
+    {
+      "name": "account_B_normal_delete_accepted",
+      "pass": true,
+      "status": 200,
+      "receipt_status": "accepted",
+      "request_id": "eb9990c5-1f56-4349-8526-655fdb814c9c"
+    },
+    {
+      "name": "account_A_personal_rows_and_storage_erased",
+      "pass": true,
+      "jobs": [
+        {
+          "phase": "purged",
+          "user_id": "9a4ffc55-da0e-4890-bc50-999d77bdbae5",
+          "attempts": 1
+        },
+        {
+          "phase": "requested",
+          "user_id": "2a67049f-8fc9-4ebd-9baa-3eb3c092ec04",
+          "attempts": 0
+        }
+      ],
+      "A_auth": 0,
+      "A_audit": 0,
+      "A_ledger": 0,
+      "A_wallet": 0,
+      "A_profile": 0,
+      "A_reports": 0,
+      "A_storage": 0,
+      "A_checkins": 0,
+      "A_messages": 0,
+      "A_sessions": 0,
+      "A_ai_consents": 0,
+      "A_ai_requests": 0,
+      "A_social_uploads": 0,
+      "A_ai_conversations": 0
+    },
+    {
+      "name": "pending_deleted_account_login_denied_without_session",
+      "pass": false,
+      "status": 200,
+      "session_returned": false,
+      "classification": "test_procedure",
+      "next_step": "register",
+      "explanation": "Minute worker purged B before the login probe. HTTP200 next_step=register with no session is the documented unknown-email post-purge flow; pending-phase HTTP410 was not exercised."
+    },
+    {
+      "name": "both_accounts_personal_data_and_storage_cleared",
+      "pass": true,
+      "accounts": [
+        {
+          "auth": 0,
+          "label": "A",
+          "blocks": 0,
+          "ledger": 0,
+          "videos": 0,
+          "follows": 0,
+          "storage": 0,
+          "wallets": 0,
+          "checkins": 0,
+          "messages": 0,
+          "profiles": 0,
+          "sessions": 0,
+          "ai_consents": 0,
+          "ai_requests": 0,
+          "own_reports": 0,
+          "conversations": 0,
+          "deletion_phase": "purged",
+          "social_uploads": 0,
+          "ai_conversations": 0,
+          "report_target_refs": 0
+        },
+        {
+          "auth": 0,
+          "label": "B",
+          "blocks": 0,
+          "ledger": 0,
+          "videos": 0,
+          "follows": 0,
+          "storage": 0,
+          "wallets": 0,
+          "checkins": 0,
+          "messages": 0,
+          "profiles": 0,
+          "sessions": 0,
+          "ai_consents": 0,
+          "ai_requests": 0,
+          "own_reports": 0,
+          "conversations": 0,
+          "deletion_phase": "purged",
+          "social_uploads": 0,
+          "ai_conversations": 0,
+          "report_target_refs": 0
+        }
+      ]
+    }
+  ],
+  "ids": {
+    "conversation": "52364c2c-60c7-4627-bc70-c284b1ccb397",
+    "messageA": "fae23def-1622-41ca-912c-118143cd3dc5",
+    "messageB": "9a9f0f09-7a9c-47ab-9925-ab14c5d1ada7",
+    "imageA": "970ba418-5544-4c32-8181-e9de9828d8f7",
+    "imageB": "30f9325b-8ca9-4737-a9d3-f737809935dd",
+    "reportA": "5da573d6-d5aa-47a7-aa17-b235abdc9876",
+    "reportB": "c5a05804-ba36-41b9-b65e-4b225e9509f1",
+    "aiConversation": "27858264-4535-4c9c-996d-9180a5af2e12",
+    "aiRequest": "8a71df57-6a91-4876-a573-69cff97aa965",
+    "video": "0a72e393-f29b-4a91-9e38-f58b9f89fda3",
+    "deletionA": "14a1d846-cba3-498a-89cd-a4d23fa8bd90",
+    "deletionB": "eb9990c5-1f56-4349-8526-655fdb814c9c"
+  },
+  "cleanup": {
+    "A_receipt": {
+      "status": "accepted",
+      "request_id": "14a1d846-cba3-498a-89cd-a4d23fa8bd90",
+      "requested_at": "2026-12-04T03:16:31.550332+00:00"
+    },
+    "B_receipt": {
+      "status": "accepted",
+      "request_id": "eb9990c5-1f56-4349-8526-655fdb814c9c",
+      "requested_at": "2026-12-04T03:18:02.61185+00:00"
+    },
+    "A_verified": {
+      "jobs": [
+        {
+          "phase": "purged",
+          "user_id": "9a4ffc55-da0e-4890-bc50-999d77bdbae5",
+          "attempts": 1
+        },
+        {
+          "phase": "requested",
+          "user_id": "2a67049f-8fc9-4ebd-9baa-3eb3c092ec04",
+          "attempts": 0
+        }
+      ],
+      "A_auth": 0,
+      "A_audit": 0,
+      "A_ledger": 0,
+      "A_wallet": 0,
+      "A_profile": 0,
+      "A_reports": 0,
+      "A_storage": 0,
+      "A_checkins": 0,
+      "A_messages": 0,
+      "A_sessions": 0,
+      "A_ai_consents": 0,
+      "A_ai_requests": 0,
+      "A_social_uploads": 0,
+      "A_ai_conversations": 0
+    },
+    "final": [
+      {
+        "auth": 0,
+        "label": "A",
+        "blocks": 0,
+        "ledger": 0,
+        "videos": 0,
+        "follows": 0,
+        "storage": 0,
+        "wallets": 0,
+        "checkins": 0,
+        "messages": 0,
+        "profiles": 0,
+        "sessions": 0,
+        "ai_consents": 0,
+        "ai_requests": 0,
+        "own_reports": 0,
+        "conversations": 0,
+        "deletion_phase": "purged",
+        "social_uploads": 0,
+        "ai_conversations": 0,
+        "report_target_refs": 0
+      },
+      {
+        "auth": 0,
+        "label": "B",
+        "blocks": 0,
+        "ledger": 0,
+        "videos": 0,
+        "follows": 0,
+        "storage": 0,
+        "wallets": 0,
+        "checkins": 0,
+        "messages": 0,
+        "profiles": 0,
+        "sessions": 0,
+        "ai_consents": 0,
+        "ai_requests": 0,
+        "own_reports": 0,
+        "conversations": 0,
+        "deletion_phase": "purged",
+        "social_uploads": 0,
+        "ai_conversations": 0,
+        "report_target_refs": 0
+      }
+    ]
+  },
+  "failures": [],
+  "aiResult": {
+    "http": 200,
+    "status": "completed",
+    "answer_characters": 287,
+    "available": 5,
+    "reserved": 0
+  },
+  "notes": [
+    "A previously issued signed chat image URL was used after its documented 60-second TTL and returned HTTP400; the original failed probe is retained as a test timing issue. Fresh URL subsequently returned HTTP200 and byte-identical licensed JPEG.",
+    "The B pending-login probe raced the natural minute worker. The original failed 410 assertion is retained: actual HTTP200/register/no-session after physical purge, confirmed by exact B Auth/session counts=0. No claim that pending-login410 was newly verified."
+  ],
+  "ledgerBeforeBDeletion": {
+    "jobs": [
+      {
+        "phase": "purged",
+        "user_id": "9a4ffc55-da0e-4890-bc50-999d77bdbae5",
+        "attempts": 1
+      }
+    ],
+    "A_auth": 0,
+    "ledger": [
+      {
+        "kind": "checkin",
+        "amount": 10,
+        "entries": 1,
+        "user_id": "2a67049f-8fc9-4ebd-9baa-3eb3c092ec04"
+      },
+      {
+        "kind": "commit",
+        "amount": 10,
+        "entries": 1,
+        "user_id": "2a67049f-8fc9-4ebd-9baa-3eb3c092ec04"
+      },
+      {
+        "kind": "reserve",
+        "amount": 10,
+        "entries": 1,
+        "user_id": "2a67049f-8fc9-4ebd-9baa-3eb3c092ec04"
+      }
+    ],
+    "A_storage": 0,
+    "B_storage": 1
+  },
+  "limitations": [
+    "One approved video path was exercised; reject/expiry release and simultaneous cross-request races were not newly exercised.",
+    "No StoreKit transaction, APNs delivery, SMTP or mailbox receipt was attempted in this backend pass.",
+    "Account jobs may remain purged during the conservative three-hour late-upload safety margin; finished or permanent absence of future late uploads is not claimed.",
+    "Pending-deletion login410 was not newly verified because the minute worker completed purge before that probe."
+  ],
+  "provenance": {
+    "project": "dmbxaalmrqnypjprlwbx",
+    "account_link": "company",
+    "mutations": "Authenticated product APIs for two newly created QA accounts only; privileged calls limited to one support_review_report status review and one community_moderate approve. Deletion used ordinary account-deletion plus natural minute worker. No direct business-table DML, simulator or build.",
+    "moderation_operation_id": "c7255510-fece-4e64-a2f3-67b6d5d95e49"
+  },
+  "completed_at": "2026-12-04T03:20:18.680Z",
+  "summary": {
+    "business_checks": 40,
+    "business_passed": 40,
+    "business_failed": 0,
+    "test_timing_probes_retained": 2
+  },
+  "updated_at": "2026-12-04T03:20:18.681Z"
+}

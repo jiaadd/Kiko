@@ -1,0 +1,58 @@
+import XCTest
+final class KikoFeedbackAcceptanceUITests: XCTestCase {
+ let app = XCUIApplication(bundleIdentifier:"com.kiko.app")
+ override func setUp() {
+  continueAfterFailure = false
+  addUIInterruptionMonitor(withDescription:"Kiko QA permissions") { alert in
+   for title in ["Allow","OK","允许","好"] { if alert.buttons[title].exists { alert.buttons[title].tap(); return true } }; return false
+  }
+ }
+ func wait(_ e: XCUIElement,_ timeout:TimeInterval=30) { XCTAssertTrue(e.waitForExistence(timeout:timeout),e.description) }
+ func shot(_ name:String) { let a=XCTAttachment(screenshot:app.screenshot());a.name=name;a.lifetime = .keepAlways;add(a) }
+ func permission() {
+  for _ in 0..<4 {
+   for target in [app,XCUIApplication(bundleIdentifier:"com.apple.springboard")] {
+    let alert=target.alerts.firstMatch
+    if alert.exists { for title in ["Allow","OK","允许","好"] { if alert.buttons[title].exists { alert.buttons[title].tap();break } } }
+   }
+   if app.buttons["End call"].exists { return };app.tap()
+  }
+ }
+ func peer(_ action:String,_ fields:[String:Any]=[:]) async throws -> [String:Any] {
+  let env=ProcessInfo.processInfo.environment
+  var req=URLRequest(url:URL(string:"https://dmbxaalmrqnypjprlwbx.supabase.co/functions/v1/social")!);req.httpMethod="POST"
+  req.setValue(env["KIKO_PUBLIC_KEY"]!,forHTTPHeaderField:"apikey");req.setValue("Bearer "+env["KIKO_PEER_TOKEN"]!,forHTTPHeaderField:"Authorization");req.setValue("application/json",forHTTPHeaderField:"Content-Type")
+  req.httpBody=try JSONSerialization.data(withJSONObject:fields.merging(["action":action]) { _,new in new })
+  let(data,response)=try await URLSession.shared.data(for:req);XCTAssertEqual((response as? HTTPURLResponse)?.statusCode,200)
+  return try JSONSerialization.jsonObject(with:data) as! [String:Any]
+ }
+ @MainActor func testChatInteractionsRealtimeDraftAndCalls() async throws {
+  app.launch()
+  if app.buttons["Next"].waitForExistence(timeout:8) { app.buttons["Next"].tap();app.buttons["Next"].tap();app.buttons["Get Start"].tap() }
+  wait(app.buttons["Log In"]);app.buttons["Log In"].tap()
+  let env=ProcessInfo.processInfo.environment
+  wait(app.textFields["Email address"]);app.textFields["Email address"].tap();app.textFields["Email address"].typeText(env["KIKO_QA_EMAIL"]!)
+  app.secureTextFields["Password"].tap();app.secureTextFields["Password"].typeText(env["KIKO_QA_PASSWORD"]!);app.buttons["Continue"].tap()
+  wait(app.buttons["kiko.tab.1"],40);app.buttons["kiko.tab.1"].tap();app.buttons["Chats"].tap();wait(app.tables.cells.firstMatch);app.tables.cells.firstMatch.tap()
+  let composer=app.textViews["Message"];wait(composer);wait(app.staticTexts["Tap and scroll without clearing history"])
+  composer.tap();composer.typeText("Draft survives realtime")
+  let cid=env["KIKO_CONVERSATION"]!
+  _=try await peer("send_message",["conversation_id":cid,"id":UUID().uuidString,"body":"Realtime incoming without page reset"])
+  let incoming=app.staticTexts["Realtime incoming without page reset"];wait(incoming)
+  XCTAssertEqual(composer.value as? String,"Draft survives realtime");XCTAssertTrue(app.keyboards.firstMatch.exists)
+  let y=incoming.frame.midY
+  let page=try await peer("messages",["conversation_id":cid,"limit":20])
+  let ownToRead=(page["items"] as! [[String:Any]]).first { ($0["is_owner"] as? Bool)==false }!
+  _=try await peer("message_read",["conversation_id":cid,"message_id":ownToRead["id"]!])
+  try await Task.sleep(nanoseconds:2_000_000_000)
+  XCTAssertEqual(incoming.frame.midY,y,accuracy:2);XCTAssertEqual(composer.value as? String,"Draft survives realtime")
+  XCTAssertGreaterThan(app.tables.cells.count,0);XCTAssertFalse(app.staticTexts["Loading…"].exists);shot("11-chat-read-realtime-kept-draft-and-position")
+  incoming.tap();composer.tap();composer.typeText(" and still sends")
+  app.buttons["Send message"].tap();wait(app.staticTexts["Draft survives realtime and still sends"]);shot("12-chat-send-after-interactions")
+  let received=try await peer("messages",["conversation_id":cid,"limit":20])
+  XCTAssertTrue((received["items"] as! [[String:Any]]).contains { ($0["body"] as? String)=="Draft survives realtime and still sends" })
+  app.buttons["Audio call"].tap();permission();wait(app.buttons["End call"]);app.buttons["End call"].tap();wait(app.staticTexts["Outgoing voice call · Canceled"])
+  app.buttons["Video call"].tap();permission();wait(app.buttons["End call"]);app.buttons["End call"].tap();wait(app.staticTexts["Outgoing video call · Canceled"]);shot("13-chat-calls-after-soft-refresh")
+  app.terminate();app.launch();wait(app.buttons["kiko.tab.1"]);app.buttons["kiko.tab.1"].tap();app.buttons["Chats"].tap();wait(app.tables.cells.firstMatch);app.tables.cells.firstMatch.tap();wait(app.staticTexts["Outgoing video call · Canceled"]);shot("14-chat-history-reopened")
+ }
+}

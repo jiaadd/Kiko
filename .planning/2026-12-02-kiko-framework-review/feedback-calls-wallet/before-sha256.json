@@ -1,0 +1,38 @@
+[
+  {
+    "path": "Kiko/Features/Social/CallViewController.swift",
+    "sha256": "e1761709f215f750e3128daebee4af1fec247ba194acf2097619254e839d7903"
+  },
+  {
+    "path": "Kiko/Features/Social/ChatViewController.swift",
+    "sha256": "1eef16337ca0c38c8e89f54099df1cf04e183edf11b400555aec6d16c40e92bc"
+  },
+  {
+    "path": "Kiko/Features/Wallet/WalletViewController.swift",
+    "sha256": "c5e8ba4633433e62c962920aaef8e4005e4d0a7208588c81ac8975f3d3affcf3"
+  },
+  {
+    "path": "Kiko/Features/Wallet/WalletPayments.swift",
+    "sha256": "638fb8edd5a73a98a09ac7248ae53e0dd6cea60d390bb422fff0cd0e6cbddbf7"
+  },
+  {
+    "path": "Kiko/Features/Wallet/WalletService.swift",
+    "sha256": "83c2afd3cd954abd50224b3bc335e25c1ed2a6a96eaa2cb2191423707e515b20"
+  },
+  {
+    "path": "KikoTests/WalletTransactionTests.swift",
+    "sha256": "e2c16623d2c72ca2eb07f2d02a253743ebbe937d55f72de9a857f9835c50874a"
+  },
+  {
+    "path": "Kiko/Resources/Info.plist",
+    "sha256": "66ed11012c0e51570d5f7e18480516eb45186d1840c95044bf284f5918a9df48"
+  },
+  {
+    "path": "config/commerce/diamond-products.json",
+    "sha256": "f0900c6635b46a1b239a221050eee583b21a16fe1c36846f34ae49ec89a2c24f"
+  },
+  {
+    "path": "Kiko.xcodeproj/project.pbxproj",
+    "sha256": "8ace361e6ba6f4751f0119f0feaa9919007fc77c8230daace728fe268e4039e6"
+  }
+]

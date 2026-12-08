@@ -1,0 +1,237 @@
+{
+  "checked_at": "2026-12-02T10:15:10.585Z",
+  "project": {
+    "name": "Kiko",
+    "ref": "dmbxaalmrqnypjprlwbx",
+    "organization": "Thingtill Org",
+    "account": "company",
+    "region": "ap-southeast-1"
+  },
+  "migration": {
+    "version": "20261202101335",
+    "name": "community_media",
+    "sha256": "52ae665a984fe083896509bc7eab9acd152cf2b0eec0f5c03297f10a2bce7b5d"
+  },
+  "edge_function": {
+    "id": "2414bcf4-4238-455b-ada7-941423418f93",
+    "name": "community",
+    "version": 1,
+    "status": "ACTIVE",
+    "verify_jwt": false,
+    "source_sha256": "36cb15bdf61f16de5eb1848c00ab68078a446eb09614f2321f54a925aafeacda",
+    "remote_source_matches_local": true,
+    "body_authentication": "public API key + Auth-verified actual user JWT + live SQL session; moderation service secret only"
+  },
+  "schema": {
+    "bucket": {
+      "id": "kiko-videos",
+      "public": false,
+      "file_size_limit": 31457280,
+      "allowed_mime_types": [
+        "video/mp4",
+        "image/jpeg"
+      ]
+    },
+    "counts": {
+      "users": 0,
+      "ledger": 0,
+      "videos": 0,
+      "objects": 0,
+      "wallets": 0,
+      "checkins": 0,
+      "profiles": 0,
+      "countries": 13,
+      "destinations": 26
+    },
+    "tables": [
+      {
+        "rls": true,
+        "table": "account_rate_limits",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "table": "checkins",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "table": "diamond_ledger",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "table": "wallets",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "table": "content_reports",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "table": "destinations",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "table": "profiles",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "table": "short_videos",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "table": "user_blocks",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "table": "user_follows",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "table": "video_comments",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "table": "video_likes",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "table": "video_saves",
+        "schema": "public"
+      }
+    ],
+    "functions": [
+      {
+        "name": "community_action",
+        "config": [
+          "search_path=\"\""
+        ],
+        "security_definer": true
+      },
+      {
+        "name": "community_moderate",
+        "config": [
+          "search_path=\"\""
+        ],
+        "security_definer": true
+      }
+    ],
+    "migrations": [
+      {
+        "name": "account_foundation",
+        "version": "20261202091410"
+      },
+      {
+        "name": "community_media",
+        "version": "20261202101335"
+      }
+    ],
+    "rpc_execute": {
+      "action_anon": false,
+      "moderate_anon": false,
+      "action_service": true,
+      "moderate_service": true,
+      "action_authenticated": false,
+      "moderate_authenticated": false
+    },
+    "client_grants": [],
+    "profiles_policies": [
+      {
+        "name": "profiles_select_own",
+        "roles": [
+          "authenticated"
+        ],
+        "command": "SELECT"
+      },
+      {
+        "name": "profiles_update_own",
+        "roles": [
+          "authenticated"
+        ],
+        "command": "UPDATE"
+      }
+    ],
+    "storage_client_policies": []
+  },
+  "post_probe_counts": {
+    "users": 0,
+    "profiles": 0,
+    "videos": 0,
+    "wallets": 0,
+    "ledger": 0,
+    "checkins": 0,
+    "objects": 0
+  },
+  "checks": {
+    "swift_syntax": "passed",
+    "project_references": "passed",
+    "plist_pbxproj": "passed",
+    "ios_build": false,
+    "ios_run": false,
+    "typecheck": false,
+    "xctest_executed": false,
+    "deno_tests_executed": false,
+    "backend_static_review": "passed_after_two_fix_rounds",
+    "native_static_review": "passed_after_closing_recovery_fix",
+    "whole_module_static_review": "passed_with_scoped_fix_followup",
+    "app_source_files": 25,
+    "test_source_files": 5,
+    "source_manifest_files": 50,
+    "server_boundary_probes": 7,
+    "full_authenticated_upload_play_publish_checkin": "not_verified"
+  },
+  "issues": {
+    "checks": [
+      {
+        "type": "security",
+        "status": "complete"
+      },
+      {
+        "type": "performance",
+        "status": "complete"
+      },
+      {
+        "type": "health",
+        "status": "complete"
+      }
+    ],
+    "warning_or_critical": 0,
+    "info": [
+      {
+        "id": "auth_db_connections_absolute",
+        "affected_count": 1,
+        "docs_url": "https://supabase.com/docs/guides/deployment/going-into-prod"
+      },
+      {
+        "id": "rls_enabled_no_policy",
+        "affected_count": 12,
+        "docs_url": "https://supabase.com/docs/guides/database/database-linter?lint=0008_rls_enabled_no_policy"
+      },
+      {
+        "id": "unused_index",
+        "affected_count": 12,
+        "docs_url": "https://supabase.com/docs/guides/database/database-linter?lint=0005_unused_index"
+      }
+    ],
+    "no_client_policies": "intentional API-only service RPC design"
+  },
+  "final_source_check": {
+    "checked_at": "2026-12-02T10:49:30.985611+00:00",
+    "manifest": ".planning/2026-12-02-kiko-framework-review/module2-source-manifest.json",
+    "files": 50,
+    "swift_syntax": "passed",
+    "app_sources": 25,
+    "test_sources": 5,
+    "runtime_tests_executed": false
+  }
+}

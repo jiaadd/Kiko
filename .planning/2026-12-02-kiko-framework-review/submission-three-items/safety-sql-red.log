@@ -1,0 +1,3 @@
+FAIL reports actual comment once; My Reports is owner private and keeps social identity: video_unavailable
+FAIL severe text blocked at direct INSERT and UPDATE while ordinary travel survives: severe insert permitted: I will kill you
+{"passed":0,"failed":2,"cloudCalls":0,"scope":"Actual community/social/support SQL; minimal Auth/Storage/deletion-wrapper fixture. No native, hosted Auth or concurrent-session claim."}

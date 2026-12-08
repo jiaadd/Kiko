@@ -1,0 +1,8 @@
+{
+  "files": 132,
+  "changed": [
+    "Kiko/Features/Social/ChatViewController.swift",
+    "KikoTests/SocialAuthorizationTests.swift"
+  ],
+  "original_project_and_signing_restored_exactly": true
+}

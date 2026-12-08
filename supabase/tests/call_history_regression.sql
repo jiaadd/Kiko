@@ -1,0 +1,48 @@
+-- Disposable actors and all changes are rolled back. No retained account is mutated.
+begin;
+create temp table call_checks(name text primary key) on commit drop;
+create function pg_temp.call_assert(ok boolean,label text) returns void language plpgsql as $$begin
+ if not coalesce(ok,false) then raise exception 'call_check_failed: %',label;end if;
+ insert into call_checks values(label);
+end $$;
+do $$declare u uuid:=gen_random_uuid();peer uuid:=gen_random_uuid();outsider uuid:=gen_random_uuid();s uuid:=gen_random_uuid();ps uuid:=gen_random_uuid();os uuid:=gen_random_uuid();cid uuid;mid uuid:=gen_random_uuid();video uuid:=gen_random_uuid();r jsonb;begin
+ insert into auth.users(id,email) values(u,'call-rollback-'||u||'@example.com'),(peer,'call-rollback-'||peer||'@example.com'),(outsider,'call-rollback-'||outsider||'@example.com');
+ insert into public.profiles(id,display_name) values(u,'Call actor'),(peer,'Call peer'),(outsider,'Call outsider') on conflict(id) do nothing;
+ insert into auth.sessions(id,user_id) values(s,u),(ps,peer),(os,outsider);
+ r:=public.social_action(u,s,'conversation_open',jsonb_build_object('author_id',peer));cid:=(r->'conversation'->>'id')::uuid;
+ r:=public.social_action(u,s,'call_start',jsonb_build_object('id',mid,'conversation_id',cid,'call_type','voice'));
+ perform pg_temp.call_assert(r->'message'->>'call_type'='voice' and r->'message'->>'call_status'='calling','typed call start');
+ r:=public.social_action(u,s,'call_start',jsonb_build_object('id',mid,'conversation_id',cid,'call_type','voice'));
+ perform pg_temp.call_assert((select count(*)=1 from public.social_messages where id=mid),'start retry creates one message');
+ begin perform public.social_action(u,s,'call_start',jsonb_build_object('id',mid,'conversation_id',cid,'call_type','video'));raise exception 'expected_conflict';exception when raise_exception then if sqlerrm<>'immutable_conflict' then raise;end if;end;
+ perform pg_temp.call_assert(true,'same UUID cannot change type');
+ begin perform public.social_action(outsider,os,'call_start',jsonb_build_object('id',gen_random_uuid(),'conversation_id',cid,'call_type','voice'));raise exception 'expected_membership';exception when raise_exception then if sqlerrm<>'unavailable' then raise;end if;end;
+ perform pg_temp.call_assert(true,'outsider cannot create history');
+ begin perform public.social_action(peer,ps,'call_finish',jsonb_build_object('id',mid,'conversation_id',cid));raise exception 'expected_owner';exception when raise_exception then if sqlerrm<>'unavailable' then raise;end if;end;
+ perform pg_temp.call_assert(true,'peer cannot forge caller cancellation');
+ begin perform public.social_action(u,gen_random_uuid(),'call_finish',jsonb_build_object('id',mid,'conversation_id',cid));raise exception 'expected_session';exception when raise_exception then if sqlerrm<>'invalid_session' then raise;end if;end;
+ perform pg_temp.call_assert(true,'expired session rejected');
+ r:=public.social_action(u,s,'call_finish',jsonb_build_object('id',mid,'conversation_id',cid));
+ perform pg_temp.call_assert(r->'message'->>'call_status'='canceled' and r->'message'->>'body' like '%Canceled%','outgoing cancellation persisted');
+ r:=public.social_action(peer,ps,'messages',jsonb_build_object('conversation_id',cid));
+ perform pg_temp.call_assert(r->'items'->0->>'body' like 'Missed voice call%','peer sees missed call in normal history');
+ perform public.social_action(u,s,'call_finish',jsonb_build_object('id',mid,'conversation_id',cid));
+ perform pg_temp.call_assert((select count(*)=1 from public.social_messages where id=mid),'finish retry does not duplicate');
+ r:=public.social_action(u,s,'call_start',jsonb_build_object('id',video,'conversation_id',cid,'call_type','video'));
+ update public.social_messages set created_at=clock_timestamp()-interval '46 seconds' where id=video;
+ r:=private.social_message(peer,(select m from public.social_messages m where id=video));
+ perform pg_temp.call_assert(r->>'call_status'='no_answer' and r->>'body' like 'Missed video call%','abandoned attempt derives timeout from server time');
+ r:=public.social_action(u,s,'call_finish',jsonb_build_object('id',video,'conversation_id',cid));
+ perform pg_temp.call_assert(r->'message'->>'call_status'='no_answer','timeout cannot become connected or canceled');
+ r:=public.social_action(u,s,'conversations','{}');
+ perform pg_temp.call_assert(r->'items'->0->'last_message'->>'call_type'='voice','conversation preview uses normal newest call message');
+ perform public.social_action(peer,ps,'message_read',jsonb_build_object('conversation_id',cid,'message_id',mid));
+ perform pg_temp.call_assert(private.social_message(u,(select m from public.social_messages m where id=mid))->>'read_by_peer'='true','call participates in normal read receipts');
+ perform public.social_action(u,s,'block',jsonb_build_object('author_id',peer,'value',true));
+ begin perform public.social_action(peer,ps,'call_start',jsonb_build_object('id',gen_random_uuid(),'conversation_id',cid,'call_type','voice'));raise exception 'expected_block';exception when raise_exception then if sqlerrm<>'unavailable' then raise;end if;end;
+ perform pg_temp.call_assert(true,'blocked peer cannot create calls');
+ perform pg_temp.call_assert(private.social_message(peer,(select m from public.social_messages m where id=mid)) is null,'blocked history has no call identity leak');
+ perform pg_temp.call_assert(not has_table_privilege('authenticated','public.social_messages','INSERT'),'clients cannot forge call metadata');
+end $$;
+select jsonb_build_object('passed',count(*),'checks',jsonb_agg(name order by name)) as call_history_result from call_checks;
+rollback;

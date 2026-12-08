@@ -1,0 +1,285 @@
+{
+  "devices" : {
+    "com.apple.CoreSimulator.SimRuntime.iOS-18-0" : [
+      {
+        "availabilityError" : "runtime profile not found using \"System\" match policy",
+        "dataPath" : "\/Users\/shangbao666\/Library\/Developer\/CoreSimulator\/Devices\/1378E11B-29AB-423C-B70D-BB3DD52AC861\/data",
+        "dataPathSize" : 18337792,
+        "logPath" : "\/Users\/shangbao666\/Library\/Logs\/CoreSimulator\/1378E11B-29AB-423C-B70D-BB3DD52AC861",
+        "udid" : "1378E11B-29AB-423C-B70D-BB3DD52AC861",
+        "isAvailable" : false,
+        "deviceTypeIdentifier" : "com.apple.CoreSimulator.SimDeviceType.iPhone-16-Pro",
+        "state" : "Shutdown",
+        "name" : "iPhone 16 Pro"
+      },
+      {
+        "availabilityError" : "runtime profile not found using \"System\" match policy",
+        "dataPath" : "\/Users\/shangbao666\/Library\/Developer\/CoreSimulator\/Devices\/D1FD8246-61A3-4B4C-9603-9804CEF34292\/data",
+        "dataPathSize" : 18337792,
+        "logPath" : "\/Users\/shangbao666\/Library\/Logs\/CoreSimulator\/D1FD8246-61A3-4B4C-9603-9804CEF34292",
+        "udid" : "D1FD8246-61A3-4B4C-9603-9804CEF34292",
+        "isAvailable" : false,
+        "deviceTypeIdentifier" : "com.apple.CoreSimulator.SimDeviceType.iPhone-16-Pro-Max",
+        "state" : "Shutdown",
+        "name" : "iPhone 16 Pro Max"
+      },
+      {
+        "availabilityError" : "runtime profile not found using \"System\" match policy",
+        "dataPath" : "\/Users\/shangbao666\/Library\/Developer\/CoreSimulator\/Devices\/693181DA-0058-4970-BD27-496E980A8D92\/data",
+        "dataPathSize" : 18337792,
+        "logPath" : "\/Users\/shangbao666\/Library\/Logs\/CoreSimulator\/693181DA-0058-4970-BD27-496E980A8D92",
+        "udid" : "693181DA-0058-4970-BD27-496E980A8D92",
+        "isAvailable" : false,
+        "deviceTypeIdentifier" : "com.apple.CoreSimulator.SimDeviceType.iPhone-16",
+        "state" : "Shutdown",
+        "name" : "iPhone 16"
+      },
+      {
+        "availabilityError" : "runtime profile not found using \"System\" match policy",
+        "dataPath" : "\/Users\/shangbao666\/Library\/Developer\/CoreSimulator\/Devices\/37921018-5407-41BD-AD37-E9759261AAA0\/data",
+        "dataPathSize" : 18337792,
+        "logPath" : "\/Users\/shangbao666\/Library\/Logs\/CoreSimulator\/37921018-5407-41BD-AD37-E9759261AAA0",
+        "udid" : "37921018-5407-41BD-AD37-E9759261AAA0",
+        "isAvailable" : false,
+        "deviceTypeIdentifier" : "com.apple.CoreSimulator.SimDeviceType.iPhone-16-Plus",
+        "state" : "Shutdown",
+        "name" : "iPhone 16 Plus"
+      },
+      {
+        "availabilityError" : "runtime profile not found using \"System\" match policy",
+        "dataPath" : "\/Users\/shangbao666\/Library\/Developer\/CoreSimulator\/Devices\/F37D326E-9986-4C0E-BF86-C8F8CEE01038\/data",
+        "dataPathSize" : 18337792,
+        "logPath" : "\/Users\/shangbao666\/Library\/Logs\/CoreSimulator\/F37D326E-9986-4C0E-BF86-C8F8CEE01038",
+        "udid" : "F37D326E-9986-4C0E-BF86-C8F8CEE01038",
+        "isAvailable" : false,
+        "deviceTypeIdentifier" : "com.apple.CoreSimulator.SimDeviceType.iPhone-SE-3rd-generation",
+        "state" : "Shutdown",
+        "name" : "iPhone SE (3rd generation)"
+      },
+      {
+        "availabilityError" : "runtime profile not found using \"System\" match policy",
+        "dataPath" : "\/Users\/shangbao666\/Library\/Developer\/CoreSimulator\/Devices\/925AB5F4-EDB2-4E7D-97EF-35E8FB03ECB7\/data",
+        "dataPathSize" : 18337792,
+        "logPath" : "\/Users\/shangbao666\/Library\/Logs\/CoreSimulator\/925AB5F4-EDB2-4E7D-97EF-35E8FB03ECB7",
+        "udid" : "925AB5F4-EDB2-4E7D-97EF-35E8FB03ECB7",
+        "isAvailable" : false,
+        "deviceTypeIdentifier" : "com.apple.CoreSimulator.SimDeviceType.iPad-Pro-11-inch-M4-8GB",
+        "state" : "Shutdown",
+        "name" : "iPad Pro 11-inch (M4)"
+      },
+      {
+        "availabilityError" : "runtime profile not found using \"System\" match policy",
+        "dataPath" : "\/Users\/shangbao666\/Library\/Developer\/CoreSimulator\/Devices\/1795680F-15F5-4829-B5B9-B144720FA761\/data",
+        "dataPathSize" : 18337792,
+        "logPath" : "\/Users\/shangbao666\/Library\/Logs\/CoreSimulator\/1795680F-15F5-4829-B5B9-B144720FA761",
+        "udid" : "1795680F-15F5-4829-B5B9-B144720FA761",
+        "isAvailable" : false,
+        "deviceTypeIdentifier" : "com.apple.CoreSimulator.SimDeviceType.iPad-Pro-13-inch-M4-8GB",
+        "state" : "Shutdown",
+        "name" : "iPad Pro 13-inch (M4)"
+      },
+      {
+        "availabilityError" : "runtime profile not found using \"System\" match policy",
+        "dataPath" : "\/Users\/shangbao666\/Library\/Developer\/CoreSimulator\/Devices\/4ABB93AE-A8EE-4EE6-A5F9-DAAC8454CDAA\/data",
+        "dataPathSize" : 18337792,
+        "logPath" : "\/Users\/shangbao666\/Library\/Logs\/CoreSimulator\/4ABB93AE-A8EE-4EE6-A5F9-DAAC8454CDAA",
+        "udid" : "4ABB93AE-A8EE-4EE6-A5F9-DAAC8454CDAA",
+        "isAvailable" : false,
+        "deviceTypeIdentifier" : "com.apple.CoreSimulator.SimDeviceType.iPad-Air-11-inch-M2",
+        "state" : "Shutdown",
+        "name" : "iPad Air 11-inch (M2)"
+      },
+      {
+        "availabilityError" : "runtime profile not found using \"System\" match policy",
+        "dataPath" : "\/Users\/shangbao666\/Library\/Developer\/CoreSimulator\/Devices\/DEF08BAF-8361-4FD9-A69A-B0569CEF126B\/data",
+        "dataPathSize" : 18337792,
+        "logPath" : "\/Users\/shangbao666\/Library\/Logs\/CoreSimulator\/DEF08BAF-8361-4FD9-A69A-B0569CEF126B",
+        "udid" : "DEF08BAF-8361-4FD9-A69A-B0569CEF126B",
+        "isAvailable" : false,
+        "deviceTypeIdentifier" : "com.apple.CoreSimulator.SimDeviceType.iPad-Air-13-inch-M2",
+        "state" : "Shutdown",
+        "name" : "iPad Air 13-inch (M2)"
+      },
+      {
+        "availabilityError" : "runtime profile not found using \"System\" match policy",
+        "dataPath" : "\/Users\/shangbao666\/Library\/Developer\/CoreSimulator\/Devices\/2C117166-3758-4A65-8EC2-3511513E188E\/data",
+        "dataPathSize" : 18337792,
+        "logPath" : "\/Users\/shangbao666\/Library\/Logs\/CoreSimulator\/2C117166-3758-4A65-8EC2-3511513E188E",
+        "udid" : "2C117166-3758-4A65-8EC2-3511513E188E",
+        "isAvailable" : false,
+        "deviceTypeIdentifier" : "com.apple.CoreSimulator.SimDeviceType.iPad-10th-generation",
+        "state" : "Shutdown",
+        "name" : "iPad (10th generation)"
+      },
+      {
+        "availabilityError" : "runtime profile not found using \"System\" match policy",
+        "dataPath" : "\/Users\/shangbao666\/Library\/Developer\/CoreSimulator\/Devices\/FC1D76D4-4E25-4666-8DE2-54CA221457BD\/data",
+        "dataPathSize" : 18337792,
+        "logPath" : "\/Users\/shangbao666\/Library\/Logs\/CoreSimulator\/FC1D76D4-4E25-4666-8DE2-54CA221457BD",
+        "udid" : "FC1D76D4-4E25-4666-8DE2-54CA221457BD",
+        "isAvailable" : false,
+        "deviceTypeIdentifier" : "com.apple.CoreSimulator.SimDeviceType.iPad-mini-6th-generation",
+        "state" : "Shutdown",
+        "name" : "iPad mini (6th generation)"
+      }
+    ],
+    "com.apple.CoreSimulator.SimRuntime.iOS-26-0" : [
+      {
+        "lastBootedAt" : "2026-11-30T08:27:51Z",
+        "dataPath" : "\/Users\/shangbao666\/Library\/Developer\/CoreSimulator\/Devices\/BD60EEAC-9AD4-4E40-B5B3-EDF4DB996891\/data",
+        "dataPathSize" : 6568427520,
+        "logPath" : "\/Users\/shangbao666\/Library\/Logs\/CoreSimulator\/BD60EEAC-9AD4-4E40-B5B3-EDF4DB996891",
+        "udid" : "BD60EEAC-9AD4-4E40-B5B3-EDF4DB996891",
+        "isAvailable" : true,
+        "logPathSize" : 1392640,
+        "deviceTypeIdentifier" : "com.apple.CoreSimulator.SimDeviceType.iPhone-17-Pro",
+        "state" : "Shutdown",
+        "name" : "iPhone 17 Pro"
+      },
+      {
+        "lastBootedAt" : "2026-12-07T09:36:19Z",
+        "dataPath" : "\/Users\/shangbao666\/Library\/Developer\/CoreSimulator\/Devices\/AF8AE986-4366-4141-A5DC-654D2672A073\/data",
+        "dataPathSize" : 2517295104,
+        "logPath" : "\/Users\/shangbao666\/Library\/Logs\/CoreSimulator\/AF8AE986-4366-4141-A5DC-654D2672A073",
+        "udid" : "AF8AE986-4366-4141-A5DC-654D2672A073",
+        "isAvailable" : true,
+        "logPathSize" : 311296,
+        "deviceTypeIdentifier" : "com.apple.CoreSimulator.SimDeviceType.iPhone-17-Pro",
+        "state" : "Booted",
+        "name" : "Kiko Climbing QA"
+      },
+      {
+        "lastBootedAt" : "2026-12-07T08:08:28Z",
+        "dataPath" : "\/Users\/shangbao666\/Library\/Developer\/CoreSimulator\/Devices\/24437D58-BAA0-46B3-B919-8DCF3E4D0278\/data",
+        "dataPathSize" : 2298253312,
+        "logPath" : "\/Users\/shangbao666\/Library\/Logs\/CoreSimulator\/24437D58-BAA0-46B3-B919-8DCF3E4D0278",
+        "udid" : "24437D58-BAA0-46B3-B919-8DCF3E4D0278",
+        "isAvailable" : true,
+        "logPathSize" : 319488,
+        "deviceTypeIdentifier" : "com.apple.CoreSimulator.SimDeviceType.iPhone-17-Pro",
+        "state" : "Booted",
+        "name" : "Yoyo Acceptance"
+      },
+      {
+        "lastBootedAt" : "2026-12-07T10:14:16Z",
+        "dataPath" : "\/Users\/shangbao666\/Library\/Developer\/CoreSimulator\/Devices\/A114163B-003A-4B4F-9B48-CA7C9E80F34A\/data",
+        "dataPathSize" : 1951731712,
+        "logPath" : "\/Users\/shangbao666\/Library\/Logs\/CoreSimulator\/A114163B-003A-4B4F-9B48-CA7C9E80F34A",
+        "udid" : "A114163B-003A-4B4F-9B48-CA7C9E80F34A",
+        "isAvailable" : true,
+        "logPathSize" : 262144,
+        "deviceTypeIdentifier" : "com.apple.CoreSimulator.SimDeviceType.iPhone-17-Pro",
+        "state" : "Booted",
+        "name" : "Yoyo Mia Acceptance"
+      },
+      {
+        "lastBootedAt" : "2026-10-23T01:49:13Z",
+        "dataPath" : "\/Users\/shangbao666\/Library\/Developer\/CoreSimulator\/Devices\/541ACF6B-915B-4835-84B1-054F80DF41DE\/data",
+        "dataPathSize" : 1316810752,
+        "logPath" : "\/Users\/shangbao666\/Library\/Logs\/CoreSimulator\/541ACF6B-915B-4835-84B1-054F80DF41DE",
+        "udid" : "541ACF6B-915B-4835-84B1-054F80DF41DE",
+        "isAvailable" : true,
+        "logPathSize" : 94208,
+        "deviceTypeIdentifier" : "com.apple.CoreSimulator.SimDeviceType.iPhone-17-Pro-Max",
+        "state" : "Shutdown",
+        "name" : "iPhone 17 Pro Max"
+      },
+      {
+        "dataPath" : "\/Users\/shangbao666\/Library\/Developer\/CoreSimulator\/Devices\/23787AA1-9B06-44D5-BBB6-D582A001B589\/data",
+        "dataPathSize" : 18337792,
+        "logPath" : "\/Users\/shangbao666\/Library\/Logs\/CoreSimulator\/23787AA1-9B06-44D5-BBB6-D582A001B589",
+        "udid" : "23787AA1-9B06-44D5-BBB6-D582A001B589",
+        "isAvailable" : true,
+        "deviceTypeIdentifier" : "com.apple.CoreSimulator.SimDeviceType.iPhone-Air",
+        "state" : "Shutdown",
+        "name" : "iPhone Air"
+      },
+      {
+        "lastBootedAt" : "2026-06-17T02:17:29Z",
+        "dataPath" : "\/Users\/shangbao666\/Library\/Developer\/CoreSimulator\/Devices\/134A70D3-B16D-4AF1-8A92-47DBB3D175FA\/data",
+        "dataPathSize" : 2047352832,
+        "logPath" : "\/Users\/shangbao666\/Library\/Logs\/CoreSimulator\/134A70D3-B16D-4AF1-8A92-47DBB3D175FA",
+        "udid" : "134A70D3-B16D-4AF1-8A92-47DBB3D175FA",
+        "isAvailable" : true,
+        "logPathSize" : 270336,
+        "deviceTypeIdentifier" : "com.apple.CoreSimulator.SimDeviceType.iPhone-17",
+        "state" : "Shutdown",
+        "name" : "iPhone 17"
+      },
+      {
+        "lastBootedAt" : "2026-11-09T11:51:00Z",
+        "dataPath" : "\/Users\/shangbao666\/Library\/Developer\/CoreSimulator\/Devices\/09502165-7B10-4699-A82A-144BA66A08F9\/data",
+        "dataPathSize" : 7184863232,
+        "logPath" : "\/Users\/shangbao666\/Library\/Logs\/CoreSimulator\/09502165-7B10-4699-A82A-144BA66A08F9",
+        "udid" : "09502165-7B10-4699-A82A-144BA66A08F9",
+        "isAvailable" : true,
+        "logPathSize" : 679936,
+        "deviceTypeIdentifier" : "com.apple.CoreSimulator.SimDeviceType.iPhone-16e",
+        "state" : "Shutdown",
+        "name" : "iPhone 16e"
+      },
+      {
+        "dataPath" : "\/Users\/shangbao666\/Library\/Developer\/CoreSimulator\/Devices\/584CC64D-91C3-41C3-A7FB-12689AA67529\/data",
+        "dataPathSize" : 18337792,
+        "logPath" : "\/Users\/shangbao666\/Library\/Logs\/CoreSimulator\/584CC64D-91C3-41C3-A7FB-12689AA67529",
+        "udid" : "584CC64D-91C3-41C3-A7FB-12689AA67529",
+        "isAvailable" : true,
+        "deviceTypeIdentifier" : "com.apple.CoreSimulator.SimDeviceType.iPad-Pro-11-inch-M4-8GB",
+        "state" : "Shutdown",
+        "name" : "iPad Pro 11-inch (M4)"
+      },
+      {
+        "lastBootedAt" : "2026-05-27T08:39:52Z",
+        "dataPath" : "\/Users\/shangbao666\/Library\/Developer\/CoreSimulator\/Devices\/6823675F-6159-4530-83D2-7B9734B29A95\/data",
+        "dataPathSize" : 888991744,
+        "logPath" : "\/Users\/shangbao666\/Library\/Logs\/CoreSimulator\/6823675F-6159-4530-83D2-7B9734B29A95",
+        "udid" : "6823675F-6159-4530-83D2-7B9734B29A95",
+        "isAvailable" : true,
+        "logPathSize" : 237568,
+        "deviceTypeIdentifier" : "com.apple.CoreSimulator.SimDeviceType.iPad-Pro-13-inch-M4-8GB",
+        "state" : "Shutdown",
+        "name" : "iPad Pro 13-inch (M4)"
+      },
+      {
+        "dataPath" : "\/Users\/shangbao666\/Library\/Developer\/CoreSimulator\/Devices\/E66DFB99-2681-4F6B-B95C-927114E377B3\/data",
+        "dataPathSize" : 18337792,
+        "logPath" : "\/Users\/shangbao666\/Library\/Logs\/CoreSimulator\/E66DFB99-2681-4F6B-B95C-927114E377B3",
+        "udid" : "E66DFB99-2681-4F6B-B95C-927114E377B3",
+        "isAvailable" : true,
+        "deviceTypeIdentifier" : "com.apple.CoreSimulator.SimDeviceType.iPad-mini-A17-Pro",
+        "state" : "Shutdown",
+        "name" : "iPad mini (A17 Pro)"
+      },
+      {
+        "dataPath" : "\/Users\/shangbao666\/Library\/Developer\/CoreSimulator\/Devices\/B526C905-32A4-44D9-AF58-FC33F76E1EFB\/data",
+        "dataPathSize" : 18337792,
+        "logPath" : "\/Users\/shangbao666\/Library\/Logs\/CoreSimulator\/B526C905-32A4-44D9-AF58-FC33F76E1EFB",
+        "udid" : "B526C905-32A4-44D9-AF58-FC33F76E1EFB",
+        "isAvailable" : true,
+        "deviceTypeIdentifier" : "com.apple.CoreSimulator.SimDeviceType.iPad-A16",
+        "state" : "Shutdown",
+        "name" : "iPad (A16)"
+      },
+      {
+        "dataPath" : "\/Users\/shangbao666\/Library\/Developer\/CoreSimulator\/Devices\/D2348428-C03C-4716-9FEE-38E79DA349D2\/data",
+        "dataPathSize" : 18337792,
+        "logPath" : "\/Users\/shangbao666\/Library\/Logs\/CoreSimulator\/D2348428-C03C-4716-9FEE-38E79DA349D2",
+        "udid" : "D2348428-C03C-4716-9FEE-38E79DA349D2",
+        "isAvailable" : true,
+        "deviceTypeIdentifier" : "com.apple.CoreSimulator.SimDeviceType.iPad-Air-13-inch-M3",
+        "state" : "Shutdown",
+        "name" : "iPad Air 13-inch (M3)"
+      },
+      {
+        "dataPath" : "\/Users\/shangbao666\/Library\/Developer\/CoreSimulator\/Devices\/5C2BF503-FE98-41BD-A4D7-D25EFE0E98AF\/data",
+        "dataPathSize" : 18337792,
+        "logPath" : "\/Users\/shangbao666\/Library\/Logs\/CoreSimulator\/5C2BF503-FE98-41BD-A4D7-D25EFE0E98AF",
+        "udid" : "5C2BF503-FE98-41BD-A4D7-D25EFE0E98AF",
+        "isAvailable" : true,
+        "deviceTypeIdentifier" : "com.apple.CoreSimulator.SimDeviceType.iPad-Air-11-inch-M3",
+        "state" : "Shutdown",
+        "name" : "iPad Air 11-inch (M3)"
+      }
+    ]
+  }
+}

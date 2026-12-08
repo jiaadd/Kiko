@@ -1,0 +1,16 @@
+[
+  {
+    "hosted_review_readback": {
+      "review_acl": {
+        "anon": false,
+        "service_role": true,
+        "authenticated": false
+      },
+      "audit_entries": 3,
+      "published_posts": 13,
+      "dismissed_target_retained": true,
+      "existing_pending_video_reports": 1,
+      "removed_comment_erased_pointer": true
+    }
+  }
+]

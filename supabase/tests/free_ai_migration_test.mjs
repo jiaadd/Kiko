@@ -1,0 +1,75 @@
+// Isolated PostgreSQL regression; no network, real users, credentials or cloud writes.
+// node supabase/tests/free_ai_migration_test.mjs /absolute/path/to/pglite/dist/index.js
+import {readFile} from 'node:fs/promises';
+import {pathToFileURL} from 'node:url';
+import assert from 'node:assert/strict';
+const {PGlite}=await import(process.argv[2]?pathToFileURL(process.argv[2]).href:'@electric-sql/pglite');
+const db=new PGlite();
+const source=name=>readFile(new URL(`../migrations/${name}`,import.meta.url),'utf8');
+const user='10000000-0000-4000-8000-000000000001',session='20000000-0000-4000-8000-000000000001',conversation='30000000-0000-4000-8000-000000000001';
+const oldId='40000000-0000-4000-8000-000000000001',failedId='40000000-0000-4000-8000-000000000002',doneId='40000000-0000-4000-8000-000000000003',revokeId='40000000-0000-4000-8000-000000000004',historyId='40000000-0000-4000-8000-000000000005';
+const action=async(name,payload={},ready=true)=>(await db.query("select public.assistant_action($1::uuid,$2::uuid,$3,$4::jsonb,$5,clock_timestamp()+interval '1 hour') result",[user,session,name,JSON.stringify(payload),ready])).rows[0].result;
+const finish=async(id,fence,answer,error=null)=>(await db.query('select public.assistant_finish($1::uuid,$2::uuid,$3::uuid,$4,$5) result',[user,id,fence,answer,error])).rows[0].result;
+const payload=id=>({conversation_id:conversation,request_id:id,question:'Plan a quiet two-day trip to Kyoto.'});
+let passed=0;
+const check=(label,fn)=>{fn();passed++;console.log(`PASS ${label}`);};
+try{
+ await db.exec(`
+ create role anon;create role authenticated;create role service_role;create schema private;
+ create table public.profiles(id uuid primary key);
+ create table private.fixture_sessions(user_id uuid,session_id uuid,primary key(user_id,session_id));
+ create function private.social_live(u uuid,s uuid) returns boolean language sql set search_path='' as $$select exists(select 1 from private.fixture_sessions where user_id=u and session_id=s)$$;
+ create table private.wallets(user_id uuid primary key references public.profiles(id),available integer not null default 0 check(available>=0),reserved integer not null default 0 check(reserved>=0));
+ create table private.diamond_ledger(user_id uuid,event_key text,kind text constraint diamond_ledger_kind_check check(kind in ('checkin')),amount integer,unique(user_id,event_key));
+ create function private.community_wallet(u uuid) returns jsonb language sql set search_path='' as $$select jsonb_build_object('available',available,'reserved',reserved) from private.wallets where user_id=u$$;
+ create table private.support_settings(singleton boolean primary key,faqs jsonb not null);
+ insert into private.support_settings values(true,'[{"id":"ai","title":"AI help","body":"Allow OpenAI"},{"id":"other","body":"Keep this FAQ"}]');
+ `);
+ // Real assistant schema/functions; cron itself is unavailable in isolated PGlite.
+ await db.exec((await source('20261203052933_ai_assistant.sql')).replace(/^create extension if not exists pg_cron.*$/m,'').replace(/^select cron\.schedule\(.*$/m,''));
+ await db.query('insert into public.profiles values($1::uuid)',[user]);
+ await db.query('insert into private.fixture_sessions values($1::uuid,$2::uuid)',[user,session]);
+ await db.query('insert into private.wallets values($1::uuid,40,0)',[user]);
+ await db.query('insert into private.ai_conversations(id,user_id,creation_request_id) values($1::uuid,$2::uuid,$1::uuid)',[conversation,user]);
+ await action('accept_consent',{version:'openai-v1'});
+ const historic=await action('submit',payload(historyId));
+ await finish(historyId,historic._work.fence,'A saved answer from the previous provider.');
+ const pending=await action('submit',payload(oldId));
+ await db.exec(process.env.KIKO_FREE_AI_BASELINE==='1'?'select 1;':await source('20261204024234_siliconflow_free_assistant.sql'));
+ const bootstrap=await action('bootstrap');
+ check('new recipient requires fresh versioned permission',()=>assert.deepEqual([bootstrap.provider,bootstrap.consent_version,bootstrap.consent_accepted],['SiliconFlow','siliconflow-v1',false]));
+ check('old pending reservation released',()=>assert.deepEqual(bootstrap.wallet,{available:35,reserved:0}));
+ const old=await action('status',{request_id:oldId});
+ check('old work is terminal without an answer',()=>assert.deepEqual([old.request.status,old.request.answer],['failed',null]));
+ const late=await finish(oldId,pending._work.fence,'Do not save this late answer.');
+ check('late old fence cannot charge or save',()=>assert.deepEqual([late.request.status,late.request.answer,late.wallet],['failed',null,{available:35,reserved:0}]));
+ await assert.rejects(action('accept_consent',{version:'openai-v1'}),/invalid_request/);passed++;console.log('PASS old provider permission rejected');
+ await assert.rejects(action('submit',payload(failedId)),/consent_required/);passed++;console.log('PASS old acceptance cannot submit');
+ const savedOld=await action('status',{request_id:historyId});
+ check('completed old answer stays readable',()=>assert.equal(savedOld.request.answer,'A saved answer from the previous provider.'));
+ await assert.rejects(action('accept_consent',{version:'siliconflow-v1'}),/invalid_request/);passed++;console.log('PASS stale native payload cannot authorize a new recipient');
+ await assert.rejects(action('accept_consent',{version:'siliconflow-v1',recipient:'OpenAI'}),/invalid_request/);passed++;console.log('PASS mismatched recipient is rejected');
+ await action('accept_consent',{version:'siliconflow-v1',recipient:'SiliconFlow'});
+ const accepted=await action('bootstrap');
+ check('new acceptance is persisted',()=>assert.equal(accepted.consent_accepted,true));
+ await assert.rejects(action('submit',payload(failedId),false),/provider_unavailable/);passed++;console.log('PASS missing key blocks reserve');
+ const working=await action('submit',payload(failedId));
+ const failed=await finish(failedId,working._work.fence,null,'generation_failed');
+ check('provider failure releases new reserve',()=>assert.deepEqual([failed.request.status,failed.wallet],['failed',{available:35,reserved:0}]));
+ const working2=await action('submit',payload(doneId));
+ const done=await finish(doneId,working2._work.fence,'Explore Kyoto on foot. Check official opening hours.');
+ check('saved reply costs exactly five Diamonds',()=>assert.deepEqual([done.request.status,done.wallet],['completed',{available:30,reserved:0}]));
+ const duplicate=await action('submit',payload(doneId),false);
+ check('retry does not reserve or regenerate',()=>assert.deepEqual([duplicate._work,duplicate.wallet],[undefined,{available:30,reserved:0}]));
+ const working3=await action('submit',payload(revokeId));
+ await action('revoke_consent');
+ const revoked=await finish(revokeId,working3._work.fence,'Do not save after withdrawal.');
+ check('withdrawal releases and discards reply',()=>assert.deepEqual([revoked.request.status,revoked.request.answer,revoked.wallet],['failed',null,{available:30,reserved:0}]));
+ const ledger=(await db.query("select count(*)::int total from private.diamond_ledger where user_id=$1::uuid and event_key=$2",[user,`ai:${oldId}:release`])).rows[0];
+ check('old release recorded exactly once',()=>assert.equal(ledger.total,1));
+ const faq=(await db.query('select faqs from private.support_settings')).rows[0].faqs;
+ check('only AI FAQ recipient updated',()=>{assert.match(faq[0].body,/SiliconFlow/);assert.equal(faq[1].body,'Keep this FAQ');});
+ const acl=(await db.query("select has_function_privilege('anon','public.assistant_action(uuid,uuid,text,jsonb,boolean,timestamptz)','EXECUTE') anon,has_function_privilege('authenticated','public.assistant_action(uuid,uuid,text,jsonb,boolean,timestamptz)','EXECUTE') authenticated,has_function_privilege('service_role','public.assistant_action(uuid,uuid,text,jsonb,boolean,timestamptz)','EXECUTE') service")).rows[0];
+ check('service-only RPC remains restricted',()=>assert.deepEqual(acl,{anon:false,authenticated:false,service:true}));
+ console.log(JSON.stringify({passed,cloudCalls:0,realUsers:0,scope:'Real assistant SQL in PGlite; simplified session and wallet projection fixtures. No cron, concurrency or debt-trigger coverage.'}));
+}finally{await db.close();}

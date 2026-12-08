@@ -1,0 +1,42 @@
+[
+  {
+    "name": "mutual_friend_single_row",
+    "passed": true
+  },
+  {
+    "name": "message_entry_clears_activity_notices",
+    "passed": true
+  },
+  {
+    "name": "native_visible_messages_marked_read",
+    "passed": true
+  },
+  {
+    "name": "real_both_directions_history",
+    "passed": true
+  },
+  {
+    "name": "photo_send_retry_is_idempotent",
+    "passed": true
+  },
+  {
+    "name": "photo_signed_url_present",
+    "passed": true
+  },
+  {
+    "name": "photo_url_actual_bytes_match",
+    "passed": true
+  },
+  {
+    "name": "climbing_catalog_live",
+    "passed": true
+  },
+  {
+    "name": "lesson_video_playable_HTTP",
+    "passed": true
+  },
+  {
+    "name": "live_home_content",
+    "passed": true
+  }
+]

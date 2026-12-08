@@ -1,0 +1,30 @@
+[
+  {
+    "name": "approve_99_reject_refunds_99",
+    "passed": true
+  },
+  {
+    "name": "post_approved_and_rejected_statuses",
+    "passed": true
+  },
+  {
+    "name": "duplicate_submit_does_not_charge_again",
+    "passed": true
+  },
+  {
+    "name": "like_persists",
+    "passed": true
+  },
+  {
+    "name": "saved_post_reloads",
+    "passed": true
+  },
+  {
+    "name": "comment_persists_on_post",
+    "passed": true
+  },
+  {
+    "name": "post_report_accepted",
+    "passed": true
+  }
+]

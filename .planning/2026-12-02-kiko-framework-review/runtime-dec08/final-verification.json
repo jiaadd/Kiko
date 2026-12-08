@@ -1,0 +1,19 @@
+{
+  "source_files_verified": 132,
+  "source_changes": [
+    "Kiko/Features/Social/ChatViewController.swift",
+    "KikoTests/SocialAuthorizationTests.swift"
+  ],
+  "native_tests_passed": 160,
+  "failed": 0,
+  "skipped": 0,
+  "normal_build_exit": 0,
+  "original_device_booted": true,
+  "owned_qa_device_removed": true,
+  "temporary_private_paths_removed": 42,
+  "retained_profiles_auth_users": 22,
+  "profile_wallet_catalog_unchanged": true,
+  "qa_posts_storage": 0,
+  "deletion_phase": "purged; safety tail continues",
+  "original_project_restored": true
+}

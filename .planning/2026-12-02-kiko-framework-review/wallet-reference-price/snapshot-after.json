@@ -1,0 +1,59 @@
+{
+  "status": 200,
+  "body": {
+    "wallet": {
+      "next_day": 2,
+      "reserved": 0,
+      "available": 475,
+      "next_reward": 10,
+      "refund_debt": 0,
+      "server_time": "2026-12-04T07:13:51.507866+00:00",
+      "claimed_today": true,
+      "next_reset_at": "2026-12-05T00:00:00+00:00"
+    },
+    "products": [
+      {
+        "diamonds": 100,
+        "product_id": "pbpzlrnnkragkmfg",
+        "reference_usd": "0.99"
+      },
+      {
+        "diamonds": 220,
+        "product_id": "emqmswdiwbjbocjp",
+        "reference_usd": "1.99"
+      },
+      {
+        "diamonds": 600,
+        "product_id": "ddpfjppcryvuodbh",
+        "reference_usd": "4.99"
+      },
+      {
+        "diamonds": 1300,
+        "product_id": "krgmnrtzjuqnmbgl",
+        "reference_usd": "9.99"
+      },
+      {
+        "diamonds": 2100,
+        "product_id": "com.kiko.app.diamonds.1499",
+        "reference_usd": "14.99"
+      },
+      {
+        "diamonds": 3000,
+        "product_id": "phllaidngjzvqgtk",
+        "reference_usd": "19.99"
+      },
+      {
+        "diamonds": 8000,
+        "product_id": "gsofsesdhpprvomo",
+        "reference_usd": "49.99"
+      },
+      {
+        "diamonds": 18000,
+        "product_id": "pbfdatssjvzbjusw",
+        "reference_usd": "99.99"
+      }
+    ],
+    "catalog_version": "2026-12-02-v1",
+    "verification_ready": false
+  }
+}

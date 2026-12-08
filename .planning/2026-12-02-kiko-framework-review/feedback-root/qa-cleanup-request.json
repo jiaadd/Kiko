@@ -1,0 +1,31 @@
+{
+  "photoDelete": {
+    "status": 200,
+    "body": {
+      "ok": true
+    }
+  },
+  "peerDetailAfterDelete": {
+    "status": 404,
+    "body": {
+      "code": "video_unavailable",
+      "message": "This post is unavailable."
+    }
+  },
+  "d502af45-1179-40b9-9c7d-ba28035329ed": {
+    "status": 200,
+    "body": {
+      "status": "accepted",
+      "request_id": "75c5f64b-73d4-4920-aeb8-944d77858fc4",
+      "requested_at": "2026-12-04T06:45:03.578235+00:00"
+    }
+  },
+  "d34a8477-0666-40da-9c16-c15f9815f312": {
+    "status": 200,
+    "body": {
+      "status": "accepted",
+      "request_id": "708815ef-c752-4e25-93b1-dd4811929cfa",
+      "requested_at": "2026-12-04T06:45:03.878415+00:00"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "writer_id": "bc8166d8-3d90-47b2-989b-949c537f16b6",
+  "reporter_id": "9813154d-b34a-4e2b-8399-f027376ea578",
+  "writer_request_id": "7a39c0f0-f1c8-42a5-831f-703b60b042d0",
+  "writer_requested_at": "2026-12-04T08:46:39.182Z",
+  "writer_http_status": 200,
+  "reporter_requested": true,
+  "reporter_request_id": "a31da646-3fae-4587-9040-60cbfe7477cc",
+  "reporter_requested_at": "2026-12-04T08:47:53.951Z",
+  "reporter_http_status": 200,
+  "completed_readback": true,
+  "qa_auth_remaining": 0,
+  "qa_comments_remaining": 0,
+  "qa_reports_remaining": 0,
+  "qa_audit_remaining": 0
+}

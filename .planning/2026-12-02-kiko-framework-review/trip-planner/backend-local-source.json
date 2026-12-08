@@ -1,0 +1,20 @@
+{
+  "files": [
+    {
+      "name": "index.js",
+      "bytes": 161,
+      "sha256": "9624b0cfd338d046fb9d46c5055958f74a4608e3fb33d7cd4f4c605ff0c62df4"
+    },
+    {
+      "name": "core.js",
+      "bytes": 8179,
+      "sha256": "f3c8f02ec8509e9c5da7daf13647a92c75e4db9789db72a9be7b4d402398b526"
+    },
+    {
+      "name": "provider.js",
+      "bytes": 4245,
+      "sha256": "27be937f581a327620cbc9d83e0c646ca935729be9c017a8578aa64f4af49a6f"
+    }
+  ],
+  "migration": "b48fa993e2a568f2a8269875b41627e7219abefa434bf5d066db414ac898033a"
+}

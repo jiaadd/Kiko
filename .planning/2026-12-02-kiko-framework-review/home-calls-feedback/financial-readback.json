@@ -1,0 +1,258 @@
+[
+  {
+    "jsonb_build_object": {
+      "posts": [
+        {
+          "id": "1f7c1244-e67e-40f3-add5-19406a18b8bf",
+          "cost": 99,
+          "topic": "first-send",
+          "status": "published",
+          "reservation": "committed"
+        },
+        {
+          "id": "828dbf52-43aa-4970-bd63-6a51194125bd",
+          "cost": 99,
+          "topic": "training",
+          "status": "published",
+          "reservation": "committed"
+        },
+        {
+          "id": "3c1b22fd-22ae-429b-bcec-b80a6d8fba77",
+          "cost": 99,
+          "topic": "bouldering",
+          "status": "published",
+          "reservation": "committed"
+        }
+      ],
+      "wallets": [
+        {
+          "user_id": "04ad5ef2-9199-4cf8-b021-d02744cfe998",
+          "reserved": 0,
+          "available": 0,
+          "checkin_day": 0,
+          "refund_debt": 0,
+          "last_checkin": null
+        },
+        {
+          "user_id": "06e7dba9-b658-41f6-b11d-5d4b05d27dc5",
+          "reserved": 0,
+          "available": 0,
+          "checkin_day": 0,
+          "refund_debt": 0,
+          "last_checkin": null
+        },
+        {
+          "user_id": "0caa3b5c-2ae4-4a64-ad20-1785d6d8f462",
+          "reserved": 0,
+          "available": 0,
+          "checkin_day": 1,
+          "refund_debt": 0,
+          "last_checkin": "2026-12-03"
+        },
+        {
+          "user_id": "167dba33-c646-4851-9be0-2bd52f37b28e",
+          "reserved": 0,
+          "available": 0,
+          "checkin_day": 1,
+          "refund_debt": 0,
+          "last_checkin": "2026-12-03"
+        },
+        {
+          "user_id": "23fbfe71-e1c8-49a4-bcbf-9765b7006800",
+          "reserved": 0,
+          "available": 0,
+          "checkin_day": 0,
+          "refund_debt": 0,
+          "last_checkin": null
+        },
+        {
+          "user_id": "2e35f25f-6335-4600-a7ee-7fadb22631e8",
+          "reserved": 0,
+          "available": 475,
+          "checkin_day": 1,
+          "refund_debt": 0,
+          "last_checkin": "2026-12-04"
+        },
+        {
+          "user_id": "57e84781-feed-464e-b680-94dfe76b42f9",
+          "reserved": 0,
+          "available": 0,
+          "checkin_day": 1,
+          "refund_debt": 0,
+          "last_checkin": "2026-12-03"
+        },
+        {
+          "user_id": "5b9c5755-5446-4182-8c9d-1d7a2fb52cc4",
+          "reserved": 0,
+          "available": 203,
+          "checkin_day": 0,
+          "refund_debt": 0,
+          "last_checkin": null
+        },
+        {
+          "user_id": "6a918692-d6ca-4249-9091-44eaab0dfef8",
+          "reserved": 0,
+          "available": 0,
+          "checkin_day": 0,
+          "refund_debt": 0,
+          "last_checkin": null
+        },
+        {
+          "user_id": "6da221e8-c3dd-4b24-bc2e-3e73051c842a",
+          "reserved": 0,
+          "available": 0,
+          "checkin_day": 1,
+          "refund_debt": 0,
+          "last_checkin": "2026-12-03"
+        },
+        {
+          "user_id": "708f203b-81d4-491a-b3cc-5b2d07bfdbd0",
+          "reserved": 0,
+          "available": 0,
+          "checkin_day": 1,
+          "refund_debt": 0,
+          "last_checkin": "2026-12-03"
+        },
+        {
+          "user_id": "72be43e5-2a8f-48ea-9c1f-955ccba77f1c",
+          "reserved": 0,
+          "available": 0,
+          "checkin_day": 0,
+          "refund_debt": 0,
+          "last_checkin": null
+        },
+        {
+          "user_id": "7474d030-1b25-4a75-9a9b-c071f10f32f1",
+          "reserved": 0,
+          "available": 0,
+          "checkin_day": 0,
+          "refund_debt": 0,
+          "last_checkin": null
+        },
+        {
+          "user_id": "86f5455d-1bb0-4e99-9854-74bd6125079c",
+          "reserved": 0,
+          "available": 0,
+          "checkin_day": 0,
+          "refund_debt": 0,
+          "last_checkin": null
+        },
+        {
+          "user_id": "919f773c-1712-4f5c-8726-4b2766f634e1",
+          "reserved": 0,
+          "available": 0,
+          "checkin_day": 1,
+          "refund_debt": 0,
+          "last_checkin": "2026-12-03"
+        },
+        {
+          "user_id": "a40224f2-428f-400b-a12c-e8008b8137ae",
+          "reserved": 0,
+          "available": 0,
+          "checkin_day": 0,
+          "refund_debt": 0,
+          "last_checkin": null
+        },
+        {
+          "user_id": "c1ca5b30-c472-4408-a312-27d3bb2959b2",
+          "reserved": 0,
+          "available": 0,
+          "checkin_day": 1,
+          "refund_debt": 0,
+          "last_checkin": "2026-12-03"
+        },
+        {
+          "user_id": "c92067c4-a51b-47e4-8363-e6f636198f16",
+          "reserved": 0,
+          "available": 0,
+          "checkin_day": 1,
+          "refund_debt": 0,
+          "last_checkin": "2026-12-03"
+        },
+        {
+          "user_id": "d2e4d83d-659a-4e59-a3d8-101c9164c45f",
+          "reserved": 0,
+          "available": 0,
+          "checkin_day": 0,
+          "refund_debt": 0,
+          "last_checkin": null
+        },
+        {
+          "user_id": "d9b43d3f-2b0e-4558-bc67-e04a943f5d11",
+          "reserved": 0,
+          "available": 0,
+          "checkin_day": 1,
+          "refund_debt": 0,
+          "last_checkin": "2026-12-03"
+        },
+        {
+          "user_id": "e5598155-1c22-4aba-af26-155639694181",
+          "reserved": 0,
+          "available": 0,
+          "checkin_day": 1,
+          "refund_debt": 0,
+          "last_checkin": "2026-12-03"
+        },
+        {
+          "user_id": "eb8c01a2-b4fc-43d6-919b-880e40ee2673",
+          "reserved": 0,
+          "available": 0,
+          "checkin_day": 0,
+          "refund_debt": 0,
+          "last_checkin": null
+        }
+      ],
+      "publication_ledger": [
+        {
+          "kind": "promotional",
+          "amount": 500,
+          "user_id": "5b9c5755-5446-4182-8c9d-1d7a2fb52cc4",
+          "event_key": "user-review-access:2026-12-08",
+          "created_at": "2026-12-08T01:50:58.141482+00:00"
+        },
+        {
+          "kind": "reserve",
+          "amount": 99,
+          "user_id": "5b9c5755-5446-4182-8c9d-1d7a2fb52cc4",
+          "event_key": "3c1b22fd-22ae-429b-bcec-b80a6d8fba77:reserve",
+          "created_at": "2026-12-08T05:55:32.377977+00:00"
+        },
+        {
+          "kind": "commit",
+          "amount": 99,
+          "user_id": "5b9c5755-5446-4182-8c9d-1d7a2fb52cc4",
+          "event_key": "3c1b22fd-22ae-429b-bcec-b80a6d8fba77:commit",
+          "created_at": "2026-12-08T05:55:32.903947+00:00"
+        },
+        {
+          "kind": "reserve",
+          "amount": 99,
+          "user_id": "5b9c5755-5446-4182-8c9d-1d7a2fb52cc4",
+          "event_key": "828dbf52-43aa-4970-bd63-6a51194125bd:reserve",
+          "created_at": "2026-12-08T05:55:36.926413+00:00"
+        },
+        {
+          "kind": "commit",
+          "amount": 99,
+          "user_id": "5b9c5755-5446-4182-8c9d-1d7a2fb52cc4",
+          "event_key": "828dbf52-43aa-4970-bd63-6a51194125bd:commit",
+          "created_at": "2026-12-08T05:55:37.415923+00:00"
+        },
+        {
+          "kind": "reserve",
+          "amount": 99,
+          "user_id": "5b9c5755-5446-4182-8c9d-1d7a2fb52cc4",
+          "event_key": "1f7c1244-e67e-40f3-add5-19406a18b8bf:reserve",
+          "created_at": "2026-12-08T05:55:41.750783+00:00"
+        },
+        {
+          "kind": "commit",
+          "amount": 99,
+          "user_id": "5b9c5755-5446-4182-8c9d-1d7a2fb52cc4",
+          "event_key": "1f7c1244-e67e-40f3-add5-19406a18b8bf:commit",
+          "created_at": "2026-12-08T05:55:42.126031+00:00"
+        }
+      ]
+    }
+  }
+]

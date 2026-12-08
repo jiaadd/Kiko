@@ -1,0 +1,27 @@
+{
+  "qaUserID": "1bb07223-82e2-43a4-b72f-6ade4081aa7b",
+  "fixtureDiamonds": 100,
+  "nativeMessageCount": 2,
+  "server": [
+    {
+      "display_name": "Taylor",
+      "time_zone": "Europe/London",
+      "personality": {
+        "depth": 0.4000000059604645,
+        "energy": 0.5,
+        "verbosity": 0.800000011920929,
+        "continuity": 0.5,
+        "playfulness": 0.699999988079071
+      },
+      "memory_enabled": true,
+      "available": 90,
+      "reserved": 0,
+      "replies": 2,
+      "memories": 1,
+      "reports": 1
+    }
+  ],
+  "reportUI": "Report received",
+  "profileUI": "Taylor",
+  "accountBaseline": "Original11profiles/Alex475/0reserved retained"
+}

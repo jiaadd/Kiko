@@ -1,0 +1,26 @@
+[
+  {
+    "name": "remark_persisted_and_private",
+    "passed": true
+  },
+  {
+    "name": "blocked_present_friend_removed",
+    "passed": true
+  },
+  {
+    "name": "blocked_peer_cannot_send",
+    "passed": true
+  },
+  {
+    "name": "unblock_removes_blacklist_row",
+    "passed": true
+  },
+  {
+    "name": "lesson_progress_saved_on_server",
+    "passed": true
+  },
+  {
+    "name": "current_wallet_has_eight_products",
+    "passed": true
+  }
+]

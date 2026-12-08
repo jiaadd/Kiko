@@ -1,0 +1,83 @@
+{
+  "checked_at": "2026-12-04T08:23:53.334Z",
+  "checks": [
+    {
+      "name": "support_get",
+      "method": "GET",
+      "path": "privacy/support",
+      "expected": 200,
+      "status": 200,
+      "bytes": 4936,
+      "sha256": "3f7cf66522d2f962263c5ec8c187e7ba640f6eef0ec2730555c5d2cd3a653403",
+      "cache_control": "no-store",
+      "content_type": "text/plain; charset=utf-8",
+      "nosniff": "nosniff",
+      "passed": true
+    },
+    {
+      "name": "support_head",
+      "method": "HEAD",
+      "path": "privacy/support",
+      "expected": 200,
+      "status": 200,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "cache_control": "no-store",
+      "content_type": "text/plain; charset=utf-8",
+      "nosniff": "nosniff",
+      "passed": true
+    },
+    {
+      "name": "support_write_rejected",
+      "method": "POST",
+      "path": "privacy/support",
+      "expected": 405,
+      "status": 405,
+      "bytes": 20,
+      "sha256": "3f687f2a3eda37ca9a28ac409e8cffa1721162cd32118510670c5adab6bbdd8e",
+      "cache_control": "no-store",
+      "content_type": "text/plain; charset=utf-8",
+      "nosniff": "nosniff",
+      "passed": true
+    },
+    {
+      "name": "support_unknown_rejected",
+      "method": "GET",
+      "path": "privacy/support/extra",
+      "expected": 404,
+      "status": 404,
+      "bytes": 20,
+      "sha256": "6ee93381586fee4e9cd27456d6293e4a35227cef4325f764a72b40fe43589310",
+      "cache_control": "no-store",
+      "content_type": "text/plain; charset=utf-8",
+      "nosniff": "nosniff",
+      "passed": true
+    },
+    {
+      "name": "privacy_unchanged",
+      "method": "GET",
+      "path": "privacy",
+      "expected": 200,
+      "status": 200,
+      "bytes": 13031,
+      "sha256": "eae9f12fbd21e1ebcaa61faef373a45be7fee540b76553f362afe784651095b2",
+      "cache_control": "no-store",
+      "content_type": "text/plain; charset=utf-8",
+      "nosniff": "nosniff",
+      "passed": true
+    },
+    {
+      "name": "terms_unchanged",
+      "method": "GET",
+      "path": "privacy/terms",
+      "expected": 200,
+      "status": 200,
+      "bytes": 11015,
+      "sha256": "ae6d65fe0695a2e42ecbd101be4e939529b3f9be86b3c74c0f814bcb0da5ec26",
+      "cache_control": "no-store",
+      "content_type": "text/plain; charset=utf-8",
+      "nosniff": "nosniff",
+      "passed": true
+    }
+  ]
+}

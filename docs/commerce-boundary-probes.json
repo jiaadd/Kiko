@@ -1,0 +1,79 @@
+{
+  "project_ref": "dmbxaalmrqnypjprlwbx",
+  "checked_at": "2026-12-03T04:25:11.806Z",
+  "scope": "unauthorized and malformed input only; no users, orders, purchases, checkins or wallet credits; missing Apple configuration may return 503 for unsigned notifications",
+  "results": [
+    {
+      "name": "wrong_method",
+      "status": 405,
+      "code": "method_not_allowed",
+      "passed": true
+    },
+    {
+      "name": "missing_api_key",
+      "status": 401,
+      "code": "invalid_api_key",
+      "passed": true
+    },
+    {
+      "name": "missing_user_session",
+      "status": 401,
+      "code": "invalid_session",
+      "passed": true
+    },
+    {
+      "name": "malformed_user_session",
+      "status": 401,
+      "code": "invalid_session",
+      "passed": true
+    },
+    {
+      "name": "client_diamond_amount_rejected",
+      "status": 400,
+      "code": "invalid_request",
+      "passed": true
+    },
+    {
+      "name": "client_verified_payload_rejected",
+      "status": 400,
+      "code": "invalid_request",
+      "passed": true
+    },
+    {
+      "name": "malformed_history_cursor",
+      "status": 400,
+      "code": "invalid_request",
+      "passed": true
+    },
+    {
+      "name": "anonymous_commerce_rpc_denied",
+      "status": 401,
+      "code": "42501",
+      "passed": true
+    },
+    {
+      "name": "anonymous_settlement_rpc_denied",
+      "status": 401,
+      "code": "42501",
+      "passed": true
+    },
+    {
+      "name": "notification_missing_signed_payload",
+      "status": 400,
+      "code": "invalid_request",
+      "passed": true
+    },
+    {
+      "name": "notification_injected_fields_rejected",
+      "status": 400,
+      "code": "invalid_request",
+      "passed": true
+    },
+    {
+      "name": "notification_unsigned_payload_never_accepted",
+      "status": 503,
+      "code": "verification_unavailable",
+      "passed": true
+    }
+  ]
+}

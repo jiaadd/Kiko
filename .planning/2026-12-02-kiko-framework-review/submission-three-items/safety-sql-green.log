@@ -1,0 +1,16 @@
+PASS reports actual comment once; My Reports is owner private and keeps social identity
+PASS severe text blocked at direct INSERT and UPDATE while ordinary travel survives
+PASS retry UUID cannot retarget another comment or collide with a legacy user report
+PASS own missing pending blocked deleted and expired-session targets reject atomically
+PASS trusted queue and detail expose actual pending comment only to operator role
+PASS comment removal CAS audit and operation UUID retry remain atomic after target erasure
+PASS target deletion preserves pending progress and never auto resolves other reporters
+PASS physical comment and parent-video deletion erase target pointers but preserve report classification
+PASS restrict_account targets actual commenter and rejects forged comment-author mappings
+PASS reporter and author deletion follow separate cascade and target-erasure rules
+PASS service-only legacy APIs cursor and erased-operation safeguard remain intact
+PASS actual account purge erases previously removed-comment author audit and retires operation UUID
+PASS actual reporter account purge erases sent comments own reports and private review notes
+PASS forged retained comment author is rejected by operator action even if classification is bypassed
+PASS report daily limit allows exact retry; malformed SQL and unavailable accounts cannot bypass
+{"passed":15,"failed":0,"cloudCalls":0,"scope":"Actual community/social/support SQL plus account purge; fixture Auth/Storage and storage-safety boundary. No native, hosted Auth or concurrent-session claim."}

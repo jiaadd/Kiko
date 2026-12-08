@@ -1,0 +1,97 @@
+{
+  "exception": {
+    "codes": "0x0000000000000001, 0x0000000000000000",
+    "rawCodes": [
+      1,
+      0
+    ],
+    "type": "EXC_BAD_INSTRUCTION",
+    "signal": "SIGILL"
+  },
+  "root": "Realtime history redaction changed row arrays before keyboard resignation reentered table layout.",
+  "frames": [
+    {
+      "imageOffset": 1038481,
+      "symbol": "Array._checkSubscript(_:wasNativeTypeChecked:)",
+      "symbolLocation": 129,
+      "imageIndex": 11
+    },
+    {
+      "imageOffset": 1040446,
+      "symbol": "Array.subscript.getter",
+      "symbolLocation": 78,
+      "imageIndex": 11
+    },
+    {
+      "imageOffset": 1809850,
+      "sourceLine": 248,
+      "sourceFile": "ChatViewController.swift",
+      "symbol": "ChatViewController.tableView(_:cellForRowAt:)",
+      "imageIndex": 4,
+      "symbolLocation": 3210
+    },
+    {
+      "imageOffset": 1813589,
+      "sourceFile": "/<compiler-generated>",
+      "symbol": "@objc ChatViewController.tableView(_:cellForRowAt:)",
+      "symbolLocation": 133,
+      "imageIndex": 4
+    },
+    {
+      "imageOffset": 1747825,
+      "sourceLine": 157,
+      "sourceFile": "ChatViewController.swift",
+      "symbol": "ChatViewController.updateAvailability()",
+      "imageIndex": 4,
+      "symbolLocation": 2417
+    },
+    {
+      "imageOffset": 1768958,
+      "sourceLine": 169,
+      "sourceFile": "ChatViewController.swift",
+      "symbol": "ChatViewController.refreshCommunityScreen()",
+      "imageIndex": 4,
+      "symbolLocation": 2382
+    },
+    {
+      "imageOffset": 2377630,
+      "sourceFile": "/<compiler-generated>",
+      "symbol": "protocol witness for CommunityScreenLifecycle.refreshCommunityScreen() in conformance SocialScreen",
+      "symbolLocation": 30,
+      "imageIndex": 4
+    },
+    {
+      "imageOffset": 723996,
+      "sourceLine": 154,
+      "sourceFile": "CommunityTabBarController.swift",
+      "symbol": "closure #1 in CommunityTabBarController.invalidate(_:)",
+      "imageIndex": 4,
+      "symbolLocation": 5404
+    },
+    {
+      "imageOffset": 736721,
+      "sourceFile": "/<compiler-generated>",
+      "symbol": "partial apply for closure #1 in CommunityTabBarController.invalidate(_:)",
+      "symbolLocation": 1,
+      "imageIndex": 4
+    },
+    {
+      "imageOffset": 81793,
+      "sourceFile": "/<compiler-generated>",
+      "symbol": "thunk for @escaping @isolated(any) @callee_guaranteed @async () -> (@out A)",
+      "symbolLocation": 1,
+      "imageIndex": 4
+    },
+    {
+      "imageOffset": 82113,
+      "sourceFile": "/<compiler-generated>",
+      "symbol": "partial apply for thunk for @escaping @isolated(any) @callee_guaranteed @async () -> (@out A)",
+      "symbolLocation": 1,
+      "imageIndex": 4
+    }
+  ],
+  "business_image": {
+    "uuid": "57d0eb2f-9b02-3f6b-bafd-006822debad6",
+    "name": "Kiko.debug.dylib"
+  }
+}

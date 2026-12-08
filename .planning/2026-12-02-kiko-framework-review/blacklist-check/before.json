@@ -1,0 +1,20 @@
+{
+  "blacklist": {
+    "status": 200,
+    "body": {
+      "items": [],
+      "next_cursor": null
+    }
+  },
+  "wallet": {
+    "available": 475,
+    "reserved": 0
+  },
+  "profile": {
+    "id": "2e35f25f-6335-4600-a7ee-7fadb22631e8",
+    "display_name": "Alex Rivers",
+    "follower_count": 3,
+    "following_count": 3,
+    "friend_count": 3
+  }
+}

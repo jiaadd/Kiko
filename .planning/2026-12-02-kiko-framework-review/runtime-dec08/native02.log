@@ -1,0 +1,935 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project Kiko.xcodeproj -scheme Kiko -configuration Debug -destination "platform=iOS Simulator,id=3419437A-FE5C-44A4-8204-CA2D2C6D87DC" -derivedDataPath /tmp/kiko-runtime-dec08-dd -parallel-testing-enabled NO -resultBundlePath .planning/2026-12-02-kiko-framework-review/runtime-dec08/native02.xcresult test
+
+Writing result bundle at path:
+	/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/runtime-dec08/native02.xcresult
+
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (2 targets)
+    Target 'KikoTests' in project 'Kiko'
+        ➜ Explicit dependency on target 'Kiko' in project 'Kiko'
+    Target 'Kiko' in project 'Kiko' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/ibtool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/shangbao666/Desktop/Project/Kiko/Kiko/Resources/PrototypeArt.xcassets /Users/shangbao666/Desktop/Project/Kiko/Kiko/Resources/Climbing.xcassets
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: 1e8e7ab8b20751253133d8fde3c03835
+Build description path: /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/XCBuildData/1e8e7ab8b20751253133d8fde3c03835.xcbuilddata
+ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk /tmp/kiko-runtime-dec08-dd/SDKStatCaches.noindex/iphonesimulator26.0-23A339-26257891a6c027eb51374368541b8346.sdkstatcache
+    cd /Users/shangbao666/Desktop/Project/Kiko/Kiko.xcodeproj
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -o /tmp/kiko-runtime-dec08-dd/SDKStatCaches.noindex/iphonesimulator26.0-23A339-26257891a6c027eb51374368541b8346.sdkstatcache
+
+ProcessProductPackaging /Users/shangbao666/Desktop/Project/Kiko/Kiko/Resources/Kiko.entitlements /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app.xcent (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    
+    Entitlements:
+    
+    {
+}
+    
+    builtin-productPackagingUtility /Users/shangbao666/Desktop/Project/Kiko/Kiko/Resources/Kiko.entitlements -entitlements -format xml -o /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app.xcent
+
+ProcessProductPackaging /Users/shangbao666/Desktop/Project/Kiko/Kiko/Resources/Kiko.entitlements /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app-Simulated.xcent (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    
+    Entitlements:
+    
+    {
+    "application-identifier" = "JPTS6M4T5B.com.kiko.app";
+    "aps-environment" = development;
+}
+    
+    builtin-productPackagingUtility /Users/shangbao666/Desktop/Project/Kiko/Kiko/Resources/Kiko.entitlements -entitlements -format xml -o /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app-Simulated.xcent
+
+ProcessProductPackagingDER /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app.xcent /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app.xcent.der (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    /usr/bin/derq query -f xml -i /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app.xcent -o /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app.xcent.der --raw
+
+ProcessProductPackagingDER /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app-Simulated.xcent /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app-Simulated.xcent.der (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    /usr/bin/derq query -f xml -i /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app-Simulated.xcent -o /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app-Simulated.xcent.der --raw
+
+SwiftDriver Kiko normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    builtin-SwiftDriver -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Kiko -Onone -enforce-exclusivity\=checked @/tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.SwiftFileList -DDEBUG -strict-concurrency\=targeted -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -target x86_64-apple-ios16.0-simulator -g -module-cache-path /tmp/kiko-runtime-dec08-dd/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /tmp/kiko-runtime-dec08-dd/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator -F /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator -c -j12 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/kiko-runtime-dec08-dd/SDKStatCaches.noindex/iphonesimulator26.0-23A339-26257891a6c027eb51374368541b8346.sdkstatcache -output-file-map /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/kiko-runtime-dec08-dd/ModuleCache.noindex -sdk-module-cache-path /tmp/kiko-runtime-dec08-dd/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.swiftmodule -validate-clang-modules-once -clang-build-session-file /tmp/kiko-runtime-dec08-dd/ModuleCache.noindex/Session.modulevalidation -Xcc -I/tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-generated-files.hmap -Xcc -I/tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-own-target-headers.hmap -Xcc -I/tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-project-headers.hmap -Xcc -I/tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/DerivedSources-normal/x86_64 -Xcc -I/tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/DerivedSources/x86_64 -Xcc -I/tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko-Swift.h -working-directory /Users/shangbao666/Desktop/Project/Kiko -experimental-emit-module-separately -disable-cmo
+
+ProcessInfoPlistFile /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Info.plist /Users/shangbao666/Desktop/Project/Kiko/Kiko/Resources/Info.plist (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    builtin-infoPlistUtility /Users/shangbao666/Desktop/Project/Kiko/Kiko/Resources/Info.plist -producttype com.apple.product-type.application -genpkginfo /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/LaunchScreen-SBPartialInfo.plist -additionalcontentfile /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/assetcatalog_generated_info.plist -o /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Info.plist
+
+SwiftCompile normal x86_64 Compiling\ ChatViewController.swift /Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Social/ChatViewController.swift (in target 'Kiko' from project 'Kiko')
+
+SwiftCompile normal x86_64 /Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Social/ChatViewController.swift (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    
+
+SwiftEmitModule normal x86_64 Emitting\ module\ for\ Kiko (in target 'Kiko' from project 'Kiko')
+
+EmitSwiftModule normal x86_64 (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Community/PublishVideoViewController.swift:206:59: warning: conformance of 'PublishVideoViewController' to protocol 'CommunityScreenLifecycle' crosses into main actor-isolated code and can cause data races; this is an error in the Swift 6 language mode
+final class PublishVideoViewController: UIViewController, CommunityScreenLifecycle, PHPickerViewControllerDelegate, UITextViewDelegate {
+                                                          ^
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Community/PublishVideoViewController.swift:206:59: note: isolate this conformance to the main actor with '@MainActor'
+final class PublishVideoViewController: UIViewController, CommunityScreenLifecycle, PHPickerViewControllerDelegate, UITextViewDelegate {
+                                                          ^
+                                                          @MainActor 
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Community/PublishVideoViewController.swift:206:13: note: mark all declarations used in the conformance 'nonisolated'
+final class PublishVideoViewController: UIViewController, CommunityScreenLifecycle, PHPickerViewControllerDelegate, UITextViewDelegate {
+            ^
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Community/PublishVideoViewController.swift:206:59: note: turn data races into runtime errors with '@preconcurrency'
+final class PublishVideoViewController: UIViewController, CommunityScreenLifecycle, PHPickerViewControllerDelegate, UITextViewDelegate {
+                                                          ^
+                                                          @preconcurrency 
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Community/PublishVideoViewController.swift:312:10: note: main actor-isolated instance method 'refreshCommunityScreen()' cannot satisfy nonisolated requirement
+    func refreshCommunityScreen() { guard !ended else { return }; render() }
+         ^
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Community/PublishVideoViewController.swift:314:10: note: main actor-isolated instance method 'endCommunitySession()' cannot satisfy nonisolated requirement
+    func endCommunitySession() {
+         ^
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Social/SocialUI.swift:6:39: warning: conformance of 'SocialScreen' to protocol 'CommunityScreenLifecycle' crosses into main actor-isolated code and can cause data races; this is an error in the Swift 6 language mode
+class SocialScreen: UIViewController, CommunityScreenLifecycle, PHPickerViewControllerDelegate {
+                                      ^
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Social/SocialUI.swift:6:39: note: isolate this conformance to the main actor with '@MainActor'
+class SocialScreen: UIViewController, CommunityScreenLifecycle, PHPickerViewControllerDelegate {
+                                      ^
+                                      @MainActor 
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Social/SocialUI.swift:6:7: note: mark all declarations used in the conformance 'nonisolated'
+class SocialScreen: UIViewController, CommunityScreenLifecycle, PHPickerViewControllerDelegate {
+      ^
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Social/SocialUI.swift:6:39: note: turn data races into runtime errors with '@preconcurrency'
+class SocialScreen: UIViewController, CommunityScreenLifecycle, PHPickerViewControllerDelegate {
+                                      ^
+                                      @preconcurrency 
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Social/SocialUI.swift:22:10: note: main actor-isolated instance method 'refreshCommunityScreen()' cannot satisfy nonisolated requirement
+    func refreshCommunityScreen() {}
+         ^
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Social/SocialUI.swift:32:10: note: main actor-isolated instance method 'endCommunitySession()' cannot satisfy nonisolated requirement
+    func endCommunitySession() {
+         ^
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Support/SupportUI.swift:4:42: warning: conformance of 'SupportScreen' to protocol 'CommunityScreenLifecycle' crosses into main actor-isolated code and can cause data races; this is an error in the Swift 6 language mode
+class SupportScreen: FormViewController, CommunityScreenLifecycle {
+                                         ^
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Support/SupportUI.swift:4:42: note: isolate this conformance to the main actor with '@MainActor'
+class SupportScreen: FormViewController, CommunityScreenLifecycle {
+                                         ^
+                                         @MainActor 
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Support/SupportUI.swift:4:7: note: mark all declarations used in the conformance 'nonisolated'
+class SupportScreen: FormViewController, CommunityScreenLifecycle {
+      ^
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Support/SupportUI.swift:4:42: note: turn data races into runtime errors with '@preconcurrency'
+class SupportScreen: FormViewController, CommunityScreenLifecycle {
+                                         ^
+                                         @preconcurrency 
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Support/SupportUI.swift:30:10: note: main actor-isolated instance method 'refreshCommunityScreen()' cannot satisfy nonisolated requirement
+    func refreshCommunityScreen() {}
+         ^
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Support/SupportUI.swift:31:10: note: main actor-isolated instance method 'endCommunitySession()' cannot satisfy nonisolated requirement
+    func endCommunitySession() { ended = true; cancelAndScrub(); dismiss(animated: false); viewIfLoaded?.isUserInteractionEnabled = false }
+         ^
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Wallet/WalletHistoryViewController.swift:4:65: warning: conformance of 'WalletHistoryViewController' to protocol 'CommunityScreenLifecycle' crosses into main actor-isolated code and can cause data races; this is an error in the Swift 6 language mode
+final class WalletHistoryViewController: UITableViewController, CommunityScreenLifecycle {
+                                                                ^
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Wallet/WalletHistoryViewController.swift:4:65: note: isolate this conformance to the main actor with '@MainActor'
+final class WalletHistoryViewController: UITableViewController, CommunityScreenLifecycle {
+                                                                ^
+                                                                @MainActor 
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Wallet/WalletHistoryViewController.swift:4:13: note: mark all declarations used in the conformance 'nonisolated'
+final class WalletHistoryViewController: UITableViewController, CommunityScreenLifecycle {
+            ^
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Wallet/WalletHistoryViewController.swift:4:65: note: turn data races into runtime errors with '@preconcurrency'
+final class WalletHistoryViewController: UITableViewController, CommunityScreenLifecycle {
+                                                                ^
+                                                                @preconcurrency 
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Wallet/WalletHistoryViewController.swift:29:10: note: main actor-isolated instance method 'refreshCommunityScreen()' cannot satisfy nonisolated requirement
+    func refreshCommunityScreen() { fetch(reset: true) }
+         ^
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Wallet/WalletHistoryViewController.swift:75:10: note: main actor-isolated instance method 'endCommunitySession()' cannot satisfy nonisolated requirement
+    func endCommunitySession() { ended = true; generation += 1; operation?.cancel(); items = []; cursor = nil; error = nil; loaded = false; if isViewLoaded { render(); footer.setTitle(nil, for: .normal) } }
+         ^
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Wallet/WalletPayments.swift:74:77: warning: conformance of 'WalletStoreKit' to protocol 'SKPaymentTransactionObserver' crosses into main actor-isolated code and can cause data races; this is an error in the Swift 6 language mode
+final class WalletStoreKit: NSObject, WalletPaymentQueue, WalletStorefront, SKPaymentTransactionObserver, SKProductsRequestDelegate {
+                                                                            ^
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Wallet/WalletPayments.swift:74:77: note: isolate this conformance to the main actor with '@MainActor'
+final class WalletStoreKit: NSObject, WalletPaymentQueue, WalletStorefront, SKPaymentTransactionObserver, SKProductsRequestDelegate {
+                                                                            ^
+                                                                            @MainActor 
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Wallet/WalletPayments.swift:74:13: note: mark all declarations used in the conformance 'nonisolated'
+final class WalletStoreKit: NSObject, WalletPaymentQueue, WalletStorefront, SKPaymentTransactionObserver, SKProductsRequestDelegate {
+            ^
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Wallet/WalletPayments.swift:74:77: note: turn data races into runtime errors with '@preconcurrency'
+final class WalletStoreKit: NSObject, WalletPaymentQueue, WalletStorefront, SKPaymentTransactionObserver, SKProductsRequestDelegate {
+                                                                            ^
+                                                                            @preconcurrency 
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Wallet/WalletPayments.swift:132:10: note: main actor-isolated instance method 'paymentQueue(_:updatedTransactions:)' cannot satisfy nonisolated requirement
+    func paymentQueue(_ queue: SKPaymentQueue, updatedTransactions values: [SKPaymentTransaction]) {
+         ^
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Wallet/WalletPayments.swift:74:107: warning: conformance of 'WalletStoreKit' to protocol 'SKProductsRequestDelegate' crosses into main actor-isolated code and can cause data races; this is an error in the Swift 6 language mode
+final class WalletStoreKit: NSObject, WalletPaymentQueue, WalletStorefront, SKPaymentTransactionObserver, SKProductsRequestDelegate {
+                                                                                                          ^
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Wallet/WalletPayments.swift:74:107: note: isolate this conformance to the main actor with '@MainActor'
+final class WalletStoreKit: NSObject, WalletPaymentQueue, WalletStorefront, SKPaymentTransactionObserver, SKProductsRequestDelegate {
+                                                                                                          ^
+                                                                                                          @MainActor 
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Wallet/WalletPayments.swift:74:13: note: mark all declarations used in the conformance 'nonisolated'
+final class WalletStoreKit: NSObject, WalletPaymentQueue, WalletStorefront, SKPaymentTransactionObserver, SKProductsRequestDelegate {
+            ^
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Wallet/WalletPayments.swift:74:107: note: turn data races into runtime errors with '@preconcurrency'
+final class WalletStoreKit: NSObject, WalletPaymentQueue, WalletStorefront, SKPaymentTransactionObserver, SKProductsRequestDelegate {
+                                                                                                          ^
+                                                                                                          @preconcurrency 
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Wallet/WalletPayments.swift:107:10: note: main actor-isolated instance method 'productsRequest(_:didReceive:)' cannot satisfy nonisolated requirement
+    func productsRequest(_ request: SKProductsRequest, didReceive response: SKProductsResponse) {
+         ^
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Wallet/WalletPayments.swift:74:13: warning: conformance of 'WalletStoreKit' to protocol 'SKRequestDelegate' crosses into main actor-isolated code and can cause data races; this is an error in the Swift 6 language mode
+final class WalletStoreKit: NSObject, WalletPaymentQueue, WalletStorefront, SKPaymentTransactionObserver, SKProductsRequestDelegate {
+            ^
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Wallet/WalletPayments.swift:74:13: note: isolate this conformance to the main actor with '@MainActor'
+final class WalletStoreKit: NSObject, WalletPaymentQueue, WalletStorefront, SKPaymentTransactionObserver, SKProductsRequestDelegate {
+            ^
+                                                                                                          @MainActor 
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Wallet/WalletPayments.swift:74:13: note: mark all declarations used in the conformance 'nonisolated'
+final class WalletStoreKit: NSObject, WalletPaymentQueue, WalletStorefront, SKPaymentTransactionObserver, SKProductsRequestDelegate {
+            ^
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Wallet/WalletPayments.swift:74:13: note: turn data races into runtime errors with '@preconcurrency'
+final class WalletStoreKit: NSObject, WalletPaymentQueue, WalletStorefront, SKPaymentTransactionObserver, SKProductsRequestDelegate {
+            ^
+                                                                                                          @preconcurrency 
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Wallet/WalletPayments.swift:114:10: note: main actor-isolated instance method 'request(_:didFailWithError:)' cannot satisfy nonisolated requirement
+    func request(_ request: SKRequest, didFailWithError error: Error) {
+         ^
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Wallet/WalletViewController.swift:23:53: warning: conformance of 'WalletViewController' to protocol 'CommunityScreenLifecycle' crosses into main actor-isolated code and can cause data races; this is an error in the Swift 6 language mode
+final class WalletViewController: UIViewController, CommunityScreenLifecycle {
+                                                    ^
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Wallet/WalletViewController.swift:23:53: note: isolate this conformance to the main actor with '@MainActor'
+final class WalletViewController: UIViewController, CommunityScreenLifecycle {
+                                                    ^
+                                                    @MainActor 
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Wallet/WalletViewController.swift:23:13: note: mark all declarations used in the conformance 'nonisolated'
+final class WalletViewController: UIViewController, CommunityScreenLifecycle {
+            ^
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Wallet/WalletViewController.swift:23:53: note: turn data races into runtime errors with '@preconcurrency'
+final class WalletViewController: UIViewController, CommunityScreenLifecycle {
+                                                    ^
+                                                    @preconcurrency 
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Wallet/WalletViewController.swift:105:10: note: main actor-isolated instance method 'refreshCommunityScreen()' cannot satisfy nonisolated requirement
+    func refreshCommunityScreen() {
+         ^
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Wallet/WalletViewController.swift:247:10: note: main actor-isolated instance method 'endCommunitySession()' cannot satisfy nonisolated requirement
+    func endCommunitySession() {
+         ^
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Climbing/ClimbUI.swift:94:38: warning: conformance of 'ClimbScreen' to protocol 'CommunityScreenLifecycle' crosses into main actor-isolated code and can cause data races; this is an error in the Swift 6 language mode
+class ClimbScreen: UIViewController, CommunityScreenLifecycle {
+                                     ^
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Climbing/ClimbUI.swift:94:38: note: isolate this conformance to the main actor with '@MainActor'
+class ClimbScreen: UIViewController, CommunityScreenLifecycle {
+                                     ^
+                                     @MainActor 
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Climbing/ClimbUI.swift:94:7: note: mark all declarations used in the conformance 'nonisolated'
+class ClimbScreen: UIViewController, CommunityScreenLifecycle {
+      ^
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Climbing/ClimbUI.swift:94:38: note: turn data races into runtime errors with '@preconcurrency'
+class ClimbScreen: UIViewController, CommunityScreenLifecycle {
+                                     ^
+                                     @preconcurrency 
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Climbing/ClimbUI.swift:115:10: note: main actor-isolated instance method 'refreshCommunityScreen()' cannot satisfy nonisolated requirement
+    func refreshCommunityScreen() {}
+         ^
+/Users/shangbao666/Desktop/Project/Kiko/Kiko/Features/Climbing/ClimbUI.swift:123:10: note: main actor-isolated instance method 'endCommunitySession()' cannot satisfy nonisolated requirement
+    func endCommunitySession() { guard !ended else { return }; ended = true; cancelRequests(); clearContent(); viewIfLoaded?.isUserInteractionEnabled = false }
+         ^
+
+SwiftDriverJobDiscovery normal x86_64 Emitting module for Kiko (in target 'Kiko' from project 'Kiko')
+
+SwiftDriver\ Compilation\ Requirements Kiko normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Kiko -Onone -enforce-exclusivity\=checked @/tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.SwiftFileList -DDEBUG -strict-concurrency\=targeted -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -target x86_64-apple-ios16.0-simulator -g -module-cache-path /tmp/kiko-runtime-dec08-dd/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /tmp/kiko-runtime-dec08-dd/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator -F /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator -c -j12 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/kiko-runtime-dec08-dd/SDKStatCaches.noindex/iphonesimulator26.0-23A339-26257891a6c027eb51374368541b8346.sdkstatcache -output-file-map /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/kiko-runtime-dec08-dd/ModuleCache.noindex -sdk-module-cache-path /tmp/kiko-runtime-dec08-dd/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.swiftmodule -validate-clang-modules-once -clang-build-session-file /tmp/kiko-runtime-dec08-dd/ModuleCache.noindex/Session.modulevalidation -Xcc -I/tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-generated-files.hmap -Xcc -I/tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-own-target-headers.hmap -Xcc -I/tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-project-headers.hmap -Xcc -I/tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/DerivedSources-normal/x86_64 -Xcc -I/tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/DerivedSources/x86_64 -Xcc -I/tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko-Swift.h -working-directory /Users/shangbao666/Desktop/Project/Kiko -experimental-emit-module-separately -disable-cmo
+
+Copy /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.swiftmodule/x86_64-apple-ios-simulator.abi.json /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.abi.json (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.abi.json /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.swiftmodule/x86_64-apple-ios-simulator.abi.json
+
+Copy /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.swiftsourceinfo (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.swiftsourceinfo /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo
+
+SwiftDriverJobDiscovery normal x86_64 Compiling ChatViewController.swift (in target 'Kiko' from project 'Kiko')
+
+SwiftDriver\ Compilation Kiko normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    builtin-Swift-Compilation -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Kiko -Onone -enforce-exclusivity\=checked @/tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.SwiftFileList -DDEBUG -strict-concurrency\=targeted -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -target x86_64-apple-ios16.0-simulator -g -module-cache-path /tmp/kiko-runtime-dec08-dd/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /tmp/kiko-runtime-dec08-dd/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator -F /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator -c -j12 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/kiko-runtime-dec08-dd/SDKStatCaches.noindex/iphonesimulator26.0-23A339-26257891a6c027eb51374368541b8346.sdkstatcache -output-file-map /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/kiko-runtime-dec08-dd/ModuleCache.noindex -sdk-module-cache-path /tmp/kiko-runtime-dec08-dd/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.swiftmodule -validate-clang-modules-once -clang-build-session-file /tmp/kiko-runtime-dec08-dd/ModuleCache.noindex/Session.modulevalidation -Xcc -I/tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-generated-files.hmap -Xcc -I/tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-own-target-headers.hmap -Xcc -I/tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-project-headers.hmap -Xcc -I/tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/DerivedSources-normal/x86_64 -Xcc -I/tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/DerivedSources/x86_64 -Xcc -I/tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko-Swift.h -working-directory /Users/shangbao666/Desktop/Project/Kiko -experimental-emit-module-separately -disable-cmo
+
+Ld /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko.debug.dylib normal (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios16.0-simulator -dynamiclib -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -O0 -L/tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator -F/tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator -filelist /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.LinkFileList -install_name @rpath/Kiko.debug.dylib -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -dead_strip -Xlinker -object_path_lto -Xlinker /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.swiftmodule @/tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko-linker-args.resp -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -framework Foundation -Xlinker -no_adhoc_codesign -o /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko.debug.dylib
+
+ConstructStubExecutorLinkFileList /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-ExecutorLinkFileList-normal-x86_64.txt (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    construct-stub-executor-link-file-list /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko.debug.dylib /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-ExecutorLinkFileList-normal-x86_64.txt
+note: Using stub executor library with Swift entry point. (in target 'Kiko' from project 'Kiko')
+
+Ld /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko normal (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios16.0-simulator -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -O0 -L/tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator -F/tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-DebugDylibPath-normal-x86_64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-DebugDylibInstallName-normal-x86_64.txt -Xlinker -filelist -Xlinker /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-ExecutorLinkFileList-normal-x86_64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app-Simulated.xcent.der /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko.debug.dylib -Xlinker -no_adhoc_codesign -o /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko
+
+ExtractAppIntentsMetadata (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name Kiko --sdk-root /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk --xcode-version 17A400 --platform-family iOS --deployment-target 16.0 --bundle-identifier com.kiko.app --output /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.app --target-triple x86_64-apple-ios16.0-simulator --binary-file /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko --dependency-file /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko_dependency_info.dat --stringsdata-file /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.SwiftFileList --metadata-file-list /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.DependencyMetadataFileList --static-metadata-file-list /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.DependencyStaticMetadataFileList --swift-const-vals-list /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-08 12:14:58.034 appintentsmetadataprocessor[39821:411109] Starting appintentsmetadataprocessor export
+2026-12-08 12:14:58.038 appintentsmetadataprocessor[39821:411109] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+CopySwiftLibs /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.app (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko.debug.dylib --scan-folder /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Frameworks --scan-folder /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.app/PlugIns --scan-folder /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.app/SystemExtensions --scan-folder /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Extensions --scan-folder /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk/System/Library/Frameworks/Foundation.framework --platform iphonesimulator --toolchain /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+
+Ld /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.app/PlugIns/KikoTests.xctest/KikoTests normal (in target 'KikoTests' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios16.0-simulator -bundle -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -O0 -L/tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator -L/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F/tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator -iframework /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -iframework /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk/Developer/Library/Frameworks -filelist /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/Objects-normal/x86_64/KikoTests.LinkFileList -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @loader_path/Frameworks -Xlinker -rpath -Xlinker @executable_path/Frameworks -dead_strip -bundle_loader /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko -Xlinker -object_path_lto -Xlinker /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/Objects-normal/x86_64/KikoTests_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/Objects-normal/x86_64/KikoTests_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/Objects-normal/x86_64/KikoTests.swiftmodule @/tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/Objects-normal/x86_64/KikoTests-linker-args.resp -Xlinker -needed_framework -Xlinker XCTest -framework XCTest -Xlinker -needed-lXCTestSwiftSupport -lXCTestSwiftSupport -framework Foundation /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko.debug.dylib -Xlinker -no_adhoc_codesign -o /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.app/PlugIns/KikoTests.xctest/KikoTests
+
+ProcessInfoPlistFile /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.app/PlugIns/KikoTests.xctest/Info.plist /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/empty-KikoTests.plist (in target 'KikoTests' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    builtin-infoPlistUtility /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/empty-KikoTests.plist -producttype com.apple.product-type.bundle.unit-test -expandbuildsettings -format binary -platform iphonesimulator -o /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.app/PlugIns/KikoTests.xctest/Info.plist
+
+CopySwiftLibs /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.app/PlugIns/KikoTests.xctest (in target 'KikoTests' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.app/PlugIns/KikoTests.xctest/KikoTests --scan-folder /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.app/PlugIns/KikoTests.xctest/Frameworks --scan-folder /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.app/PlugIns/KikoTests.xctest/PlugIns --scan-folder /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.app/PlugIns/KikoTests.xctest/SystemExtensions --scan-folder /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.app/PlugIns/KikoTests.xctest/Extensions --scan-folder /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk/System/Library/Frameworks/Foundation.framework --platform iphonesimulator --toolchain /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.app/PlugIns/KikoTests.xctest/Frameworks --strip-bitcode --scan-executable /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib --strip-bitcode-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+
+ExtractAppIntentsMetadata (in target 'KikoTests' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name KikoTests --sdk-root /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk --xcode-version 17A400 --platform-family iOS --deployment-target 16.0 --bundle-identifier com.kiko.app.tests --output /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.app/PlugIns/KikoTests.xctest --target-triple x86_64-apple-ios16.0-simulator --binary-file /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.app/PlugIns/KikoTests.xctest/KikoTests --dependency-file /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/Objects-normal/x86_64/KikoTests_dependency_info.dat --stringsdata-file /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/Objects-normal/x86_64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/Objects-normal/x86_64/KikoTests.SwiftFileList --metadata-file-list /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/KikoTests.DependencyMetadataFileList --static-metadata-file-list /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/KikoTests.DependencyStaticMetadataFileList --swift-const-vals-list /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoTests.build/Objects-normal/x86_64/KikoTests.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-08 12:14:58.666 appintentsmetadataprocessor[39825:411150] Starting appintentsmetadataprocessor export
+2026-12-08 12:14:58.671 appintentsmetadataprocessor[39825:411150] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+CodeSign /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.app/PlugIns/KikoTests.xctest (in target 'KikoTests' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.app/PlugIns/KikoTests.xctest
+
+CodeSign /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko.debug.dylib (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko.debug.dylib
+
+CodeSign /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.app/__preview.dylib (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.app/__preview.dylib
+/tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.app/__preview.dylib: replacing existing signature
+
+CodeSign /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.app (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --entitlements /tmp/kiko-runtime-dec08-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app.xcent --timestamp\=none --generate-entitlement-der /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.app
+
+Validate /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.app (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    builtin-validationUtility /tmp/kiko-runtime-dec08-dd/Build/Products/Debug-iphonesimulator/Kiko.app -shallow-bundle -infoplist-subpath Info.plist
+
+Test Suite 'All tests' started at 2026-12-08 12:15:03.460.
+Test Suite 'KikoTests.xctest' started at 2026-12-08 12:15:03.461.
+Test Suite 'AccountDeletionTests' started at 2026-12-08 12:15:03.461.
+Test Case '-[KikoTests.AccountDeletionTests testAcceptanceUsesActualRootAndKeychainFailureIsNotHidden]' started.
+2026-12-08 12:15:03.582034+0800 Kiko[39835:411500] [connection] nw_socket_set_connection_idle [C1.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+Test Case '-[KikoTests.AccountDeletionTests testAcceptanceUsesActualRootAndKeychainFailureIsNotHidden]' passed (0.128 seconds).
+Test Case '-[KikoTests.AccountDeletionTests testBackgroundCancelsWithoutAutomaticRequest]' started.
+Test Case '-[KikoTests.AccountDeletionTests testBackgroundCancelsWithoutAutomaticRequest]' passed (0.005 seconds).
+Test Case '-[KikoTests.AccountDeletionTests testColdInvalidRefreshCannotHideSecureClearFailure]' started.
+Test Case '-[KikoTests.AccountDeletionTests testColdInvalidRefreshCannotHideSecureClearFailure]' passed (0.008 seconds).
+Test Case '-[KikoTests.AccountDeletionTests testColdInvalidRefreshShowsNeutralSessionNoticeInActualRoot]' started.
+Test Case '-[KikoTests.AccountDeletionTests testColdInvalidRefreshShowsNeutralSessionNoticeInActualRoot]' passed (0.011 seconds).
+Test Case '-[KikoTests.AccountDeletionTests testColdPendingRestoreWithoutProfileUsesRootAndShowsSecureClearFailure]' started.
+Test Case '-[KikoTests.AccountDeletionTests testColdPendingRestoreWithoutProfileUsesRootAndShowsSecureClearFailure]' passed (0.014 seconds).
+Test Case '-[KikoTests.AccountDeletionTests testDelayedRecoveryStatusCannotClearNewIdentity]' started.
+Test Case '-[KikoTests.AccountDeletionTests testDelayedRecoveryStatusCannotClearNewIdentity]' passed (0.063 seconds).
+Test Case '-[KikoTests.AccountDeletionTests testEndedStatusOnRestoreIsNeutralAndNeverClaimsAcceptance]' started.
+Test Case '-[KikoTests.AccountDeletionTests testEndedStatusOnRestoreIsNeutralAndNeverClaimsAcceptance]' passed (0.009 seconds).
+Test Case '-[KikoTests.AccountDeletionTests testLateInvalidColdRefreshCannotEndNewIdentityOrShowExpiredNotice]' started.
+Test Case '-[KikoTests.AccountDeletionTests testLateInvalidColdRefreshCannotEndNewIdentityOrShowExpiredNotice]' passed (0.042 seconds).
+Test Case '-[KikoTests.AccountDeletionTests testLostResultDoesNotClaimDeleted]' started.
+Test Case '-[KikoTests.AccountDeletionTests testLostResultDoesNotClaimDeleted]' passed (0.008 seconds).
+Test Case '-[KikoTests.AccountDeletionTests testOldAccountCompletionCannotClearNewLogin]' started.
+Test Case '-[KikoTests.AccountDeletionTests testOldAccountCompletionCannotClearNewLogin]' passed (0.005 seconds).
+Test Case '-[KikoTests.AccountDeletionTests testOrdinaryAuthorizedExpiryShowsSameNeutralRootNotice]' started.
+Test Case '-[KikoTests.AccountDeletionTests testOrdinaryAuthorizedExpiryShowsSameNeutralRootNotice]' passed (0.008 seconds).
+Test Case '-[KikoTests.AccountDeletionTests testPendingCanonicalReceiptAndStableRetry]' started.
+Test Case '-[KikoTests.AccountDeletionTests testPendingCanonicalReceiptAndStableRetry]' passed (0.003 seconds).
+Test Case '-[KikoTests.AccountDeletionTests testProfileDenialAfterNoneWaitsForCanonicalStatusBeforeRootTeardown]' started.
+2026-12-08 12:15:03.790522+0800 Kiko[39835:411493] [connection] nw_endpoint_flow_failed_with_error [C2.1.1 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+Test Case '-[KikoTests.AccountDeletionTests testProfileDenialAfterNoneWaitsForCanonicalStatusBeforeRootTeardown]' passed (0.013 seconds).
+Test Case '-[KikoTests.AccountDeletionTests testSessionExpiryUsesCoordinatorNeutralRootAfterAuthorizedTeardown]' started.
+2026-12-08 12:15:03.799356+0800 Kiko[39835:411501] [connection] nw_endpoint_flow_failed_with_error [C3.1.1.1 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+Test Case '-[KikoTests.AccountDeletionTests testSessionExpiryUsesCoordinatorNeutralRootAfterAuthorizedTeardown]' passed (0.008 seconds).
+Test Suite 'AccountDeletionTests' passed at 2026-12-08 12:15:03.802.
+	 Executed 14 tests, with 0 failures (0 unexpected) in 0.327 (0.341) seconds
+Test Suite 'AccountFlowTests' started at 2026-12-08 12:15:03.803.
+Test Case '-[KikoTests.AccountFlowTests testEmailNormalizationDoesNotModifyPassword]' started.
+Test Case '-[KikoTests.AccountFlowTests testEmailNormalizationDoesNotModifyPassword]' passed (0.003 seconds).
+Test Case '-[KikoTests.AccountFlowTests testErrorCodeTakesPrecedenceOverLegacyCode]' started.
+Test Case '-[KikoTests.AccountFlowTests testErrorCodeTakesPrecedenceOverLegacyCode]' passed (0.009 seconds).
+Test Case '-[KikoTests.AccountFlowTests testExistingLoginDoesNotEnforceNewPasswordMinimum]' started.
+Test Case '-[KikoTests.AccountFlowTests testExistingLoginDoesNotEnforceNewPasswordMinimum]' passed (0.002 seconds).
+Test Case '-[KikoTests.AccountFlowTests testInvalidCredentialsCannotDecodeAsRegistration]' started.
+2026-12-08 12:15:03.821163+0800 Kiko[39835:411494] [connection] nw_endpoint_flow_failed_with_error [C4.1.1 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+Test Case '-[KikoTests.AccountFlowTests testInvalidCredentialsCannotDecodeAsRegistration]' passed (0.006 seconds).
+Test Case '-[KikoTests.AccountFlowTests testLegacyStringCodeAndCuratedMessageStillDecode]' started.
+Test Case '-[KikoTests.AccountFlowTests testLegacyStringCodeAndCuratedMessageStillDecode]' passed (0.002 seconds).
+Test Case '-[KikoTests.AccountFlowTests testNumericAuthCodeUsesSymbolicErrorCode]' started.
+Test Case '-[KikoTests.AccountFlowTests testNumericAuthCodeUsesSymbolicErrorCode]' passed (0.002 seconds).
+Test Case '-[KikoTests.AccountFlowTests testNumericOnlyAuthCodeFallsBackSafely]' started.
+Test Case '-[KikoTests.AccountFlowTests testNumericOnlyAuthCodeFallsBackSafely]' passed (0.002 seconds).
+Test Case '-[KikoTests.AccountFlowTests testRecoveryOnlyAcceptsExactRouteAndRecoveryType]' started.
+Test Case '-[KikoTests.AccountFlowTests testRecoveryOnlyAcceptsExactRouteAndRecoveryType]' passed (0.002 seconds).
+Test Case '-[KikoTests.AccountFlowTests testRegistrationEnvelopeRequiresSignedTicket]' started.
+Test Case '-[KikoTests.AccountFlowTests testRegistrationEnvelopeRequiresSignedTicket]' passed (0.002 seconds).
+Test Case '-[KikoTests.AccountFlowTests testRegistrationRequiresExactConfirmation]' started.
+Test Case '-[KikoTests.AccountFlowTests testRegistrationRequiresExactConfirmation]' passed (0.002 seconds).
+Test Suite 'AccountFlowTests' passed at 2026-12-08 12:15:03.843.
+	 Executed 10 tests, with 0 failures (0 unexpected) in 0.031 (0.041) seconds
+Test Suite 'AccountStoreTests' started at 2026-12-08 12:15:03.844.
+Test Case '-[KikoTests.AccountStoreTests testAuthorizedRequestRetries401OnceWithRenewedToken]' started.
+Test Case '-[KikoTests.AccountStoreTests testAuthorizedRequestRetries401OnceWithRenewedToken]' passed (0.005 seconds).
+Test Case '-[KikoTests.AccountStoreTests testAuthorizedResponseIsDroppedAfterLogout]' started.
+Test Case '-[KikoTests.AccountStoreTests testAuthorizedResponseIsDroppedAfterLogout]' passed (0.004 seconds).
+Test Case '-[KikoTests.AccountStoreTests testCancellingRecoveryDoesNotLeaveRestoreInLoadingState]' started.
+2026-12-08 12:15:03.857905+0800 Kiko[39835:411500] [connection] nw_endpoint_flow_failed_with_error [C5.1.1.1 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+Test Case '-[KikoTests.AccountStoreTests testCancellingRecoveryDoesNotLeaveRestoreInLoadingState]' passed (0.004 seconds).
+Test Case '-[KikoTests.AccountStoreTests testEmailContinueCannotStartRegistrationAfterAuthenticationIsCancelled]' started.
+Test Case '-[KikoTests.AccountStoreTests testEmailContinueCannotStartRegistrationAfterAuthenticationIsCancelled]' passed (0.005 seconds).
+Test Case '-[KikoTests.AccountStoreTests testEmailContinueNeverRegistersAfterInvalidCredentials]' started.
+2026-12-08 12:15:03.868012+0800 Kiko[39835:411494] [connection] nw_endpoint_flow_failed_with_error [C2.1.2 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+Test Case '-[KikoTests.AccountStoreTests testEmailContinueNeverRegistersAfterInvalidCredentials]' passed (0.003 seconds).
+Test Case '-[KikoTests.AccountStoreTests testEmailContinuePropagatesRegistrationFailureWithoutSavingCredentials]' started.
+Test Case '-[KikoTests.AccountStoreTests testEmailContinuePropagatesRegistrationFailureWithoutSavingCredentials]' passed (0.003 seconds).
+Test Case '-[KikoTests.AccountStoreTests testEmailContinueRegistersConfirmedNewEmailWithEnteredPasswordAndTicket]' started.
+Test Case '-[KikoTests.AccountStoreTests testEmailContinueRegistersConfirmedNewEmailWithEnteredPasswordAndTicket]' passed (0.002 seconds).
+Test Case '-[KikoTests.AccountStoreTests testEmailContinueRejectsChallengeForAnotherEmail]' started.
+2026-12-08 12:15:03.876572+0800 Kiko[39835:411491] [connection] nw_endpoint_flow_failed_with_error [C3.1.1.2 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-08 12:15:03.877889+0800 Kiko[39835:411491] [connection] nw_endpoint_flow_failed_with_error [C3.1.1.2 127.0.0.1:7897 cancelled socket-flow ((null))] already failing, returning
+2026-12-08 12:15:03.878422+0800 Kiko[39835:411491] [Default] Connection 3: received failure notification
+Test Case '-[KikoTests.AccountStoreTests testEmailContinueRejectsChallengeForAnotherEmail]' passed (0.003 seconds).
+2026-12-08 12:15:03.878980+0800 Kiko[39835:411491] [Default] Connection 3: failed to connect 3:-9816, reason -1
+2026-12-08 12:15:03.879143+0800 Kiko[39835:411491] [Default] Connection 3: encountered error(3:-9816)
+Test Case '-[KikoTests.AccountStoreTests testEmailContinueRejectsLateRegistrationAfterLogout]' started.
+2026-12-08 12:15:03.880267+0800 KTest Case '-[KikoTests.AccountStoreTests testEmailContinueRejectsLateRegistrationAfterLogout]' passed (0.004 seconds).
+iko[39835:411491] [Default] Task <AE3F2951-6E49-4D4F-9B29-1B58E880C945>.<1> HTTP load failed, 0/0 bytes (error code: -1200 [3:-9816])
+Test Case '-[KikoTests.AccountStoreTests testEmailContinueRejectsShortNewPasswordBeforeRegistration]' started.
+Test Case '-[KikoTests.AccountStoreTests testEmailContinueRejectsShortNewPasswordBeforeRegistration]' passed (0.003 seconds).
+2026-12-08 12:15:03.890033+0800 Kiko[39835:411492] [Default] Task <AE3F2951-6E49-4D4F-9B29-1B58E880C945>.<1> finished with error [-1200] Error Domain=NSURLErrorDomain Code=-1200 "A TLS error caused the secure connection to fail." UserInfo={_kCFStreamErrorCodeKey=-9816, NSUnderlyingError=0x600000c8a1c0 {Error Domain=kCFErrorDomainCFNetwork Code=-1200 "(null)" UserInfo={_kCFStreamPropertySSLClientCertificateState=0, _kCFNetworkCFStreamSSLErrorOriginalValue=-9816, _kCFStreamErrorDomainKey=3, _kCFStreamErrorCodeKey=-9816, _NSURLErrorNWPathKey=satisfied (Path is satisfied), interface: lo0, proxy}}, _NSURLErrorFailingURLSessionTaskErrorKey=LocalDataTask <AE3F2951-6E49-4D4F-9B29-1B58E880C945>.<1>, _NSURLErrorRelatedURLSessionTaskErrorKey=(
+    "LocalDataTask <AE3F2951-6E49-4D4F-9B29-1B58E880C945>.<1>"
+), NSLocalizedDescription=A TLS error caused the secure connection to faiTest Case '-[KikoTests.AccountStoreTests testEmailContinueSignsInExistingAccountWithoutRegistering]' started.
+l., NSErrorFailingURLStringKey=https://example.invalid/functions/v1/social, NSErrorFailingURLKey=https://example.invalid/functions/v1/social, _kCFStreamErrorDomainKey=3}
+Test Case '-[KikoTests.AccountStoreTests testEmailContinueSignsInExistingAccountWithoutRegistering]' passed (0.008 seconds).
+Test Case '-[KikoTests.AccountStoreTests testInvalidRefreshClearsRevokedSession]' started.
+2026-12-08 12:15:03.900240+0800 Kiko[39835:411494] [connection] nw_endpoint_flow_failed_with_error [C4.1.2 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+Test Case '-[KikoTests.AccountStoreTests testInvalidRefreshClearsRevokedSession]' passed (0.004 seconds).
+Test Case '-[KikoTests.AccountStoreTests testLogoutRejectsLateLoginAndNeverPersistsIt]' started.
+Test Case '-[KikoTests.AccountStoreTests testLogoutRejectsLateLoginAndNeverPersistsIt]' passed (0.004 seconds).
+Test Case '-[KikoTests.AccountStoreTests testNetworkFailurePreservesSecureCredentialsForRetry]' started.
+Test Case '-[KikoTests.AccountStoreTests testNetworkFailurePreservesSecureCredentialsForRetry]' passed (0.003 seconds).
+Test Case '-[KikoTests.AccountStoreTests testPasswordUpdateSuccessDoesNotDependOnTokenRefresh]' started.
+Test Case '-[KikoTests.AccountStoreTests testPasswordUpdateSuccessDoesNotDependOnTokenRefresh]' passed (0.004 seconds).
+Test Case '-[KikoTests.AccountStoreTests testProfile401DoesNotDeleteRefreshCredentials]' started.
+Test Case '-[KikoTests.AccountStoreTests testProfile401DoesNotDeleteRefreshCredentials]' passed (0.003 seconds).
+Test Suite 'AccountStoreTests' passed at 2026-12-08 12:15:03.921.
+	 Executed 16 tests, with 0 failures (0 unexpected) in 0.060 (0.077) seconds
+Test Suite 'CallPermissionStepTests' started at 2026-12-08 12:15:03.921.
+Test Case '-[KikoTests.CallPermissionStepTests testAudioCallDoesNotRequireOrRequestCamera]' started.
+Test Case '-[KikoTests.CallPermissionStepTests testAudioCallDoesNotRequireOrRequestCamera]' passed (0.002 seconds).
+Test Case '-[KikoTests.CallPermissionStepTests testDeniedMicrophoneNeverStartsCameraEvenWhenCameraGranted]' started.
+Test Case '-[KikoTests.CallPermissionStepTests testDeniedMicrophoneNeverStartsCameraEvenWhenCameraGranted]' passed (0.002 seconds).
+Test Case '-[KikoTests.CallPermissionStepTests testRestrictedAndDeniedCameraRemainBlocked]' started.
+Test Case '-[KikoTests.CallPermissionStepTests testRestrictedAndDeniedCameraRemainBlocked]' passed (0.002 seconds).
+Test Case '-[KikoTests.CallPermissionStepTests testVideoAsksForMicrophoneBeforeCamera]' started.
+Test Case '-[KikoTests.CallPermissionStepTests testVideoAsksForMicrophoneBeforeCamera]' passed (0.002 seconds).
+Test Suite 'CallPermissionStepTests' passed at 2026-12-08 12:15:03.932.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.007 (0.010) seconds
+Test Suite 'CallPresentationTests' started at 2026-12-08 12:15:03.933.
+Test Case '-[KikoTests.CallPresentationTests testCallEntryRequestsPermissionsInOrderAndDropsLateCompletionAfterExit]' started.
+2026-12-08 12:15:03.935062+0800 Kiko[39835:411493] [connection] nw_endpoint_flow_failed_with_error [C5.1.1.2 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-08 12:15:03.937978+0800 Kiko[39835:411493] [connection] nw_endpoint_flow_failed_with_error [C5.1.1.2 127.0.0.1:7897 cancelled socket-flow ((null))] already failing, returning
+2026-12-08 12:15:03.938597+0800 Kiko[39835:411493] [Default] Connection 5: received failure notification
+2026-12-08 12:15:03.938766+0800 Kiko[39835:411493] [Default] Connection 5: failed to connect 3:-9816, reason -1
+2026-12-08 12:15:03.938928+0800 Kiko[39835:411493] [Default] Connection 5: encountered error(3:-9816)
+2026-12-08 12:15:03.940497+0800 Kiko[39835:411493] [Default] Task <CDEE617D-1B6D-4B6A-9E4F-1AE18C216426>.<1> HTTP load failed, 0/0 bytes (error code: -1200 [3:-9816])
+2026-12-08 12:15:03.941285+0800 Kiko[39835:411501] [Default] Task <CDEE617D-1B6D-4B6A-9E4F-1AE18C216426>.<1> finished with error [-1200] Error Domain=NSURLErrorDomain Code=-1200 "A TLS error caused the secure connection to fail." UserInfo={_kCFStreamErrorCodeKey=-9816, NSUnderlyingError=0x600000c18360 {Error Domain=kCFErrorDomainCFNetwork Code=-1200 "(null)" UserInfo={_kCFStreamPropertySSLClientCertificateState=0, _kCFNetworkCFStreamSSLErrorOriginalValue=-9816, _kCFStreamErrorDomainKey=3, _kCFStreamErrorCodeKey=-9816, _NSURLErrorNWPathKey=satisfied (Path is satisfied), interface: lo0, proxy}}, _NSURLErrorFailingURLSessionTaskErrorKey=LocalDataTask <CDEE617D-1B6D-4B6A-9E4F-1AE18C216426>.<1>, _NSURLErrorRelatedURLSessionTaskErrorKey=(
+    "LocalDataTask <CDEE617D-1B6D-4B6A-9E4F-1AE18C216426>.<1>"
+), NSLocalizedDescription=A TLS error caused the secure connection to fail., NSErrorFailingURLStringKey=https://example.invalid/functions/v1/social, NSErrorFailingURLKey=https://example.invalid/functions/v1/social, _kCFStreamErrorDomainKey=3}
+2026-12-08 12:15:03.948319+0800 Kiko[39835:411493] [connection] nw_endpoint_flow_failed_with_error [C2.1.3 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-08 12:15:03.978283+0800 Kiko[39835:411493] [connection] nw_socket_set_connection_idle [C1.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-08 12:15:03.978854+0800 Kiko[39835:411493] [connection] nw_endpoint_flow_failed_with_error [C4.1.3 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-08 12:15:03.980429+0800 Kiko[39835:411493] [connection] nw_endpoint_flow_failed_with_error [C6.1.1.1 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-08 12:15:04.018847+0800 Kiko[39835:411501] [connection] nw_socket_set_connection_idle [C1.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-08 12:15:04.019752+0800 Kiko[39835:411447] [TableView] Warning once only: UITableView was told to layout its visible cells and other contents without being in the view hierarchy (the table view or one of its superviews has not been added to a window). This may cause bugs by forcing views inside the table view to load and perform layout without accurate information (e.g. table view bounds, trait collection, layout margins, safe area insets, etc), and will also cause unnecessary performance overhead due to extra layout passes. Make a symbolic breakpoint at UITableViewAlertForLayoutOutsideViewHierarchy to catch this in the debugger and see what caused this to occur, so you can avoid this action altogether if possible, or defer it until the table view has been added to a window. Table view: <UITableView: 0x10b8e2000; frame = (0 0; 0 0); clipsToBounds = YES; gestureRecognizers = <NSArray: 0x600000c80a20>; backgroundColor = UIExtendedGrayColorSpace 0 0; layer = <CALayer: 0x600000c99440>; contentOffset: {0, 0}; contentSize: {0, 0}; adjustedContentInset: {0, 0, 0, 0}; dataSource: <Kiko.ChatViewController: 0x10b8ca200>>
+2026-12-08 12:15:04.022502+0800 Kiko[39835:411494] [connection] nw_endpoint_flow_failed_with_error [C7.1.1.1 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-08 12:15:04.030400+0800 Kiko[39835:411493] [connection] nw_endpoint_flow_failed_with_error [C2.1.4 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+Test Case '-[KikoTests.CallPresentationTests testCallEntryRequestsPermissionsInOrderAndDropsLateCompletionAfterExit]' passed (0.101 seconds).
+Test Case '-[KikoTests.CallPresentationTests testChatCallActionsStayAtTopAndDispatchCorrectModeOnlyWhileLive]' started.
+2026-12-08 12:15:04.064117+0800 Kiko[39835:411493] [connection] nw_endpoint_flow_failed_with_error [C6.1.1.2 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-08 12:15:04.065676+0800 Kiko[39835:411493] [connection] nw_endpoint_flow_failed_with_error [C4.1.4 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+Test Case '-[KikoTests.CallPresentationTests testChatCallActionsStayAtTopAndDispatchCorrectModeOnlyWhileLive]' passed (0.046 seconds).
+Test Case '-[KikoTests.CallPresentationTests testEndedCallErasesPeerIdentityAndCannotRestoreItsPreview]' started.
+2026-12-08 12:15:04.106394+0800 Kiko[39835:411492] [connection] nw_endpoint_flow_failed_with_error [C7.1.1.2 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+Test Case '-[KikoTests.CallPresentationTests testEndedCallErasesPeerIdentityAndCannotRestoreItsPreview]' passed (0.031 seconds).
+Test Suite 'CallPresentationTests' passed at 2026-12-08 12:15:04.114.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.178 (0.181) seconds
+Test Suite 'ClimbingFlowTests' started at 2026-12-08 12:15:04.114.
+Test Case '-[KikoTests.ClimbingFlowTests testAvatarDecodeHonorsExplicitSmallSizeBeforeLayout]' started.
+2026-12-08 12:15:04.124151+0800 Kiko[39835:411494] [connection] nw_endpoint_flow_failed_with_error [C2.1.5 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-08 12:15:04.152952+0800 Kiko[39835:411494] [connection] nw_endpoint_flow_failed_with_error [C6.1.1.3 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-08 12:15:04.157558+0800 Kiko[39835:411494] [connection] nw_endpoint_flow_failed_with_error [C4.1.5 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-08 12:15:04.190265+0800 Kiko[39835:411494] [connection] nw_endpoint_flow_failed_with_error [C7.1.1.3 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-08 12:15:04.199483+0800 Kiko[39835:411494] [connection] nw_endpoint_flow_failed_with_error [C2.1.6 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-08 12:15:04.200372+0800 Kiko[39835:411494] [connection] nw_endpoint_flow_failed_with_error [C2.1.6 127.0.0.1:7897 cancelled socket-flow ((null))] already failing, returning
+2026-12-08 12:15:04.200794+0800 Kiko[39835:411494] [Default] Connection 2: received failure notification
+2026-12-08 12:15:04.200914+0800 Kiko[39835:411494] [Default] Connection 2: failed to connect 3:-9816, reason -1
+2026-12-08 12:15:04.201022+0800 Kiko[39835:411494] [Default] Connection 2: encountered error(3:-9816)
+2026-12-08 12:15:04.201961+0800 Kiko[39835:411494] [Default] Task <9DC52469-D473-4564-9DB4-8D3BCBC48B2D>.<1> HTTP load failed, 0/0 bytes (error code: -1200 [3:-9816])
+2026-12-08 12:15:04.202347+0800 Kiko[39835:411501] [Default] Task <9DC52469-D473-4564-9DB4-8D3BCBC48B2D>.<1> finished with error [-1200] Error Domain=NSURLErrorDomain Code=-1200 "A TLS error caused the secure connection to fail." UserInfo={NSErrorFailingURLStringKey=https://example.invalid/realtime/v1/websocket?apikey=unused&vsn=1.0.0, NSErrorFailingURLKey=https://example.invalid/realtime/v1/websocket?apikey=unused&vsn=1.0.0, _NSURLErrorRelatedURLSessionTaskErrorKey=(
+    "LocalWebSocketTask <9DC52469-D473-4564-9DB4-8D3BCBC48B2D>.<1>"
+), _NSURLErrorFailingURLSessionTaskErrorKey=LocalWebSocketTask <9DC52469-D473-4564-9DB4-8D3BCBC48B2D>.<1>, NSLocalizedDescription=A TLS error caused the secure connection to fail.}
+2026-12-08 12:15:04.229920+0800 Kiko[39835:411501] [connection] nw_endpoint_flow_failed_with_error [C4.1.6 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-08 12:15:04.230828+0800 Kiko[39835:411501] [connection] nw_endpoint_flow_failed_with_error [C4.1.6 127.0.0.1:7897 cancelled socket-flow ((null))] already failing, returning
+2026-12-08 12:15:04.231280+0800 Kiko[39835:411501] [Default] Connection 4: received failure notification
+2026-12-08 12:15:04.231393+0800 Kiko[39835:411501] [Default] Connection 4: failed to connect 3:-9816, reason -1
+2026-12-08 12:15:04.231484+0800 Kiko[39835:411501] [Default] Connection 4: encountered error(3:-9816)
+2026-12-08 12:15:04.232355+0800 Kiko[39835:411501] [Default] Task <A6BE8EBD-22B8-480E-BB10-EE9B01C5D4CA>.<1> HTTP load failed, 0/0 bytes (error code: -1200 [3:-9816])
+2026-12-08 12:15:04.232711+0800 Kiko[39835:411492] [Default] Task <A6BE8EBD-22B8-480E-BB10-EE9B01C5D4CA>.<1> finished with error [-1200] Error Domain=NSURLErrorDomain Code=-1200 "A TLS error caused the secure connection to fail." UserInfo={NSErrorFailingURLStringKey=https://example.invalid/realtime/v1/websocket?apikey=unused&vsn=1.0.0, NSErrorFailingURLKey=https://example.invalid/realtime/v1/websocket?apikey=unused&vsn=1.0.0, _NSURLErrorRelatedURLSessionTaskErrorKey=(
+    "LocalWebSocketTask <A6BE8EBD-22B8-480E-BB10-EE9B01C5D4CA>.<1>"
+), _NSURLErrorFailingURLSessionTaskErrorKey=LocalWebSocketTask <A6BE8EBD-22B8-480E-BB10-EE9B01C5D4CA>.<1>, NSLocalizedDescription=A TLS error caused the secure connection to fail.}
+2026-12-08 12:15:04.239746+0800 Kiko[39835:411501] [connection] nw_endpoint_flow_failed_with_error [C6.1.1.4 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-08 12:15:04.241220+0800 Kiko[39835:411501] [connection] nw_endpoint_flow_failed_with_error [C6.1.1.4 127.0.0.1:7897 cancelled socket-flow ((null))] already failing, returning
+2026-12-08 12:15:04.241782+0800 Kiko[39835:411501] [Default] Connection 6: received failure notification
+2026-12-08 12:15:04.241966+0800 Kiko[39835:411501] [Default] Connection 6: failed to connect 3:-9816, reason -1
+2026-12-08 12:15:04.242163+0800 Kiko[39835:411501] [Default] Connection 6: encountered error(3:-9816)
+2026-12-08 12:15:04.243318+0800 Kiko[39835:411501] [Default] Task <FDB4B54C-7FD8-42C5-99EF-3B896E9E76DC>.<2> HTTP load failed, 0/0 bytes (error code: -1200 [3:-9816])
+2026-12-08 12:15:04.243791+0800 Kiko[39835:411492] [Default] Task <FDB4B54C-7FD8-42C5-99EF-3B896E9E76DC>.<2> finished with error [-1200] Error Domain=NSURLErrorDomain Code=-1200 "A TLS error caused the secure connection to fail." UserInfo={_kCFStreamErrorCodeKey=-9816, NSUnderlyingError=0x600000c1c9f0 {Error Domain=kCFErrorDomainCFNetwork Code=-1200 "(null)" UserInfo={_kCFStreamPropertySSLClientCertificateState=0, _kCFNetworkCFStreamSSLErrorOriginalValue=-9816, _kCFStreamErrorDomainKey=3, _kCFStreamErrorCodeKey=-9816, _NSURLErrorNWPathKey=satisfied (Path is satisfied), interface: lo0, proxy}}, _NSURLErrorFailingURLSessionTaskErrorKey=LocalDataTask <FDB4B54C-7FD8-42C5-99EF-3B896E9E76DC>.<2>, _NSURLErrorRelatedURLSessionTaskErrorKey=(
+    "LocalDataTask <FDB4B54C-7FD8-42C5-99EF-3B896E9E76DC>.<2>"
+), NSLocalizedDescription=A TLS error caused the secure connection to fail., NSErrorFailingURLStringKey=https://example.invalid/functions/v1/social, NSErrorFailingURLKey=https://example.invalid/functions/v1/social, _kCFStreamErrorDomainKey=3}
+2026-12-08 12:15:04.267057+0800 Kiko[39835:411494] [connection] nw_endpoint_flow_failed_with_error [C7.1.1.4 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-08 12:15:04.268557+0800 Kiko[39835:411494] [connection] nw_endpoint_flow_failed_with_error [C7.1.1.4 127.0.0.1:7897 cancelled socket-flow ((null))] already failing, returning
+2026-12-08 12:15:04.269114+0800 Kiko[39835:411494] [Default] Connection 7: received failure notification
+2026-12-08 12:15:04.269263+0800 Kiko[39835:411494] [Default] Connection 7: failed to connect 3:-9816, reason -1
+2026-12-08 12:15:04.269373+0800 Kiko[39835:411494] [Default] Connection 7: encountered error(3:-9816)
+2026-12-08 12:15:04.270915+0800 Kiko[39835:411494] [Default] Task <AA4C6097-0F6F-47B0-997E-1DCD882DB739>.<2> HTTP load failed, 0/0 bytes (error code: -1200 [3:-9816])
+2026-12-08 12:15:04.271553+0800 Kiko[39835:411492] [Default] Task <AA4C6097-0F6F-47B0-997E-1DCD882DB739>.<2> finished with error [-1200] Error Domain=NSURLErrorDomain Code=-1200 "A TLS error caused the secure connection to fail." UserInfo={_kCFStreamErrorCodeKey=-9816, NSUnderlyingError=0x600000c9cc60 {Error Domain=kCFErrorDomainCFNetwork Code=-1200 "(null)" UserInfo={_kCFStreamPropertySSLClientCertificateState=0, _kCFNetworkCFStreamSSLErrorOriginalValue=-9816, _kCFStreamErrorDomainKey=3, _kCFStreamErrorCodeKey=-9816, _NSURLErrorNWPathKey=satisfied (Path is satisfied), interface: lo0, proxy}}, _NSURLErrorFailingURLSessionTaskErrorKey=LocalDataTask <AA4C6097-0F6F-47B0-997E-1DCD882DB739>.<2>, _NSURLErrorRelatedURLSessionTaskErrorKey=(
+    "LocalDataTask <AA4C6097-0F6F-47B0-997E-1DCD882DB739>.<2>"
+), NSLocalizedDescription=A TLS error caused the secure connection to fail., NSErrorFailingURLStringKey=https://example.invalid/functions/v1/social, NSErrorFailingURLKey=https://example.invalid/functions/v1/social, _kCFStreamErrorDomainKey=3}
+Test Case '-[KikoTests.ClimbingFlowTests testAvatarDecodeHonorsExplicitSmallSizeBeforeLayout]' passed (0.261 seconds).
+Test Case '-[KikoTests.ClimbingFlowTests testContentCancellationPreservesCommentAndPlaybackOperations]' started.
+Test Case '-[KikoTests.ClimbingFlowTests testContentCancellationPreservesCommentAndPlaybackOperations]' passed (0.215 seconds).
+Test Case '-[KikoTests.ClimbingFlowTests testCursorHistorySupportsReturningToFirstPageWithoutPostStorage]' started.
+Test Case '-[KikoTests.ClimbingFlowTests testCursorHistorySupportsReturningToFirstPageWithoutPostStorage]' passed (0.002 seconds).
+Test Case '-[KikoTests.ClimbingFlowTests testPhotoRetryKeepsIdentityAndDifferentBytesGetNewIdentity]' started.
+Test Case '-[KikoTests.ClimbingFlowTests testPhotoRetryKeepsIdentityAndDifferentBytesGetNewIdentity]' passed (0.002 seconds).
+Test Case '-[KikoTests.ClimbingFlowTests testPostQuickActionsDismissBeforeCallbacksAndFenceEndedSession]' started.
+2026-12-08 12:15:04.676493+0800 Kiko[39835:411492] [connection] nw_socket_set_connection_idle [C1.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-08 12:15:04.693169+0800 Kiko[39835:411501] [connection] nw_socket_set_connection_idle [C1.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-08 12:15:04.885763+0800 Kiko[39835:411493] [connection] nw_socket_set_connection_idle [C1.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-08 12:15:04.887849+0800 Kiko[39835:411492] [connection] nw_socket_set_connection_idle [C1.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-08 12:15:05.035780+0800 Kiko[39835:411491] [connection] nw_socket_set_connection_idle [C1.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-08 12:15:05.316420+0800 Kiko[39835:411491] [connection] nw_socket_set_connection_idle [C9.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-08 12:15:05.321984+0800 Kiko[39835:411491] [connection] nw_socket_set_connection_idle [C10.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-08 12:15:05.854556+0800 Kiko[39835:411497] [connection] nw_socket_set_connection_idle [C9.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-08 12:15:06.022768+0800 Kiko[39835:411497] [connection] nw_socket_set_connection_idle [C9.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-08 12:15:06.339355+0800 Kiko[39835:411497] [connection] nw_socket_set_connection_idle [C9.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-08 12:15:06.410515+0800 Kiko[39835:411497] [connection] nw_endpoint_flow_failed_with_error [C11.1.1 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-08 12:15:06.420339+0800 Kiko[39835:411497] [connection] nw_endpoint_flow_failed_with_error [C12.1.1 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-08 12:15:06.479298+0800 Kiko[39835:411574] [connection] nw_socket_set_connection_idle [C10.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-08 12:15:06.488175+0800 Kiko[39835:411493] [connection] nw_endpoint_flow_failed_with_error [C12.1.2 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-08 12:15:06.496328+0800 Kiko[39835:411574] [connection] nw_endpoint_flow_failed_with_error [C11.1.2 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-08 12:15:06.565793+0800 Kiko[39835:411493] [connection] nw_endpoint_flow_failed_with_error [C12.1.3 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-08 12:15:06.582808+0800 Kiko[39835:411493] [connection] nw_endpoint_flow_failed_with_error [C11.1.3 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-08 12:15:06.651384+0800 Kiko[39835:411493] [connection] nw_endpoint_flow_failed_with_error [C12.1.4 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-08 12:15:06.657692+0800 Kiko[39835:411574] [connection] nw_endpoint_flow_failed_with_error [C11.1.4 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-08 12:15:06.727801+0800 Kiko[39835:411496] [connection] nw_endpoint_flow_failed_with_error [C12.1.5 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-08 12:15:06.738858+0800 Kiko[39835:411574] [connection] nw_endpoint_flow_failed_with_error [C11.1.5 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-08 12:15:06.795989+0800 Kiko[39835:411492] [connection] nw_endpoint_flow_failed_with_error [C12.1.6 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-08 12:15:06.828155+0800 Kiko[39835:411492] [connection] nw_endpoint_flow_failed_with_error [C11.1.6 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-08 12:15:06.853152+0800 Kiko[39835:411493] [connection] nw_socket_set_connection_idle [C13.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-08 12:15:06.877228+0800 Kiko[39835:411493] [connection] nw_endpoint_flow_failed_with_error [C12.1.7 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-08 12:15:06.900981+0800 Kiko[39835:411803] [connection] nw_endpoint_flow_failed_with_error [C11.1.7 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-08 12:15:06.956089+0800 Kiko[39835:411574] [connection] nw_endpoint_flow_failed_with_error [C12.1.8 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-08 12:15:06.978634+0800 Kiko[39835:411574] [connection] nw_endpoint_flow_failed_with_error [C11.1.8 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-08 12:15:07.030784+0800 Kiko[39835:411574] [connection] nw_endpoint_flow_failed_with_error [C12.1.9 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-08 12:15:07.062024+0800 Kiko[39835:411574] [connection] nw_endpoint_flow_failed_with_error [C11.1.9 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-08 12:15:07.110714+0800 Kiko[39835:411574] [connection] nw_endpoint_flow_failed_with_error [C12.1.10 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-08 12:15:07.148706+0800 Kiko[39835:411497] [connection] nw_endpoint_flow_failed_with_error [C11.1.10 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-08 12:15:07.185949+0800 Kiko[39835:411497] [connection] nw_endpoint_flow_failed_with_error [C12.1.11 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+Test Case '-[KikoTests.ClimbingFlowTests testPostQuickActionsDismissBeforeCallbacksAndFenceEndedSession]' passed (2.598 seconds).
+Test Case '-[KikoTests.ClimbingFlowTests testSelectionAfterPartialSaveHasFreshIdentity]' started.
+Test Case '-[KikoTests.ClimbingFlowTests testSelectionAfterPartialSaveHasFreshIdentity]' passed (0.001 seconds).
+Test Suite 'ClimbingFlowTests' passed at 2026-12-08 12:15:07.199.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 3.079 (3.084) seconds
+Test Suite 'CommentSafetyTests' started at 2026-12-08 12:15:07.200.
+Test Case '-[KikoTests.CommentSafetyTests testCommentAndSupportAppearancesRestoreTheirNavigationBarVisibility]' started.
+2026-12-08 12:15:07.218880+0800 Kiko[39835:411447] [ViewController] Calling -viewWillAppear: directly on a view controller is not supported, and may result in out-of-order callbacks and other inconsistent behavior. Use the -beginAppearanceTransition:animated: and -endAppearanceTransition APIs on UIViewController to manually drive appearance callbacks instead. Make a symbolic breakpoint at UIViewControllerAlertForAppearanceCallbackMisuse to catch this in the debugger. View controller: <Kiko.VideoCommentsViewController: 0x10f18a200>
+2026-12-08 12:15:07.221755+0800 Kiko[39835:411447] [ViewController] Calling -viewWillAppear: directly on a view controller is not supported, and may result in out-of-order callbacks and other inconsistent behavior. Use the -beginAppearanceTransition:animated: and -endAppearanceTransition APIs on UIViewController to manually drive appearance callbacks instead. Make a symbolic breakpoint at UIViewControllerAlertForAppearanceCallbackMisuse to catch this in the debugger. View controller: <Kiko.MyReportsViewController: 0x10f154800>
+2026-12-08 12:15:07.222625+0800 Kiko[39835:411497] [connection] nw_endpoint_flow_failed_with_error [C11.1.11 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-08 12:15:07.225198+0800 Kiko[39835:411447] [ViewController] Calling -viewWillAppear: directly on a view controller is not supported, and may result in out-of-order callbacks and other inconsistent behavior. Use the -beginAppearanceTransition:animated: and -endAppearanceTransition APIs on UIViewController to manually drive appearance callbacks instead. Make a symbolic breakpoint at UIViewControllerAlertForAppearanceCallbackMisuse to catch this in the debugger. View controller: <Kiko.ReportDetailViewController: 0x10f154e00>
+Test Case '-[KikoTests.CommentSafetyTests testCommentAndSupportAppearancesRestoreTheirNavigationBarVisibility]' passed (0.032 seconds).
+Test Case '-[KikoTests.CommentSafetyTests testCommentReportUsesActualCommentAndKeepsUUIDReasonDetailsOnRetry]' started.
+2026-12-08 12:15:07.261738+0800 Kiko[39835:411497] [connection] nw_endpoint_flow_failed_with_error [C12.1.12 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-08 12:15:07.263409+0800 Kiko[39835:411497] [connection] nw_endpoint_flow_failed_with_error [C12.1.12 127.0.0.1:7897 cancelled socket-flow ((null))] already failing, returning
+2026-12-08 12:15:07.263891+0800 Kiko[39835:411497] [Default] Connection 12: received failure notification
+2026-12-08 12:15:07.264043+0800 Kiko[39835:411497] [Default] Connection 12: failed to connect 3:-9816, reason -1
+2026-12-08 12:15:07.264149+0800 Kiko[39835:411497] [Default] Connection 12: encountered error(3:-9816)
+2026-12-08 12:15:07.265367+0800 Kiko[39835:411497] [Default] Task <53B16ACA-9AA5-4A47-A4DD-CA7D79F43713>.<2> HTTP load failed, 0/0 bytes (error code: -1200 [3:-9816])
+2026-12-08 12:15:07.265817+0800 Kiko[39835:411491] [Default] Task <53B16ACA-9AA5-4A47-A4DD-CA7D79F43713>.<2> finished with error [-1200] Error Domain=NSURLErrorDomain Code=-1200 "A TLS error caused the secure connection to fail." UserInfo={NSErrorFailingURLStringKey=https://example.invalid/realtime/v1/websocket?apikey=unused&vsn=1.0.0, NSErrorFailingURLKey=https://example.invalid/realtime/v1/websocket?apikey=unused&vsn=1.0.0, _NSURLErrorRelatedURLSessionTaskErrorKey=(
+    "LocalWebSocketTask <53B16ACA-9AA5-4A47-A4DD-CA7D79F43713>.<2>"
+), _NSURLErrorFailingURLSessionTaskErrorKey=LocalWebSocketTask <53B16ACA-9AA5-4A47-A4DD-CA7D79F43713>.<2>, NSLocalizedDescription=A TLS error caused the secure connection to fail.}
+2026-12-08 12:15:07.273128+0800 Kiko[39835:411447] Unbalanced calls to begin/end appearance transitions for <UIViewController: 0x10b136a70>.
+2026-12-08 12:15:07.295476+0800 Kiko[39835:411574] [connection] nw_endpoint_flow_failed_with_error [C11.1.12 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-08 12:15:07.298448+0800 Kiko[39835:411574] [connection] nw_endpoint_flow_failed_with_error [C11.1.12 127.0.0.1:7897 cancelled socket-flow ((null))] already failing, returning
+2026-12-08 12:15:07.298884+0800 Kiko[39835:411574] [Default] Connection 11: received failure notification
+2026-12-08 12:15:07.299029+0800 Kiko[39835:411574] [Default] Connection 11: failed to connect 3:-9816, reason -1
+2026-12-08 12:15:07.299131+0800 Kiko[39835:411574] [Default] Connection 11: encountered error(3:-9816)
+2026-12-08 12:15:07.300061+0800 Kiko[39835:411574] [Default] Task <52AF5F3E-73DB-4D53-A63E-7A7CFAD831EF>.<2> HTTP load failed, 0/0 bytes (error code: -1200 [3:-9816])
+2026-12-08 12:15:07.300474+0800 Kiko[39835:411576] [Default] Task <52AF5F3E-73DB-4D53-A63E-7A7CFAD831EF>.<2> finished with error [-1200] Error Domain=NSURLErrorDomain Code=-1200 "A TLS error caused the secure connection to fail." UserInfo={NSErrorFailingURLStringKey=https://example.invalid/realtime/v1/websocket?apikey=unused&vsn=1.0.0, NSErrorFailingURLKey=https://example.invalid/realtime/v1/websocket?apikey=unused&vsn=1.0.0, _NSURLErrorRelatedURLSessionTaskErrorKey=(
+    "LocalWebSocketTask <52AF5F3E-73DB-4D53-A63E-7A7CFAD831EF>.<2>"
+), _NSURLErrorFailingURLSessionTaskErrorKey=LocalWebSocketTask <52AF5F3E-73DB-4D53-A63E-7A7CFAD831EF>.<2>, NSLocalizedDescription=A TLS error caused the secure connection to fail.}
+2026-12-08 12:15:07.503720+0800 Kiko[39835:411447] [View] First responder issue detected: non-key window attempting reload - allowing due to manual keyboard (first responder window is <UIWindow: 0x10b397470; frame = (0 0; 390 844); autoresize = W+H; gestureRecognizers = <NSArray: 0x600000cf3270>; layer = <UIWindowLayer: 0x6000017ce180>>, key window is <UIWindow: 0x10cc06440; frame = (0 0; 402 874); autoresize = W+H; gestureRecognizers = <NSArray: 0x600001778cc0>; layer = <UIWindowLayer: 0x600001740d00>>)
+Test Case '-[KikoTests.CommentSafetyTests testCommentReportUsesActualCommentAndKeepsUUIDReasonDetailsOnRetry]' passed (0.297 seconds).
+Test Case '-[KikoTests.CommentSafetyTests testOpeningAndCancellingBlockConfirmationDoesNotBlockAuthor]' started.
+2026-12-08 12:15:07.621078+0800 Kiko[39835:411447] [View] First responder issue detected: non-key window attempting reload - allowing due to manual keyboard (first responder window is <UIWindow: 0x10b138620; frame = (0 0; 390 844); autoresize = W+H; gestureRecognizers = <NSArray: 0x600001846140>; layer = <UIWindowLayer: 0x600001863e40>>, key window is <UIWindow: 0x10cc06440; frame = (0 0; 402 874); autoresize = W+H; gestureRecognizers = <NSArray: 0x600001778cc0>; layer = <UIWindowLayer: 0x600001740d00>>)
+Test Case '-[KikoTests.CommentSafetyTests testOpeningAndCancellingBlockConfirmationDoesNotBlockAuthor]' passed (0.126 seconds).
+Test Case '-[KikoTests.CommentSafetyTests testOtherCommentOffersReportAndBlockWhileOwnCommentRetainsDelete]' started.
+Test Case '-[KikoTests.CommentSafetyTests testOtherCommentOffersReportAndBlockWhileOwnCommentRetainsDelete]' passed (0.032 seconds).
+Test Suite 'CommentSafetyTests' passed at 2026-12-08 12:15:07.690.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.487 (0.491) seconds
+Test Suite 'CommunityFlowTests' started at 2026-12-08 12:15:07.690.
+Test Case '-[KikoTests.CommunityFlowTests testCancellationDuringUploadDiscardsWorkspaceAndRejectsLateProgressAndSubmit]' started.
+Test Case '-[KikoTests.CommunityFlowTests testCancellationDuringUploadDiscardsWorkspaceAndRejectsLateProgressAndSubmit]' passed (0.007 seconds).
+Test Case '-[KikoTests.CommunityFlowTests testLostSubmitResponseRetriesSameManifestWithoutPreparingOrUploadingAgain]' started.
+Test Case '-[KikoTests.CommunityFlowTests testLostSubmitResponseRetriesSameManifestWithoutPreparingOrUploadingAgain]' passed (0.011 seconds).
+Test Case '-[KikoTests.CommunityFlowTests testPartialCoverFailureRetriesOnlyMissingCoverWithSameManifest]' started.
+Test Case '-[KikoTests.CommunityFlowTests testPartialCoverFailureRetriesOnlyMissingCoverWithSameManifest]' passed (0.003 seconds).
+Test Case '-[KikoTests.CommunityFlowTests testPrototypeTabSelectionProgrammaticRoutesAndHiddenDescendants]' started.
+Test Case '-[KikoTests.CommunityFlowTests testPrototypeTabSelectionProgrammaticRoutesAndHiddenDescendants]' passed (0.042 seconds).
+Test Case '-[KikoTests.CommunityFlowTests testReplacementBeforeLatePrepareResponseKeepsNewFlowAndRemovesOldWorkspace]' started.
+Test Case '-[KikoTests.CommunityFlowTests testReplacementBeforeLatePrepareResponseKeepsNewFlowAndRemovesOldWorkspace]' passed (0.014 seconds).
+Test Suite 'CommunityFlowTests' passed at 2026-12-08 12:15:07.771.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.077 (0.081) seconds
+Test Suite 'CommunityModelTests' started at 2026-12-08 12:15:07.772.
+Test Case '-[KikoTests.CommunityModelTests testCaptionLimitAndBlankCommentValidation]' started.
+Test Case '-[KikoTests.CommunityModelTests testCaptionLimitAndBlankCommentValidation]' passed (0.002 seconds).
+Test Case '-[KikoTests.CommunityModelTests testCursorPreservesMicrosecondTimestampWithoutDateRoundTrip]' started.
+Test Case '-[KikoTests.CommunityModelTests testCursorPreservesMicrosecondTimestampWithoutDateRoundTrip]' passed (0.004 seconds).
+Test Case '-[KikoTests.CommunityModelTests testPreparedVideoLimitsRejectNonfiniteDurationAndOversize]' started.
+Test Case '-[KikoTests.CommunityModelTests testPreparedVideoLimitsRejectNonfiniteDurationAndOversize]' passed (0.001 seconds).
+Test Case '-[KikoTests.CommunityModelTests testResumePreparationKeepsVerifiedUploadSeparateFromMissingTarget]' started.
+Test Case '-[KikoTests.CommunityModelTests testResumePreparationKeepsVerifiedUploadSeparateFromMissingTarget]' passed (0.007 seconds).
+Test Case '-[KikoTests.CommunityModelTests testUnavailableSavedItemDiscardsIdentityAndMedia]' started.
+Test Case '-[KikoTests.CommunityModelTests testUnavailableSavedItemDiscardsIdentityAndMedia]' passed (0.002 seconds).
+Test Suite 'CommunityModelTests' passed at 2026-12-08 12:15:07.792.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.016 (0.020) seconds
+Test Suite 'LoadingExperienceTests' started at 2026-12-08 12:15:07.792.
+Test Case '-[KikoTests.LoadingExperienceTests testCancelledLateImageCannotReplaceNewImageOrRestoreClearedView]' started.
+Test Case '-[KikoTests.LoadingExperienceTests testCancelledLateImageCannotReplaceNewImageOrRestoreClearedView]' passed (0.006 seconds).
+Test Case '-[KikoTests.LoadingExperienceTests testImageFailureCanRetrySameURLWithoutKeepingFailedResult]' started.
+Test Case '-[KikoTests.LoadingExperienceTests testImageFailureCanRetrySameURLWithoutKeepingFailedResult]' passed (0.005 seconds).
+Test Case '-[KikoTests.LoadingExperienceTests testLargeImageIsDecodedToBoundedDisplayDimensions]' started.
+Test Case '-[KikoTests.LoadingExperienceTests testLargeImageIsDecodedToBoundedDisplayDimensions]' passed (0.067 seconds).
+Test Case '-[KikoTests.LoadingExperienceTests testRepeatedDisplayedImageDoesNotBlankOrDownloadAgain]' started.
+2026-12-08 12:15:07.877431+0800 Kiko[39835:411804] [connection] nw_socket_set_connection_idle [C13.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+Test Case '-[KikoTests.LoadingExperienceTests testRepeatedDisplayedImageDoesNotBlankOrDownloadAgain]' passed (0.005 seconds).
+Test Case '-[KikoTests.LoadingExperienceTests testRepeatedPendingImageConfigurationUsesOneLiveRequest]' started.
+Test Case '-[KikoTests.LoadingExperienceTests testRepeatedPendingImageConfigurationUsesOneLiveRequest]' passed (0.006 seconds).
+Test Case '-[KikoTests.LoadingExperienceTests testSeparateViewsAndClearedViewFetchAgainWithNoStorePolicy]' started.
+Test Case '-[KikoTests.LoadingExperienceTests testSeparateViewsAndClearedViewFetchAgainWithNoStorePolicy]' passed (0.006 seconds).
+Test Suite 'LoadingExperienceTests' passed at 2026-12-08 12:15:07.893.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.096 (0.100) seconds
+Test Suite 'MessageInboxActivityTests' started at 2026-12-08 12:15:07.893.
+Test Case '-[KikoTests.MessageInboxActivityTests testAllDoesNotRepeatAPeerWhoAlreadyHasAChat]' started.
+Test Case '-[KikoTests.MessageInboxActivityTests testAllDoesNotRepeatAPeerWhoAlreadyHasAChat]' passed (0.007 seconds).
+Test Case '-[KikoTests.MessageInboxActivityTests testStandaloneActivitiesKeepLatestPerPersonButDistinctSameNamePeople]' started.
+Test Case '-[KikoTests.MessageInboxActivityTests testStandaloneActivitiesKeepLatestPerPersonButDistinctSameNamePeople]' passed (0.002 seconds).
+Test Case '-[KikoTests.MessageInboxActivityTests testSystemActivitiesWithoutAPersonAreNotCollapsed]' started.
+Test Case '-[KikoTests.MessageInboxActivityTests testSystemActivitiesWithoutAPersonAreNotCollapsed]' passed (0.001 seconds).
+Test Suite 'MessageInboxActivityTests' passed at 2026-12-08 12:15:07.905.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.010 (0.012) seconds
+Test Suite 'PhotoPublishingTests' started at 2026-12-08 12:15:07.906.
+Test Case '-[KikoTests.PhotoPublishingTests testLoadedPhotoKeepsPublishPreviewWithinItsDesignedSize]' started.
+Test Case '-[KikoTests.PhotoPublishingTests testLoadedPhotoKeepsPublishPreviewWithinItsDesignedSize]' passed (0.096 seconds).
+Test Case '-[KikoTests.PhotoPublishingTests testLostPhotoSubmitResponseDoesNotUploadOrChargeNewPostOnRetry]' started.
+Test Case '-[KikoTests.PhotoPublishingTests testLostPhotoSubmitResponseDoesNotUploadOrChargeNewPostOnRetry]' passed (0.009 seconds).
+Test Case '-[KikoTests.PhotoPublishingTests testPartialPhotoFailureResumesOnlyMissingImagesInOrder]' started.
+Test Case '-[KikoTests.PhotoPublishingTests testPartialPhotoFailureResumesOnlyMissingImagesInOrder]' passed (0.003 seconds).
+Test Case '-[KikoTests.PhotoPublishingTests testPhotoDecodeKeepsOrderedImagesAndNeverTreatsTombstoneAsMedia]' started.
+Test Case '-[KikoTests.PhotoPublishingTests testPhotoDecodeKeepsOrderedImagesAndNeverTreatsTombstoneAsMedia]' passed (0.002 seconds).
+Test Case '-[KikoTests.PhotoPublishingTests testPhotoManifestUsesOrderedImageSizesAndNoVideoFields]' started.
+Test Case '-[KikoTests.PhotoPublishingTests testPhotoManifestUsesOrderedImageSizesAndNoVideoFields]' passed (0.002 seconds).
+Test Case '-[KikoTests.PhotoPublishingTests testPhotoPreparationResizesAndWritesFreshJpegWithoutSourceMetadata]' started.
+2026-12-08 12:15:08.024545+0800 Kiko[39835:411447] Unbalanced calls to begin/end appearance transitions for <Kiko.PublishVideoViewController: 0x10d8f5600>.
+Test Case '-[KikoTests.PhotoPublishingTests testPhotoPreparationResizesAndWritesFreshJpegWithoutSourceMetadata]' passed (0.179 seconds).
+Test Case '-[KikoTests.PhotoPublishingTests testPhotoPreviewNavigationTitleHasVisibleContrast]' started.
+Test Case '-[KikoTests.PhotoPublishingTests testPhotoPreviewNavigationTitleHasVisibleContrast]' passed (0.009 seconds).
+Test Case '-[KikoTests.PhotoPublishingTests testWrongPhotoManifestResponseCannotUploadOrSubmit]' started.
+Test Case '-[KikoTests.PhotoPublishingTests testWrongPhotoManifestResponseCannotUploadOrSubmit]' passed (0.004 seconds).
+Test Suite 'PhotoPublishingTests' passed at 2026-12-08 12:15:08.215.
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.303 (0.310) seconds
+Test Suite 'PushNavigationTests' started at 2026-12-08 12:15:08.216.
+Test Case '-[KikoTests.PushNavigationTests testBlockedTapDrainsOnlyNoticeAfterModalDismissalWhileRemainingActive]' started.
+Test Case '-[KikoTests.PushNavigationTests testBlockedTapDrainsOnlyNoticeAfterModalDismissalWhileRemainingActive]' passed (0.040 seconds).
+Test Case '-[KikoTests.PushNavigationTests testColdIntentExpiresWithoutResolution]' started.
+Test Case '-[KikoTests.PushNavigationTests testColdIntentExpiresWithoutResolution]' passed (0.002 seconds).
+Test Case '-[KikoTests.PushNavigationTests testColdTapWaitsForActualLogin]' started.
+Test Case '-[KikoTests.PushNavigationTests testColdTapWaitsForActualLogin]' passed (0.002 seconds).
+Test Case '-[KikoTests.PushNavigationTests testCurrentTargetRoutesViaActualNavigationEntry]' started.
+Test Case '-[KikoTests.PushNavigationTests testCurrentTargetRoutesViaActualNavigationEntry]' passed (0.007 seconds).
+Test Case '-[KikoTests.PushNavigationTests testLogoutClearsNoticeAndCancelsLifecycleObservation]' started.
+Test Case '-[KikoTests.PushNavigationTests testLogoutClearsNoticeAndCancelsLifecycleObservation]' passed (0.002 seconds).
+Test Case '-[KikoTests.PushNavigationTests testLogoutOrNewAccountFencesLateResolution]' started.
+Test Case '-[KikoTests.PushNavigationTests testLogoutOrNewAccountFencesLateResolution]' passed (0.004 seconds).
+Test Case '-[KikoTests.PushNavigationTests testModalOrRecoveryNeverForceDismisses]' started.
+Test Case '-[KikoTests.PushNavigationTests testModalOrRecoveryNeverForceDismisses]' passed (0.021 seconds).
+Test Case '-[KikoTests.PushNavigationTests testNewIntentFencesOlderResolutionAndDuplicateTapDoesNotResolveTwice]' started.
+Test Case '-[KikoTests.PushNavigationTests testNewIntentFencesOlderResolutionAndDuplicateTapDoesNotResolveTwice]' passed (0.008 seconds).
+Test Suite 'PushNavigationTests' passed at 2026-12-08 12:15:08.307.
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.085 (0.091) seconds
+Test Suite 'PushRegistrationTests' started at 2026-12-08 12:15:08.307.
+Test Case '-[KikoTests.PushRegistrationTests testColdDeniedPermissionUnregistersOnlyStatusVersion]' started.
+Test Case '-[KikoTests.PushRegistrationTests testColdDeniedPermissionUnregistersOnlyStatusVersion]' passed (0.003 seconds).
+Test Case '-[KikoTests.PushRegistrationTests testDeniedPermissionDetachesExactBinding]' started.
+Test Case '-[KikoTests.PushRegistrationTests testDeniedPermissionDetachesExactBinding]' passed (0.004 seconds).
+Test Case '-[KikoTests.PushRegistrationTests testMissingSetupAndMalformedTokenNotRegistered]' started.
+Test Case '-[KikoTests.PushRegistrationTests testMissingSetupAndMalformedTokenNotRegistered]' passed (0.003 seconds).
+Test Case '-[KikoTests.PushRegistrationTests testOldPrepareAfterNewAccountDoesNotRegister]' started.
+Test Case '-[KikoTests.PushRegistrationTests testOldPrepareAfterNewAccountDoesNotRegister]' passed (0.003 seconds).
+Test Case '-[KikoTests.PushRegistrationTests testRetryReusesImmutableChallengeAndCapability]' started.
+Test Case '-[KikoTests.PushRegistrationTests testRetryReusesImmutableChallengeAndCapability]' passed (0.002 seconds).
+Test Case '-[KikoTests.PushRegistrationTests testTokenRotationCancelsOldAttempt]' started.
+Test Case '-[KikoTests.PushRegistrationTests testTokenRotationCancelsOldAttempt]' passed (0.003 seconds).
+Test Suite 'PushRegistrationTests' passed at 2026-12-08 12:15:08.329.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.018 (0.022) seconds
+Test Suite 'PushServiceFenceTests' started at 2026-12-08 12:15:08.329.
+Test Case '-[KikoTests.PushServiceFenceTests testRegisterFenceInvalidatedWhileActualAuthorizationRefreshAwaits]' started.
+Test Case '-[KikoTests.PushServiceFenceTests testRegisterFenceInvalidatedWhileActualAuthorizationRefreshAwaits]' passed (0.003 seconds).
+Test Case '-[KikoTests.PushServiceFenceTests testUnregisterFenceInvalidatedWhileActualAuthorizationRefreshAwaits]' started.
+Test Case '-[KikoTests.PushServiceFenceTests testUnregisterFenceInvalidatedWhileActualAuthorizationRefreshAwaits]' passed (0.003 seconds).
+Test Suite 'PushServiceFenceTests' passed at 2026-12-08 12:15:08.337.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.006 (0.008) seconds
+Test Suite 'RecoveryLifecycleTests' started at 2026-12-08 12:15:08.338.
+Test Case '-[KikoTests.RecoveryLifecycleTests testCancelReleasesDeferredRootReplacement]' started.
+Test Case '-[KikoTests.RecoveryLifecycleTests testCancelReleasesDeferredRootReplacement]' passed (0.001 seconds).
+Test Case '-[KikoTests.RecoveryLifecycleTests testPreparingRootReplacementInvalidatesAndRejectsOldCompletion]' started.
+Test Case '-[KikoTests.RecoveryLifecycleTests testPreparingRootReplacementInvalidatesAndRejectsOldCompletion]' passed (0.001 seconds).
+Test Case '-[KikoTests.RecoveryLifecycleTests testPresentedRecoveryDefersRootReplacementUntilSuccessfulFinish]' started.
+Test Case '-[KikoTests.RecoveryLifecycleTests testPresentedRecoveryDefersRootReplacementUntilSuccessfulFinish]' passed (0.001 seconds).
+Test Suite 'RecoveryLifecycleTests' passed at 2026-12-08 12:15:08.343.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.004 (0.006) seconds
+Test Suite 'SocialAuthorizationTests' started at 2026-12-08 12:15:08.343.
+Test Case '-[KikoTests.SocialAuthorizationTests testActivityReadFailurePreservesUnreadUntilExplicitSuccessfulRetry]' started.
+Test Case '-[KikoTests.SocialAuthorizationTests testActivityReadFailurePreservesUnreadUntilExplicitSuccessfulRetry]' passed (0.012 seconds).
+Test Case '-[KikoTests.SocialAuthorizationTests testAllAuthoritativeDenialStatusesRequireRedactionRegardlessOfErrorCode]' started.
+Test Case '-[KikoTests.SocialAuthorizationTests testAllAuthoritativeDenialStatusesRequireRedactionRegardlessOfErrorCode]' passed (0.001 seconds).
+Test Case '-[KikoTests.SocialAuthorizationTests testChatKeepsCustomHeaderWithoutDuplicateSystemNavigationBar]' started.
+2026-12-08 12:15:08.370187+0800 Kiko[39835:411447] [ViewController] Calling -viewWillAppear: directly on a view controller is not supported, and may result in out-of-order callbacks and other inconsistent behavior. Use the -beginAppearanceTransition:animated: and -endAppearanceTransition APIs on UIViewController to manually drive appearance callbacks instead. Make a symbolic breakpoint at UIViewControllerAlertForAppearanceCallbackMisuse to catch this in the debugger. View controller: <Kiko.ChatViewController: 0x10ba42800>
+2026-12-08 12:15:08.370847+0800 Kiko[39835:411447] [ViewController] Calling -viewWillDisappear: directly on a view controller is not supported, and may result in out-of-order callbacks and other inconsistent behavior. Use the -beginAppearanceTransition:animated: and -endAppearanceTransition APIs on UIViewController to manually drive appearance callbacks instead. Make a symbolic breakpoint at UIViewControllerAlertForAppearanceCallbackMisuse to catch this in the debugger. View controller: <Kiko.ChatViewController: 0x10ba42800>
+Test Case '-[KikoTests.SocialAuthorizationTests testChatKeepsCustomHeaderWithoutDuplicateSystemNavigationBar]' passed (0.014 seconds).
+Test Case '-[KikoTests.SocialAuthorizationTests testChatRedactionToleratesAStaleRowRequestedDuringKeyboardLayout]' started.
+Test Case '-[KikoTests.SocialAuthorizationTests testChatRedactionToleratesAStaleRowRequestedDuringKeyboardLayout]' passed (0.033 seconds).
+Test Case '-[KikoTests.SocialAuthorizationTests testEndingSessionRejectsLateActivityReadAcknowledgement]' started.
+2026-12-08 12:15:08.414271+0800 Kiko[39835:411574] [] nw_protocol_http_connect_input_available [C14.1.1.1:3] State is failed
+Test Case '-[KikoTests.SocialAuthorizationTests testEndingSessionRejectsLateActivityReadAcknowledgement]' passed (0.012 seconds).
+Test Case '-[KikoTests.SocialAuthorizationTests testHiddenActivityNeverReadsAndSubmissionRechecksVisibility]' started.
+Test Case '-[KikoTests.SocialAuthorizationTests testHiddenActivityNeverReadsAndSubmissionRechecksVisibility]' passed (0.006 seconds).
+Test Case '-[KikoTests.SocialAuthorizationTests testReadRequiresEveryVisibilityConditionAtRequestSubmission]' started.
+Test Case '-[KikoTests.SocialAuthorizationTests testReadRequiresEveryVisibilityConditionAtRequestSubmission]' passed (0.002 seconds).
+Test Case '-[KikoTests.SocialAuthorizationTests testRedactingPreviouslyAvailableConversationRemovesActualIdentityAndPrivatePreview]' started.
+Test Case '-[KikoTests.SocialAuthorizationTests testRedactingPreviouslyAvailableConversationRemovesActualIdentityAndPrivatePreview]' passed (0.013 seconds).
+Test Case '-[KikoTests.SocialAuthorizationTests testRetryableErrorsKeepDraftsAndPendingPayloads]' started.
+Test Case '-[KikoTests.SocialAuthorizationTests testRetryableErrorsKeepDraftsAndPendingPayloads]' passed (0.004 seconds).
+Test Case '-[KikoTests.SocialAuthorizationTests testReturningAppDoesNotReadUntilItsSceneAndSelectedTabAreVisible]' started.
+Test Case '-[KikoTests.SocialAuthorizationTests testReturningAppDoesNotReadUntilItsSceneAndSelectedTabAreVisible]' passed (0.002 seconds).
+Test Case '-[KikoTests.SocialAuthorizationTests testUnavailableConversationResultUsesSameRedactionPolicyAsDeniedHTTP]' started.
+Test Case '-[KikoTests.SocialAuthorizationTests testUnavailableConversationResultUsesSameRedactionPolicyAsDeniedHTTP]' passed (0.002 seconds).
+Test Case '-[KikoTests.SocialAuthorizationTests testVisibleActivityEntryUsesOneBatchAndReportsReadOnlyAfterServerAcknowledgement]' started.
+Test Case '-[KikoTests.SocialAuthorizationTests testVisibleActivityEntryUsesOneBatchAndReportsReadOnlyAfterServerAcknowledgement]' passed (0.007 seconds).
+Test Suite 'SocialAuthorizationTests' passed at 2026-12-08 12:15:08.459.
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.107 (0.116) seconds
+Test Suite 'SocialModelTests' started at 2026-12-08 12:15:08.460.
+Test Case '-[KikoTests.SocialModelTests testActualRouterAdmitsReadOnlyAndRejectsUnavailableConversation]' started.
+Test Case '-[KikoTests.SocialModelTests testActualRouterAdmitsReadOnlyAndRejectsUnavailableConversation]' passed (0.010 seconds).
+Test Case '-[KikoTests.SocialModelTests testBlockedOrBannedPresentPeerNeverAdmitsRetainedHistory]' started.
+Test Case '-[KikoTests.SocialModelTests testBlockedOrBannedPresentPeerNeverAdmitsRetainedHistory]' passed (0.002 seconds).
+Test Case '-[KikoTests.SocialModelTests testChatRefreshEndsViewerRejectsDelayedNormalHistoryAndReloadsOwnAvatar]' started.
+2026-12-08 12:15:08.640080+0800 Kiko[39835:411804] [connection] nw_endpoint_flow_failed_with_error [C16.1.1.1 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-08 12:15:08.641875+0800 Kiko[39835:411804] [connection] nw_endpoint_flow_failed_with_error [C17.1.1.1 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-08 12:15:08.718447+0800 Kiko[39835:411803] [connection] nw_endpoint_flow_failed_with_error [C17.1.1.2 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-08 12:15:08.719614+0800 Kiko[39835:411803] [connection] nw_endpoint_flow_failed_with_error [C17.1.1.2 127.0.0.1:7897 cancelled socket-flow ((null))] already failing, returning
+2026-12-08 12:15:08.720110+0800 Kiko[39835:411803] [Default] Connection 17: received failure notification
+2026-12-08 12:15:08.720260+0800 Kiko[39835:411803] [Default] Connection 17: failed to connect 3:-9816, reason -1
+2026-12-08 12:15:08.720362+0800 Kiko[39835:411803] [Default] Connection 17: encountered error(3:-9816)
+2026-12-08 12:15:08.721239+0800 Kiko[39835:411803] [Default] Task <19EAD780-143D-4441-B1F0-B811137A7821>.<1> HTTP load failed, 0/0 bytes (error code: -1200 [3:-9816])
+2026-12-08 12:15:08.721641+0800 Kiko[39835:411804] [Default] Task <19EAD780-143D-4441-B1F0-B811137A7821>.<1> finished with error [-1200] Error Domain=NSURLErrorDomain Code=-1200 "A TLS error caused the secure connection to fail." UserInfo={_kCFStreamErrorCodeKey=-9816, NSUnderlyingError=0x600000d316e0 {Error Domain=kCFErrorDomainCFNetwork Code=-1200 "(null)" UserInfo={_kCFStreamPropertySSLClientCertificateState=0, _kCFNetworkCFStreamSSLErrorOriginalValue=-9816, _kCFStreamErrorDomainKey=3, _kCFStreamErrorCodeKey=-9816, _NSURLErrorNWPathKey=satisfied (Path is satisfied), interface: lo0, proxy}}, _NSURLErrorFailingURLSessionTaskErrorKey=LocalDataTask <19EAD780-143D-4441-B1F0-B811137A7821>.<1>, _NSURLErrorRelatedURLSessionTaskErrorKey=(
+    "LocalDataTask <19EAD780-143D-4441-B1F0-B811137A7821>.<1>"
+), NSLocalizedDescription=A TLS error caused the secure connection to fail., NSErrorFailingURLStringKey=https://example.invalid/photo, NSErrorFailingURLKey=https://example.invalid/photo, _kCFStreamErrorDomainKey=3}
+2026-12-08 12:15:08.722345+0800 Kiko[39835:411803] [connection] nw_endpoint_flow_failed_with_error [C16.1.1.2 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-08 12:15:08.795548+0800 Kiko[39835:411804] [connection] nw_endpoint_flow_failed_with_error [C16.1.1.3 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-08 12:15:08.877430+0800 Kiko[39835:411803] [connection] nw_endpoint_flow_failed_with_error [C16.1.1.4 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-08 12:15:08.950458+0800 Kiko[39835:411803] [connection] nw_endpoint_flow_failed_with_error [C16.1.1.5 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-08 12:15:09.030237+0800 Kiko[39835:411804] [connection] nw_endpoint_flow_failed_with_error [C16.1.1.6 127.0.0.1:7897 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0, proxy)] already failing, returning
+2026-12-08 12:15:09.031987+0800 Kiko[39835:411804] [connection] nw_endpoint_flow_failed_with_error [C16.1.1.6 127.0.0.1:7897 cancelled socket-flow ((null))] already failing, returning
+2026-12-08 12:15:09.032443+0800 Kiko[39835:411804] [Default] Connection 16: received failure notification
+2026-12-08 12:15:09.032623+0800 Kiko[39835:411804] [Default] Connection 16: failed to connect 3:-9816, reason -1
+2026-12-08 12:15:09.032768+0800 Kiko[39835:411804] [Default] Connection 16: encountered error(3:-9816)
+2026-12-08 12:15:09.034114+0800 Kiko[39835:411804] [Default] Task <5F547BEF-CCE9-4415-85A4-14028531CF1B>.<26> HTTP load failed, 0/0 bytes (error code: -1200 [3:-9816])
+2026-12-08 12:15:09.034496+0800 Kiko[39835:411803] [Default] Task <5F547BEF-CCE9-4415-85A4-14028531CF1B>.<26> finished with error [-1200] Error Domain=NSURLErrorDomain Code=-1200 "A TLS error caused the secure connection to fail." UserInfo={_kCFStreamErrorCodeKey=-9816, NSUnderlyingError=0x600000d1d6e0 {Error Domain=kCFErrorDomainCFNetwork Code=-1200 "(null)" UserInfo={_kCFStreamPropertySSLClientCertificateState=0, _kCFNetworkCFStreamSSLErrorOriginalValue=-9816, _kCFStreamErrorDomainKey=3, _kCFStreamErrorCodeKey=-9816, _NSURLErrorNWPathKey=satisfied (Path is satisfied), interface: lo0, proxy}}, _NSURLErrorFailingURLSessionTaskErrorKey=LocalDataTask <5F547BEF-CCE9-4415-85A4-14028531CF1B>.<26>, _NSURLErrorRelatedURLSessionTaskErrorKey=(
+    "LocalDataTask <5F547BEF-CCE9-4415-85A4-14028531CF1B>.<26>"
+), NSLocalizedDescription=A TLS error caused the secure connection to fail., NSErrorFailingURLStringKey=https://example.invalid/incoming, NSErrorFailingURLKey=https://example.invalid/incoming, _kCFStreamErrorDomainKey=3}
+Test Case '-[KikoTests.SocialModelTests testChatRefreshEndsViewerRejectsDelayedNormalHistoryAndReloadsOwnAvatar]' passed (0.648 seconds).
+Test Case '-[KikoTests.SocialModelTests testHistoryPrependDeduplicatesAndKeepsChronologicalTieOrder]' started.
+Test Case '-[KikoTests.SocialModelTests testHistoryPrependDeduplicatesAndKeepsChronologicalTieOrder]' passed (0.002 seconds).
+Test Case '-[KikoTests.SocialModelTests testMissingReadOnlyIsLegacyInaccessible]' started.
+Test Case '-[KikoTests.SocialModelTests testMissingReadOnlyIsLegacyInaccessible]' passed (0.002 seconds).
+Test Case '-[KikoTests.SocialModelTests testNotificationRowsKeepCompleteBodyTextAtNarrowAndWideWidths]' started.
+Test Case '-[KikoTests.SocialModelTests testNotificationRowsKeepCompleteBodyTextAtNarrowAndWideWidths]' passed (0.038 seconds).
+Test Case '-[KikoTests.SocialModelTests testPageCursorPreservesServerPrecisionAndNullEnd]' started.
+Test Case '-[KikoTests.SocialModelTests testPageCursorPreservesServerPrecisionAndNullEnd]' passed (0.004 seconds).
+Test Case '-[KikoTests.SocialModelTests testPendingRetryPreservesIdentifierAndExactPayload]' started.
+Test Case '-[KikoTests.SocialModelTests testPendingRetryPreservesIdentifierAndExactPayload]' passed (0.002 seconds).
+Test Case '-[KikoTests.SocialModelTests testPeopleRowsKeepCircularAvatarsVisibleAtNarrowAndWideWidths]' started.
+Test Case '-[KikoTests.SocialModelTests testPeopleRowsKeepCircularAvatarsVisibleAtNarrowAndWideWidths]' passed (0.047 seconds).
+Test Case '-[KikoTests.SocialModelTests testPrivateRemarkOnlyChangesTheOwnersPreferredNameWhileFriendshipIsActive]' started.
+Test Case '-[KikoTests.SocialModelTests testPrivateRemarkOnlyChangesTheOwnersPreferredNameWhileFriendshipIsActive]' passed (0.002 seconds).
+Test Case '-[KikoTests.SocialModelTests testPublicPersonDecodesOnlyContractFields]' started.
+Test Case '-[KikoTests.SocialModelTests testPublicPersonDecodesOnlyContractFields]' passed (0.002 seconds).
+Test Case '-[KikoTests.SocialModelTests testReadOnlyRetainsOnlySurvivorOwnHistoryAndImages]' started.
+Test Case '-[KikoTests.SocialModelTests testReadOnlyRetainsOnlySurvivorOwnHistoryAndImages]' passed (0.003 seconds).
+Test Case '-[KikoTests.SocialModelTests testSignedMediaAndReadStateAreReplacedByFreshServerMessage]' started.
+Test Case '-[KikoTests.SocialModelTests testSignedMediaAndReadStateAreReplacedByFreshServerMessage]' passed (0.002 seconds).
+Test Case '-[KikoTests.SocialModelTests testUnavailableConversationDiscardsEvenSuppliedIdentityAndPreview]' started.
+Test Case '-[KikoTests.SocialModelTests testUnavailableConversationDiscardsEvenSuppliedIdentityAndPreview]' passed (0.002 seconds).
+Test Suite 'SocialModelTests' passed at 2026-12-08 12:15:09.235.
+	 Executed 14 tests, with 0 failures (0 unexpected) in 0.765 (0.776) seconds
+Test Suite 'SocialRealtimeTests' started at 2026-12-08 12:15:09.236.
+Test Case '-[KikoTests.SocialRealtimeTests testOnlyOwnRecipientInsertProducesKnownInvalidation]' started.
+Test Case '-[KikoTests.SocialRealtimeTests testOnlyOwnRecipientInsertProducesKnownInvalidation]' passed (0.001 seconds).
+Test Suite 'SocialRealtimeTests' passed at 2026-12-08 12:15:09.238.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.001 (0.002) seconds
+Test Suite 'SupportTests' started at 2026-12-08 12:15:09.239.
+Test Case '-[KikoTests.SupportTests testFocus3CursorRetainsSourceAndMicroseconds]' started.
+Test Case '-[KikoTests.SupportTests testFocus3CursorRetainsSourceAndMicroseconds]' passed (0.006 seconds).
+Test Case '-[KikoTests.SupportTests testFocus3DedupeDoesNotMergeSources]' started.
+Test Case '-[KikoTests.SupportTests testFocus3DedupeDoesNotMergeSources]' passed (0.002 seconds).
+Test Case '-[KikoTests.SupportTests testFocus3RepeatedCursorFailsWithoutDroppingExistingReports]' started.
+2026-12-08 12:15:09.256921+0800 Kiko[39835:411447] Unbalanced calls to begin/end appearance transitions for <UIViewController: 0x10cd4be30>.
+2026-12-08 12:15:09.259282+0800 Kiko[39835:411447] Unbalanced calls to begin/end appearance transitions for <UIViewController: 0x11320b990>.
+2026-12-08 12:15:09.261337+0800 Kiko[39835:411447] Unbalanced calls to begin/end appearance transitions for <UIViewController: 0x10cc77320>.
+2026-12-08 12:15:09.263970+0800 Kiko[39835:411447] Unbalanced calls to begin/end appearance transitions for <UIViewController: 0x10cc7c650>.
+Test Case '-[KikoTests.SupportTests testFocus3RepeatedCursorFailsWithoutDroppingExistingReports]' passed (0.026 seconds).
+Test Case '-[KikoTests.SupportTests testFocus5ClearFencesSuspendedPageAndOldBusyCleanup]' started.
+Test Case '-[KikoTests.SupportTests testFocus5ClearFencesSuspendedPageAndOldBusyCleanup]' passed (0.003 seconds).
+Test Case '-[KikoTests.SupportTests testFocus5ContactRejectsInjectedRecipientsAndInsecureWebsite]' started.
+Test Case '-[KikoTests.SupportTests testFocus5ContactRejectsInjectedRecipientsAndInsecureWebsite]' passed (0.006 seconds).
+Test Case '-[KikoTests.SupportTests testFocus5OldErrorCannotOverwriteFreshLoad]' started.
+Test Case '-[KikoTests.SupportTests testFocus5OldErrorCannotOverwriteFreshLoad]' passed (0.005 seconds).
+Test Suite 'SupportTests' passed at 2026-12-08 12:15:09.291.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.047 (0.052) seconds
+Test Suite 'WalletLifetimeAndStatusTests' started at 2026-12-08 12:15:09.291.
+Test Case '-[KikoTests.WalletLifetimeAndStatusTests testCompletedRequestTimeoutCannotRemoveNewRequestAtReusedLookup]' started.
+Test Case '-[KikoTests.WalletLifetimeAndStatusTests testCompletedRequestTimeoutCannotRemoveNewRequestAtReusedLookup]' passed (0.002 seconds).
+Test Case '-[KikoTests.WalletLifetimeAndStatusTests testCurrentPageAndPreflightErrorsSurviveOldEngineStatusUntilNewTransition]' started.
+Test Case '-[KikoTests.WalletLifetimeAndStatusTests testCurrentPageAndPreflightErrorsSurviveOldEngineStatusUntilNewTransition]' passed (0.002 seconds).
+Test Case '-[KikoTests.WalletLifetimeAndStatusTests testDistinctIDlessTransactionsWithReusedLookupEachFinishAndUnlock]' started.
+Test Case '-[KikoTests.WalletLifetimeAndStatusTests testDistinctIDlessTransactionsWithReusedLookupEachFinishAndUnlock]' passed (0.002 seconds).
+Test Case '-[KikoTests.WalletLifetimeAndStatusTests testSameLiveInstanceKeepsItsTokenAcrossTransactionStateChanges]' started.
+Test Case '-[KikoTests.WalletLifetimeAndStatusTests testSameLiveInstanceKeepsItsTokenAcrossTransactionStateChanges]' passed (0.002 seconds).
+Test Suite 'WalletLifetimeAndStatusTests' passed at 2026-12-08 12:15:09.303.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.008 (0.012) seconds
+Test Suite 'WalletOrderTests' started at 2026-12-08 12:15:09.303.
+Test Case '-[KikoTests.WalletOrderTests testOrderSnapshotRequiresTokenProductAmountAndCatalogMatch]' started.
+Test Case '-[KikoTests.WalletOrderTests testOrderSnapshotRequiresTokenProductAmountAndCatalogMatch]' passed (0.002 seconds).
+Test Suite 'WalletOrderTests' passed at 2026-12-08 12:15:09.306.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.002 (0.003) seconds
+Test Suite 'WalletPackageSelectionTests' started at 2026-12-08 12:15:09.307.
+Test Case '-[KikoTests.WalletPackageSelectionTests testBalanceRefreshKeepsVerifiedSelectionWhileAppStorePricesReload]' started.
+Test Case '-[KikoTests.WalletPackageSelectionTests testBalanceRefreshKeepsVerifiedSelectionWhileAppStorePricesReload]' passed (0.054 seconds).
+Test Case '-[KikoTests.WalletPackageSelectionTests testCatalogPricesRemainSelectableWhenAppleLookupReturnsEmpty]' started.
+Test Case '-[KikoTests.WalletPackageSelectionTests testCatalogPricesRemainSelectableWhenAppleLookupReturnsEmpty]' passed (0.034 seconds).
+Test Case '-[KikoTests.WalletPackageSelectionTests testContinueReloadsOnlySelectedAppleProductBeforeServerOrder]' started.
+Test Case '-[KikoTests.WalletPackageSelectionTests testContinueReloadsOnlySelectedAppleProductBeforeServerOrder]' passed (0.034 seconds).
+Test Case '-[KikoTests.WalletPackageSelectionTests testDeviceRestrictionKeepsVerifiedPriceVisibleButBlocksPayment]' started.
+Test Case '-[KikoTests.WalletPackageSelectionTests testDeviceRestrictionKeepsVerifiedPriceVisibleButBlocksPayment]' passed (0.021 seconds).
+Test Case '-[KikoTests.WalletPackageSelectionTests testEndingWalletDuringSelectedProductReloadPreventsOrderAndPayment]' started.
+Test Case '-[KikoTests.WalletPackageSelectionTests testEndingWalletDuringSelectedProductReloadPreventsOrderAndPayment]' passed (0.024 seconds).
+Test Case '-[KikoTests.WalletPackageSelectionTests testEndingWalletWhileOrderIsAwaitedPreventsLatePayment]' started.
+Test Case '-[KikoTests.WalletPackageSelectionTests testEndingWalletWhileOrderIsAwaitedPreventsLatePayment]' passed (0.031 seconds).
+Test Case '-[KikoTests.WalletPackageSelectionTests testSelectedVerifiedPackageRequestsItsServerOrder]' started.
+Test Case '-[KikoTests.WalletPackageSelectionTests testSelectedVerifiedPackageRequestsItsServerOrder]' passed (0.037 seconds).
+Test Suite 'WalletPackageSelectionTests' passed at 2026-12-08 12:15:09.549.
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.236 (0.242) seconds
+Test Suite 'WalletTransactionTests' started at 2026-12-08 12:15:09.549.
+Test Case '-[KikoTests.WalletTransactionTests testAccountDeletedProofFinishesWithoutWalletConfirmedNotification]' started.
+Test Case '-[KikoTests.WalletTransactionTests testAccountDeletedProofFinishesWithoutWalletConfirmedNotification]' passed (0.004 seconds).
+Test Case '-[KikoTests.WalletTransactionTests testAlreadyVerifiedAppleIDFinishesDuplicateInstanceWithoutAnotherVerification]' started.
+Test Case '-[KikoTests.WalletTransactionTests testAlreadyVerifiedAppleIDFinishesDuplicateInstanceWithoutAnotherVerification]' passed (0.004 seconds).
+Test Case '-[KikoTests.WalletTransactionTests testCancellationFinishesWithoutVerificationOrCredit]' started.
+Test Case '-[KikoTests.WalletTransactionTests testCancellationFinishesWithoutVerificationOrCredit]' passed (0.002 seconds).
+Test Case '-[KikoTests.WalletTransactionTests testDuplicateNotificationsHaveOneVerificationAndFinishOnlyOnServerContract]' started.
+Test Case '-[KikoTests.WalletTransactionTests testDuplicateNotificationsHaveOneVerificationAndFinishOnlyOnServerContract]' passed (0.004 seconds).
+Test Case '-[KikoTests.WalletTransactionTests testFinishRejectsMismatchedIDFalseFlagAndUnknownOutcome]' started.
+Test Case '-[KikoTests.WalletTransactionTests testFinishRejectsMismatchedIDFalseFlagAndUnknownOutcome]' passed (0.002 seconds).
+Test Case '-[KikoTests.WalletTransactionTests testLogoutAndLateOldUserResponseCannotFinishOrPublishOldWallet]' started.
+Test Case '-[KikoTests.WalletTransactionTests testLogoutAndLateOldUserResponseCannotFinishOrPublishOldWallet]' passed (0.004 seconds).
+Test Case '-[KikoTests.WalletTransactionTests testLostOrderReplyReusesRequestAcrossScreensUntilAuthoritativeReply]' started.
+Test Case '-[KikoTests.WalletTransactionTests testLostOrderReplyReusesRequestAcrossScreensUntilAuthoritativeReply]' passed (0.002 seconds).
+Test Case '-[KikoTests.WalletTransactionTests testNewIdentityWaitsForCanceledRequestBeforeReverification]' started.
+Test Case '-[KikoTests.WalletTransactionTests testNewIdentityWaitsForCanceledRequestBeforeReverification]' passed (0.004 seconds).
+Test Case '-[KikoTests.WalletTransactionTests testOpaqueHistoryCursorPreservesMicrosecondsAndRejectsCycles]' started.
+Test Case '-[KikoTests.WalletTransactionTests testOpaqueHistoryCursorPreservesMicrosecondsAndRejectsCycles]' passed (0.008 seconds).
+Test Case '-[KikoTests.WalletTransactionTests testSignedOutQueueWaitsForLiveAttach]' started.
+Test Case '-[KikoTests.WalletTransactionTests testSignedOutQueueWaitsForLiveAttach]' passed (0.004 seconds).
+Test Case '-[KikoTests.WalletTransactionTests testUnknownDeferredDoesNotExposeStatusOrBlockCheckout]' started.
+Test Case '-[KikoTests.WalletTransactionTests testUnknownDeferredDoesNotExposeStatusOrBlockCheckout]' passed (0.002 seconds).
+Test Case '-[KikoTests.WalletTransactionTests testUnverifiedResponseStaysUnfinishedAndManualRetryCanConfirm]' started.
+Test Case '-[KikoTests.WalletTransactionTests testUnverifiedResponseStaysUnfinishedAndManualRetryCanConfirm]' passed (0.006 seconds).
+Test Suite 'WalletTransactionTests' passed at 2026-12-08 12:15:09.603.
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.045 (0.054) seconds
+Test Suite 'KikoTests.xctest' passed at 2026-12-08 12:15:09.604.
+	 Executed 160 tests, with 0 failures (0 unexpected) in 5.997 (6.143) seconds
+Test Suite 'All tests' passed at 2026-12-08 12:15:09.605.
+	 Executed 160 tests, with 0 failures (0 unexpected) in 5.997 (6.145) seconds
+2026-12-08 12:15:09.940 xcodebuild[39788:410566] [MT] IDETestOperationsObserverDebug: 10.742 elapsed -- Testing started completed.
+2026-12-08 12:15:09.940 xcodebuild[39788:410566] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-08 12:15:09.940 xcodebuild[39788:410566] [MT] IDETestOperationsObserverDebug: 10.742 sec, +10.742 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/runtime-dec08/native02.xcresult
+
+** TEST SUCCEEDED **
+
+Testing started

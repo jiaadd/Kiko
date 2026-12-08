@@ -1,0 +1,42 @@
+{
+  "devicesAndConfigurations" : [
+    {
+      "device" : {
+        "architecture" : "x86_64",
+        "deviceId" : "98E0F23F-8448-48A6-AD45-C65F8702E033",
+        "deviceName" : "Kiko Chat Refresh QA",
+        "modelName" : "iPhone 17 Pro",
+        "osBuildNumber" : "23A8464",
+        "osVersion" : "26.0.1",
+        "platform" : "iOS Simulator"
+      },
+      "expectedFailures" : 0,
+      "failedTests" : 0,
+      "passedTests" : 1,
+      "skippedTests" : 0,
+      "testPlanConfiguration" : {
+        "configurationId" : "1",
+        "configurationName" : "Test Scheme Action"
+      }
+    }
+  ],
+  "environmentDescription" : "KikoFeedbackAcceptance · Built with macOS 15.8.1",
+  "expectedFailures" : 0,
+  "failedTests" : 0,
+  "finishTime" : 1796710829.015,
+  "passedTests" : 1,
+  "result" : "Passed",
+  "skippedTests" : 0,
+  "startTime" : 1796710757.043,
+  "statistics" : [
+
+  ],
+  "testFailures" : [
+
+  ],
+  "title" : "Test - KikoFeedbackAcceptance",
+  "topInsights" : [
+
+  ],
+  "totalTestCount" : 1
+}

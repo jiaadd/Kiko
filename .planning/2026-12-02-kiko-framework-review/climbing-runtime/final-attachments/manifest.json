@@ -1,0 +1,26 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "AF8AE986-4366-4141-A5DC-654D2672A073",
+        "deviceName" : "Kiko Climbing QA",
+        "exportedFileName" : "DE8252B5-A8B2-40CE-8117-288E93974278.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Climbing empty state component_0_CAECBE86-FE02-4BDB-8A67-87BEDCFBF683.png",
+        "timestamp" : 1796640384.756
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "AF8AE986-4366-4141-A5DC-654D2672A073",
+        "deviceName" : "Kiko Climbing QA",
+        "exportedFileName" : "47255CB2-A261-4D94-9055-E76CFED13FD9.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Climbing post safety sheet_0_52314853-ED3B-4368-AE88-525D74DE8969.png",
+        "timestamp" : 1796640382.247
+      }
+    ],
+    "testIdentifier" : "ClimbingFlowTests/testPostQuickActionsDismissBeforeCallbacksAndFenceEndedSession()",
+    "testIdentifierURL" : "test://com.apple.xcode/Kiko/KikoTests/ClimbingFlowTests/testPostQuickActionsDismissBeforeCallbacksAndFenceEndedSession"
+  }
+]

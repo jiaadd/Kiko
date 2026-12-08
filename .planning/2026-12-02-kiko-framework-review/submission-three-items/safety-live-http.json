@@ -1,0 +1,110 @@
+[
+  {
+    "name": "actual_comment_report",
+    "status": 200,
+    "code": null,
+    "passed": true
+  },
+  {
+    "name": "exact_report_retry",
+    "status": 200,
+    "code": null,
+    "passed": true
+  },
+  {
+    "name": "UUID_payload_conflict",
+    "status": 409,
+    "code": "report_conflict",
+    "passed": true
+  },
+  {
+    "name": "own_comment_report_denied",
+    "status": 404,
+    "code": "comment_unavailable",
+    "passed": true
+  },
+  {
+    "name": "owner_progress_comment_classification",
+    "status": 200,
+    "code": null,
+    "passed": true
+  },
+  {
+    "name": "other_account_cannot_read_report",
+    "status": 404,
+    "code": "not_found",
+    "passed": true
+  },
+  {
+    "name": "owner_report_list_contains_comment",
+    "status": 200,
+    "code": null,
+    "passed": true
+  },
+  {
+    "name": "authenticated_operator_read_denied",
+    "status": 403,
+    "code": "42501",
+    "passed": true
+  },
+  {
+    "name": "anonymous_operator_read_denied",
+    "status": 401,
+    "code": "42501",
+    "passed": true
+  },
+  {
+    "name": "second_comment_for_dismiss",
+    "status": 200,
+    "code": null,
+    "passed": true
+  },
+  {
+    "name": "second_comment_report",
+    "status": 200,
+    "code": null,
+    "passed": true
+  },
+  {
+    "name": "resolved_progress_after_operator_removal",
+    "status": 200,
+    "code": null,
+    "passed": true
+  },
+  {
+    "name": "dismissed_progress_after_review",
+    "status": 200,
+    "code": null,
+    "passed": true
+  },
+  {
+    "name": "only_removed_comment_disappears",
+    "status": 200,
+    "code": null,
+    "passed": true
+  },
+  {
+    "name": "authenticated_review_mutation_denied",
+    "status": 403,
+    "code": "42501",
+    "passed": true
+  },
+  {
+    "name": "writer_normal_account_delete_accepted",
+    "status": 200,
+    "code": null,
+    "passed": true
+  },
+  {
+    "name": "owner_progress_survives_author_deletion",
+    "status": 200,
+    "code": null,
+    "passed": true
+  },
+  {
+    "name": "reporter_normal_account_delete_accepted",
+    "status": 200,
+    "code": null,
+    "passed": true
+  }
+]

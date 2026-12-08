@@ -1,0 +1,32 @@
+[
+  {
+    "url": "https://developers.openai.com/api/docs/guides/your-data",
+    "status": 200,
+    "final_url": "https://developers.openai.com/api/docs/guides/your-data"
+  },
+  {
+    "url": "https://openai.com/policies/privacy-policy/",
+    "status": 200,
+    "final_url": "https://openai.com/policies/privacy-policy/"
+  },
+  {
+    "url": "https://supabase.com/legal/privacy-resources/data-residency-and-transfers-faq",
+    "status": 200,
+    "final_url": "https://supabase.com/legal/privacy-resources/data-residency-and-transfers-faq"
+  },
+  {
+    "url": "https://supabase.com/privacy",
+    "status": 200,
+    "final_url": "https://supabase.com/privacy"
+  },
+  {
+    "url": "https://support.apple.com/en-us/118223",
+    "status": 200,
+    "final_url": "https://support.apple.com/en-us/118223"
+  },
+  {
+    "url": "https://www.apple.com/legal/privacy/",
+    "status": 200,
+    "final_url": "https://www.apple.com/legal/privacy/"
+  }
+]

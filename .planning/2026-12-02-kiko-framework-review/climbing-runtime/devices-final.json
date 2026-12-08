@@ -1,0 +1,17 @@
+[
+  {
+    "name": "iPhone 17 Pro",
+    "udid": "BD60EEAC-9AD4-4E40-B5B3-EDF4DB996891",
+    "state": "Booted"
+  },
+  {
+    "name": "Yoyo Acceptance",
+    "udid": "24437D58-BAA0-46B3-B919-8DCF3E4D0278",
+    "state": "Booted"
+  },
+  {
+    "name": "Yoyo Mia Acceptance",
+    "udid": "A114163B-003A-4B4F-9B48-CA7C9E80F34A",
+    "state": "Booted"
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "source_file": "app-38404916.txt",
+  "products": [
+    {
+      "reference_price_usd": "99.99",
+      "diamonds": 63700,
+      "product_id": "pbfdatssjvzbjusw"
+    },
+    {
+      "reference_price_usd": "49.99",
+      "diamonds": 29400,
+      "product_id": "gsofsesdhpprvomo"
+    },
+    {
+      "reference_price_usd": "19.99",
+      "diamonds": 10800,
+      "product_id": "phllaidngjzvqgtk"
+    },
+    {
+      "reference_price_usd": "9.99",
+      "diamonds": 5150,
+      "product_id": "krgmnrtzjuqnmbgl"
+    },
+    {
+      "reference_price_usd": "4.99",
+      "diamonds": 2450,
+      "product_id": "ddpfjppcryvuodbh"
+    },
+    {
+      "reference_price_usd": "1.99",
+      "diamonds": 800,
+      "product_id": "emqmswdiwbjbocjp"
+    },
+    {
+      "reference_price_usd": "0.99",
+      "diamonds": 400,
+      "product_id": "pbpzlrnnkragkmfg"
+    }
+  ]
+}

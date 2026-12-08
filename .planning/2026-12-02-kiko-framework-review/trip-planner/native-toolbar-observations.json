@@ -1,0 +1,25 @@
+{
+  "nativeSuite": {
+    "executed": 187,
+    "failed": 0,
+    "log": "native-final-suite01.log"
+  },
+  "installedQADevice": "A8921BAC-61CF-4A9F-AE3F-B32829F0160A",
+  "observed": [
+    "4431-character hosted reply at bottom with all three controls visible",
+    "History opens from long reply",
+    "Select original conversation restores saved long reply",
+    "New chat opens empty conversation without charge",
+    "History retains both old and new conversations",
+    "Data sharing opens from long reply; Keep sharing cancels unchanged",
+    "Real software keyboard visible: pinned controls and composer remain usable"
+  ],
+  "screenshots": [
+    "ui-ai-fixed-toolbar-long-reply.png",
+    "ui-ai-fixed-toolbar-keyboard.png"
+  ],
+  "notClaimed": [
+    "Maximum accessibility font live UI",
+    "Live RTC or full Apple settlement"
+  ]
+}

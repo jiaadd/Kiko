@@ -1,0 +1,19 @@
+{
+  "Kiko/Features/Social/SocialModels.swift": "8277c4bde0967e4a9588df3e11098a2130409c69153a27b583996fc6174a2ef0",
+  "Kiko/Features/Social/SocialService.swift": "5d3bc5cd37c4b26f57502e7811f9f687934dd043c4d859d21399ec22ce08b0eb",
+  "Kiko/Features/Social/SocialUI.swift": "607eca7ba791e14bed58528442cff951f0e8465d5f76e6ec8f41784ea5e09b80",
+  "Kiko/Features/Social/SocialPeopleViewController.swift": "ca16e36c713e0b5fb4752c293a3eab62b887b76e407c78031bd5cb3dbf8f792e",
+  "Kiko/Features/Social/SocialProfileViewController.swift": "1c1caeda9ecbb4fe85ab455708070518406100cda5a9970d465157a1701c493a",
+  "Kiko/Features/Social/ConversationsViewController.swift": "1e8ed258a0f9b8b171a7e6920ffd02066ef9adcbd7411b6ae58a260450e6c013",
+  "Kiko/Features/Social/SocialNotificationsViewController.swift": "e7eb15bc9c8d2db99bb524397e8280110722ac58483a37b58b83937ed0d6b39f",
+  "Kiko/Features/Community/SocialRouter.swift": "d2c7e8613e76c2b68bdf260a733673b4af21042b8e6bd05e35b90c53c00358f9",
+  "Kiko/Features/Community/CommunityMeViewController.swift": "652c93588c90718679d7bb15677513f76bcd2e194dbad9b7098961ee14b4b86c",
+  "Kiko/Features/Community/CommunityTabBarController.swift": "f80487a743a375905834afa10339c35830daffcf1534a5b5c6b2ef35230ca7db",
+  "KikoTests/SocialModelTests.swift": "317d7552622e9102c3ddf48c4ee8eb8335501e9345e01904291ffa1ed2d61546",
+  "KikoTests/SocialAuthorizationTests.swift": "061b1e69c2cd6d6588e69861278e95d1d310baa6f139019b75cfb0313be56c4f",
+  "supabase/functions/social/index.js": "6a7532d874395a1f54f263dcbc302b2d1fc7076f0e5e23fd9cb665351a57393e",
+  "supabase/functions/social/feedback_test.js": "9547b488bf4de953b26686f2888ae5ddcc1d9c3e1f6eab18697876437ba8ecb2",
+  "supabase/migrations/20261204061841_social_feedback_friends_and_reads.sql": "c3e390f7e3483d0dbf94e13c56a460627233ece0e7e80b9ef139e8ba525bedd1",
+  "supabase/tests/social_feedback_test.mjs": "eecd641bd9d3200262eae156c96b7630e3474f9146753e57391be25f6d0d5301",
+  "docs/social-api.md": "e8d1bd20df8d336282314169bb346e7c8cd09a76cdffc01cdd310052c6369bb4"
+}

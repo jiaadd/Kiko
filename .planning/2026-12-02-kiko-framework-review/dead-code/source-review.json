@@ -1,0 +1,9 @@
+{
+  "initial_findings": [
+    "Own member scan: PrototypeUI.gradientButton still used by active comments",
+    "Independent review: inherited AccountCanvas.caption still used by account intro/login"
+  ],
+  "resolution": "Original helper implementations restored from archive; static references rechecked",
+  "final": "No actionable blockers remain",
+  "native_build_run": false
+}

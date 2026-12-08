@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-08",
+  "root": "/Users/shangbao666/Desktop/Project/Kiko",
+  "scope": "email Continue and automatic registration; climbing design retained",
+  "swift": {
+    "mode": "syntax parsing only",
+    "command": "xcrun swiftc -frontend -parse Kiko/Core/AccountStore.swift Kiko/Features/Account/LoginViewController.swift Kiko/App/AppCoordinator.swift KikoTests/AccountStoreTests.swift",
+    "exit_code": 0,
+    "files": 4
+  },
+  "xctest": {
+    "new_email_continue_cases": 8,
+    "executed": false
+  },
+  "public_legal_node": {
+    "command": "node --test supabase/tests/privacy_test.mjs",
+    "passed": 13,
+    "failed": 0,
+    "skipped": 0
+  },
+  "public_http": {
+    "requests": 6,
+    "all_status_200": true,
+    "no_store": true,
+    "byte_exact": true,
+    "evidence": "public-http.json"
+  },
+  "privacy_function": {
+    "version": 11,
+    "status": "ACTIVE",
+    "verify_jwt": false,
+    "source_exact": true,
+    "file_count": 4
+  },
+  "support": {
+    "other_settings_hash": "8ef54c78b4f7f8e8b53a5c4a2f647fed",
+    "other_faqs_hash": "f44e49172e624542a166b5db6e5d2f44",
+    "faq_count": 7,
+    "account_body": "Enter your email and password, then tap Continue. An existing account signs in; a new email automatically creates an account using that password. New account passwords need at least 8 characters. Forgot password sends a recovery link; never share that link or your password.",
+    "unrelated_settings_preserved": true
+  },
+  "retained_review_account": {
+    "evidence": "review-account.json",
+    "not_disposable_qa": true
+  },
+  "native_build_run": {
+    "performed": false,
+    "previous_210_tests_apply_to": "2026-12-07 snapshot only"
+  },
+  "source_review": {
+    "mode": "independent read-only source review",
+    "actionable_critical": 0,
+    "actionable_important": 0,
+    "actionable_minor": 0,
+    "runtime_not_claimed": true
+  },
+  "status": "complete for implementation/static/hosted verification; no native build/run"
+}

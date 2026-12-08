@@ -1,0 +1,168 @@
+--- before/KikoTests/WalletTransactionTests.swift
++++ KikoTests/WalletTransactionTests.swift
+@@ -1,4 +1,6 @@
+ import XCTest
++import StoreKit
++import UIKit
+ @testable import Kiko
+ 
+ @MainActor
+@@ -343,3 +345,158 @@
+         XCTAssertEqual(presentation.render(engineStatus: "Awaiting purchase approval.", revision: 4), "Awaiting purchase approval.")
+     }
+ }
++
++@MainActor
++final class WalletPackageSelectionTests: XCTestCase {
++    // External App Store and commerce calls are replaced; screen rendering and checkout run normally.
++    func testFirstVerifiedPackageIsSelectedAndContinueRequestsItsServerOrder() async throws {
++        let api = WalletSelectionAPI(), store = WalletSelectionStore()
++        store.loaded = [WalletSelectionProduct(id: "valid", price: "1.99")]
++        let screen = WalletViewController(service: api, payments: WalletPaymentEngine(queue: WalletQueueFake()), storeKit: store)
++        screen.loadViewIfNeeded()
++        let loaded = expectation(description: "actual screen finishes product loading")
++        api.onSnapshot = { }
++        store.onLoad = { loaded.fulfill() }
++        screen.refreshCommunityScreen()
++        await fulfillment(of: [loaded], timeout: 1)
++        await Task.yield()
++        let continueButton = try XCTUnwrap(buttons(screen).first { $0.accessibilityIdentifier == "wallet.continue" })
++        XCTAssertTrue(continueButton.isEnabled)
++        let ordered = expectation(description: "Continue requests order for verified selection")
++        api.onBegin = { ordered.fulfill() }
++        continueButton.sendActions(for: .touchUpInside)
++        await fulfillment(of: [ordered], timeout: 1)
++        await Task.yield()
++        XCTAssertEqual(api.requestedProducts, ["valid"])
++        XCTAssertEqual(store.purchasedProducts, ["valid"])
++        screen.endCommunitySession()
++    }
++    func testMissingProductsCannotStartCheckoutAndNeverDisplayFabricatedPrices() async throws {
++        let api = WalletSelectionAPI(), store = WalletSelectionStore()
++        let screen = WalletViewController(service: api, payments: WalletPaymentEngine(queue: WalletQueueFake()), storeKit: store)
++        screen.loadViewIfNeeded()
++        let loaded = expectation(description: "empty real StoreKit response applied")
++        store.onLoad = { loaded.fulfill() }
++        screen.refreshCommunityScreen()
++        await fulfillment(of: [loaded], timeout: 1)
++        await Task.yield()
++        let continueButton = try XCTUnwrap(buttons(screen).first { $0.accessibilityIdentifier == "wallet.continue" })
++        XCTAssertFalse(continueButton.isEnabled)
++        continueButton.sendActions(for: .touchUpInside)
++        XCTAssertTrue(api.requestedProducts.isEmpty)
++        XCTAssertTrue(store.purchasedProducts.isEmpty)
++        XCTAssertFalse(descendants(screen.view).compactMap { ($0 as? UILabel)?.text }.contains { $0.contains("$1.99") })
++        screen.endCommunitySession()
++    }
++    func testBalanceRefreshKeepsVerifiedSelectionWhileAppStorePricesReload() async throws {
++        let api = WalletSelectionAPI(), store = WalletSelectionStore()
++        store.loaded = [WalletSelectionProduct(id: "valid", price: "1.99")]
++        let screen = WalletViewController(service: api, payments: WalletPaymentEngine(queue: WalletQueueFake()), storeKit: store)
++        screen.loadViewIfNeeded()
++        let loaded = expectation(description: "initial verified price applied")
++        store.onLoad = { loaded.fulfill() }; screen.refreshCommunityScreen()
++        await fulfillment(of: [loaded], timeout: 1); await Task.yield()
++        let continueButton = try XCTUnwrap(buttons(screen).first { $0.accessibilityIdentifier == "wallet.continue" })
++        XCTAssertTrue(continueButton.isEnabled)
++        store.onLoad = nil; store.delayProducts = true
++        let reloading = expectation(description: "price refresh is suspended")
++        store.onLoadStarted = { reloading.fulfill() }; screen.refreshCommunityScreen()
++        await fulfillment(of: [reloading], timeout: 1)
++        XCTAssertTrue(continueButton.isEnabled, "Refreshing only the balance must not erase a verified package and selection")
++        XCTAssertTrue(descendants(screen.view).compactMap { ($0 as? UILabel)?.text }.contains { $0.contains("1.99") })
++        screen.endCommunitySession(); store.resumeProducts()
++        await Task.yield()
++        XCTAssertFalse(continueButton.isEnabled)
++    }
++    func testDeviceRestrictionKeepsVerifiedPriceVisibleButBlocksPayment() async throws {
++        let api = WalletSelectionAPI(), store = WalletSelectionStore()
++        store.canMakePayments = false; store.loaded = [WalletSelectionProduct(id: "valid", price: "1.99")]
++        let screen = WalletViewController(service: api, payments: WalletPaymentEngine(queue: WalletQueueFake()), storeKit: store)
++        screen.loadViewIfNeeded()
++        let loaded = expectation(description: "price returned for restricted device")
++        store.onLoad = { loaded.fulfill() }; screen.refreshCommunityScreen()
++        await fulfillment(of: [loaded], timeout: 1); await Task.yield()
++        let continueButton = try XCTUnwrap(buttons(screen).first { $0.accessibilityIdentifier == "wallet.continue" })
++        XCTAssertFalse(continueButton.isEnabled)
++        XCTAssertEqual(continueButton.title(for: .normal), "Purchases restricted")
++        continueButton.sendActions(for: .touchUpInside)
++        XCTAssertTrue(api.requestedProducts.isEmpty)
++        XCTAssertTrue(store.purchasedProducts.isEmpty)
++        XCTAssertTrue(descendants(screen.view).compactMap { ($0 as? UILabel)?.text }.contains { $0.contains("1.99") })
++        screen.endCommunitySession()
++    }
++    func testEndingWalletWhileOrderIsAwaitedPreventsLatePayment() async throws {
++        let api = WalletSelectionAPI(), store = WalletSelectionStore()
++        store.loaded = [WalletSelectionProduct(id: "valid", price: "1.99")]
++        api.delayOrder = true
++        let screen = WalletViewController(service: api, payments: WalletPaymentEngine(queue: WalletQueueFake()), storeKit: store)
++        screen.loadViewIfNeeded()
++        let loaded = expectation(description: "package loaded")
++        store.onLoad = { loaded.fulfill() }; screen.refreshCommunityScreen()
++        await fulfillment(of: [loaded], timeout: 1); await Task.yield()
++        let ordered = expectation(description: "preflight awaiting reply")
++        api.onBegin = { ordered.fulfill() }
++        let continueButton = try XCTUnwrap(buttons(screen).first { $0.accessibilityIdentifier == "wallet.continue" })
++        continueButton.sendActions(for: .touchUpInside)
++        await fulfillment(of: [ordered], timeout: 1)
++        screen.endCommunitySession(); api.resumeOrder()
++        await Task.yield()
++        XCTAssertTrue(store.purchasedProducts.isEmpty)
++        XCTAssertFalse(continueButton.isEnabled)
++    }
++    private func descendants(_ view: UIView) -> [UIView] { [view] + view.subviews.flatMap(descendants) }
++    private func buttons(_ screen: UIViewController) -> [UIButton] { descendants(screen.view).compactMap { $0 as? UIButton } }
++}
++
++private final class WalletSelectionProduct: SKProduct {
++    private let identifier: String, amount: NSDecimalNumber
++    init(id: String, price: String) { identifier = id; amount = NSDecimalNumber(string: price); super.init() }
++    override var productIdentifier: String { identifier }
++    override var price: NSDecimalNumber { amount }
++    override var priceLocale: Locale { Locale(identifier: "en_US") }
++}
++@MainActor
++private final class WalletSelectionStore: WalletStorefront {
++    var canMakePayments = true
++    var loaded: [SKProduct] = []
++    var onLoad: (() -> Void)?
++    var onLoadStarted: (() -> Void)?
++    var delayProducts = false
++    private var productsContinuation: CheckedContinuation<[SKProduct], Never>?
++    var purchasedProducts: [String] = []
++    func loadProducts(_ ids: Set<String>) async throws -> [SKProduct] {
++        if delayProducts { return await withCheckedContinuation { productsContinuation = $0; onLoadStarted?() } }
++        defer { onLoad?() }; return loaded.filter { ids.contains($0.productIdentifier) }
++    }
++    func resumeProducts() { productsContinuation?.resume(returning: loaded); productsContinuation = nil }
++    func purchase(product: SKProduct, order: WalletOrder) throws {
++        guard canMakePayments, loaded.contains(where: { $0 === product }), order.productID == product.productIdentifier else { throw AccountError.invalidResponse }
++        purchasedProducts.append(product.productIdentifier)
++    }
++}
++@MainActor
++private final class WalletSelectionAPI: WalletServing {
++    var onSnapshot: (() -> Void)?, onBegin: (() -> Void)?
++    var requestedProducts: [String] = []
++    var delayOrder = false
++    private var orderContinuation: CheckedContinuation<WalletOrder, Never>?
++    private var order: WalletOrder?
++    func snapshot() async throws -> WalletSnapshot {
++        defer { onSnapshot?() }
++        return try JSONDecoder().decode(WalletSnapshot.self, from: Data("""
++        {"wallet":{"available":495,"reserved":0,"claimed_today":false,"next_day":1,"next_reward":10},"catalog_version":"v1","products":[{"product_id":"missing","diamonds":100},{"product_id":"valid","diamonds":220}],"verification_ready":false}
++        """.utf8))
++    }
++    func begin(requestID: UUID, productID: String) async throws -> WalletOrder {
++        requestedProducts.append(productID)
++        let id = UUID(); let value = WalletOrder(orderID: id, appAccountToken: id, productID: productID, diamonds: 220, catalogVersion: "v1")
++        if delayOrder {
++            order = value
++            return await withCheckedContinuation { orderContinuation = $0; onBegin?() }
++        }
++        onBegin?(); return value
++    }
++    func resumeOrder() { if let order { orderContinuation?.resume(returning: order); orderContinuation = nil; self.order = nil } }
++    func verify(_ id: String) async throws -> WalletConfirmation { throw AccountError.invalidResponse }
++    func history(cursor: WalletCursor?) async throws -> WalletHistoryPage { throw AccountError.invalidResponse }
++}

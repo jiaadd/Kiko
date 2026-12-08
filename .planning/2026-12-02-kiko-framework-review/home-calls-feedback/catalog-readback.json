@@ -1,0 +1,54 @@
+{
+  "json_hash": "813d99c4b7d18ae73ee5358e03cace99",
+  "jsonb_hash": "d46acf8fa88a9c2d66c08a523f8fe2ed",
+  "catalog": [
+    {
+      "diamonds": 2100,
+      "product_id": "com.kiko.app.diamonds.1499",
+      "reference_usd": 14.99,
+      "catalog_version": "2026-12-02-v1"
+    },
+    {
+      "diamonds": 600,
+      "product_id": "ddpfjppcryvuodbh",
+      "reference_usd": 4.99,
+      "catalog_version": "2026-12-02-v1"
+    },
+    {
+      "diamonds": 220,
+      "product_id": "emqmswdiwbjbocjp",
+      "reference_usd": 1.99,
+      "catalog_version": "2026-12-02-v1"
+    },
+    {
+      "diamonds": 8000,
+      "product_id": "gsofsesdhpprvomo",
+      "reference_usd": 49.99,
+      "catalog_version": "2026-12-02-v1"
+    },
+    {
+      "diamonds": 1300,
+      "product_id": "krgmnrtzjuqnmbgl",
+      "reference_usd": 9.99,
+      "catalog_version": "2026-12-02-v1"
+    },
+    {
+      "diamonds": 18000,
+      "product_id": "pbfdatssjvzbjusw",
+      "reference_usd": 99.99,
+      "catalog_version": "2026-12-02-v1"
+    },
+    {
+      "diamonds": 100,
+      "product_id": "pbpzlrnnkragkmfg",
+      "reference_usd": 0.99,
+      "catalog_version": "2026-12-02-v1"
+    },
+    {
+      "diamonds": 3000,
+      "product_id": "phllaidngjzvqgtk",
+      "reference_usd": 19.99,
+      "catalog_version": "2026-12-02-v1"
+    }
+  ]
+}

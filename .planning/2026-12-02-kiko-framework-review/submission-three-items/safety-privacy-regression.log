@@ -1,0 +1,20 @@
+✔ anonymous support GET serves help without reflecting request credentials or query data (54.153097ms)
+✔ support HEAD has the same public headers as GET and an empty body (0.738223ms)
+✔ support accepts only its canonical or local function path and a single trailing slash (2.223399ms)
+✔ existing legal responses keep their baseline UTF8 bytes and complete headers (9.987246ms)
+✔ anonymous privacy returns the current English body with all 11 sections (1.465427ms)
+✔ terms returns its own body and public crosslink (1.134453ms)
+✔ GET and HEAD disable caching and MIME guessing (1.461693ms)
+✔ write methods cannot modify public documents (10.188867ms)
+✔ unknown document paths fail closed with 404 (4.804116ms)
+✔ query strings and a single trailing slash preserve the selected document (1.233897ms)
+✔ public protocol body remains within native UTF8 response limit (0.256919ms)
+✔ configuration uses this project and the public function is explicitly anonymous (1.296281ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 325.034671

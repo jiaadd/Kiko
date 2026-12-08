@@ -1,0 +1,58 @@
+{
+  "recorded_at": "2026-12-03T10:03:02.794363+00:00",
+  "scope": "Module8 source phase only. Syntax/AST/structure/equivalence; no build/typecheck/test-body execution. Later user authorization for runtime testing is separately recorded.",
+  "task1": {
+    "report": ".superpowers/sdd/push-plan/task-1-report.md",
+    "node_check_files": 9,
+    "migration_sql_plpgsql": [
+      32,
+      11
+    ],
+    "regression_sql_plpgsql": [
+      27,
+      9
+    ],
+    "unexecuted_regression_bodies": true
+  },
+  "task2": {
+    "report": ".superpowers/sdd/push-plan/task-2-report.md",
+    "swift_parse_files": 13,
+    "app_sources": 67,
+    "test_sources": 14,
+    "live_copy_artifacts_distinct": true
+  },
+  "final_fix": {
+    "report": ".superpowers/sdd/push-plan/final-fix-report.md",
+    "changed_files": 8,
+    "swift_parse_files": 5,
+    "node_check_files": 1,
+    "migration_sql_plpgsql": [
+      32,
+      11
+    ],
+    "formatting_equivalence": true,
+    "review": "M1/M2/M3 addressed; no new findings"
+  },
+  "signing_restoration": {
+    "user_requested": true,
+    "sha256": "a708543cd6b7e06e5d2eb33fd01cbc6e3684aa2593dbbc9814185cdf1c63c349",
+    "automatic_configurations": 4,
+    "team_identity_manual_profiles_unset": true,
+    "unrelated_project_metadata_identical": true,
+    "provisioning_or_build_claim": false
+  },
+  "unexecuted": [
+    "Swift/XCTest behavior bodies",
+    "JS/SQL regression bodies",
+    "positive Auth/session/device concurrency",
+    "native/Simulator/build/typecheck",
+    "Apple/HTTP2/APNs device delivery"
+  ],
+  "root_delivery_check": {
+    "reviewed_non_doc_files_equal": 31,
+    "manifest_files": 181,
+    "all_manifest_hashes_current": true,
+    "delivery_json_parse": true,
+    "local_doc_links_resolve": true
+  }
+}

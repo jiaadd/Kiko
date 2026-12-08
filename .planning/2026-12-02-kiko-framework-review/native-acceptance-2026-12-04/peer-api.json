@@ -1,0 +1,16 @@
+{
+  "peerId": "300edae4-331f-4950-bb4c-0ebc0c59ed7f",
+  "primaryId": "5e696793-66ce-4fbf-9118-c323e9055463",
+  "conversationId": "e1af6a0e-43a8-4c46-bcd3-8b3fbc3daef2",
+  "registrationStatus": 200,
+  "profileStatus": 200,
+  "followStatus": 200,
+  "textMessage": {
+    "id": "71efbd6b-314b-4fdf-a5bd-04a05825d278",
+    "status": 200,
+    "retryStatus": 200,
+    "changedPayloadStatus": 409,
+    "changedCode": "immutable_conflict"
+  },
+  "note": "Synthetic QA accounts only; credentials kept in memory, never stored in this receipt."
+}

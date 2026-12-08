@@ -1,0 +1,281 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -xctestrun /tmp/kiko-runtime-dec08-dd/Build/Products/KikoLiveAcceptance-private.xctestrun -destination "platform=iOS Simulator,id=3419437A-FE5C-44A4-8204-CA2D2C6D87DC" -parallel-testing-enabled NO -resultBundlePath /tmp/kiko-live-ui07.xcresult "-only-testing:KikoLiveUITests/KikoLiveAcceptanceUITests/test04PublishPhotoAndVideo" test-without-building
+
+2026-12-08 12:07:26.108 xcodebuild[38262:385188] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+Writing result bundle at path:
+	/tmp/kiko-live-ui07.xcresult
+
+2026-12-08 12:07:26.117 xcodebuild[38262:385188] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-08 12:07:26.405 xcodebuild[38262:385188] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-08 12:07:29.091038+0800 KikoLiveUITests-Runner[38268:385501] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-08 12:07:30.106.
+Test Suite 'KikoLiveUITests.xctest' started at 2026-12-08 12:07:30.107.
+Test Suite 'KikoLiveAcceptanceUITests' started at 2026-12-08 12:07:30.108.
+Test Case '-[KikoLiveUITests.KikoLiveAcceptanceUITests test04PublishPhotoAndVideo]' started.
+    t =     0.00s Start Test at 2026-12-08 12:07:30.110
+    t =     0.11s Set Up
+    t =     0.11s Open com.kiko.app
+    t =     0.11s     Launch com.kiko.app
+    t =     1.40s         Setting up automation session
+    t =     2.99s         Wait for com.kiko.app to idle
+    t =     4.48s Waiting 20.0s for "kiko.tab.0" Button to exist
+    t =     5.48s     Checking `Expect predicate `existsNoRetry == 1` for object "kiko.tab.0" Button`
+    t =     5.48s         Checking existence of `"kiko.tab.0" Button`
+    t =     5.59s Tap "kiko.tab.0" Button
+    t =     5.59s     Wait for com.kiko.app to idle
+    t =     5.59s     Find the "kiko.tab.0" Button
+    t =     5.65s     Check for interrupting elements affecting "kiko.tab.0" Button
+    t =     5.70s     Synthesize event
+    t =     6.00s     Wait for com.kiko.app to idle
+    t =     6.01s Waiting 20.0s for "Create a post" Button to exist
+    t =     7.03s     Checking `Expect predicate `existsNoRetry == 1` for object "Create a post" Button`
+    t =     7.04s         Checking existence of `"Create a post" Button`
+    t =     7.23s Tap "Create a post" Button
+    t =     7.23s     Wait for com.kiko.app to idle
+    t =     7.24s     Find the "Create a post" Button
+    t =     7.38s     Check for interrupting elements affecting "Create a post" Button
+    t =     7.49s     Synthesize event
+    t =     7.79s     Wait for com.kiko.app to idle
+    t =     8.40s Waiting 20.0s for "Add photos or video" Button to exist
+    t =     9.41s     Checking `Expect predicate `existsNoRetry == 1` for object "Add photos or video" Button`
+    t =     9.41s         Checking existence of `"Add photos or video" Button`
+    t =     9.48s Tap "Add photos or video" Button
+    t =     9.48s     Wait for com.kiko.app to idle
+    t =     9.48s     Find the "Add photos or video" Button
+    t =     9.52s     Check for interrupting elements affecting "Add photos or video" Button
+    t =     9.55s     Synthesize event
+    t =     9.85s     Wait for com.kiko.app to idle
+    t =    10.31s Waiting 20.0s for "Photos · up to 9" Button to exist
+    t =    11.33s     Checking `Expect predicate `existsNoRetry == 1` for object "Photos · up to 9" Button`
+    t =    11.34s         Checking existence of `"Photos · up to 9" Button`
+    t =    11.39s Tap "Photos · up to 9" Button
+    t =    11.40s     Wait for com.kiko.app to idle
+    t =    11.40s     Find the "Photos · up to 9" Button
+    t =    11.45s     Check for interrupting elements affecting "Photos · up to 9" Button
+    t =    11.49s     Synthesize event
+    t =    11.80s     Wait for com.kiko.app to idle
+    t =    12.20s Waiting 20.0s for "PXGGridLayout-Info" Image to exist
+    t =    13.21s     Checking `Expect predicate `existsNoRetry == 1` for object "PXGGridLayout-Info" Image`
+    t =    13.21s         Checking existence of `"PXGGridLayout-Info" Image`
+    t =    13.29s         Capturing element debug description
+    t =    14.21s     Checking `Expect predicate `existsNoRetry == 1` for object "PXGGridLayout-Info" Image`
+    t =    14.21s         Checking existence of `"PXGGridLayout-Info" Image`
+    t =    14.29s         Capturing element debug description
+    t =    15.21s     Checking `Expect predicate `existsNoRetry == 1` for object "PXGGridLayout-Info" Image`
+    t =    15.21s         Checking existence of `"PXGGridLayout-Info" Image`
+    t =    17.40s Added attachment named '36-system-media-picker'
+    t =    17.41s Tap "PXGGridLayout-Info" Image[0.50, 0.50]
+    t =    17.41s     Wait for com.kiko.app to idle
+    t =    17.42s     Find the "PXGGridLayout-Info" Image
+    t =    18.19s     Check for interrupting elements affecting "PXGGridLayout-Info" Image
+    t =    18.55s     Synthesize event
+    t =    18.55s         Find the "PXGGridLayout-Info" Image
+    t =    19.05s         Find the "PXGGridLayout-Info" Image
+    t =    19.57s         Find the "PXGGridLayout-Info" Image
+    t =    20.39s     Wait for com.kiko.app to idle
+    t =    20.40s Waiting 3.0s for "Add" Button to exist
+    t =    21.41s     Checking `Expect predicate `existsNoRetry == 1` for object "Add" Button`
+    t =    21.41s         Checking existence of `"Add" Button`
+    t =    21.95s Tap "Add" Button
+    t =    21.95s     Wait for com.kiko.app to idle
+    t =    21.96s     Find the "Add" Button
+    t =    22.45s     Check for interrupting elements affecting "Add" Button
+    t =    22.84s     Synthesize event
+    t =    23.19s     Wait for com.kiko.app to idle
+    t =    23.20s Waiting 20.0s for "Share your climbing story, up to 500 characters" TextView to exist
+    t =    24.23s     Checking `Expect predicate `existsNoRetry == 1` for object "Share your climbing story, up to 500 characters" TextView`
+    t =    24.23s         Checking existence of `"Share your climbing story, up to 500 characters" TextView`
+    t =    24.29s Waiting 20.0s for "Share your climbing story, up to 500 characters" TextView to exist
+    t =    25.31s     Checking `Expect predicate `existsNoRetry == 1` for object "Share your climbing story, up to 500 characters" TextView`
+    t =    25.31s         Checking existence of `"Share your climbing story, up to 500 characters" TextView`
+    t =    25.35s Tap "Share your climbing story, up to 500 characters" TextView
+    t =    25.36s     Wait for com.kiko.app to idle
+    t =    25.36s     Find the "Share your climbing story, up to 500 characters" TextView
+    t =    25.41s     Check for interrupting elements affecting "Share your climbing story, up to 500 characters" TextView
+    t =    25.47s     Synthesize event
+    t =    25.78s     Wait for com.kiko.app to idle
+    t =    26.21s Type 'QA native climbing...' into "Share your climbing story, up to 500 characters" TextView
+    t =    26.21s     Wait for com.kiko.app to idle
+    t =    26.58s     Find the "Share your climbing story, up to 500 characters" TextView
+    t =    26.71s     Check for interrupting elements affecting "Share your climbing story, up to 500 characters" TextView
+    t =    26.79s     Synthesize event
+    t =    27.39s     Wait for com.kiko.app to idle
+    t =    28.41s Checking `Expect predicate `enabled == 1` for object "Share now     🪙 99" Button`
+    t =    28.41s     Find the "Share now     🪙 99" Button
+    t =    28.51s Tap "Share now     🪙 99" Button
+    t =    28.51s     Wait for com.kiko.app to idle
+    t =    28.52s     Find the "Share now     🪙 99" Button
+    t =    28.60s     Check for interrupting elements affecting "Share now     🪙 99" Button
+    t =    28.66s     Synthesize event
+    t =    28.96s     Wait for com.kiko.app to idle
+    t =    29.21s Waiting 60.0s for "Submitted for review." Alert to exist
+    t =    30.23s     Checking `Expect predicate `existsNoRetry == 1` for object "Submitted for review." Alert`
+    t =    30.24s         Checking existence of `"Submitted for review." Alert`
+    t =    30.28s         Capturing element debug description
+    t =    31.30s     Checking `Expect predicate `existsNoRetry == 1` for object "Submitted for review." Alert`
+    t =    31.30s         Checking existence of `"Submitted for review." Alert`
+    t =    31.34s         Capturing element debug description
+    t =    32.26s     Checking `Expect predicate `existsNoRetry == 1` for object "Submitted for review." Alert`
+    t =    32.26s         Checking existence of `"Submitted for review." Alert`
+    t =    32.56s Added attachment named '37-native-photo-submitted'
+    t =    32.56s Tap "OK" Button
+    t =    32.56s     Wait for com.kiko.app to idle
+    t =    32.57s     Find the "OK" Button
+    t =    32.62s     Check for interrupting elements affecting "OK" Button
+    t =    32.69s     Synthesize event
+    t =    32.98s     Wait for com.kiko.app to idle
+    t =    34.33s Find the "kiko.tab.2" Button
+    t =    35.41s     Find the "kiko.tab.2" Button (retry 1)
+    t =    36.49s     Find the "kiko.tab.2" Button (retry 2)
+    t =    36.57s Checking existence of `"Back" Button`
+    t =    36.63s Checking existence of `Button (First Match)`
+    t =    36.67s Tap Button (First Match)
+    t =    36.67s     Wait for com.kiko.app to idle
+    t =    36.68s     Find the Button (First Match)
+    t =    36.73s     Check for interrupting elements affecting "BackButton" Button
+    t =    36.80s     Synthesize event
+    t =    37.13s     Wait for com.kiko.app to idle
+    t =    38.02s Find the "kiko.tab.2" Button
+2026-12-08 12:08:08.200817+0800 KikoLiveUITests-Runner[38268:385501] KIKO_STAGE:published_photo
+    t =    38.09s Waiting 20.0s for "kiko.tab.0" Button to exist
+    t =    39.11s     Checking `Expect predicate `existsNoRetry == 1` for object "kiko.tab.0" Button`
+    t =    39.11s         Checking existence of `"kiko.tab.0" Button`
+    t =    39.17s Tap "kiko.tab.0" Button
+    t =    39.17s     Wait for com.kiko.app to idle
+    t =    39.18s     Find the "kiko.tab.0" Button
+    t =    39.24s     Check for interrupting elements affecting "kiko.tab.0" Button
+    t =    39.30s     Synthesize event
+    t =    39.60s     Wait for com.kiko.app to idle
+    t =    40.47s Waiting 20.0s for "Create a post" Button to exist
+    t =    41.50s     Checking `Expect predicate `existsNoRetry == 1` for object "Create a post" Button`
+    t =    41.50s         Checking existence of `"Create a post" Button`
+    t =    41.71s Tap "Create a post" Button
+    t =    41.71s     Wait for com.kiko.app to idle
+    t =    41.72s     Find the "Create a post" Button
+    t =    41.87s     Check for interrupting elements affecting "Create a post" Button
+    t =    41.98s     Synthesize event
+    t =    42.28s     Wait for com.kiko.app to idle
+    t =    42.71s Waiting 20.0s for "Add photos or video" Button to exist
+    t =    43.73s     Checking `Expect predicate `existsNoRetry == 1` for object "Add photos or video" Button`
+    t =    43.74s         Checking existence of `"Add photos or video" Button`
+    t =    43.78s Tap "Add photos or video" Button
+    t =    43.78s     Wait for com.kiko.app to idle
+    t =    43.79s     Find the "Add photos or video" Button
+    t =    43.82s     Check for interrupting elements affecting "Add photos or video" Button
+    t =    43.86s     Synthesize event
+    t =    44.16s     Wait for com.kiko.app to idle
+    t =    44.56s Waiting 20.0s for "Video · up to 60 seconds" Button to exist
+    t =    45.58s     Checking `Expect predicate `existsNoRetry == 1` for object "Video · up to 60 seconds" Button`
+    t =    45.59s         Checking existence of `"Video · up to 60 seconds" Button`
+    t =    45.65s Tap "Video · up to 60 seconds" Button
+    t =    45.65s     Wait for com.kiko.app to idle
+    t =    45.65s     Find the "Video · up to 60 seconds" Button
+    t =    45.70s     Check for interrupting elements affecting "Video · up to 60 seconds" Button
+    t =    45.75s     Synthesize event
+    t =    46.05s     Wait for com.kiko.app to idle
+    t =    46.42s Waiting 20.0s for "PXGGridLayout-Info" Image to exist
+    t =    47.44s     Checking `Expect predicate `existsNoRetry == 1` for object "PXGGridLayout-Info" Image`
+    t =    47.44s         Checking existence of `"PXGGridLayout-Info" Image`
+    t =    48.65s Added attachment named '36-system-media-picker'
+    t =    48.65s Tap "PXGGridLayout-Info" Image[0.50, 0.50]
+    t =    48.65s     Wait for com.kiko.app to idle
+    t =    48.66s     Find the "PXGGridLayout-Info" Image
+    t =    49.10s     Check for interrupting elements affecting "PXGGridLayout-Info" Image
+    t =    49.41s     Synthesize event
+    t =    49.41s         Find the "PXGGridLayout-Info" Image
+    t =    49.86s         Find the "PXGGridLayout-Info" Image
+    t =    50.30s         Find the "PXGGridLayout-Info" Image
+    t =    51.05s     Wait for com.kiko.app to idle
+    t =    51.06s Waiting 3.0s for "Add" Button to exist
+    t =    52.08s     Checking `Expect predicate `existsNoRetry == 1` for object "Add" Button`
+    t =    52.08s         Checking existence of `"Add" Button`
+    t =    52.12s         Capturing element debug description
+    t =    53.14s     Checking `Expect predicate `existsNoRetry == 1` for object "Add" Button`
+    t =    53.14s         Checking existence of `"Add" Button`
+    t =    53.17s         Capturing element debug description
+    t =    54.06s     Checking `Expect predicate `existsNoRetry == 1` for object "Add" Button`
+    t =    54.06s         Checking existence of `"Add" Button`
+    t =    54.10s         Capturing element debug description
+    t =    54.11s     Checking existence of `"Add" Button`
+    t =    54.14s Collecting debug information to assist test failure triage
+    t =    54.14s     Requesting snapshot of accessibility hierarchy for app with pid 38278
+    t =    54.19s Checking existence of `"添加" Button`
+    t =    54.22s Checking existence of `"完成" Button`
+    t =    54.25s Checking existence of `"Done" Button`
+    t =    54.29s Waiting 20.0s for "Share your climbing story, up to 500 characters" TextView to exist
+    t =    55.31s     Checking `Expect predicate `existsNoRetry == 1` for object "Share your climbing story, up to 500 characters" TextView`
+    t =    55.31s         Checking existence of `"Share your climbing story, up to 500 characters" TextView`
+    t =    55.35s Waiting 20.0s for "Share your climbing story, up to 500 characters" TextView to exist
+    t =    56.36s     Checking `Expect predicate `existsNoRetry == 1` for object "Share your climbing story, up to 500 characters" TextView`
+    t =    56.36s         Checking existence of `"Share your climbing story, up to 500 characters" TextView`
+    t =    56.41s Tap "Share your climbing story, up to 500 characters" TextView
+    t =    56.41s     Wait for com.kiko.app to idle
+    t =    56.41s     Find the "Share your climbing story, up to 500 characters" TextView
+    t =    56.45s     Check for interrupting elements affecting "Share your climbing story, up to 500 characters" TextView
+    t =    56.49s     Synthesize event
+    t =    56.80s     Wait for com.kiko.app to idle
+    t =    56.87s Type 'QA native climbing...' into "Share your climbing story, up to 500 characters" TextView
+    t =    56.87s     Wait for com.kiko.app to idle
+    t =    57.24s     Find the "Share your climbing story, up to 500 characters" TextView
+    t =    57.34s     Check for interrupting elements affecting "Share your climbing story, up to 500 characters" TextView
+    t =    57.43s     Synthesize event
+    t =    58.04s     Wait for com.kiko.app to idle
+    t =    59.07s Checking `Expect predicate `enabled == 1` for object "Share now     🪙 99" Button`
+    t =    59.07s     Find the "Share now     🪙 99" Button
+    t =    59.18s Tap "Share now     🪙 99" Button
+    t =    59.18s     Wait for com.kiko.app to idle
+    t =    59.18s     Find the "Share now     🪙 99" Button
+    t =    59.27s     Check for interrupting elements affecting "Share now     🪙 99" Button
+    t =    59.33s     Synthesize event
+    t =    59.65s     Wait for com.kiko.app to idle
+    t =    59.90s Waiting 60.0s for "Submitted for review." Alert to exist
+    t =    60.91s     Checking `Expect predicate `existsNoRetry == 1` for object "Submitted for review." Alert`
+    t =    60.91s         Checking existence of `"Submitted for review." Alert`
+    t =    60.97s         Capturing element debug description
+    t =    61.98s     Checking `Expect predicate `existsNoRetry == 1` for object "Submitted for review." Alert`
+    t =    61.98s         Checking existence of `"Submitted for review." Alert`
+    t =    62.02s         Capturing element debug description
+    t =    62.93s     Checking `Expect predicate `existsNoRetry == 1` for object "Submitted for review." Alert`
+    t =    62.93s         Checking existence of `"Submitted for review." Alert`
+    t =    62.97s         Capturing element debug description
+    t =    63.99s     Checking `Expect predicate `existsNoRetry == 1` for object "Submitted for review." Alert`
+    t =    63.99s         Checking existence of `"Submitted for review." Alert`
+    t =    64.36s Added attachment named '38-native-video-submitted'
+    t =    64.36s Tap "OK" Button
+    t =    64.36s     Wait for com.kiko.app to idle
+    t =    64.38s     Find the "OK" Button
+    t =    64.45s     Check for interrupting elements affecting "OK" Button
+    t =    64.53s     Synthesize event
+    t =    64.85s     Wait for com.kiko.app to idle
+    t =    66.19s Find the "kiko.tab.2" Button
+    t =    67.28s     Find the "kiko.tab.2" Button (retry 1)
+    t =    68.35s     Find the "kiko.tab.2" Button (retry 2)
+    t =    68.43s Checking existence of `"Back" Button`
+    t =    68.50s Checking existence of `Button (First Match)`
+    t =    68.55s Tap Button (First Match)
+    t =    68.55s     Wait for com.kiko.app to idle
+    t =    68.56s     Find the Button (First Match)
+    t =    68.61s     Check for interrupting elements affecting "BackButton" Button
+    t =    68.68s     Synthesize event
+    t =    69.02s     Wait for com.kiko.app to idle
+    t =    69.89s Find the "kiko.tab.2" Button
+2026-12-08 12:08:40.034453+0800 KikoLiveUITests-Runner[38268:385501] KIKO_STAGE:published_video
+    t =    69.93s Tear Down
+Test Case '-[KikoLiveUITests.KikoLiveAcceptanceUITests test04PublishPhotoAndVideo]' passed (70.442 seconds).
+Test Suite 'KikoLiveAcceptanceUITests' passed at 2026-12-08 12:08:40.553.
+	 Executed 1 test, with 0 failures (0 unexpected) in 70.442 (70.445) seconds
+Test Suite 'KikoLiveUITests.xctest' passed at 2026-12-08 12:08:40.554.
+	 Executed 1 test, with 0 failures (0 unexpected) in 70.442 (70.447) seconds
+Test Suite 'Selected tests' passed at 2026-12-08 12:08:40.555.
+	 Executed 1 test, with 0 failures (0 unexpected) in 70.442 (70.449) seconds
+2026-12-08 12:08:40.937 xcodebuild[38262:385188] [MT] IDETestOperationsObserverDebug: 74.435 elapsed -- Testing started completed.
+2026-12-08 12:08:40.938 xcodebuild[38262:385188] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-08 12:08:40.938 xcodebuild[38262:385188] [MT] IDETestOperationsObserverDebug: 74.435 sec, +74.435 sec -- end
+
+Test session results, code coverage, and logs:
+	/tmp/kiko-live-ui07.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

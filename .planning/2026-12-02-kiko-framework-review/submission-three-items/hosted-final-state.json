@@ -1,0 +1,30 @@
+{
+  "checked_at": "2026-12-04T08:50:07.214Z",
+  "data": [
+    {
+      "final_state": {
+        "support": {
+          "url": "https://dmbxaalmrqnypjprlwbx.supabase.co/functions/v1/privacy/support",
+          "email": "yhxy@kiko.com"
+        },
+        "alex_saved": 6,
+        "alex_wallet": {
+          "reserved": 0,
+          "available": 475
+        },
+        "alex_friends": 3,
+        "alex_blacklist": 0,
+        "alex_followers": 3,
+        "alex_following": 3,
+        "published_posts": 13,
+        "visible_comments": 44,
+        "qa_auth_remaining": 0,
+        "retained_profiles": 11,
+        "qa_audit_remaining": 0,
+        "qa_reports_remaining": 0,
+        "pending_video_reports": 1,
+        "qa_comments_remaining": 0
+      }
+    }
+  ]
+}

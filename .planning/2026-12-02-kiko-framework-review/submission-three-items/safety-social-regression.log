@@ -1,0 +1,14 @@
+PASS friends contains mutual follows only and pages by pair formation time
+PASS owner remark persists separately, edits and clears without public-name mutation
+PASS third-party and peer viewers never receive the owner private remark
+PASS all person projections use the current viewer remark
+PASS remark updates hint only the owner and duplicate values emit no event
+PASS one-way follows and self remarks are rejected without writing
+PASS SQL bounds and control validation match the Edge contract
+PASS unfollow removes both private remarks and never resurrects them on refollow
+PASS block removes remarks, suppresses people and preserves strict block redaction
+PASS new APIs reject removed and expired sessions and banned peers
+PASS account deletion cascades owner and target remarks and keeps own-only history
+PASS activity read is one owner batch, preserves private chat unread and emits one hint
+PASS new tables and helpers have no direct client grants and public RPC stays service only
+{"passed":13,"failed":0,"cloudCalls":0,"scope":"Real social SQL with isolated minimal Auth/session/community fixtures; no hosted Auth, realtime delivery or concurrency proof."}

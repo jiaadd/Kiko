@@ -1,0 +1,18 @@
+[
+  {
+    "user_id": "65d3aff7-94a4-4504-9532-8305d27263bf",
+    "result": {
+      "status": "accepted",
+      "request_id": "ac6d7421-aadf-465a-ac40-f73b089c8d76",
+      "requested_at": "2026-12-08T06:45:15.178207+00:00"
+    }
+  },
+  {
+    "user_id": "91cb96d6-6d13-42c3-8524-97c55a32ab6e",
+    "result": {
+      "status": "accepted",
+      "request_id": "a3ed03ad-e033-4434-bc28-b4bc1589f929",
+      "requested_at": "2026-12-08T06:45:15.869991+00:00"
+    }
+  }
+]

@@ -1,0 +1,14 @@
+running 5 tests from ./supabase/functions/social/index.test.js
+rejects membership, storage and attestation fields supplied by clients ... ok (2ms)
+enforces bounded cursors, required booleans, profile controls and text ... ok (1ms)
+rejects non-JPEG and oversized media before networking ... ok (1ms)
+invalid key and session disclose no upstream diagnostics or storage request ... ok (31ms)
+cover uses strict public fields, fixed cover path and private signing bucket ... ok (3ms)
+running 4 tests from ./supabase/functions/social/feedback_test.js
+accepts own friends paging and bounded private remarks including clear ... ok (1ms)
+remark RPC identity is verified and peer name stays a separate field ... ok (31ms)
+profile photo galleries sign each ordered image without disclosing private paths ... ok (1ms)
+unavailable profile photo tombstones sign no media ... ok (1ms)
+
+ok | 9 passed | 0 failed (149ms)
+

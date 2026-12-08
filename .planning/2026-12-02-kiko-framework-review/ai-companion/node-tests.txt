@@ -1,0 +1,43 @@
+✔ anonymous request cannot access bootstrap or trigger model work (54.484059ms)
+✔ authenticated user binds SQL to server identity, not client data (7.096706ms)
+✔ auth failures and unknown fields never reach paid RPC (2.193356ms)
+✔ provider failure is fenced and server release determines wallet result (3.500607ms)
+✔ completed retry does not call the provider again (2.303537ms)
+✔ opaque service key stays in apikey and signed paths keep storage prefix (2.410074ms)
+✔ signed upload URL is usable and internal paths are not leaked (1.854365ms)
+✔ each audio playback request obtains a fresh link after owner-bound RPC (4.34281ms)
+✔ bootstrap rejects extra fields, including another user identity (2.442154ms)
+✔ age and sharing are explicit versioned choices (0.317805ms)
+✔ personality bounds and exact keys cannot inject a system prompt (0.376986ms)
+✔ empty, oversized and malformed submissions are rejected before any charge (0.930669ms)
+✔ voice path and duration must be paired and bounded (0.693769ms)
+✔ a purchase targets exactly one photo or one quote (0.478503ms)
+✔ photo matching uses actual tags and does not invent an exact match (0.440736ms)
+✔ provider reply strips code fences and bounds optional memories (1.379747ms)
+✔ plain completed reply remains usable without optional memory extraction (0.520995ms)
+✔ context keeps client statements as data and limits historical pairs (0.834107ms)
+✔ free text gallery preferences match existing titles and tags only (0.287046ms)
+✔ history paging and fresh owned audio links are explicit bounded actions (0.272093ms)
+✔ only the configured text provider receives authorized context, never audio (43.433456ms)
+✔ truncation, tool output, refusal, malformed JSON and empty replies fail without a billable result (2.608908ms)
+✔ provider HTTP failure and missing secret cannot return a chargeable reply (0.615183ms)
+✔ anonymous support GET serves help without reflecting request credentials or query data (39.881007ms)
+✔ support HEAD has the same public headers as GET and an empty body (0.579337ms)
+✔ support accepts only its canonical or local function path and a single trailing slash (1.467066ms)
+✔ version 2.0 companion legal responses keep their published UTF8 bytes and complete headers (2.208813ms)
+✔ anonymous privacy returns the current English companion policy with all 10 sections (1.755583ms)
+✔ terms returns its own body and public crosslink (0.626763ms)
+✔ GET and HEAD disable caching and MIME guessing (0.762997ms)
+✔ write methods cannot modify public documents (3.249608ms)
+✔ unknown document paths fail closed with 404 (2.588414ms)
+✔ query strings and a single trailing slash preserve the selected document (1.241755ms)
+✔ public protocol body remains within native UTF8 response limit (0.228452ms)
+✔ configuration uses this project and the public function is explicitly anonymous (1.323742ms)
+ℹ tests 35
+ℹ suites 0
+ℹ pass 35
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 203.048378

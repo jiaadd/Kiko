@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Maya Chen",
+    "tool": "built-in image_gen.imagegen",
+    "fictional_person": true,
+    "prompt": "Use case: photorealistic-natural. Asset type: square travel community profile avatar. Original fictional character portrait, not based on any real person. Subject: a fictional 27-year-old East Asian woman, shoulder-length black hair, warm brown eyes, small natural smile, sage linen shirt, softly blurred tropical coastal path. Candid head-and-shoulders travel photo, face centered and fully visible with comfortable margin for circular app crop, realistic natural skin texture, understated casual clothing, friendly approachable expression, soft daylight, slightly imperfect smartphone photo aesthetic. Full-bleed square photo with photographic background filling all four corners; no circle frame, border, blank white corners, text, watermarks, logos, collage or UI. Each character should look like a distinct adult.",
+    "original": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/content-personas/maya-avatar-original.png",
+    "uploaded": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/content-personas/maya-avatar.jpg"
+  },
+  {
+    "name": "Noah Bennett",
+    "tool": "built-in image_gen.imagegen",
+    "fictional_person": true,
+    "prompt": "Use case: photorealistic-natural. Asset type: square travel community profile avatar. Original fictional character portrait, not based on any real person. Subject: a fictional 32-year-old Black man, short close curls, clean shaven, friendly easy smile, blue hiking fleece, softly blurred alpine trail. Candid head-and-shoulders travel photo, face centered and fully visible with comfortable margin for circular app crop, realistic natural skin texture, understated casual clothing, friendly approachable expression, soft daylight, slightly imperfect smartphone photo aesthetic. Full-bleed square photo with photographic background filling all four corners; no circle frame, border, blank white corners, text, watermarks, logos, collage or UI. Each character should look like a distinct adult.",
+    "original": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/content-personas/noah-avatar-original.png",
+    "uploaded": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/content-personas/noah-avatar.jpg"
+  },
+  {
+    "name": "Freya Lund",
+    "tool": "built-in image_gen.imagegen",
+    "fictional_person": true,
+    "prompt": "Use case: photorealistic-natural. Asset type: square travel community profile avatar. Original fictional character portrait, not based on any real person. Subject: a fictional 30-year-old Scandinavian woman, short naturally copper hair, freckles, green eyes, rust outdoor jacket, softly blurred Nordic coastline. Candid head-and-shoulders travel photo, face centered and fully visible with comfortable margin for circular app crop, realistic natural skin texture, understated casual clothing, friendly approachable expression, soft daylight, slightly imperfect smartphone photo aesthetic. Full-bleed square photo with photographic background filling all four corners; no circle frame, border, blank white corners, text, watermarks, logos, collage or UI. Each character should look like a distinct adult.",
+    "original": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/content-personas/freya-avatar-original.png",
+    "uploaded": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/content-personas/freya-avatar.jpg"
+  },
+  {
+    "name": "Camille Laurent",
+    "tool": "built-in image_gen.imagegen",
+    "fictional_person": true,
+    "prompt": "Use case: photorealistic-natural. Asset type: square travel community profile avatar. Original fictional character portrait, not based on any real person. Subject: a fictional 29-year-old mixed North African and European woman, brown wavy shoulder length hair, warm medium skin, cream knit top, understated silver earrings, blurred European cafe street. Candid head-and-shoulders travel photo, face centered and fully visible with comfortable margin for circular app crop, realistic natural skin texture, understated casual clothing, friendly approachable expression, soft daylight, slightly imperfect smartphone photo aesthetic. Full-bleed square photo with photographic background filling all four corners; no circle frame, border, blank white corners, text, watermarks, logos, collage or UI. Each character should look like a distinct adult.",
+    "original": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/content-personas/camille-avatar-original.png",
+    "uploaded": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/content-personas/camille-avatar.jpg"
+  },
+  {
+    "name": "Sofia Marin",
+    "tool": "built-in image_gen.imagegen",
+    "fictional_person": true,
+    "prompt": "Use case: photorealistic-natural. Asset type: square travel community profile avatar. Original fictional character portrait, not based on any real person. Subject: a fictional 28-year-old Mediterranean woman, olive skin, dark hair in loose low bun, soft smile, white cotton shirt, softly blurred blue and white seaside village. Candid head-and-shoulders travel photo, face centered and fully visible with comfortable margin for circular app crop, realistic natural skin texture, understated casual clothing, friendly approachable expression, soft daylight, slightly imperfect smartphone photo aesthetic. Full-bleed square photo with photographic background filling all four corners; no circle frame, border, blank white corners, text, watermarks, logos, collage or UI. Each character should look like a distinct adult.",
+    "original": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/content-personas/sofia-avatar-original.png",
+    "uploaded": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/content-personas/sofia-avatar.jpg"
+  },
+  {
+    "name": "Luca Moretti",
+    "tool": "built-in image_gen.imagegen",
+    "fictional_person": true,
+    "prompt": "Use case: photorealistic-natural. Asset type: square travel community profile avatar. Original fictional character portrait, not based on any real person. Subject: a fictional 34-year-old Southern European man, wavy medium brown hair, light stubble, tan casual overshirt, relaxed expression, softly blurred canal-side street. Candid head-and-shoulders travel photo, face centered and fully visible with comfortable margin for circular app crop, realistic natural skin texture, understated casual clothing, friendly approachable expression, soft daylight, slightly imperfect smartphone photo aesthetic. Full-bleed square photo with photographic background filling all four corners; no circle frame, border, blank white corners, text, watermarks, logos, collage or UI. Each character should look like a distinct adult.",
+    "original": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/content-personas/luca-avatar-original.png",
+    "uploaded": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/content-personas/luca-avatar.jpg"
+  },
+  {
+    "name": "Ines Costa",
+    "tool": "built-in image_gen.imagegen",
+    "fictional_person": true,
+    "prompt": "Use case: photorealistic-natural. Asset type: square travel community profile avatar. Original fictional character portrait, not based on any real person. Subject: a fictional 31-year-old Portuguese woman with warm brown skin, shoulder length curly dark brown hair, natural smile, terracotta blouse, softly blurred tiled sunny hillside street. Candid head-and-shoulders travel photo, face centered and fully visible with comfortable margin for circular app crop, realistic natural skin texture, understated casual clothing, friendly approachable expression, soft daylight, slightly imperfect smartphone photo aesthetic. Full-bleed square photo with photographic background filling all four corners; no circle frame, border, blank white corners, text, watermarks, logos, collage or UI. Each character should look like a distinct adult.",
+    "original": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/content-personas/ines-avatar-original.png",
+    "uploaded": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/content-personas/ines-avatar.jpg"
+  },
+  {
+    "name": "Oliver Reed",
+    "tool": "built-in image_gen.imagegen",
+    "fictional_person": true,
+    "prompt": "Use case: photorealistic-natural. Asset type: square travel community profile avatar. Original fictional character portrait, not based on any real person. Subject: a fictional 35-year-old South Asian British man, short black hair, neatly trimmed beard, thin round glasses, navy rain jacket, softly blurred London brick street with soft overcast light. Candid head-and-shoulders travel photo, face centered and fully visible with comfortable margin for circular app crop, realistic natural skin texture, understated casual clothing, friendly approachable expression, soft daylight, slightly imperfect smartphone photo aesthetic. Full-bleed square photo with photographic background filling all four corners; no circle frame, border, blank white corners, text, watermarks, logos, collage or UI. Each character should look like a distinct adult.",
+    "original": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/content-personas/oliver-avatar-original.png",
+    "uploaded": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/content-personas/oliver-avatar.jpg"
+  },
+  {
+    "name": "Ella Berg",
+    "tool": "built-in image_gen.imagegen",
+    "fictional_person": true,
+    "prompt": "Use case: photorealistic-natural. Asset type: square travel community profile avatar. Original fictional character portrait, not based on any real person. Subject: a fictional 26-year-old Nordic woman, straight dark blonde hair tucked behind ears, light freckles, warm smile, forest green outdoor sweater, softly blurred fjord hillside. Candid head-and-shoulders travel photo, face centered and fully visible with comfortable margin for circular app crop, realistic natural skin texture, understated casual clothing, friendly approachable expression, soft daylight, slightly imperfect smartphone photo aesthetic. Full-bleed square photo with photographic background filling all four corners; no circle frame, border, blank white corners, text, watermarks, logos, collage or UI. Each character should look like a distinct adult.",
+    "original": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/content-personas/ella-avatar-original.png",
+    "uploaded": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/content-personas/ella-avatar.jpg"
+  },
+  {
+    "name": "Mateo Ruiz",
+    "tool": "built-in image_gen.imagegen",
+    "fictional_person": true,
+    "prompt": "Use case: photorealistic-natural. Asset type: square travel community profile avatar. Original fictional character portrait, not based on any real person. Subject: a fictional 30-year-old Latino man, medium warm skin, short dark curls, clean shaven, relaxed friendly smile, ochre linen shirt, softly blurred Mediterranean street with trees. Candid head-and-shoulders travel photo, face centered and fully visible with comfortable margin for circular app crop, realistic natural skin texture, understated casual clothing, friendly approachable expression, soft daylight, slightly imperfect smartphone photo aesthetic. Full-bleed square photo with photographic background filling all four corners; no circle frame, border, blank white corners, text, watermarks, logos, collage or UI. Each character should look like a distinct adult.",
+    "original": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/content-personas/mateo-avatar-original.png",
+    "uploaded": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/content-personas/mateo-avatar.jpg"
+  }
+]

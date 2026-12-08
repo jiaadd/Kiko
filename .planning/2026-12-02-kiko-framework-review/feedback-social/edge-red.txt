@@ -1,0 +1,39 @@
+running 4 tests from ./supabase/functions/social/feedback_test.js
+accepts own friends paging and bounded private remarks including clear ... FAILED (2ms)
+remark RPC identity is verified and peer name stays a separate field ... FAILED (30ms)
+profile photo galleries sign each ordered image without disclosing private paths ... FAILED (3ms)
+unavailable profile photo tombstones sign no media ... ok (1ms)
+
+ ERRORS 
+
+accepts own friends paging and bounded private remarks including clear => ./supabase/functions/social/feedback_test.js:7:6
+error: Error: Unknown social action.
+const fail=(status,code,message)=>{throw new ApiError(status,code,message);};
+                                         ^
+    at fail (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/social/index.js:104:42)
+    at validateBody (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/social/index.js:109:14)
+    at file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/social/feedback_test.js:8:9
+
+remark RPC identity is verified and peer name stays a separate field => ./supabase/functions/social/feedback_test.js:28:6
+error: Error: Remark action unavailable
+const assert=(value,message)=>{if(!value)throw new Error(message);};
+                                               ^
+    at assert (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/social/feedback_test.js:5:48)
+    at file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/social/feedback_test.js:31:2
+
+profile photo galleries sign each ordered image without disclosing private paths => ./supabase/functions/social/feedback_test.js:36:6
+error: Error: Gallery URLs lost or reordered
+const assert=(value,message)=>{if(!value)throw new Error(message);};
+                                               ^
+    at assert (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/social/feedback_test.js:5:48)
+    at file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/social/feedback_test.js:41:2
+
+ FAILURES 
+
+accepts own friends paging and bounded private remarks including clear => ./supabase/functions/social/feedback_test.js:7:6
+remark RPC identity is verified and peer name stays a separate field => ./supabase/functions/social/feedback_test.js:28:6
+profile photo galleries sign each ordered image without disclosing private paths => ./supabase/functions/social/feedback_test.js:36:6
+
+FAILED | 1 passed | 3 failed (45ms)
+
+error: Test failed

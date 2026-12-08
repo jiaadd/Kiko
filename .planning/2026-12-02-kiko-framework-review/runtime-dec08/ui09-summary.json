@@ -1,0 +1,45 @@
+{
+  "devicesAndConfigurations": [
+    {
+      "device": {
+        "architecture": "x86_64",
+        "deviceId": "3419437A-FE5C-44A4-8204-CA2D2C6D87DC",
+        "deviceName": "Kiko Acceptance 1208",
+        "modelName": "iPhone 17 Pro",
+        "osBuildNumber": "23A8464",
+        "osVersion": "26.0.1",
+        "platform": "iOS Simulator"
+      },
+      "expectedFailures": 0,
+      "failedTests": 1,
+      "passedTests": 0,
+      "skippedTests": 0,
+      "testPlanConfiguration": {
+        "configurationId": "1",
+        "configurationName": "Test Scheme Action"
+      }
+    }
+  ],
+  "environmentDescription": "KikoLiveAcceptance \u00b7 Built with macOS 15.8.1",
+  "expectedFailures": 0,
+  "failedTests": 1,
+  "finishTime": 1796703487.66,
+  "passedTests": 0,
+  "result": "Failed",
+  "skippedTests": 0,
+  "startTime": 1796703374.553,
+  "statistics": [],
+  "testFailures": [
+    {
+      "failureText": "Failed to get matching snapshot: No matches found for Elements matching predicate '\"Select 400 Coins\" IN identifiers' from input {(\n    Button, identifier: 'wallet.continue', label: 'Continue',\n    Button, label: 'Back',\n    Button, label: 'History',\n    Button, label: 'Refresh packages and retry pending confirmation',\n    Button, identifier: 'wallet.package.pbpzlrnnkragkmfg', label: 'Select 100 Coins', value: Selected, US$0.99, Selected,\n    Button, identifier: 'wallet.package.emqmswdiwbjbocjp', label: 'Select 220 Coins', value: US$1.99,\n    Button, identifier: 'wallet.package.ddpfjppcryvuodbh', label: 'Select 600 Coins', value: US$4.99,\n    Button, identifier: 'wallet.package.krgmnrtzjuqnmbgl', label: 'Select 1300 Coins', value: US$9.99,\n    Button, identifier: 'wallet.package.com.kiko.app.diamonds.1499', label: 'Select 2100 Coins', value: US$14.99,\n    Button, identifier: 'wallet.package.phllaidngjzvqgtk', label: 'Select 3000 Coins', value: US$19.99,\n    Button, identifier: 'wallet.package.gsofsesdhpprvomo', label: 'Select 8000 Coins', value: US$49.99,\n    Button, identifier: 'wallet.package.pbfdatssjvzbjusw', label: 'Select 18000 Coins', value: US$99.99\n)}",
+      "targetName": "KikoLiveUITests",
+      "testIdentifier": 1,
+      "testIdentifierString": "KikoLiveAcceptanceUITests/test05NativePhotoSavedWalletAndDeletion()",
+      "testIdentifierURL": "test://com.apple.xcode/Kiko/KikoLiveUITests/KikoLiveAcceptanceUITests/test05NativePhotoSavedWalletAndDeletion",
+      "testName": "test05NativePhotoSavedWalletAndDeletion()"
+    }
+  ],
+  "title": "Test - KikoLiveAcceptance",
+  "topInsights": [],
+  "totalTestCount": 1
+}

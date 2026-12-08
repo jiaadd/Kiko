@@ -1,0 +1,35 @@
+{
+  "checks": [
+    "new_email_0_routes_to_register",
+    "new_email_1_routes_to_register",
+    "mutual_follow_is_friend",
+    "friend_visible_to_both_owners",
+    "private_remark_saved",
+    "remark_not_leaked_to_peer",
+    "bidirectional_private_messages_read_back",
+    "actual_photo_upload_submission",
+    "photo_submission_reserves_99",
+    "photo_submit_retry_idempotent",
+    "member_report_visible_in_my_reports",
+    "member_report_detail_read_back",
+    "blocked_peer_persists_in_blacklist",
+    "blocked_peer_removed_from_friends",
+    "blocked_peer_cannot_send_messages",
+    "unblocked_post_visible_in_climbing_feed",
+    "saved_photo_post_persists",
+    "actual_video_upload_submission",
+    "video_submission_reserves_99",
+    "video_submit_retry_idempotent",
+    "rejected_video_releases_99"
+  ],
+  "wallet_after_rejection": {
+    "next_day": 1,
+    "reserved": 0,
+    "available": 201,
+    "next_reward": 10,
+    "refund_debt": 0,
+    "server_time": "2026-12-07T10:37:26.417511+00:00",
+    "claimed_today": false,
+    "next_reset_at": "2026-12-08T00:00:00+00:00"
+  }
+}

@@ -1,0 +1,1131 @@
+{
+  "graph": {
+    "Kiko/UI/ScreenControls.swift": [],
+    "Kiko/UI/LegalDocumentViewController.swift": [
+      "Kiko/Features/Climbing/ClimbUI.swift",
+      "Kiko/UI/ScreenControls.swift",
+      "Kiko/UI/Theme.swift"
+    ],
+    "Kiko/UI/Theme.swift": [
+      "Kiko/Core/AccountModels.swift",
+      "Kiko/Features/Climbing/ClimbUI.swift"
+    ],
+    "Kiko/UI/PrototypeTabIcon.swift": [
+      "Kiko/Features/Climbing/ClimbUI.swift"
+    ],
+    "Kiko/UI/PrototypeUI.swift": [
+      "Kiko/Features/Climbing/ClimbUI.swift"
+    ],
+    "Kiko/Core/AccountModels.swift": [],
+    "Kiko/Core/AppConfiguration.swift": [
+      "Kiko/Core/AccountModels.swift"
+    ],
+    "Kiko/Core/CredentialStore.swift": [
+      "Kiko/Core/AccountModels.swift"
+    ],
+    "Kiko/Core/APITransport.swift": [
+      "Kiko/Core/AccountModels.swift",
+      "Kiko/Core/AppConfiguration.swift"
+    ],
+    "Kiko/Core/AccountAPI.swift": [
+      "Kiko/Core/APITransport.swift",
+      "Kiko/Core/AccountModels.swift",
+      "Kiko/Core/AppConfiguration.swift",
+      "Kiko/Features/AccountDeletion/AccountDeletionModels.swift"
+    ],
+    "Kiko/Core/AccountStore.swift": [
+      "Kiko/Core/AccountAPI.swift",
+      "Kiko/Core/AccountModels.swift",
+      "Kiko/Core/CredentialStore.swift",
+      "Kiko/Features/AccountDeletion/AccountDeletionModels.swift"
+    ],
+    "Kiko/App/AppCoordinator.swift": [
+      "Kiko/Core/AccountModels.swift",
+      "Kiko/Core/AccountStore.swift",
+      "Kiko/Core/AppConfiguration.swift",
+      "Kiko/Features/Account/AccountStatusViewController.swift",
+      "Kiko/Features/Account/LoginViewController.swift",
+      "Kiko/Features/Account/RecoveryViewControllers.swift",
+      "Kiko/Features/AccountDeletion/AccountDeletionModels.swift",
+      "Kiko/Features/Climbing/ClimbWelcome.swift",
+      "Kiko/Features/Community/CommunityTabBarController.swift",
+      "Kiko/Features/Push/PushNavigation.swift",
+      "Kiko/Features/Push/PushRuntime.swift",
+      "Kiko/Features/Push/PushService.swift",
+      "Kiko/Features/Wallet/WalletPayments.swift",
+      "Kiko/Features/Wallet/WalletService.swift",
+      "Kiko/UI/LegalDocumentViewController.swift",
+      "Kiko/UI/Theme.swift"
+    ],
+    "Kiko/App/AppDelegate.swift": [
+      "Kiko/App/SceneDelegate.swift",
+      "Kiko/Features/Push/PushRuntime.swift",
+      "Kiko/Features/Wallet/WalletPayments.swift"
+    ],
+    "Kiko/App/SceneDelegate.swift": [
+      "Kiko/App/AppCoordinator.swift",
+      "Kiko/Core/AccountAPI.swift",
+      "Kiko/Core/AccountStore.swift",
+      "Kiko/Core/AppConfiguration.swift",
+      "Kiko/Core/CredentialStore.swift",
+      "Kiko/Features/Account/AccountStatusViewController.swift",
+      "Kiko/Features/Community/MediaPreparation.swift",
+      "Kiko/Features/Push/PushRuntime.swift"
+    ],
+    "Kiko/Features/AccountDeletion/AccountDeletionModels.swift": [
+      "Kiko/Core/AccountModels.swift"
+    ],
+    "Kiko/Features/AccountDeletion/AccountDeletionService.swift": [
+      "Kiko/Core/APITransport.swift",
+      "Kiko/Core/AccountModels.swift",
+      "Kiko/Core/AccountStore.swift",
+      "Kiko/Core/AppConfiguration.swift",
+      "Kiko/Features/AccountDeletion/AccountDeletionModels.swift"
+    ],
+    "Kiko/Features/AccountDeletion/AccountDeletionViewController.swift": [
+      "Kiko/Core/AccountModels.swift",
+      "Kiko/Features/Account/AccountCanvasViewController.swift",
+      "Kiko/Features/AccountDeletion/AccountDeletionModels.swift",
+      "Kiko/Features/AccountDeletion/AccountDeletionService.swift",
+      "Kiko/Features/Climbing/ClimbUI.swift",
+      "Kiko/Features/Community/CommunityUI.swift",
+      "Kiko/UI/ScreenControls.swift",
+      "Kiko/UI/Theme.swift"
+    ],
+    "Kiko/Features/Social/ChatViewController.swift": [
+      "Kiko/Core/AccountModels.swift",
+      "Kiko/Features/Climbing/ClimbUI.swift",
+      "Kiko/Features/Community/CommunityModels.swift",
+      "Kiko/Features/Community/CommunityUI.swift",
+      "Kiko/Features/Social/CallViewController.swift",
+      "Kiko/Features/Social/SocialModels.swift",
+      "Kiko/Features/Social/SocialService.swift",
+      "Kiko/Features/Social/SocialUI.swift",
+      "Kiko/UI/PrototypeUI.swift",
+      "Kiko/UI/Theme.swift"
+    ],
+    "Kiko/Features/Social/SocialModels.swift": [
+      "Kiko/Core/AccountModels.swift",
+      "Kiko/Features/Community/CommunityModels.swift"
+    ],
+    "Kiko/Features/Social/SocialNotificationsViewController.swift": [
+      "Kiko/Features/Climbing/ClimbUI.swift",
+      "Kiko/Features/Community/CommunityModels.swift",
+      "Kiko/Features/Social/SocialModels.swift",
+      "Kiko/Features/Social/SocialService.swift",
+      "Kiko/Features/Social/SocialUI.swift",
+      "Kiko/UI/PrototypeUI.swift"
+    ],
+    "Kiko/Features/Social/SocialPeopleViewController.swift": [
+      "Kiko/Core/AccountModels.swift",
+      "Kiko/Features/Community/CommunityModels.swift",
+      "Kiko/Features/Social/SocialModels.swift",
+      "Kiko/Features/Social/SocialService.swift",
+      "Kiko/Features/Social/SocialUI.swift"
+    ],
+    "Kiko/Features/Social/CallViewController.swift": [
+      "Kiko/Features/Community/CommunityUI.swift",
+      "Kiko/Features/Social/ConversationsViewController.swift",
+      "Kiko/Features/Social/SocialModels.swift",
+      "Kiko/UI/PrototypeUI.swift"
+    ],
+    "Kiko/Features/Social/SocialUI.swift": [
+      "Kiko/Features/Climbing/ClimbUI.swift",
+      "Kiko/Features/Community/CommunityUI.swift",
+      "Kiko/Features/Social/ChatViewController.swift",
+      "Kiko/Features/Social/SocialModels.swift",
+      "Kiko/Features/Social/SocialService.swift",
+      "Kiko/Features/Support/MyReportsViewController.swift",
+      "Kiko/UI/PrototypeUI.swift",
+      "Kiko/UI/Theme.swift"
+    ],
+    "Kiko/Features/Social/SocialRealtime.swift": [
+      "Kiko/Core/AccountModels.swift",
+      "Kiko/Core/AccountStore.swift",
+      "Kiko/Core/AppConfiguration.swift"
+    ],
+    "Kiko/Features/Social/SocialService.swift": [
+      "Kiko/Core/APITransport.swift",
+      "Kiko/Core/AccountModels.swift",
+      "Kiko/Core/AccountStore.swift",
+      "Kiko/Core/AppConfiguration.swift",
+      "Kiko/Features/Community/CommunityModels.swift",
+      "Kiko/Features/Social/SocialModels.swift",
+      "Kiko/Features/Support/SupportService.swift"
+    ],
+    "Kiko/Features/Social/ConversationsViewController.swift": [
+      "Kiko/Features/Climbing/ClimbUI.swift",
+      "Kiko/Features/Community/CommunityModels.swift",
+      "Kiko/Features/Community/CommunityUI.swift",
+      "Kiko/Features/Social/SocialModels.swift",
+      "Kiko/Features/Social/SocialUI.swift",
+      "Kiko/UI/PrototypeUI.swift"
+    ],
+    "Kiko/Features/Push/PushNavigation.swift": [
+      "Kiko/Core/AccountModels.swift",
+      "Kiko/Features/Community/SocialRouter.swift",
+      "Kiko/Features/Push/PushModels.swift",
+      "Kiko/Features/Social/SocialModels.swift"
+    ],
+    "Kiko/Features/Push/PushService.swift": [
+      "Kiko/Core/APITransport.swift",
+      "Kiko/Core/AccountModels.swift",
+      "Kiko/Core/AccountStore.swift",
+      "Kiko/Core/AppConfiguration.swift",
+      "Kiko/Features/Push/PushModels.swift"
+    ],
+    "Kiko/Features/Push/PushModels.swift": [
+      "Kiko/Core/AccountModels.swift"
+    ],
+    "Kiko/Features/Push/PushRuntime.swift": [
+      "Kiko/Features/Push/PushModels.swift",
+      "Kiko/Features/Push/PushRegistration.swift"
+    ],
+    "Kiko/Features/Push/PushRegistration.swift": [
+      "Kiko/Core/AccountModels.swift",
+      "Kiko/Features/Push/PushModels.swift"
+    ],
+    "Kiko/Features/Support/ReportDetailViewController.swift": [
+      "Kiko/Features/Support/SupportModels.swift",
+      "Kiko/Features/Support/SupportService.swift",
+      "Kiko/Features/Support/SupportUI.swift",
+      "Kiko/UI/Theme.swift"
+    ],
+    "Kiko/Features/Support/MyReportsViewController.swift": [
+      "Kiko/Features/Support/ReportDetailViewController.swift",
+      "Kiko/Features/Support/SupportReportsState.swift",
+      "Kiko/Features/Support/SupportService.swift",
+      "Kiko/Features/Support/SupportUI.swift",
+      "Kiko/UI/Theme.swift"
+    ],
+    "Kiko/Features/Support/SupportService.swift": [
+      "Kiko/Core/APITransport.swift",
+      "Kiko/Core/AccountModels.swift",
+      "Kiko/Core/AccountStore.swift",
+      "Kiko/Core/AppConfiguration.swift",
+      "Kiko/Features/Support/SupportModels.swift"
+    ],
+    "Kiko/Features/Support/SupportReportsState.swift": [
+      "Kiko/Core/AccountModels.swift",
+      "Kiko/Features/Support/SupportModels.swift",
+      "Kiko/Features/Support/SupportService.swift"
+    ],
+    "Kiko/Features/Support/HelpSupportViewController.swift": [
+      "Kiko/Features/Support/MyReportsViewController.swift",
+      "Kiko/Features/Support/SupportModels.swift",
+      "Kiko/Features/Support/SupportUI.swift",
+      "Kiko/UI/Theme.swift"
+    ],
+    "Kiko/Features/Support/SupportUI.swift": [
+      "Kiko/Features/Climbing/ClimbUI.swift",
+      "Kiko/Features/Community/CommunityUI.swift",
+      "Kiko/Features/Support/SupportService.swift",
+      "Kiko/UI/PrototypeUI.swift",
+      "Kiko/UI/Theme.swift"
+    ],
+    "Kiko/Features/Support/SupportModels.swift": [],
+    "Kiko/Features/Climbing/ClimbProfile.swift": [
+      "Kiko/Core/AccountModels.swift",
+      "Kiko/Features/Account/AccountCanvasViewController.swift",
+      "Kiko/Features/Climbing/ClimbService.swift",
+      "Kiko/Features/Climbing/ClimbUI.swift",
+      "Kiko/Features/Community/CommunityModels.swift",
+      "Kiko/Features/Community/CommunityUI.swift",
+      "Kiko/Features/Social/SocialModels.swift",
+      "Kiko/Features/Social/SocialService.swift",
+      "Kiko/Features/Social/SocialUI.swift",
+      "Kiko/UI/Theme.swift"
+    ],
+    "Kiko/Features/Climbing/ClimbGuides.swift": [
+      "Kiko/Features/Climbing/ClimbService.swift",
+      "Kiko/Features/Climbing/ClimbUI.swift",
+      "Kiko/Features/Community/CommunityUI.swift"
+    ],
+    "Kiko/Features/Climbing/ClimbWelcome.swift": [
+      "Kiko/Features/Climbing/ClimbUI.swift"
+    ],
+    "Kiko/Features/Climbing/ClimbService.swift": [
+      "Kiko/Features/Community/CommunityModels.swift",
+      "Kiko/Features/Community/CommunityService.swift"
+    ],
+    "Kiko/Features/Climbing/ClimbUI.swift": [
+      "Kiko/Features/Community/CommunityUI.swift"
+    ],
+    "Kiko/Features/Climbing/ClimbPostDetail.swift": [
+      "Kiko/Features/Climbing/ClimbFeed.swift",
+      "Kiko/Features/Climbing/ClimbUI.swift",
+      "Kiko/Features/Community/CommunityModels.swift",
+      "Kiko/Features/Community/CommunityService.swift",
+      "Kiko/Features/Community/CommunityUI.swift",
+      "Kiko/Features/Community/PhotoGalleryView.swift",
+      "Kiko/Features/Community/VideoCommentsViewController.swift"
+    ],
+    "Kiko/Features/Climbing/ClimbFeed.swift": [
+      "Kiko/Features/Climbing/ClimbService.swift",
+      "Kiko/Features/Climbing/ClimbUI.swift",
+      "Kiko/Features/Community/CommunityModels.swift",
+      "Kiko/Features/Community/CommunityService.swift",
+      "Kiko/Features/Community/CommunityUI.swift",
+      "Kiko/Features/Community/VideoCommentsViewController.swift"
+    ],
+    "Kiko/Features/Wallet/WalletViewController.swift": [
+      "Kiko/Features/Climbing/ClimbUI.swift",
+      "Kiko/Features/Community/CommunityUI.swift",
+      "Kiko/Features/Wallet/WalletHistoryViewController.swift",
+      "Kiko/Features/Wallet/WalletPayments.swift",
+      "Kiko/Features/Wallet/WalletService.swift",
+      "Kiko/Features/Wallet/WalletUI.swift"
+    ],
+    "Kiko/Features/Wallet/WalletHistoryViewController.swift": [
+      "Kiko/Features/Community/CommunityUI.swift",
+      "Kiko/Features/Wallet/WalletService.swift",
+      "Kiko/UI/ScreenControls.swift",
+      "Kiko/UI/Theme.swift"
+    ],
+    "Kiko/Features/Wallet/WalletService.swift": [
+      "Kiko/Core/APITransport.swift",
+      "Kiko/Core/AccountStore.swift",
+      "Kiko/Core/AppConfiguration.swift",
+      "Kiko/Features/Community/CommunityModels.swift"
+    ],
+    "Kiko/Features/Wallet/WalletUI.swift": [
+      "Kiko/Features/Climbing/ClimbUI.swift"
+    ],
+    "Kiko/Features/Wallet/WalletPayments.swift": [
+      "Kiko/Core/AccountModels.swift",
+      "Kiko/Features/Wallet/WalletService.swift"
+    ],
+    "Kiko/Features/Account/AccountStatusViewController.swift": [
+      "Kiko/Features/Account/AccountCanvasViewController.swift"
+    ],
+    "Kiko/Features/Account/RecoveryViewControllers.swift": [
+      "Kiko/Core/AccountStore.swift",
+      "Kiko/Features/Account/AccountCanvasViewController.swift",
+      "Kiko/UI/Theme.swift"
+    ],
+    "Kiko/Features/Account/LoginViewController.swift": [
+      "Kiko/Core/AccountModels.swift",
+      "Kiko/Core/AccountStore.swift",
+      "Kiko/Features/Account/AccountCanvasViewController.swift",
+      "Kiko/Features/Climbing/ClimbUI.swift",
+      "Kiko/UI/Theme.swift"
+    ],
+    "Kiko/Features/Account/AccountCanvasViewController.swift": [
+      "Kiko/Features/Climbing/ClimbUI.swift",
+      "Kiko/UI/PrototypeUI.swift",
+      "Kiko/UI/Theme.swift"
+    ],
+    "Kiko/Features/Community/CommunityUI.swift": [
+      "Kiko/Core/AccountModels.swift",
+      "Kiko/UI/PrototypeUI.swift"
+    ],
+    "Kiko/Features/Community/SocialRouter.swift": [
+      "Kiko/Core/AccountStore.swift",
+      "Kiko/Features/Climbing/ClimbPostDetail.swift",
+      "Kiko/Features/Climbing/ClimbProfile.swift",
+      "Kiko/Features/Climbing/ClimbService.swift",
+      "Kiko/Features/Climbing/ClimbUI.swift",
+      "Kiko/Features/Community/CommunityService.swift",
+      "Kiko/Features/Social/CallViewController.swift",
+      "Kiko/Features/Social/ChatViewController.swift",
+      "Kiko/Features/Social/SocialModels.swift",
+      "Kiko/Features/Social/SocialNotificationsViewController.swift",
+      "Kiko/Features/Social/SocialPeopleViewController.swift",
+      "Kiko/Features/Social/SocialService.swift"
+    ],
+    "Kiko/Features/Community/VideoCommentsViewController.swift": [
+      "Kiko/Core/AccountModels.swift",
+      "Kiko/Features/Climbing/ClimbUI.swift",
+      "Kiko/Features/Community/CommunityModels.swift",
+      "Kiko/Features/Community/CommunityService.swift",
+      "Kiko/Features/Community/CommunityUI.swift",
+      "Kiko/Features/Support/MyReportsViewController.swift",
+      "Kiko/Features/Support/SupportService.swift",
+      "Kiko/UI/PrototypeUI.swift",
+      "Kiko/UI/Theme.swift"
+    ],
+    "Kiko/Features/Community/CommunityModels.swift": [
+      "Kiko/Core/AccountModels.swift"
+    ],
+    "Kiko/Features/Community/MediaPreparation.swift": [
+      "Kiko/Core/APITransport.swift",
+      "Kiko/Core/AccountModels.swift",
+      "Kiko/Features/Community/CommunityModels.swift"
+    ],
+    "Kiko/Features/Community/CommunityTabBarController.swift": [
+      "Kiko/Core/AccountModels.swift",
+      "Kiko/Core/AccountStore.swift",
+      "Kiko/Core/AppConfiguration.swift",
+      "Kiko/Features/AccountDeletion/AccountDeletionModels.swift",
+      "Kiko/Features/AccountDeletion/AccountDeletionService.swift",
+      "Kiko/Features/AccountDeletion/AccountDeletionViewController.swift",
+      "Kiko/Features/Climbing/ClimbFeed.swift",
+      "Kiko/Features/Climbing/ClimbGuides.swift",
+      "Kiko/Features/Climbing/ClimbPostDetail.swift",
+      "Kiko/Features/Climbing/ClimbProfile.swift",
+      "Kiko/Features/Climbing/ClimbService.swift",
+      "Kiko/Features/Climbing/ClimbUI.swift",
+      "Kiko/Features/Community/CommunityModels.swift",
+      "Kiko/Features/Community/CommunityService.swift",
+      "Kiko/Features/Community/CommunityUI.swift",
+      "Kiko/Features/Community/PublishVideoViewController.swift",
+      "Kiko/Features/Community/SettingsViewController.swift",
+      "Kiko/Features/Community/SocialRouter.swift",
+      "Kiko/Features/Community/VideoCommentsViewController.swift",
+      "Kiko/Features/Push/PushModels.swift",
+      "Kiko/Features/Push/PushNavigation.swift",
+      "Kiko/Features/Social/ChatViewController.swift",
+      "Kiko/Features/Social/ConversationsViewController.swift",
+      "Kiko/Features/Social/SocialRealtime.swift",
+      "Kiko/Features/Social/SocialService.swift",
+      "Kiko/Features/Support/HelpSupportViewController.swift",
+      "Kiko/Features/Support/SupportService.swift",
+      "Kiko/Features/Wallet/WalletPayments.swift",
+      "Kiko/Features/Wallet/WalletService.swift",
+      "Kiko/Features/Wallet/WalletViewController.swift",
+      "Kiko/UI/LegalDocumentViewController.swift",
+      "Kiko/UI/PrototypeTabIcon.swift",
+      "Kiko/UI/PrototypeUI.swift"
+    ],
+    "Kiko/Features/Community/PhotoGalleryView.swift": [
+      "Kiko/Features/Community/CommunityUI.swift"
+    ],
+    "Kiko/Features/Community/PublishVideoViewController.swift": [
+      "Kiko/Core/AccountModels.swift",
+      "Kiko/Features/Climbing/ClimbService.swift",
+      "Kiko/Features/Climbing/ClimbUI.swift",
+      "Kiko/Features/Community/CommunityModels.swift",
+      "Kiko/Features/Community/CommunityService.swift",
+      "Kiko/Features/Community/CommunityUI.swift",
+      "Kiko/Features/Community/DestinationPickerViewController.swift",
+      "Kiko/Features/Community/MediaPreparation.swift",
+      "Kiko/Features/Community/PhotoGalleryView.swift",
+      "Kiko/UI/Theme.swift"
+    ],
+    "Kiko/Features/Community/DestinationPickerViewController.swift": [
+      "Kiko/Features/Community/CommunityModels.swift",
+      "Kiko/Features/Community/CommunityService.swift",
+      "Kiko/UI/PrototypeUI.swift",
+      "Kiko/UI/Theme.swift"
+    ],
+    "Kiko/Features/Community/CommunityService.swift": [
+      "Kiko/Core/APITransport.swift",
+      "Kiko/Core/AccountStore.swift",
+      "Kiko/Core/AppConfiguration.swift",
+      "Kiko/Features/Community/CommunityModels.swift",
+      "Kiko/Features/Support/SupportService.swift"
+    ],
+    "Kiko/Features/Community/SettingsViewController.swift": [
+      "Kiko/Features/Climbing/ClimbUI.swift"
+    ]
+  },
+  "declarations": {
+    "ScreenControls": [
+      "Kiko/UI/ScreenControls.swift"
+    ],
+    "LegalDocument": [
+      "Kiko/UI/LegalDocumentViewController.swift"
+    ],
+    "LegalDocumentViewController": [
+      "Kiko/UI/LegalDocumentViewController.swift"
+    ],
+    "KikoTheme": [
+      "Kiko/UI/Theme.swift"
+    ],
+    "TravelBackgroundView": [
+      "Kiko/UI/Theme.swift"
+    ],
+    "FormViewController": [
+      "Kiko/UI/Theme.swift"
+    ],
+    "AccountTextField": [
+      "Kiko/UI/Theme.swift"
+    ],
+    "ClimbTabIcon": [
+      "Kiko/UI/PrototypeTabIcon.swift"
+    ],
+    "PrototypeUI": [
+      "Kiko/UI/PrototypeUI.swift"
+    ],
+    "PrototypeGradientButton": [
+      "Kiko/UI/PrototypeUI.swift"
+    ],
+    "AccountError": [
+      "Kiko/Core/AccountModels.swift"
+    ],
+    "LoginInput": [
+      "Kiko/Core/AccountModels.swift"
+    ],
+    "RegistrationInput": [
+      "Kiko/Core/AccountModels.swift"
+    ],
+    "RegistrationChallenge": [
+      "Kiko/Core/AccountModels.swift"
+    ],
+    "AuthUser": [
+      "Kiko/Core/AccountModels.swift"
+    ],
+    "TokenSession": [
+      "Kiko/Core/AccountModels.swift"
+    ],
+    "SessionCredentials": [
+      "Kiko/Core/AccountModels.swift"
+    ],
+    "LoginOutcome": [
+      "Kiko/Core/AccountModels.swift"
+    ],
+    "LoginEnvelope": [
+      "Kiko/Core/AccountModels.swift"
+    ],
+    "Profile": [
+      "Kiko/Core/AccountModels.swift"
+    ],
+    "RecoveryLink": [
+      "Kiko/Core/AccountModels.swift"
+    ],
+    "AppConfiguration": [
+      "Kiko/Core/AppConfiguration.swift"
+    ],
+    "CredentialStoring": [
+      "Kiko/Core/CredentialStore.swift"
+    ],
+    "KeychainCredentialStore": [
+      "Kiko/Core/CredentialStore.swift"
+    ],
+    "APIErrorPayload": [
+      "Kiko/Core/APITransport.swift"
+    ],
+    "APITransport": [
+      "Kiko/Core/APITransport.swift"
+    ],
+    "AccountServing": [
+      "Kiko/Core/AccountAPI.swift"
+    ],
+    "AccountAPI": [
+      "Kiko/Core/AccountAPI.swift"
+    ],
+    "AccountStore": [
+      "Kiko/Core/AccountStore.swift"
+    ],
+    "RecoveryLifecycle": [
+      "Kiko/App/AppCoordinator.swift"
+    ],
+    "AppCoordinator": [
+      "Kiko/App/AppCoordinator.swift"
+    ],
+    "AppDelegate": [
+      "Kiko/App/AppDelegate.swift"
+    ],
+    "SceneDelegate": [
+      "Kiko/App/SceneDelegate.swift"
+    ],
+    "AccountDeletionReceipt": [
+      "Kiko/Features/AccountDeletion/AccountDeletionModels.swift"
+    ],
+    "AccountDeletionNotice": [
+      "Kiko/Features/AccountDeletion/AccountDeletionModels.swift"
+    ],
+    "AccountDeletionService": [
+      "Kiko/Features/AccountDeletion/AccountDeletionService.swift"
+    ],
+    "AccountDeletionViewController": [
+      "Kiko/Features/AccountDeletion/AccountDeletionViewController.swift"
+    ],
+    "ChatViewController": [
+      "Kiko/Features/Social/ChatViewController.swift"
+    ],
+    "SocialMessageCell": [
+      "Kiko/Features/Social/ChatViewController.swift"
+    ],
+    "SocialImageViewer": [
+      "Kiko/Features/Social/ChatViewController.swift"
+    ],
+    "SocialPerson": [
+      "Kiko/Features/Social/SocialModels.swift"
+    ],
+    "SocialMessage": [
+      "Kiko/Features/Social/SocialModels.swift"
+    ],
+    "SocialConversation": [
+      "Kiko/Features/Social/SocialModels.swift"
+    ],
+    "SocialNotification": [
+      "Kiko/Features/Social/SocialModels.swift"
+    ],
+    "SocialPage": [
+      "Kiko/Features/Social/SocialModels.swift"
+    ],
+    "SocialMessagePage": [
+      "Kiko/Features/Social/SocialModels.swift"
+    ],
+    "SocialProfileEnvelope": [
+      "Kiko/Features/Social/SocialModels.swift"
+    ],
+    "SocialConversationEnvelope": [
+      "Kiko/Features/Social/SocialModels.swift"
+    ],
+    "SocialMessageEnvelope": [
+      "Kiko/Features/Social/SocialModels.swift"
+    ],
+    "SocialUnread": [
+      "Kiko/Features/Social/SocialModels.swift"
+    ],
+    "SocialActivityReadResult": [
+      "Kiko/Features/Social/SocialModels.swift"
+    ],
+    "SocialPeopleSource": [
+      "Kiko/Features/Social/SocialModels.swift"
+    ],
+    "SocialPendingMessage": [
+      "Kiko/Features/Social/SocialModels.swift"
+    ],
+    "SocialOrder": [
+      "Kiko/Features/Social/SocialModels.swift"
+    ],
+    "SocialAccessError": [
+      "Kiko/Features/Social/SocialModels.swift"
+    ],
+    "SocialAuthorization": [
+      "Kiko/Features/Social/SocialModels.swift"
+    ],
+    "SocialReadVisibility": [
+      "Kiko/Features/Social/SocialModels.swift"
+    ],
+    "MessageInboxActivity": [
+      "Kiko/Features/Social/SocialModels.swift"
+    ],
+    "SocialNotificationsViewController": [
+      "Kiko/Features/Social/SocialNotificationsViewController.swift"
+    ],
+    "PrototypeNotificationCell": [
+      "Kiko/Features/Social/SocialNotificationsViewController.swift"
+    ],
+    "SocialPeopleViewController": [
+      "Kiko/Features/Social/SocialPeopleViewController.swift"
+    ],
+    "CallPermissionStep": [
+      "Kiko/Features/Social/CallViewController.swift"
+    ],
+    "CallPermissionAccess": [
+      "Kiko/Features/Social/CallViewController.swift"
+    ],
+    "CallPreviewView": [
+      "Kiko/Features/Social/CallViewController.swift"
+    ],
+    "CallSelfBackdrop": [
+      "Kiko/Features/Social/CallViewController.swift"
+    ],
+    "CallBackdropShade": [
+      "Kiko/Features/Social/CallViewController.swift"
+    ],
+    "CallViewController": [
+      "Kiko/Features/Social/CallViewController.swift"
+    ],
+    "SocialScreen": [
+      "Kiko/Features/Social/SocialUI.swift"
+    ],
+    "SocialImagePreparation": [
+      "Kiko/Features/Social/SocialUI.swift"
+    ],
+    "SocialTableScreen": [
+      "Kiko/Features/Social/SocialUI.swift"
+    ],
+    "SocialActivityTableScreen": [
+      "Kiko/Features/Social/SocialUI.swift"
+    ],
+    "SocialIdentityCell": [
+      "Kiko/Features/Social/SocialUI.swift"
+    ],
+    "SocialEventKind": [
+      "Kiko/Features/Social/SocialRealtime.swift"
+    ],
+    "SocialRealtime": [
+      "Kiko/Features/Social/SocialRealtime.swift"
+    ],
+    "SocialService": [
+      "Kiko/Features/Social/SocialService.swift"
+    ],
+    "ConversationsViewController": [
+      "Kiko/Features/Social/ConversationsViewController.swift"
+    ],
+    "ClimbMessageEmptyState": [
+      "Kiko/Features/Social/ConversationsViewController.swift"
+    ],
+    "ClimbMessageBackground": [
+      "Kiko/Features/Social/ConversationsViewController.swift"
+    ],
+    "ClimbMessageFilter": [
+      "Kiko/Features/Social/ConversationsViewController.swift"
+    ],
+    "NewsRowCell": [
+      "Kiko/Features/Social/ConversationsViewController.swift"
+    ],
+    "PushNavigation": [
+      "Kiko/Features/Push/PushNavigation.swift"
+    ],
+    "PushNeutralNotice": [
+      "Kiko/Features/Push/PushNavigation.swift"
+    ],
+    "PushService": [
+      "Kiko/Features/Push/PushService.swift"
+    ],
+    "PushEnvironment": [
+      "Kiko/Features/Push/PushModels.swift"
+    ],
+    "PushPermission": [
+      "Kiko/Features/Push/PushModels.swift"
+    ],
+    "PushStatus": [
+      "Kiko/Features/Push/PushModels.swift"
+    ],
+    "PushChallenge": [
+      "Kiko/Features/Push/PushModels.swift"
+    ],
+    "PushTarget": [
+      "Kiko/Features/Push/PushModels.swift"
+    ],
+    "PushAttempt": [
+      "Kiko/Features/Push/PushModels.swift"
+    ],
+    "PushServing": [
+      "Kiko/Features/Push/PushModels.swift"
+    ],
+    "PushRuntime": [
+      "Kiko/Features/Push/PushRuntime.swift"
+    ],
+    "PushRegistration": [
+      "Kiko/Features/Push/PushRegistration.swift"
+    ],
+    "ReportDetailViewController": [
+      "Kiko/Features/Support/ReportDetailViewController.swift"
+    ],
+    "MyReportsViewController": [
+      "Kiko/Features/Support/MyReportsViewController.swift"
+    ],
+    "SupportServing": [
+      "Kiko/Features/Support/SupportService.swift"
+    ],
+    "SupportService": [
+      "Kiko/Features/Support/SupportService.swift"
+    ],
+    "SupportReportsState": [
+      "Kiko/Features/Support/SupportReportsState.swift"
+    ],
+    "HelpSupportViewController": [
+      "Kiko/Features/Support/HelpSupportViewController.swift"
+    ],
+    "SupportScreen": [
+      "Kiko/Features/Support/SupportUI.swift"
+    ],
+    "SupportSource": [
+      "Kiko/Features/Support/SupportModels.swift"
+    ],
+    "SupportCursor": [
+      "Kiko/Features/Support/SupportModels.swift"
+    ],
+    "SupportReport": [
+      "Kiko/Features/Support/SupportModels.swift"
+    ],
+    "SupportPage": [
+      "Kiko/Features/Support/SupportModels.swift"
+    ],
+    "SupportReportEnvelope": [
+      "Kiko/Features/Support/SupportModels.swift"
+    ],
+    "SupportFAQ": [
+      "Kiko/Features/Support/SupportModels.swift"
+    ],
+    "SupportConfiguration": [
+      "Kiko/Features/Support/SupportModels.swift"
+    ],
+    "ClimbProfileViewController": [
+      "Kiko/Features/Climbing/ClimbProfile.swift"
+    ],
+    "ClimbThumbnail": [
+      "Kiko/Features/Climbing/ClimbProfile.swift"
+    ],
+    "ClimbAchievementsViewController": [
+      "Kiko/Features/Climbing/ClimbProfile.swift"
+    ],
+    "ClimbMediaSelection": [
+      "Kiko/Features/Climbing/ClimbProfile.swift"
+    ],
+    "ClimbProfileEditor": [
+      "Kiko/Features/Climbing/ClimbProfile.swift"
+    ],
+    "ClimbGuideViewController": [
+      "Kiko/Features/Climbing/ClimbGuides.swift"
+    ],
+    "ClimbTopicsViewController": [
+      "Kiko/Features/Climbing/ClimbGuides.swift"
+    ],
+    "ClimbLessonViewController": [
+      "Kiko/Features/Climbing/ClimbGuides.swift"
+    ],
+    "ClimbCategoryButton": [
+      "Kiko/Features/Climbing/ClimbGuides.swift"
+    ],
+    "ClimbWelcomeViewController": [
+      "Kiko/Features/Climbing/ClimbWelcome.swift"
+    ],
+    "ClimbWelcomeUnderline": [
+      "Kiko/Features/Climbing/ClimbWelcome.swift"
+    ],
+    "ClimbTopic": [
+      "Kiko/Features/Climbing/ClimbService.swift"
+    ],
+    "ClimbLesson": [
+      "Kiko/Features/Climbing/ClimbService.swift"
+    ],
+    "ClimbCatalog": [
+      "Kiko/Features/Climbing/ClimbService.swift"
+    ],
+    "ClimbAchievement": [
+      "Kiko/Features/Climbing/ClimbService.swift"
+    ],
+    "ClimbSummary": [
+      "Kiko/Features/Climbing/ClimbService.swift"
+    ],
+    "ClimbProgress": [
+      "Kiko/Features/Climbing/ClimbService.swift"
+    ],
+    "ClimbService": [
+      "Kiko/Features/Climbing/ClimbService.swift"
+    ],
+    "ClimbPageWindow": [
+      "Kiko/Features/Climbing/ClimbService.swift"
+    ],
+    "ClimbUI": [
+      "Kiko/Features/Climbing/ClimbUI.swift"
+    ],
+    "ClimbHeroArtwork": [
+      "Kiko/Features/Climbing/ClimbUI.swift"
+    ],
+    "ClimbScreen": [
+      "Kiko/Features/Climbing/ClimbUI.swift"
+    ],
+    "ClimbEmptyArtwork": [
+      "Kiko/Features/Climbing/ClimbUI.swift"
+    ],
+    "ClimbPostDetailViewController": [
+      "Kiko/Features/Climbing/ClimbPostDetail.swift"
+    ],
+    "ClimbHomeViewController": [
+      "Kiko/Features/Climbing/ClimbFeed.swift"
+    ],
+    "ClimbPostCard": [
+      "Kiko/Features/Climbing/ClimbFeed.swift"
+    ],
+    "BlockTapTarget": [
+      "Kiko/Features/Climbing/ClimbFeed.swift"
+    ],
+    "ClimbPostActions": [
+      "Kiko/Features/Climbing/ClimbFeed.swift"
+    ],
+    "ClimbPostQuickActions": [
+      "Kiko/Features/Climbing/ClimbFeed.swift"
+    ],
+    "WalletStatusPresentation": [
+      "Kiko/Features/Wallet/WalletViewController.swift"
+    ],
+    "WalletViewController": [
+      "Kiko/Features/Wallet/WalletViewController.swift"
+    ],
+    "WalletHistoryViewController": [
+      "Kiko/Features/Wallet/WalletHistoryViewController.swift"
+    ],
+    "WalletProduct": [
+      "Kiko/Features/Wallet/WalletService.swift"
+    ],
+    "WalletSnapshot": [
+      "Kiko/Features/Wallet/WalletService.swift"
+    ],
+    "WalletOrder": [
+      "Kiko/Features/Wallet/WalletService.swift"
+    ],
+    "WalletConfirmation": [
+      "Kiko/Features/Wallet/WalletService.swift"
+    ],
+    "WalletCursor": [
+      "Kiko/Features/Wallet/WalletService.swift"
+    ],
+    "WalletCursorChain": [
+      "Kiko/Features/Wallet/WalletService.swift"
+    ],
+    "WalletHistoryItem": [
+      "Kiko/Features/Wallet/WalletService.swift"
+    ],
+    "WalletHistoryPage": [
+      "Kiko/Features/Wallet/WalletService.swift"
+    ],
+    "WalletServing": [
+      "Kiko/Features/Wallet/WalletService.swift"
+    ],
+    "WalletService": [
+      "Kiko/Features/Wallet/WalletService.swift"
+    ],
+    "WalletUI": [
+      "Kiko/Features/Wallet/WalletUI.swift"
+    ],
+    "WalletObjectTokens": [
+      "Kiko/Features/Wallet/WalletPayments.swift"
+    ],
+    "WalletGenerationRegistry": [
+      "Kiko/Features/Wallet/WalletPayments.swift"
+    ],
+    "WalletTransactionEvent": [
+      "Kiko/Features/Wallet/WalletPayments.swift"
+    ],
+    "WalletPaymentQueue": [
+      "Kiko/Features/Wallet/WalletPayments.swift"
+    ],
+    "WalletStorefront": [
+      "Kiko/Features/Wallet/WalletPayments.swift"
+    ],
+    "WalletStorefrontError": [
+      "Kiko/Features/Wallet/WalletPayments.swift"
+    ],
+    "WalletStoreKit": [
+      "Kiko/Features/Wallet/WalletPayments.swift"
+    ],
+    "WalletPaymentEngine": [
+      "Kiko/Features/Wallet/WalletPayments.swift"
+    ],
+    "WalletRuntime": [
+      "Kiko/Features/Wallet/WalletPayments.swift"
+    ],
+    "AccountStatusViewController": [
+      "Kiko/Features/Account/AccountStatusViewController.swift"
+    ],
+    "ForgotPasswordViewController": [
+      "Kiko/Features/Account/RecoveryViewControllers.swift"
+    ],
+    "ResetPasswordViewController": [
+      "Kiko/Features/Account/RecoveryViewControllers.swift"
+    ],
+    "LoginViewController": [
+      "Kiko/Features/Account/LoginViewController.swift"
+    ],
+    "AccountCanvasViewController": [
+      "Kiko/Features/Account/AccountCanvasViewController.swift"
+    ],
+    "RemoteImageView": [
+      "Kiko/Features/Community/CommunityUI.swift"
+    ],
+    "ContentLoadingView": [
+      "Kiko/Features/Community/CommunityUI.swift"
+    ],
+    "CommunityScreenLifecycle": [
+      "Kiko/Features/Community/CommunityUI.swift"
+    ],
+    "SocialRouter": [
+      "Kiko/Features/Community/SocialRouter.swift"
+    ],
+    "CommunityCommentServing": [
+      "Kiko/Features/Community/VideoCommentsViewController.swift"
+    ],
+    "VideoCommentsViewController": [
+      "Kiko/Features/Community/VideoCommentsViewController.swift"
+    ],
+    "VideoReportViewController": [
+      "Kiko/Features/Community/VideoCommentsViewController.swift"
+    ],
+    "DiscussionBackgroundView": [
+      "Kiko/Features/Community/VideoCommentsViewController.swift"
+    ],
+    "DiscussionCommentCell": [
+      "Kiko/Features/Community/VideoCommentsViewController.swift"
+    ],
+    "PageCursor": [
+      "Kiko/Features/Community/CommunityModels.swift"
+    ],
+    "TravelDestination": [
+      "Kiko/Features/Community/CommunityModels.swift"
+    ],
+    "CommunityAuthor": [
+      "Kiko/Features/Community/CommunityModels.swift"
+    ],
+    "CommunityVideo": [
+      "Kiko/Features/Community/CommunityModels.swift"
+    ],
+    "VideoPage": [
+      "Kiko/Features/Community/CommunityModels.swift"
+    ],
+    "VideoEnvelope": [
+      "Kiko/Features/Community/CommunityModels.swift"
+    ],
+    "DestinationPage": [
+      "Kiko/Features/Community/CommunityModels.swift"
+    ],
+    "CommunityOK": [
+      "Kiko/Features/Community/CommunityModels.swift"
+    ],
+    "FollowResult": [
+      "Kiko/Features/Community/CommunityModels.swift"
+    ],
+    "VideoComment": [
+      "Kiko/Features/Community/CommunityModels.swift"
+    ],
+    "CommentPage": [
+      "Kiko/Features/Community/CommunityModels.swift"
+    ],
+    "CommentEnvelope": [
+      "Kiko/Features/Community/CommunityModels.swift"
+    ],
+    "CommunityWallet": [
+      "Kiko/Features/Community/CommunityModels.swift"
+    ],
+    "UploadTarget": [
+      "Kiko/Features/Community/CommunityModels.swift"
+    ],
+    "UploadPreparation": [
+      "Kiko/Features/Community/CommunityModels.swift"
+    ],
+    "VideoSubmission": [
+      "Kiko/Features/Community/CommunityModels.swift"
+    ],
+    "VideoCollectionSource": [
+      "Kiko/Features/Community/CommunityModels.swift"
+    ],
+    "CommunityValidation": [
+      "Kiko/Features/Community/CommunityModels.swift"
+    ],
+    "PreparedVideo": [
+      "Kiko/Features/Community/MediaPreparation.swift"
+    ],
+    "MediaPreparer": [
+      "Kiko/Features/Community/MediaPreparation.swift"
+    ],
+    "MediaUploadProgress": [
+      "Kiko/Features/Community/MediaPreparation.swift"
+    ],
+    "MediaUploader": [
+      "Kiko/Features/Community/MediaPreparation.swift"
+    ],
+    "PreparedPhoto": [
+      "Kiko/Features/Community/MediaPreparation.swift"
+    ],
+    "PreparedPhotos": [
+      "Kiko/Features/Community/MediaPreparation.swift"
+    ],
+    "CommunityTabBarController": [
+      "Kiko/Features/Community/CommunityTabBarController.swift"
+    ],
+    "PrototypeTabBarController": [
+      "Kiko/Features/Community/CommunityTabBarController.swift"
+    ],
+    "PrototypeBottomBar": [
+      "Kiko/Features/Community/CommunityTabBarController.swift"
+    ],
+    "PhotoGalleryView": [
+      "Kiko/Features/Community/PhotoGalleryView.swift"
+    ],
+    "PhotoGalleryViewController": [
+      "Kiko/Features/Community/PhotoGalleryView.swift"
+    ],
+    "PublishVideoManifest": [
+      "Kiko/Features/Community/PublishVideoViewController.swift"
+    ],
+    "PublishVideoServing": [
+      "Kiko/Features/Community/PublishVideoViewController.swift"
+    ],
+    "PublishFileUploading": [
+      "Kiko/Features/Community/PublishVideoViewController.swift"
+    ],
+    "PostPublishing": [
+      "Kiko/Features/Community/PublishVideoViewController.swift"
+    ],
+    "VideoPublishOperation": [
+      "Kiko/Features/Community/PublishVideoViewController.swift"
+    ],
+    "PublishPhotoManifest": [
+      "Kiko/Features/Community/PublishVideoViewController.swift"
+    ],
+    "PhotoPublishOperation": [
+      "Kiko/Features/Community/PublishVideoViewController.swift"
+    ],
+    "PublishVideoViewController": [
+      "Kiko/Features/Community/PublishVideoViewController.swift"
+    ],
+    "DestinationPickerViewController": [
+      "Kiko/Features/Community/DestinationPickerViewController.swift"
+    ],
+    "CommunityService": [
+      "Kiko/Features/Community/CommunityService.swift"
+    ],
+    "SettingsViewController": [
+      "Kiko/Features/Community/SettingsViewController.swift"
+    ],
+    "ClimbGuidelinesViewController": [
+      "Kiko/Features/Community/SettingsViewController.swift"
+    ]
+  },
+  "reachable": [
+    "Kiko/App/AppCoordinator.swift",
+    "Kiko/App/AppDelegate.swift",
+    "Kiko/App/SceneDelegate.swift",
+    "Kiko/Core/APITransport.swift",
+    "Kiko/Core/AccountAPI.swift",
+    "Kiko/Core/AccountModels.swift",
+    "Kiko/Core/AccountStore.swift",
+    "Kiko/Core/AppConfiguration.swift",
+    "Kiko/Core/CredentialStore.swift",
+    "Kiko/Features/Account/AccountCanvasViewController.swift",
+    "Kiko/Features/Account/AccountStatusViewController.swift",
+    "Kiko/Features/Account/LoginViewController.swift",
+    "Kiko/Features/Account/RecoveryViewControllers.swift",
+    "Kiko/Features/AccountDeletion/AccountDeletionModels.swift",
+    "Kiko/Features/AccountDeletion/AccountDeletionService.swift",
+    "Kiko/Features/AccountDeletion/AccountDeletionViewController.swift",
+    "Kiko/Features/Climbing/ClimbFeed.swift",
+    "Kiko/Features/Climbing/ClimbGuides.swift",
+    "Kiko/Features/Climbing/ClimbPostDetail.swift",
+    "Kiko/Features/Climbing/ClimbProfile.swift",
+    "Kiko/Features/Climbing/ClimbService.swift",
+    "Kiko/Features/Climbing/ClimbUI.swift",
+    "Kiko/Features/Climbing/ClimbWelcome.swift",
+    "Kiko/Features/Community/CommunityModels.swift",
+    "Kiko/Features/Community/CommunityService.swift",
+    "Kiko/Features/Community/CommunityTabBarController.swift",
+    "Kiko/Features/Community/CommunityUI.swift",
+    "Kiko/Features/Community/DestinationPickerViewController.swift",
+    "Kiko/Features/Community/MediaPreparation.swift",
+    "Kiko/Features/Community/PhotoGalleryView.swift",
+    "Kiko/Features/Community/PublishVideoViewController.swift",
+    "Kiko/Features/Community/SettingsViewController.swift",
+    "Kiko/Features/Community/SocialRouter.swift",
+    "Kiko/Features/Community/VideoCommentsViewController.swift",
+    "Kiko/Features/Push/PushModels.swift",
+    "Kiko/Features/Push/PushNavigation.swift",
+    "Kiko/Features/Push/PushRegistration.swift",
+    "Kiko/Features/Push/PushRuntime.swift",
+    "Kiko/Features/Push/PushService.swift",
+    "Kiko/Features/Social/CallViewController.swift",
+    "Kiko/Features/Social/ChatViewController.swift",
+    "Kiko/Features/Social/ConversationsViewController.swift",
+    "Kiko/Features/Social/SocialModels.swift",
+    "Kiko/Features/Social/SocialNotificationsViewController.swift",
+    "Kiko/Features/Social/SocialPeopleViewController.swift",
+    "Kiko/Features/Social/SocialRealtime.swift",
+    "Kiko/Features/Social/SocialService.swift",
+    "Kiko/Features/Social/SocialUI.swift",
+    "Kiko/Features/Support/HelpSupportViewController.swift",
+    "Kiko/Features/Support/MyReportsViewController.swift",
+    "Kiko/Features/Support/ReportDetailViewController.swift",
+    "Kiko/Features/Support/SupportModels.swift",
+    "Kiko/Features/Support/SupportReportsState.swift",
+    "Kiko/Features/Support/SupportService.swift",
+    "Kiko/Features/Support/SupportUI.swift",
+    "Kiko/Features/Wallet/WalletHistoryViewController.swift",
+    "Kiko/Features/Wallet/WalletPayments.swift",
+    "Kiko/Features/Wallet/WalletService.swift",
+    "Kiko/Features/Wallet/WalletUI.swift",
+    "Kiko/Features/Wallet/WalletViewController.swift",
+    "Kiko/UI/LegalDocumentViewController.swift",
+    "Kiko/UI/PrototypeTabIcon.swift",
+    "Kiko/UI/PrototypeUI.swift",
+    "Kiko/UI/ScreenControls.swift",
+    "Kiko/UI/Theme.swift"
+  ],
+  "orphans": []
+}

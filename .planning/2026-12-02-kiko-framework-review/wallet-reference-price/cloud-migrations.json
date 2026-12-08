@@ -1,0 +1,13 @@
+{
+  "status": "fulfilled",
+  "value": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"migrations\":[{\"version\":\"20261202091410\",\"name\":\"account_foundation\"},{\"version\":\"20261202101335\",\"name\":\"community_media\"},{\"version\":\"20261203030026\",\"name\":\"social_messages\"},{\"version\":\"20261203042413\",\"name\":\"commerce_wallet\"},{\"version\":\"20261203052933\",\"name\":\"ai_assistant\"},{\"version\":\"20261203063655\",\"name\":\"support_reports\"},{\"version\":\"20261203082036\",\"name\":\"account_deletion\"},{\"version\":\"20261203095959\",\"name\":\"push_notifications\"},{\"version\":\"20261203113723\",\"name\":\"social_typed_row_reads\"},{\"version\":\"20261204024234\",\"name\":\"siliconflow_free_assistant\"},{\"version\":\"20261204053853\",\"name\":\"promotional_ledger\"},{\"version\":\"20261204062750\",\"name\":\"social_feedback_friends_and_reads\"},{\"version\":\"20261204063050\",\"name\":\"community_photo_posts\"},{\"version\":\"20261204071255\",\"name\":\"wallet_catalog_reference_prices\"}]}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  }
+}

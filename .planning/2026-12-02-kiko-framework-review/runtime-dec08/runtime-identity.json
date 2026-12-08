@@ -1,0 +1,11 @@
+{
+  "device": "BD60EEAC-9AD4-4E40-B5B3-EDF4DB996891",
+  "pid": 41640,
+  "bundle_id": "com.kiko.app",
+  "business_uuid": "2E80DA47-41A1-349A-B59F-3416572B4866",
+  "built_installed_files": 16,
+  "all_files_match": true,
+  "loaded_business_uuid_matches": true,
+  "original_user_device_preserved": true,
+  "raw_sample_not_archived": true
+}

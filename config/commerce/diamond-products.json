@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "catalog_version": "2026-12-02-v1",
+  "integration_status": "source_reviewed_backend_deployed_apple_configuration_pending",
+  "app_id": "38404916",
+  "bundle_id": "com.kiko.app",
+  "storekit_version": 1,
+  "product_type": "consumable",
+  "wallet_currency": "diamonds",
+  "reference_currency": "USD",
+  "price_display_source": "SKProduct.price_and_priceLocale_preferred_configured_reference_USD_fallback",
+  "payment_quantity": 1,
+  "products": [
+    {
+      "product_id": "pbpzlrnnkragkmfg",
+      "reference_price": "0.99",
+      "diamonds": 100,
+      "is_new": false
+    },
+    {
+      "product_id": "emqmswdiwbjbocjp",
+      "reference_price": "1.99",
+      "diamonds": 220,
+      "is_new": false
+    },
+    {
+      "product_id": "ddpfjppcryvuodbh",
+      "reference_price": "4.99",
+      "diamonds": 600,
+      "is_new": false
+    },
+    {
+      "product_id": "krgmnrtzjuqnmbgl",
+      "reference_price": "9.99",
+      "diamonds": 1300,
+      "is_new": false
+    },
+    {
+      "product_id": "com.kiko.app.diamonds.1499",
+      "reference_price": "14.99",
+      "diamonds": 2100,
+      "is_new": true
+    },
+    {
+      "product_id": "phllaidngjzvqgtk",
+      "reference_price": "19.99",
+      "diamonds": 3000,
+      "is_new": false
+    },
+    {
+      "product_id": "gsofsesdhpprvomo",
+      "reference_price": "49.99",
+      "diamonds": 8000,
+      "is_new": false
+    },
+    {
+      "product_id": "pbfdatssjvzbjusw",
+      "reference_price": "99.99",
+      "diamonds": 18000,
+      "is_new": false
+    }
+  ],
+  "app_id_kind": "historical_configuration_identifier_not_verified_apple_app_id"
+}

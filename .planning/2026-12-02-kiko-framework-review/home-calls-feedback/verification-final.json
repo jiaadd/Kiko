@@ -1,0 +1,20 @@
+{
+  "native_passed": 163,
+  "native_failed": 0,
+  "native_skipped": 0,
+  "chat_ui_passed": 1,
+  "content_ui_case_passed": true,
+  "calls_ui_exit": 0,
+  "edge_tests": {
+    "tests": 11,
+    "failed": 0
+  },
+  "sql_checks": 16,
+  "canonical_files": 132,
+  "artifact_files": 16,
+  "original_install_unchanged": true,
+  "original_project_signing_restored": true,
+  "temporary_simulators_removed": true,
+  "installation_held": true,
+  "artifact": "/Users/shangbao666/Desktop/Project/Kiko/build/acceptance-20261208/Kiko.app"
+}

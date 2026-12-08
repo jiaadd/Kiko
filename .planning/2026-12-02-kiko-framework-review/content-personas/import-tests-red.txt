@@ -1,0 +1,154 @@
+✖ denies missing capability before mutation (31.771821ms)
+✖ denies expired job (0.789855ms)
+✖ denies another requester (0.649639ms)
+✖ denies unknown target and kind (0.628046ms)
+✖ denies mismatched image and extra fields (0.66335ms)
+✖ denies oversized declared or streamed body (0.583597ms)
+✖ imports only exact approved image (0.637272ms)
+✖ upstream failures return safe error without secrets (0.58407ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 0
+ℹ fail 8
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 228.260864
+
+✖ failing tests:
+
+test at .planning/2026-12-02-kiko-framework-review/content-personas/import-core.test.mjs:10:1
+✖ denies missing capability before mutation (31.771821ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  200 !== 403
+  
+      at TestContext.<anonymous> (file:///Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/content-personas/import-core.test.mjs:10:83)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 200,
+    expected: 403,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at .planning/2026-12-02-kiko-framework-review/content-personas/import-core.test.mjs:11:1
+✖ denies expired job (0.789855ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  200 !== 410
+  
+      at TestContext.<anonymous> (file:///Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/content-personas/import-core.test.mjs:11:74)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 200,
+    expected: 410,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at .planning/2026-12-02-kiko-framework-review/content-personas/import-core.test.mjs:12:1
+✖ denies another requester (0.649639ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  200 !== 403
+  
+      at TestContext.<anonymous> (file:///Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/content-personas/import-core.test.mjs:12:100)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 200,
+    expected: 403,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at .planning/2026-12-02-kiko-framework-review/content-personas/import-core.test.mjs:13:1
+✖ denies unknown target and kind (0.628046ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  200 !== 400
+  
+      at TestContext.<anonymous> (file:///Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/content-personas/import-core.test.mjs:13:72)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 200,
+    expected: 400,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at .planning/2026-12-02-kiko-framework-review/content-personas/import-core.test.mjs:14:1
+✖ denies mismatched image and extra fields (0.66335ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  200 !== 400
+  
+      at TestContext.<anonymous> (file:///Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/content-personas/import-core.test.mjs:14:82)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 200,
+    expected: 400,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at .planning/2026-12-02-kiko-framework-review/content-personas/import-core.test.mjs:15:1
+✖ denies oversized declared or streamed body (0.583597ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  200 !== 413
+  
+      at TestContext.<anonymous> (file:///Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/content-personas/import-core.test.mjs:15:84)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 200,
+    expected: 413,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at .planning/2026-12-02-kiko-framework-review/content-personas/import-core.test.mjs:16:1
+✖ imports only exact approved image (0.637272ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  0 !== 1
+  
+      at TestContext.<anonymous> (file:///Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/content-personas/import-core.test.mjs:16:129)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 0,
+    expected: 1,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at .planning/2026-12-02-kiko-framework-review/content-personas/import-core.test.mjs:17:1
+✖ upstream failures return safe error without secrets (0.58407ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  200 !== 503
+  
+      at TestContext.<anonymous> (file:///Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/content-personas/import-core.test.mjs:17:171)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 200,
+    expected: 503,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "3c1b22fd-22ae-429b-bcec-b80a6d8fba77",
+    "topic": "bouldering",
+    "url": "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/public/kiko-climbing/lessons/read-a-boulder-89e3313e1494.jpg",
+    "bytes": 9919,
+    "width": 204,
+    "height": 360,
+    "sha256": "89e3313e1494f4d800a10255c697488b83153b847825b78dc5b9a7a4461b5f9f",
+    "caption": "Bouldering inspiration: pause, read the holds and plan a route before trying it. Learn safe practice with a qualified instructor.\nFrame: Cryptic C62. https://commons.wikimedia.org/wiki/File:Indoor_Bouldering_V3_Rock_Spot.webm https://creativecommons.org/licenses/by-sa/3.0/ (extracted; no endorsement).",
+    "source": "https://commons.wikimedia.org/wiki/File:Indoor_Bouldering_V3_Rock_Spot.webm",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+    "id": "828dbf52-43aa-4970-bd63-6a51194125bd",
+    "topic": "training",
+    "url": "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/public/kiko-climbing/lessons/watch-the-footwork-5ee991e9ec4f.jpg",
+    "bytes": 10953,
+    "width": 204,
+    "height": 360,
+    "sha256": "5ee991e9ec4fa89fd59e4efdf82487ce2d9b11c54aa92c79f17bae80497860a6",
+    "caption": "Training notes: watch the footwork and ask an instructor which movement drills suit your level. Small, controlled steps.\nFrame: Cryptic C62. https://commons.wikimedia.org/wiki/File:Indoor_Bouldering_V3_Rock_Spot.webm https://creativecommons.org/licenses/by-sa/3.0/ (extracted; no endorsement).",
+    "source": "https://commons.wikimedia.org/wiki/File:Indoor_Bouldering_V3_Rock_Spot.webm",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+    "id": "1f7c1244-e67e-40f3-add5-19406a18b8bf",
+    "topic": "first-send",
+    "url": "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/public/kiko-climbing/lessons/build-a-calm-routine-791ebd663835.jpg",
+    "bytes": 134525,
+    "width": 960,
+    "height": 540,
+    "sha256": "791ebd663835f475eca0556a4691db1b654ee92741b43d59a7d820d07340d056",
+    "caption": "First-send goals: build a calm routine and choose a route suited to your level with venue staff. Progress at your own pace.\nFrame: Dong Hoon Jung. https://commons.wikimedia.org/wiki/File:Rock_Climbing.webm https://creativecommons.org/licenses/by/3.0/ (extracted; no endorsement).",
+    "source": "https://commons.wikimedia.org/wiki/File:Rock_Climbing.webm",
+    "license": "https://creativecommons.org/licenses/by/3.0/"
+  }
+]

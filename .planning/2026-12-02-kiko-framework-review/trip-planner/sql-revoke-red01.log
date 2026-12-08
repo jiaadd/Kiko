@@ -1,0 +1,32 @@
+PASS trip RPC is installed at the real SQL boundary
+PASS bootstrap fixed20 and permission blocks generation without reserve
+PASS one20 reservation and same UUID exact retry never returns another work lease
+PASS save plus20commit is atomic and finish retry never double charges
+PASS other owner cannot read, edit, delete or inspect the request
+PASS free CAS edit exact replay returns latest trip without reapplying older content
+PASS invalid complete document releases reservation without creating trip
+PASS delete is idempotent and generation retry cannot restore deleted document or draft
+PASS expiry and stale fence release once and reject late results
+PASS consent withdrawal invalidates pending trip and releases on status
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
++ actual - expected
+
++ 'completed'
+- 'failed'
+
+    at file:///Users/shangbao666/Desktop/Project/Kiko/supabase/tests/trip_planner_sql_test.mjs:38:380
+    at async check (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/tests/trip_planner_sql_test.mjs:10:33)
+    at async file:///Users/shangbao666/Desktop/Project/Kiko/supabase/tests/trip_planner_sql_test.mjs:38:2 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 'completed',
+  expected: 'failed',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.22.3

@@ -1,0 +1,19 @@
+{
+  "profiles": 11,
+  "published": 13,
+  "comments": 44,
+  "retainedWallet": {
+    "available": 475,
+    "reserved": 0,
+    "refund_debt": 0
+  },
+  "existingChatRequests": 5,
+  "assistantActionMD5": "86c9dd9372bb5bab89ac69525e22ca61",
+  "assistantFinishMD5": "4ba43db12d03913ba720694d2009b030",
+  "qaOwnerIDs": [
+    "c9302f07-b59d-45a0-99b7-faef284a489f",
+    "77ea3fac-c471-4a70-b0f3-723556b3a1b5"
+  ],
+  "qaCreditEach": 60,
+  "tripAbsentBefore": true
+}

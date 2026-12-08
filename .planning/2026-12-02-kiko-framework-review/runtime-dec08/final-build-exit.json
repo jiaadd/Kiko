@@ -1,0 +1,17 @@
+{
+  "exit_code": 0,
+  "command": [
+    "xcodebuild",
+    "-project",
+    "Kiko.xcodeproj",
+    "-scheme",
+    "Kiko",
+    "-configuration",
+    "Debug",
+    "-destination",
+    "platform=iOS Simulator,id=BD60EEAC-9AD4-4E40-B5B3-EDF4DB996891",
+    "-derivedDataPath",
+    "/tmp/kiko-final-dec08-dd",
+    "build"
+  ]
+}

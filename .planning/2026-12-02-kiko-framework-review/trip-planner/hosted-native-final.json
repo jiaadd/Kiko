@@ -1,0 +1,22 @@
+{
+  "trip_id": "957cde29-5ea7-4f06-ae2b-c2bee112d2d5",
+  "revision": 4,
+  "title": "Tokyo at my own pace — saved",
+  "packing_first_packed": true,
+  "wallet": {
+    "next_day": 1,
+    "reserved": 0,
+    "available": 35,
+    "next_reward": 10,
+    "refund_debt": 0,
+    "server_time": "2026-12-04T10:15:05.799381+00:00",
+    "claimed_today": false,
+    "next_reset_at": "2026-12-05T00:00:00+00:00"
+  },
+  "nativeObserved": [
+    "Me → My Trips → same saved trip",
+    "Edit → save → Your Trip only, not parent form",
+    "Delete confirmation has consequences/no refund and Cancel retains trip"
+  ],
+  "sourceSuite": "native-final-suite01.log"
+}

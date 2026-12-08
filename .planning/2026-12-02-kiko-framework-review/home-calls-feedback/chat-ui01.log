@@ -1,0 +1,9 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -xctestrun /tmp/kiko-chat-ui-private/QA.xctestrun -destination "platform=iOS Simulator,id=98E0F23F-8448-48A6-AD45-C65F8702E033" -parallel-testing-enabled NO -resultBundlePath /tmp/kiko-chat-ui-private/chat-ui01.xcresult test-without-building
+
+2026-12-08 14:18:11.615 xcodebuild[57871:683727] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+Writing result bundle at path:
+	/tmp/kiko-chat-ui-private/chat-ui01.xcresult
+
+2026-12-08 14:18:11.628 xcodebuild[57871:683727] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+xcodebuild: error: Failed to build workspace Kiko with scheme KikoFeedbackAcceptance.: Cannot test target “KikoFeedbackUITests” on “Kiko Chat Refresh QA”: Missing test product at /tmp/kiko-chat-ui-private/Debug-iphonesimulator/KikoFeedbackUITests-Runner.app/PlugIns/KikoFeedbackUITests.xctest

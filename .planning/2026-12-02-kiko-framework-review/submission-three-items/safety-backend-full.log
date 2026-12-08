@@ -1,0 +1,24 @@
+Check supabase/tests/support_test.js
+Check supabase/tests/commerce_test.js
+Check supabase/tests/assistant_test.js
+Check supabase/tests/account_deletion_test.js
+Check supabase/tests/push_test.js
+Check supabase/functions/account/index_test.js
+Check supabase/functions/community/comment_safety_test.js
+Check supabase/functions/community/deletion_regression_test.js
+Check supabase/functions/community/index_test.js
+Check supabase/functions/community/integration_test.js
+Check supabase/functions/community/locking_regression_test.js
+Check supabase/functions/community/photo_locking_test.js
+Check supabase/functions/community/photo_regression_test.js
+Check supabase/functions/community/upload_regression_test.js
+Check supabase/functions/social/feedback_test.js
+Check supabase/functions/social/index.test.js
+TS2307 [ERROR]: Import "apple" not a dependency
+  hint: If you want to use the npm package, try running `deno add npm:apple`
+    at file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/commerce/apple.js:1:98
+
+error: Type checking failed.
+
+  [33minfo:[39m The program failed type-checking, but it still might work correctly.
+  [36mhint:[39m Re-run with [4m--no-check[24m to skip type-checking.

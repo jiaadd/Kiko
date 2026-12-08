@@ -1,0 +1,62 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "BD60EEAC-9AD4-4E40-B5B3-EDF4DB996891",
+        "deviceName" : "iPhone 17 Pro",
+        "exportedFileName" : "679A5127-DE68-40BC-94D3-E5413E37E5A3.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "10-history-after-relaunch_0_0139D9CE-EAFE-426D-BF1F-739A4533D638.png",
+        "timestamp" : 1796710220.707
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "BD60EEAC-9AD4-4E40-B5B3-EDF4DB996891",
+        "deviceName" : "iPhone 17 Pro",
+        "exportedFileName" : "31406351-B9D2-40CD-A877-4DAC20F79FD9.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "09-no-answer-history_0_0E1E6925-D0C9-48A2-9298-9DBA583BD7CC.png",
+        "timestamp" : 1796710207.573
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "BD60EEAC-9AD4-4E40-B5B3-EDF4DB996891",
+        "deviceName" : "iPhone 17 Pro",
+        "exportedFileName" : "D0CF99F4-EB45-4999-A3B2-7F208949F99F.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "08-video-canceled-history_0_F139C62B-369A-43A8-A602-35712378D94F.png",
+        "timestamp" : 1796710154.631
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "BD60EEAC-9AD4-4E40-B5B3-EDF4DB996891",
+        "deviceName" : "iPhone 17 Pro",
+        "exportedFileName" : "DA12C290-393A-4560-A5AE-5AA864544F84.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "07-video-call_0_21E82D4D-B2CD-4F34-BDA3-4495993D7E87.png",
+        "timestamp" : 1796710152.44
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "BD60EEAC-9AD4-4E40-B5B3-EDF4DB996891",
+        "deviceName" : "iPhone 17 Pro",
+        "exportedFileName" : "669ED93F-765D-40B4-9AB7-AC611F18C241.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "06-voice-canceled-history_0_E64DC5E9-90A3-4947-A50F-45BB5FAC94CE.png",
+        "timestamp" : 1796710144.619
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "BD60EEAC-9AD4-4E40-B5B3-EDF4DB996891",
+        "deviceName" : "iPhone 17 Pro",
+        "exportedFileName" : "C5C965C8-0EAE-4941-A25F-67768A84A054.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "05-audio-call_0_F47BE55C-484D-44EC-BF6C-3A9F24435199.png",
+        "timestamp" : 1796710142.571
+      }
+    ],
+    "testIdentifier" : "KikoFeedbackAcceptanceUITests/test02CallHistory()",
+    "testIdentifierURL" : "test://com.apple.xcode/Kiko/KikoFeedbackUITests/KikoFeedbackAcceptanceUITests/test02CallHistory"
+  }
+]

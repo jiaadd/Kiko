@@ -1,0 +1,65 @@
+import XCTest
+final class KikoFeedbackAcceptanceUITests: XCTestCase {
+ let app = XCUIApplication(bundleIdentifier: "com.kiko.app")
+ override func setUp() {
+  continueAfterFailure = false
+  addUIInterruptionMonitor(withDescription: "Kiko camera and microphone") { alert in
+   for title in ["Allow", "OK", "允许", "好"] { if alert.buttons[title].exists { alert.buttons[title].tap(); return true } }
+   return false
+  }
+ }
+ func shot(_ name: String) { let a = XCTAttachment(screenshot: app.screenshot()); a.name = name; a.lifetime = .keepAlways; add(a) }
+ func wait(_ e: XCUIElement, _ seconds: TimeInterval = 30) { XCTAssertTrue(e.waitForExistence(timeout: seconds), e.description) }
+ func tab(_ i: Int) { wait(app.buttons["kiko.tab.\(i)"]); app.buttons["kiko.tab.\(i)"].tap() }
+ func permission() {
+  for _ in 0..<4 {
+   for target in [app, XCUIApplication(bundleIdentifier:"com.apple.springboard")] {
+    let alert = target.alerts.firstMatch
+    if alert.exists { for title in ["Allow", "OK", "允许", "好"] { if alert.buttons[title].exists { alert.buttons[title].tap(); break } } }
+   }
+   if app.buttons["End call"].exists { return }
+   app.tap()
+  }
+ }
+ func back() { let b = app.navigationBars.buttons.firstMatch; wait(b); b.tap() }
+ func like(_ prefix: String = "") -> XCUIElement { app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Like,' OR label BEGINSWITH 'Unlike,'")).firstMatch }
+ func test01ContentAndLikes() {
+  app.launch(); tab(0); wait(app.buttons["Open topic Bouldering"])
+  shot("01-home-topics")
+  for topic in ["Outdoor", "Bouldering", "Training", "First Send"] {
+   let chip = app.buttons["Open topic " + topic]; wait(chip); chip.tap()
+   wait(app.buttons["Post options"]); XCTAssertFalse(app.staticTexts["Share your first climbing story."].exists); shot("02-topic-" + topic); back(); wait(app.buttons["Open topic Bouldering"])
+  }
+  let scroll = app.scrollViews.firstMatch
+  for _ in 0..<5 { if like().isHittable { break }; scroll.swipeUp() }
+  wait(like()); XCTAssertTrue(like().isHittable)
+  let before = like().label, y = like().frame.midY; like().tap()
+  let opposite = before.hasPrefix("Unlike") ? "Like," : "Unlike,"
+  let changed = app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", opposite)).firstMatch
+  wait(changed); XCTAssertTrue(changed.isHittable)
+  // Wait beyond the realtime coalescing interval, then compare the same visible card.
+  let until = Date().addingTimeInterval(3)
+  while Date() < until { RunLoop.current.run(until: Date().addingTimeInterval(0.1)) }
+  XCTAssertEqual(changed.frame.midY, y, accuracy: 2); shot("03-like-kept-scroll")
+  changed.tap(); wait(app.buttons[before].firstMatch)
+  tab(2); wait(app.staticTexts["Avery Quinn"])
+  let own = app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'First-send goals:'"))
+  for _ in 0..<5 { if own.firstMatch.isHittable { break }; app.scrollViews.firstMatch.swipeUp() }
+  XCTAssertEqual(own.count,1)
+  XCTAssertEqual(app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Training notes:'")).count,1)
+  XCTAssertEqual(app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Bouldering inspiration:'")).count,1); shot("04-personal-trend-three-posts")
+ }
+ func test02CallHistory() {
+  app.launch(); tab(1); app.buttons["Chats"].tap(); wait(app.tables.cells.firstMatch); app.tables.cells.firstMatch.tap(); wait(app.buttons["Audio call"])
+  XCTAssertTrue(app.buttons["Audio call"].isEnabled); app.buttons["Audio call"].tap(); permission(); wait(app.buttons["End call"]); shot("05-audio-call"); app.buttons["End call"].tap()
+  let canceledVoice = app.staticTexts["Outgoing voice call · Canceled"].firstMatch; wait(canceledVoice); shot("06-voice-canceled-history")
+  wait(app.buttons["Video call"]); app.buttons["Video call"].tap(); permission(); wait(app.buttons["End call"]); shot("07-video-call"); app.buttons["End call"].tap()
+  wait(app.staticTexts["Outgoing video call · Canceled"].firstMatch); shot("08-video-canceled-history")
+  app.buttons["Audio call"].tap(); permission(); wait(app.buttons["End call"])
+  XCTAssertTrue(app.buttons["End call"].waitForNonExistence(timeout:55))
+  wait(app.staticTexts["Outgoing voice call · No answer"].firstMatch); shot("09-no-answer-history")
+  app.terminate(); app.launch(); tab(1); wait(app.tables.cells.firstMatch); app.tables.cells.firstMatch.tap()
+  wait(app.staticTexts["Outgoing voice call · No answer"].firstMatch)
+  wait(app.staticTexts["Outgoing video call · Canceled"].firstMatch); shot("10-history-after-relaunch")
+ }
+}

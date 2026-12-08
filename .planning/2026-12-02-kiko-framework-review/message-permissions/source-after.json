@@ -1,0 +1,8 @@
+{
+  "Kiko/Features/Social/SocialModels.swift": "0136889f51568385884ed906834d539c33de6f5a9782236493772d10bc616fc3",
+  "Kiko/Features/Social/ConversationsViewController.swift": "03dbaaf324ad27ec121fdb5259ae13735324c5db678b85c7826925d9b41076a1",
+  "Kiko/Features/Social/CallViewController.swift": "ac13aa79c9e15f437abfd5d9ef3648a08b80a38de3354cd2ea36d1be3c312e1e",
+  "Kiko/Features/Social/ChatViewController.swift": "cc48a0ab124d1219e2d9b813c2a0e819d3a92b4190455b895edc283735623820",
+  "KikoTests/SocialModelTests.swift": "8efe46d46cbf7b8395cc34ccb882776aae771b9d808523602384347c5c0850d9",
+  "KikoTests/CallPresentationTests.swift": "e1202fe4a1f109b6ff73554aeb2de8b93aaaa02f155e28df3fa89837db84e46e"
+}

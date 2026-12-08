@@ -1,0 +1,189 @@
+{
+  "checkedAt": "2026-12-04T02:44:38.012Z",
+  "projectId": "dmbxaalmrqnypjprlwbx",
+  "functionVersion": 3,
+  "qaUserId": "ea312a05-59f9-4fe8-80c8-de226ce4555a",
+  "conversationId": "f586e208-ac66-4203-b8e8-f4fb10cf314f",
+  "requestId": "7e5d5433-fee0-48c2-a2ad-3cc94827fa1b",
+  "syntheticQuestionOnly": true,
+  "events": [
+    {
+      "stage": "unknown_email_login",
+      "status": 200,
+      "nextStep": "register"
+    },
+    {
+      "stage": "registration",
+      "status": 200,
+      "nextStep": "authenticated"
+    },
+    {
+      "stage": "bootstrap",
+      "status": 200,
+      "provider": "SiliconFlow",
+      "providerReady": true,
+      "version": "siliconflow-v1"
+    },
+    {
+      "stage": "daily_checkin",
+      "status": 200,
+      "body": {
+        "reward": 10,
+        "next_day": 2,
+        "reserved": 0,
+        "available": 10,
+        "next_reward": 10,
+        "refund_debt": 0,
+        "server_time": "2026-12-04T02:43:51.456709+00:00",
+        "claimed_today": true,
+        "next_reset_at": "2026-12-05T00:00:00+00:00"
+      }
+    },
+    {
+      "stage": "missing_recipient",
+      "status": 400,
+      "code": "invalid_request"
+    },
+    {
+      "stage": "wrong_recipient",
+      "status": 400,
+      "code": "invalid_request"
+    },
+    {
+      "stage": "accept_consent",
+      "status": 200,
+      "body": {
+        "consent_version": "siliconflow-v1",
+        "consent_accepted": true
+      }
+    },
+    {
+      "stage": "create_conversation",
+      "status": 200,
+      "conversationId": "f586e208-ac66-4203-b8e8-f4fb10cf314f"
+    },
+    {
+      "stage": "submit",
+      "status": 200,
+      "body": {
+        "wallet": {
+          "next_day": 2,
+          "reserved": 0,
+          "available": 5,
+          "next_reward": 10,
+          "refund_debt": 0,
+          "server_time": "2026-12-04T02:44:12.861722+00:00",
+          "claimed_today": true,
+          "next_reset_at": "2026-12-05T00:00:00+00:00"
+        },
+        "request": {
+          "answer": "**3-Day City Trip Packing Checklist (Small Backpack)**\n\n**Essentials:**\n- Passport or ID\n- Travel insurance documents\n- Credit/debit cards\n- Small first-aid kit\n- Light clothing (layered for day/night temperature changes)\n- Comfortable walking shoes\n- Quick-dry towel\n- Reusable water bottle\n- Snacks (local grocery store or airport shop)\n\n**Optional:**\n- Lightweight jacket or umbrella\n- Travel adapter\n- Notebook and pen\n- Sunscreen and sunglasses\n- Headphones or earbuds\n- Portable charger (power bank)\n\n**Notes:**\n- Pack only what fits in your backpack; avoid heavy luggage.\n- Check if attractions require reservations or specific entry times.\n- Bring a foldable bag for souvenirs or meals.",
+          "status": "completed",
+          "question": "Give a concise English packing checklist for a three-day city trip with one small backpack. Avoid claims about current prices or schedules.",
+          "created_at": "2026-12-04T02:44:06.433179+00:00",
+          "error_code": null,
+          "request_id": "7e5d5433-fee0-48c2-a2ad-3cc94827fa1b",
+          "completed_at": "2026-12-04T02:44:12.827233+00:00",
+          "conversation_id": "f586e208-ac66-4203-b8e8-f4fb10cf314f"
+        }
+      }
+    },
+    {
+      "stage": "same_uuid_retry",
+      "status": 200,
+      "wallet": {
+        "next_day": 2,
+        "reserved": 0,
+        "available": 5,
+        "next_reward": 10,
+        "refund_debt": 0,
+        "server_time": "2026-12-04T02:44:37.051945+00:00",
+        "claimed_today": true,
+        "next_reset_at": "2026-12-05T00:00:00+00:00"
+      }
+    },
+    {
+      "stage": "status",
+      "status": 200,
+      "requestStatus": "completed"
+    },
+    {
+      "stage": "history",
+      "status": 200,
+      "count": 1
+    },
+    {
+      "stage": "revoke",
+      "status": 200,
+      "body": {
+        "consent_version": "siliconflow-v1",
+        "consent_accepted": false
+      }
+    },
+    {
+      "stage": "history_after_revoke",
+      "status": 200,
+      "count": 1
+    },
+    {
+      "stage": "new_send_after_revoke",
+      "status": 403,
+      "code": "consent_required"
+    }
+  ],
+  "assertions": {
+    "sameAnswer": true,
+    "retryNoExtraCharge": true,
+    "statusCompleted": true,
+    "historyExact": true,
+    "revoked": true,
+    "historyAfterRevoke": true,
+    "revokedNewSendDenied": true,
+    "finalWalletUnchanged": true
+  },
+  "limits": [
+    "Public HTTP acceptance, not native App execution",
+    "General packing protocol check, not factual itinerary certification",
+    "Deletion job purged, not finished during conservative three-hour late-upload window"
+  ],
+  "ledger": {
+    "ai_reserve": {
+      "entries": 1,
+      "amount": 5
+    },
+    "ai_commit": {
+      "entries": 1,
+      "amount": 5
+    },
+    "checkin": {
+      "entries": 1,
+      "amount": 10
+    },
+    "ai_release": {
+      "entries": 0,
+      "amount": 0
+    },
+    "source": "Company MCP SQL exact QA user before deletion"
+  },
+  "deletion": {
+    "requestedAt": "2026-12-04T02:44:50.768Z",
+    "status": 200,
+    "receipt": {
+      "status": "accepted",
+      "request_id": "5a82c5c7-9b15-42bc-9cd0-ec35a3aa8311",
+      "requested_at": "2026-12-04T02:44:50.95041+00:00"
+    },
+    "purgeObserved": true,
+    "phase": "purged",
+    "finished": false,
+    "exactUserRows": {
+      "auth": 0,
+      "profile": 0,
+      "wallet": 0,
+      "aiConsent": 0,
+      "aiConversation": 0,
+      "aiRequest": 0
+    },
+    "checkedAt": "2026-12-04T02:46:10.324Z"
+  }
+}

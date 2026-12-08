@@ -1,0 +1,34 @@
+{
+  "posts": [
+    {
+      "id": "3c1b22fd-22ae-429b-bcec-b80a6d8fba77",
+      "topic": "bouldering",
+      "status": "published"
+    },
+    {
+      "id": "828dbf52-43aa-4970-bd63-6a51194125bd",
+      "topic": "training",
+      "status": "published"
+    },
+    {
+      "id": "1f7c1244-e67e-40f3-add5-19406a18b8bf",
+      "topic": "first-send",
+      "status": "published"
+    }
+  ],
+  "wallet": {
+    "next_day": 1,
+    "reserved": 0,
+    "available": 203,
+    "next_reward": 10,
+    "refund_debt": 0,
+    "server_time": "2026-12-08T05:55:42.479897+00:00",
+    "claimed_today": false,
+    "next_reset_at": "2026-12-09T00:00:00+00:00"
+  },
+  "own_post_ids": [
+    "1f7c1244-e67e-40f3-add5-19406a18b8bf",
+    "828dbf52-43aa-4970-bd63-6a51194125bd",
+    "3c1b22fd-22ae-429b-bcec-b80a6d8fba77"
+  ]
+}

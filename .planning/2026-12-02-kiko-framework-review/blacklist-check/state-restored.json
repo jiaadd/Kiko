@@ -1,0 +1,14 @@
+{
+  "countsUnchanged": true,
+  "walletUnchanged": true,
+  "counts": {
+    "follower_count": 3,
+    "following_count": 3,
+    "friend_count": 3
+  },
+  "wallet": {
+    "available": 475,
+    "reserved": 0
+  },
+  "blacklistCount": 0
+}

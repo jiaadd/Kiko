@@ -1,0 +1,31 @@
+[
+  {
+    "probe": "anonymous",
+    "status": 401
+  },
+  {
+    "probe": "invalid_session",
+    "status": 401
+  },
+  {
+    "path": "/privacy",
+    "status": 200,
+    "no_store": true,
+    "climbing": true,
+    "legacy_ai_wording": false
+  },
+  {
+    "path": "/privacy/terms",
+    "status": 200,
+    "no_store": true,
+    "climbing": true,
+    "legacy_ai_wording": false
+  },
+  {
+    "path": "/privacy/support",
+    "status": 200,
+    "no_store": true,
+    "climbing": true,
+    "legacy_ai_wording": false
+  }
+]

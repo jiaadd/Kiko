@@ -1,0 +1,14 @@
+{
+  "closedStatuses": [
+    {
+      "method": "GET",
+      "status": 410
+    },
+    {
+      "method": "POST",
+      "status": 410
+    }
+  ],
+  "images": 20,
+  "closed_at": "2026-12-04T05:58:42.819Z"
+}

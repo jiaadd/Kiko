@@ -1,0 +1,51 @@
+{
+  "blacklist": {
+    "status": 200,
+    "body": {
+      "items": [
+        {
+          "id": "f64e017c-b451-4d97-ba83-97385a05ca40",
+          "bio": "",
+          "remark": null,
+          "is_self": false,
+          "cover_url": null,
+          "is_friend": false,
+          "avatar_url": null,
+          "display_name": "Blacklist QA",
+          "friend_count": 0,
+          "is_following": false,
+          "follower_count": 0,
+          "following_count": 0
+        }
+      ],
+      "next_cursor": null
+    }
+  },
+  "exactTargetCount": 1,
+  "blockedProfile": {
+    "status": 404,
+    "body": {
+      "code": "unavailable",
+      "message": "This content is unavailable."
+    }
+  },
+  "blockedConversation": {
+    "status": 404,
+    "body": {
+      "code": "unavailable",
+      "message": "This content is unavailable."
+    }
+  },
+  "peerOwnList": {
+    "status": 200,
+    "body": {
+      "items": [],
+      "next_cursor": null
+    }
+  },
+  "nativeObservations": {
+    "profileOptionsBlockSucceeded": true,
+    "settingsBlacklistShowsTarget": true,
+    "leaveAndReenterStillShowsTarget": true
+  }
+}

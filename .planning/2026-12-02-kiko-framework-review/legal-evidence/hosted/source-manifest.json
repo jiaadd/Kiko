@@ -1,0 +1,12 @@
+{
+  "Kiko/UI/LegalDocumentViewController.swift": "db4aed3616602a2b0c891c31218add1b0ac36e072a5702b5bb22bf3ee317bbe2",
+  "Kiko/Resources/AppConfiguration.plist": "57d41dde2f2c0714f0e4dd5c6372108dafb9bc949a6ee0ea1c758e2cda9263e7",
+  "scripts/generate_public_legal.py": "a5c8ed97b0c22527820939575162dc97333beab525be7a8e89ad51658c902de6",
+  "supabase/config.toml": "667238d525aee3c6001db0c608138f61c2939dc5090a6c1ca9fc2424931ca214",
+  "supabase/tests/privacy_test.mjs": "3636eb40819f1b13b8016fb4b0766e52697ba10efe8c6441cc96b88e7a59ed3b",
+  "supabase/functions/privacy/documents.js": "9b42e31c239db01d6fc0ff3650ad4079528e58b80cf919480a079c88fcc7f6c7",
+  "supabase/functions/privacy/core.js": "5b16662573965b4c0c354b43cfb53a22f741da8b39127819c7b2f9ad536894d6",
+  "supabase/functions/privacy/index.js": "b035c45cdcb7cba311470c5d5af6b624089fb3a2de3197bcbfd7ddaa2c5e1b85",
+  "Kiko/Resources/Legal/terms.html": "3ce96c5a0acad6884a90334997f56fcf9596acf40eb59d6315d67ff8cfaa74f3",
+  "Kiko/Resources/Legal/privacy.html": "9081be05b99b8fff5f900cc6e182c8ffe73c4eccb7bfd44302a7c3f0178a8840"
+}

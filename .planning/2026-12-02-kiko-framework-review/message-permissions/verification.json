@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-08",
+  "root": "/Users/shangbao666/Desktop/Project/Kiko",
+  "swift_syntax_parse": {
+    "files": [
+      "Kiko/Features/Social/SocialModels.swift",
+      "Kiko/Features/Social/ConversationsViewController.swift",
+      "Kiko/Features/Social/CallViewController.swift",
+      "Kiko/Features/Social/ChatViewController.swift",
+      "KikoTests/SocialModelTests.swift",
+      "KikoTests/CallPresentationTests.swift"
+    ],
+    "exit_code": 0,
+    "typecheck_or_build": false
+  },
+  "info_plist_lint": "OK",
+  "static_invariants": [
+    "Full Notification tab preserved",
+    "ALL removes notices for chat peers and keeps latest other actor",
+    "Pending permission waits for foreground peer refresh",
+    "Attempt UUID rejects stale callback",
+    "Native microphone and camera permission adapters"
+  ],
+  "new_xctest_cases": {
+    "count": 4,
+    "executed": false
+  },
+  "source_review": {
+    "initial_important": "Permission callback during foreground peer redaction cancelled pending call",
+    "fixed": "Wait for loaded peer validation and resume after authorized message load",
+    "final_focused_review": "No actionable blockers; read-only"
+  },
+  "hosted_profile": {
+    "normal_api_and_signed_image_readback": true,
+    "available_coins": 500,
+    "friends": 10,
+    "final_square_avatar_sha256": "c6dd2d5d02c1bff4dd2891135a91fe3a8fe775290cfb5c008b7bcc8a8c8ac0f2"
+  },
+  "ios_build_run": false,
+  "historical_210_native_tests_apply": false
+}

@@ -1,0 +1,26 @@
+{
+  "post_id": "02672c0c-8880-42f1-aed2-165b6defa4b7",
+  "owner": "7a2690ff-7ff0-4b96-9201-d6e47c25e6e9",
+  "wallet": {
+    "next_day": 1,
+    "reserved": 99,
+    "available": 201,
+    "next_reward": 10,
+    "refund_debt": 0,
+    "server_time": "2026-12-07T10:09:07.036253+00:00",
+    "claimed_today": false,
+    "next_reset_at": "2026-12-08T00:00:00+00:00"
+  },
+  "checks": [
+    "new_email_0_routes_to_register",
+    "new_email_1_routes_to_register",
+    "mutual_follow_is_friend",
+    "friend_visible_to_both_owners",
+    "private_remark_saved",
+    "remark_not_leaked_to_peer",
+    "bidirectional_private_messages_read_back",
+    "actual_photo_upload_submission",
+    "photo_submission_reserves_99",
+    "photo_submit_retry_idempotent"
+  ]
+}

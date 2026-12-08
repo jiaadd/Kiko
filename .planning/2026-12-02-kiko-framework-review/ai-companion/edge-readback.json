@@ -1,0 +1,50 @@
+[
+  {
+    "name": "companion",
+    "id": "580f868c-b729-420f-9618-9cf1a362e116",
+    "version": 2,
+    "status": "ACTIVE",
+    "files": [
+      {
+        "path": "supabase/functions/companion/index.js",
+        "sha256": "fcae2d9b0a9632d21c4d69a04bf131b18f4776395e09aaf9b167861d103d01f5"
+      },
+      {
+        "path": "supabase/functions/companion/core.js",
+        "sha256": "f3585eadf8766ef768928dd69240f13d91270fc8d3384bbdbf48161c976ec8b5"
+      },
+      {
+        "path": "supabase/functions/companion/logic.js",
+        "sha256": "3add5ec6cb47b3ebf4d8d122e19db2f3d2c5192e14ec32a32dcd4a8470c4ff7e"
+      },
+      {
+        "path": "supabase/functions/companion/provider.js",
+        "sha256": "d1f7fc0d9f35856bbb26517bb2bb5baed1d12206a821950887a2915ab959987b"
+      }
+    ]
+  },
+  {
+    "name": "privacy",
+    "id": "6eb28ead-936e-4160-8fb4-3553662fbce0",
+    "version": 8,
+    "status": "ACTIVE",
+    "files": [
+      {
+        "path": "supabase/functions/privacy/index.js",
+        "sha256": "b035c45cdcb7cba311470c5d5af6b624089fb3a2de3197bcbfd7ddaa2c5e1b85"
+      },
+      {
+        "path": "supabase/functions/privacy/core.js",
+        "sha256": "070496768d4be91bec67aecab517a6d59633a1bf3f2b40db7d7fa6337fda10d3"
+      },
+      {
+        "path": "supabase/functions/privacy/documents.js",
+        "sha256": "0e1f1a19936ba1b92ed14de25fcbdd2ae72f2c136661d1861ce0d5197fff6b16"
+      },
+      {
+        "path": "supabase/functions/privacy/support.js",
+        "sha256": "6d6165fa147c4534863315f1222bee5b344d7340c8595ea27b445dd1836e1774"
+      }
+    ]
+  }
+]

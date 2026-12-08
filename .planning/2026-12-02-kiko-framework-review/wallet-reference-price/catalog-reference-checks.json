@@ -1,0 +1,50 @@
+[
+  {
+    "id": "pbpzlrnnkragkmfg",
+    "price": "0.99",
+    "diamonds": 100,
+    "exact": true
+  },
+  {
+    "id": "emqmswdiwbjbocjp",
+    "price": "1.99",
+    "diamonds": 220,
+    "exact": true
+  },
+  {
+    "id": "ddpfjppcryvuodbh",
+    "price": "4.99",
+    "diamonds": 600,
+    "exact": true
+  },
+  {
+    "id": "krgmnrtzjuqnmbgl",
+    "price": "9.99",
+    "diamonds": 1300,
+    "exact": true
+  },
+  {
+    "id": "com.kiko.app.diamonds.1499",
+    "price": "14.99",
+    "diamonds": 2100,
+    "exact": true
+  },
+  {
+    "id": "phllaidngjzvqgtk",
+    "price": "19.99",
+    "diamonds": 3000,
+    "exact": true
+  },
+  {
+    "id": "gsofsesdhpprvomo",
+    "price": "49.99",
+    "diamonds": 8000,
+    "exact": true
+  },
+  {
+    "id": "pbfdatssjvzbjusw",
+    "price": "99.99",
+    "diamonds": 18000,
+    "exact": true
+  }
+]

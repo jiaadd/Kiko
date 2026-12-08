@@ -1,0 +1,148 @@
+running 12 tests from ./supabase/functions/community/comment_safety_test.js
+Comment report binds verified actor/session and exact actual-comment contract ... ok (34ms)
+Comment report rejects missing comment before Auth/RPC ... ok (1ms)
+Comment report rejects missing UUID before Auth/RPC ... ok (653µs)
+Comment report rejects retarget field before Auth/RPC ... ok (510µs)
+Comment report rejects injected author before Auth/RPC ... ok (450µs)
+Comment report rejects invented reason before Auth/RPC ... ok (408µs)
+Comment report rejects nonstring details before Auth/RPC ... ok (407µs)
+Comment report rejects oversized details before Auth/RPC ... ok (464µs)
+Comment report rejects private outcome before Auth/RPC ... ok (389µs)
+Community safely presents comment_unavailable without upstream diagnostics ... ok (900µs)
+Community safely presents content_not_allowed without upstream diagnostics ... ok (491µs)
+Community safely presents report_conflict without upstream diagnostics ... ok (442µs)
+Uncaught error from ./supabase/functions/community/deletion_regression_test.js FAILED
+running 13 tests from ./supabase/functions/community/index_test.js
+Auth numeric code with symbolic error_code maps banned without leaking diagnostics ... ok (29ms)
+Auth invalid session error numeric code normalizes to 401 ... ok (752µs)
+Actor spoof is rejected before Auth or RPC ... ok (796µs)
+RPC identity comes only from verified Auth user and matching session claim ... ok (1ms)
+Saved tombstone strips all accidental metadata and never signs media ... ok (819µs)
+Upload bounds and manifest types reject before writing ... ok (647µs)
+Insufficient balance maps to 402 without exposing SQL diagnostics ... ok (687µs)
+Pending submit retry uses same id and skips revalidating existing objects ... ok (1ms)
+No arbitrary moderation with public key or user-editable fields ... ok (743µs)
+Signed upload contract is PUT bytes, content-type, no service key ... ok (1ms)
+Resume stored video and missing cover verifies video and signs only cover ... ok (1ms)
+Resume with both files present returns flags and null targets without signing ... ok (708µs)
+Resume existing invalid media refuses overwrite and never authorizes missing cover ... ok (709µs)
+Uncaught error from ./supabase/functions/community/integration_test.js FAILED
+Uncaught error from ./supabase/functions/community/locking_regression_test.js FAILED
+Uncaught error from ./supabase/functions/community/photo_locking_test.js FAILED
+running 26 tests from ./supabase/functions/community/photo_regression_test.js
+Photo preparation accepts 1–9 ordered JPEG manifest entries without video fields ... ok (841µs)
+Photo preparation rejects zero images before Auth ... ok (24ms)
+Photo preparation rejects ten images before Auth ... ok (476µs)
+Photo preparation rejects fractional byte size before Auth ... ok (588µs)
+Photo preparation rejects oversized image before Auth ... ok (403µs)
+Photo preparation rejects zero dimension before Auth ... ok (404µs)
+Photo preparation rejects manifest path injection before Auth ... ok (357µs)
+Photo preparation rejects server attestation before Auth ... ok (345µs)
+Photo preparation rejects mixed video fields before Auth ... ok (415µs)
+Photo preparation rejects unknown media type before Auth ... ok (437µs)
+Photo preparation rejects image array on video before Auth ... ok (436µs)
+Photo prepare returns ordered no-upsert targets with no secret or raw paths ... ok (2ms)
+Photo resume validates retained first image and signs only missing second image ... ok (1ms)
+Photo signer race revalidates retained JPEG and keeps its target null ... ok (894µs)
+Photo submit rejects second-image stored size before financial submit ... ok (774µs)
+Photo submit rejects second-image stored MIME before financial submit ... ok (551µs)
+Photo submit rejects second-image JPEG signature before financial submit ... ok (542µs)
+Photo submit requires every image before attestation and signs ordered image reads for 60s ... ok (1ms)
+Photo feed signs images and safely nulls one failed signature ... ok (618µs)
+Photo mine signs images and safely nulls one failed signature ... ok (547µs)
+Photo saved signs images and safely nulls one failed signature ... ok (648µs)
+Photo like signs images and safely nulls one failed signature ... ok (537µs)
+Photo save signs images and safely nulls one failed signature ... ok (1ms)
+Photo detail signs images and safely nulls one failed signature ... ok (540µs)
+Photo Saved tombstone never leaks or signs image paths ... ok (497µs)
+Deleting a photo post sends every server-derived path to Storage cleanup once ... ok (613µs)
+running 24 tests from ./supabase/functions/community/upload_regression_test.js
+Legacy HEAD400 with exact NoSuchKey info authorizes two no-upsert uploads ... ok (34ms)
+Legacy confirmed missing media on submit stays incomplete and never submits ... ok (1ms)
+Legacy diagnostic generic400 fails closed without signed targets ... ok (998µs)
+Legacy diagnostic auth403 fails closed without signed targets ... ok (816µs)
+Legacy diagnostic unavailable503 fails closed without signed targets ... ok (811µs)
+Legacy diagnostic bucket missing fails closed without signed targets ... ok (688µs)
+Legacy diagnostic wrong error fails closed without signed targets ... ok (611µs)
+Legacy diagnostic wrong statusCode fails closed without signed targets ... ok (591µs)
+Legacy diagnostic missing code fails closed without signed targets ... ok (579µs)
+Legacy diagnostic HTTP200 error envelope fails closed without signed targets ... ok (585µs)
+Legacy diagnostic malformed JSON fails closed without signed targets ... ok (780µs)
+Legacy diagnostic oversized JSON fails closed without signed targets ... ok (521µs)
+Legacy diagnostic non JSON response fails closed without signed targets ... ok (522µs)
+Legacy diagnostic network failure fails closed without signed targets ... ok (971µs)
+HEAD401 never uses missing diagnostic or signer ... ok (498µs)
+HEAD403 never uses missing diagnostic or signer ... ok (429µs)
+HEAD500 never uses missing diagnostic or signer ... ok (379µs)
+Legacy missing cover retains and validates existing video without overwrite ... ok (913µs)
+Existing video size mismatch never authorizes overwrite ... ok (474µs)
+Existing video MIME mismatch never authorizes overwrite ... ok (794µs)
+Existing video magic mismatch never authorizes overwrite ... ok (462µs)
+Legacy missing then signer race validates retained video and signs only cover ... ok (799µs)
+HEAD400 with HTTP404 exact object info remains a confirmed missing object ... ok (754µs)
+Oversized chunked diagnostic is cancelled without authorizing any upload ... ok (902µs)
+
+ ERRORS 
+
+./supabase/functions/community/deletion_regression_test.js (uncaught error)
+error: (in promise) NotCapable: Requires env access to "COMMUNITY_TEST_DATABASE_URL", run again with the --allow-env flag
+const env=n=>Deno.env.get(`COMMUNITY_TEST_${n}`);
+                      ^
+    at Object.getEnv [as get] (ext:deno_os/30_os.js:1:1291)
+    at env (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/deletion_regression_test.js:6:23)
+    at file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/deletion_regression_test.js:7:87
+    at Array.every (<anonymous>)
+    at enabled (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/deletion_regression_test.js:7:78)
+    at file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/deletion_regression_test.js:9:118
+This error was not caught from a test and caused the test runner to fail on the referenced module.
+It most likely originated from a dangling promise, event/timeout handler or top-level code.
+
+./supabase/functions/community/integration_test.js (uncaught error)
+error: (in promise) NotCapable: Requires env access to "COMMUNITY_TEST_URL", run again with the --allow-env flag
+const get=n=>Deno.env.get(`COMMUNITY_TEST_${n}`);
+                      ^
+    at Object.getEnv [as get] (ext:deno_os/30_os.js:1:1291)
+    at get (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/integration_test.js:6:23)
+    at file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/integration_test.js:7:105
+    at Array.every (<anonymous>)
+    at enabled (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/integration_test.js:7:96)
+    at file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/integration_test.js:13:117
+This error was not caught from a test and caused the test runner to fail on the referenced module.
+It most likely originated from a dangling promise, event/timeout handler or top-level code.
+
+./supabase/functions/community/locking_regression_test.js (uncaught error)
+error: (in promise) NotCapable: Requires env access to "COMMUNITY_TEST_DATABASE_URL", run again with the --allow-env flag
+const env=n=>Deno.env.get(`COMMUNITY_TEST_${n}`);
+                      ^
+    at Object.getEnv [as get] (ext:deno_os/30_os.js:1:1291)
+    at env (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/locking_regression_test.js:5:23)
+    at file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/locking_regression_test.js:6:87
+    at Array.every (<anonymous>)
+    at enabled (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/locking_regression_test.js:6:78)
+    at file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/locking_regression_test.js:8:108
+This error was not caught from a test and caused the test runner to fail on the referenced module.
+It most likely originated from a dangling promise, event/timeout handler or top-level code.
+
+./supabase/functions/community/photo_locking_test.js (uncaught error)
+error: (in promise) NotCapable: Requires env access to "COMMUNITY_TEST_DATABASE_URL", run again with the --allow-env flag
+const env=n=>Deno.env.get(`COMMUNITY_TEST_${n}`);
+                      ^
+    at Object.getEnv [as get] (ext:deno_os/30_os.js:1:1291)
+    at env (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/photo_locking_test.js:4:23)
+    at file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/photo_locking_test.js:5:87
+    at Array.every (<anonymous>)
+    at enabled (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/photo_locking_test.js:5:78)
+    at file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/photo_locking_test.js:7:102
+This error was not caught from a test and caused the test runner to fail on the referenced module.
+It most likely originated from a dangling promise, event/timeout handler or top-level code.
+
+ FAILURES 
+
+./supabase/functions/community/deletion_regression_test.js (uncaught error)
+./supabase/functions/community/integration_test.js (uncaught error)
+./supabase/functions/community/locking_regression_test.js (uncaught error)
+./supabase/functions/community/photo_locking_test.js (uncaught error)
+
+FAILED | 75 passed | 4 failed (658ms)
+
+error: Test failed

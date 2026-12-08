@@ -1,0 +1,38 @@
+{
+  "checked_at": "2026-12-04T06:02:21.420Z",
+  "available": 495,
+  "reserved": 0,
+  "promotional500Entries": 1,
+  "latestLedger": [
+    {
+      "kind": "ai_commit",
+      "amount": 5,
+      "event_key": "ai:d1213c92-9b02-4afa-b96f-c07d3fc744d8:commit"
+    },
+    {
+      "kind": "ai_reserve",
+      "amount": 5,
+      "event_key": "ai:d1213c92-9b02-4afa-b96f-c07d3fc744d8:reserve"
+    },
+    {
+      "kind": "promotional",
+      "amount": 500,
+      "event_key": "promotion:user-request-500:2026-12-04"
+    },
+    {
+      "kind": "commit",
+      "amount": 10,
+      "event_key": "d06ff324-67ea-4c3e-9996-814f7799a3fb:commit"
+    },
+    {
+      "kind": "commit",
+      "amount": 10,
+      "event_key": "6739b5ef-1878-4e55-94e2-da369f2b3266:commit"
+    }
+  ],
+  "followingNames": [
+    "Camille Laurent",
+    "Maya Chen",
+    "Noah Bennett"
+  ]
+}

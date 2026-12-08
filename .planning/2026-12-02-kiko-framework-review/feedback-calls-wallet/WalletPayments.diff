@@ -1,0 +1,49 @@
+--- before/Kiko/Features/Wallet/WalletPayments.swift
++++ Kiko/Features/Wallet/WalletPayments.swift
+@@ -53,9 +53,25 @@
+     func finish(_ key: String)
+ }
+ 
++@MainActor
++protocol WalletStorefront: AnyObject {
++    var canMakePayments: Bool { get }
++    func loadProducts(_ ids: Set<String>) async throws -> [SKProduct]
++    func purchase(product: SKProduct, order: WalletOrder) throws
++}
++enum WalletStorefrontError: LocalizedError {
++    case paymentsRestricted, productNotLoaded
++    var errorDescription: String? {
++        switch self {
++        case .paymentsRestricted: return "In-app purchases are restricted on this device. Review Screen Time settings and try again."
++        case .productNotLoaded: return "This package needs a fresh App Store price. Refresh packages and choose again."
++        }
++    }
++}
++
+ /// One app-lifetime queue observer; no account/amount is persisted on the phone.
+ @MainActor
+-final class WalletStoreKit: NSObject, WalletPaymentQueue, SKPaymentTransactionObserver, SKProductsRequestDelegate {
++final class WalletStoreKit: NSObject, WalletPaymentQueue, WalletStorefront, SKPaymentTransactionObserver, SKProductsRequestDelegate {
+     static let shared = WalletStoreKit()
+     var onEvent: ((WalletTransactionEvent) -> Void)?
+     private var observing = false
+@@ -63,6 +79,7 @@
+     private var transactionTokens = WalletObjectTokens<ObjectIdentifier>()
+     private var products: [String: SKProduct] = [:]
+     private var requests = WalletGenerationRegistry<ObjectIdentifier, (SKProductsRequest, CheckedContinuation<[SKProduct], Error>)>()
++    var canMakePayments: Bool { SKPaymentQueue.canMakePayments() }
+     func start() { guard !observing else { return }; observing = true; SKPaymentQueue.default().add(self) }
+     func loadProducts(_ ids: Set<String>) async throws -> [SKProduct] {
+         try Task.checkCancellation()
+@@ -100,9 +117,8 @@
+         requests.take(at: key, generation: current.generation)?.1.resume(throwing: error)
+     }
+     func purchase(product: SKProduct, order: WalletOrder) throws {
+-        guard SKPaymentQueue.canMakePayments(), products[product.productIdentifier] === product else {
+-            throw AccountError.validation("Purchases are unavailable. Refresh packages and try again.")
+-        }
++        guard canMakePayments else { throw WalletStorefrontError.paymentsRestricted }
++        guard products[product.productIdentifier] === product, order.productID == product.productIdentifier else { throw WalletStorefrontError.productNotLoaded }
+         let payment = SKMutablePayment(product: product)
+         payment.quantity = 1; payment.applicationUsername = order.orderID.uuidString
+         SKPaymentQueue.default().add(payment)

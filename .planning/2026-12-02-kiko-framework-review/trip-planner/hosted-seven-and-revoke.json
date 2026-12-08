@@ -1,0 +1,59 @@
+{
+  "seven": {
+    "http": 200,
+    "request": {
+      "draft": {
+        "days": 7,
+        "style": "relaxed",
+        "budget_usd": 1500,
+        "destination": "Singapore",
+        "preferences": "Gardens, local food and a relaxed pace. Brief practical daily stops."
+      },
+      "status": "completed",
+      "deleted": false,
+      "trip_id": "89f932bf-714e-4d10-bab5-f1ed9d5fad9d",
+      "created_at": "2026-12-04T09:45:40.09335+00:00",
+      "error_code": null,
+      "request_id": "4ba4d6f2-331c-4eff-919f-09ee3deb95d2"
+    },
+    "wallet": {
+      "next_day": 1,
+      "reserved": 0,
+      "available": 20,
+      "next_reward": 10,
+      "refund_debt": 0,
+      "server_time": "2026-12-04T09:46:30.524337+00:00",
+      "claimed_today": false,
+      "next_reset_at": "2026-12-05T00:00:00+00:00"
+    }
+  },
+  "revoked": {
+    "http": 200,
+    "request": {
+      "draft": {
+        "days": 2,
+        "style": "food",
+        "budget_usd": 500,
+        "destination": "Paris",
+        "preferences": "Local bakeries."
+      },
+      "status": "failed",
+      "deleted": false,
+      "trip_id": null,
+      "created_at": "2026-12-04T09:46:25.255509+00:00",
+      "error_code": "consent_required",
+      "request_id": "92bd8b4a-bdd2-475c-bd74-e3f14047bce6"
+    },
+    "wallet": {
+      "next_day": 1,
+      "reserved": 0,
+      "available": 60,
+      "next_reward": 10,
+      "refund_debt": 0,
+      "server_time": "2026-12-04T09:46:42.180495+00:00",
+      "claimed_today": false,
+      "next_reset_at": "2026-12-05T00:00:00+00:00"
+    }
+  },
+  "pendingSeen": true
+}

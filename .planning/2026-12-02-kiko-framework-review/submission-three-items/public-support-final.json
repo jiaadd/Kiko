@@ -1,0 +1,66 @@
+{
+  "function_version": 4,
+  "checked_at": "2026-12-04T08:49:05.444Z",
+  "checks": [
+    {
+      "path": "privacy/support",
+      "method": "GET",
+      "status": 200,
+      "actual_status": 200,
+      "bytes": 4936,
+      "sha256": "448c0edb7d0985f050c37a46e63845095bd414c082f8f289aa78df08ed992db0",
+      "cache_control": "no-store",
+      "passed": true
+    },
+    {
+      "path": "privacy/support",
+      "method": "HEAD",
+      "status": 200,
+      "actual_status": 200,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "cache_control": "no-store",
+      "passed": true
+    },
+    {
+      "path": "privacy/support",
+      "method": "POST",
+      "status": 405,
+      "actual_status": 405,
+      "bytes": 20,
+      "sha256": "3f687f2a3eda37ca9a28ac409e8cffa1721162cd32118510670c5adab6bbdd8e",
+      "cache_control": "no-store",
+      "passed": true
+    },
+    {
+      "path": "privacy/support/nope",
+      "method": "GET",
+      "status": 404,
+      "actual_status": 404,
+      "bytes": 20,
+      "sha256": "6ee93381586fee4e9cd27456d6293e4a35227cef4325f764a72b40fe43589310",
+      "cache_control": "no-store",
+      "passed": true
+    },
+    {
+      "path": "privacy",
+      "method": "GET",
+      "status": 200,
+      "actual_status": 200,
+      "bytes": 13031,
+      "sha256": "eae9f12fbd21e1ebcaa61faef373a45be7fee540b76553f362afe784651095b2",
+      "cache_control": "no-store",
+      "passed": true
+    },
+    {
+      "path": "privacy/terms",
+      "method": "GET",
+      "status": 200,
+      "actual_status": 200,
+      "bytes": 11015,
+      "sha256": "ae6d65fe0695a2e42ecbd101be4e939529b3f9be86b3c74c0f814bcb0da5ec26",
+      "cache_control": "no-store",
+      "passed": true
+    }
+  ]
+}

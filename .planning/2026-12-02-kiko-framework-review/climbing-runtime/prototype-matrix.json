@@ -1,0 +1,322 @@
+[
+  {
+    "number": 1,
+    "prototype": "Frame 255.png",
+    "prototype_path": "/Users/shangbao666/Desktop/图库-37/海外A面20 2/Frame 255.png",
+    "capture": "screens/31-home.png",
+    "capture_path": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/climbing-runtime/screens/31-home.png",
+    "capture_sha256": "5e00360e7704e6c18e16e1e0bf0cfe8a008fd5a95da37cc89dc164515b896d7a",
+    "evidence_type": "样式参考",
+    "notes": "已核对重斜体标题、黑灰底与荧光绿"
+  },
+  {
+    "number": 2,
+    "prototype": "logo.png",
+    "prototype_path": "/Users/shangbao666/Desktop/图库-37/海外A面20 2/logo.png",
+    "capture": "screens/06-launch.png",
+    "capture_path": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/climbing-runtime/screens/06-launch.png",
+    "capture_sha256": "2a7e64d4a34514b71e97dcd23110d727b8bb63013bd77a96d573b83a0b24e3eb",
+    "evidence_type": "资源／启动原生视图",
+    "notes": "原型Logo保留；Kiko命名按已确认决定"
+  },
+  {
+    "number": 3,
+    "prototype": "动态详情-举报.png",
+    "prototype_path": "/Users/shangbao666/Desktop/图库-37/海外A面20 2/动态详情-举报.png",
+    "capture": "screens/03-post-safety-sheet.png",
+    "capture_path": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/climbing-runtime/screens/03-post-safety-sheet.png",
+    "capture_sha256": "f1964ff78e4e988180930470e561df6b15ea57286131f5d5465daa3fccfa7ff4",
+    "evidence_type": "最终原生菜单组件",
+    "notes": "修正圆形Report／Block按钮；保留既有Save"
+  },
+  {
+    "number": 4,
+    "prototype": "动态详情.png",
+    "prototype_path": "/Users/shangbao666/Desktop/图库-37/海外A面20 2/动态详情.png",
+    "capture": "screens/04-post-detail.png",
+    "capture_path": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/climbing-runtime/screens/04-post-detail.png",
+    "capture_sha256": "91332fb5a35be86435c86a3be4982a4ea8ed89d9f2fc44656c54f627c1047aaf",
+    "evidence_type": "在线原生视图",
+    "notes": "图片／视频详情、固定评论输入；使用获许可素材"
+  },
+  {
+    "number": 5,
+    "prototype": "发布.png",
+    "prototype_path": "/Users/shangbao666/Desktop/图库-37/海外A面20 2/发布.png",
+    "capture": "screens/05-publish.png",
+    "capture_path": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/climbing-runtime/screens/05-publish.png",
+    "capture_sha256": "f3ac0e2b866143b8a66f2456e38cf216b538b3a1f1ef7c0aac6790ece1b9f4e4",
+    "evidence_type": "原生表单＋真实API提交",
+    "notes": "99 Coins明示；照片／视频上传、审核扣返分别回查"
+  },
+  {
+    "number": 6,
+    "prototype": "启动.png",
+    "prototype_path": "/Users/shangbao666/Desktop/图库-37/海外A面20 2/启动.png",
+    "capture": "screens/06-launch.png",
+    "capture_path": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/climbing-runtime/screens/06-launch.png",
+    "capture_sha256": "2a7e64d4a34514b71e97dcd23110d727b8bb63013bd77a96d573b83a0b24e3eb",
+    "evidence_type": "最终原生LaunchScreen视图",
+    "notes": "修正圆角图标、紫色光晕、比例和中心位置"
+  },
+  {
+    "number": 7,
+    "prototype": "引导(1).png",
+    "prototype_path": "/Users/shangbao666/Desktop/图库-37/海外A面20 2/引导(1).png",
+    "capture": "screens/07-welcome-together.png",
+    "capture_path": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/climbing-runtime/screens/07-welcome-together.png",
+    "capture_sha256": "a17f4075c894476059ccbbbf34c25ad991eb310db006c60e233e31aaa5b2129a",
+    "evidence_type": "原生视图",
+    "notes": "全屏插画、斜体标题、下划线与底部Next"
+  },
+  {
+    "number": 8,
+    "prototype": "引导(2).png",
+    "prototype_path": "/Users/shangbao666/Desktop/图库-37/海外A面20 2/引导(2).png",
+    "capture": "screens/08-welcome-learn.png",
+    "capture_path": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/climbing-runtime/screens/08-welcome-learn.png",
+    "capture_sha256": "7bd777b4f9f11ccc20487e6a60326a4c53992e9ae60dc1d8ada39b1d765f96e9",
+    "evidence_type": "原生视图",
+    "notes": "学习引导排版与底部Next"
+  },
+  {
+    "number": 9,
+    "prototype": "引导.png",
+    "prototype_path": "/Users/shangbao666/Desktop/图库-37/海外A面20 2/引导.png",
+    "capture": "screens/09-welcome-discover.png",
+    "capture_path": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/climbing-runtime/screens/09-welcome-discover.png",
+    "capture_sha256": "692f1f2a8ed04b75713191df22e48a053221cd8858e748360d82e1883cf23673",
+    "evidence_type": "原生视图",
+    "notes": "发现引导与Get Start"
+  },
+  {
+    "number": 10,
+    "prototype": "弹窗.png",
+    "prototype_path": "/Users/shangbao666/Desktop/图库-37/海外A面20 2/弹窗.png",
+    "capture": "screens/16-messages.png",
+    "capture_path": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/climbing-runtime/screens/16-messages.png",
+    "capture_sha256": "217b035bf6b05362690c3971cbfdb676f14c465e0d1b579e816ff5f845b21ea8",
+    "evidence_type": "空白弹窗模板参考",
+    "notes": "原图无文案／业务；实际确认与错误采用iOS原生弹窗，不作为独立业务验收"
+  },
+  {
+    "number": 11,
+    "prototype": "我的.png",
+    "prototype_path": "/Users/shangbao666/Desktop/图库-37/海外A面20 2/我的.png",
+    "capture": "screens/11-me.png",
+    "capture_path": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/climbing-runtime/screens/11-me.png",
+    "capture_sha256": "2d027723872ff0f40e2b5b708fd45251d89a9a47a567081e5c14f8f2e956056e",
+    "evidence_type": "在线原生视图",
+    "notes": "封面、资料、统计、成就、钱包和作品；统计取实际值；共享空态图以21最终组件为准"
+  },
+  {
+    "number": 12,
+    "prototype": "指南.png",
+    "prototype_path": "/Users/shangbao666/Desktop/图库-37/海外A面20 2/指南.png",
+    "capture": "screens/12-guides.png",
+    "capture_path": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/climbing-runtime/screens/12-guides.png",
+    "capture_sha256": "4dbe04ce015224ff7d60a9331a9587499f1c9cec7ab514a64fb4bc9a6c8a9fb9",
+    "evidence_type": "在线原生视图",
+    "notes": "四类指南、Top Tips和课程入口"
+  },
+  {
+    "number": 13,
+    "prototype": "指南列表.png",
+    "prototype_path": "/Users/shangbao666/Desktop/图库-37/海外A面20 2/指南列表.png",
+    "capture": "screens/13-guide-list.png",
+    "capture_path": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/climbing-runtime/screens/13-guide-list.png",
+    "capture_sha256": "30bcabbf3001e6d5f82eb28117d70e9faafdf6cc18ba085001f4625b288db51c",
+    "evidence_type": "在线原生视图",
+    "notes": "分类卡片；真实课程与30秒时长替代占位内容"
+  },
+  {
+    "number": 14,
+    "prototype": "指南详情.png",
+    "prototype_path": "/Users/shangbao666/Desktop/图库-37/海外A面20 2/指南详情.png",
+    "capture": "screens/14-guide-detail.png",
+    "capture_path": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/climbing-runtime/screens/14-guide-detail.png",
+    "capture_sha256": "8b400d1dffa0e0550681d5a34896544e1338c48040a5ccfd0e406aee0010fd47",
+    "evidence_type": "在线原生视图",
+    "notes": "封面、播放／进度及素材来源"
+  },
+  {
+    "number": 15,
+    "prototype": "注册.png",
+    "prototype_path": "/Users/shangbao666/Desktop/图库-37/海外A面20 2/注册.png",
+    "capture": "screens/15-register.png",
+    "capture_path": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/climbing-runtime/screens/15-register.png",
+    "capture_sha256": "f3730a75fbacdfea8e778ba577b445c289c293b04641bba361cfb7c8c5f31591",
+    "evidence_type": "原生表单＋真实注册API",
+    "notes": "确认密码注册；界面截图和两个新邮箱注册分别验证"
+  },
+  {
+    "number": 16,
+    "prototype": "消息.png",
+    "prototype_path": "/Users/shangbao666/Desktop/图库-37/海外A面20 2/消息.png",
+    "capture": "screens/16-messages.png",
+    "capture_path": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/climbing-runtime/screens/16-messages.png",
+    "capture_sha256": "217b035bf6b05362690c3971cbfdb676f14c465e0d1b579e816ff5f845b21ea8",
+    "evidence_type": "在线原生视图",
+    "notes": "修正右侧岩壁背景和三个胶囊筛选"
+  },
+  {
+    "number": 17,
+    "prototype": "登录.png",
+    "prototype_path": "/Users/shangbao666/Desktop/图库-37/海外A面20 2/登录.png",
+    "capture": "screens/17-login-choice.png",
+    "capture_path": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/climbing-runtime/screens/17-login-choice.png",
+    "capture_sha256": "75ee0759aaed5e78b73e693fdf2f7eed541a8b2aee72ff989e200fe2e2e6d55a",
+    "evidence_type": "原生视图",
+    "notes": "Kiko品牌、人物右图、登录按钮与协议入口"
+  },
+  {
+    "number": 18,
+    "prototype": "粉丝(1).png",
+    "prototype_path": "/Users/shangbao666/Desktop/图库-37/海外A面20 2/粉丝(1).png",
+    "capture": "screens/18-following.png",
+    "capture_path": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/climbing-runtime/screens/18-following.png",
+    "capture_sha256": "77567ffed64a4d0f415c80a750d0616e99d7c5721744e6eef8a88758a1d32f34",
+    "evidence_type": "在线原生视图",
+    "notes": "Following列表；真实互关数据"
+  },
+  {
+    "number": 19,
+    "prototype": "粉丝.png",
+    "prototype_path": "/Users/shangbao666/Desktop/图库-37/海外A面20 2/粉丝.png",
+    "capture": "screens/19-followers.png",
+    "capture_path": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/climbing-runtime/screens/19-followers.png",
+    "capture_sha256": "d7f8edfb128a35cc3acf59c5561c3cc4c667b60958f4d4bc12fb6ba28a9d6e23",
+    "evidence_type": "在线原生视图",
+    "notes": "Fans列表；真实关注者数据"
+  },
+  {
+    "number": 20,
+    "prototype": "编辑.png",
+    "prototype_path": "/Users/shangbao666/Desktop/图库-37/海外A面20 2/编辑.png",
+    "capture": "screens/20-profile-editor.png",
+    "capture_path": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/climbing-runtime/screens/20-profile-editor.png",
+    "capture_sha256": "f93b73c6b760fe154646fcf2d2ded2393ede89661415cd38b1117bbe1b5323fb",
+    "evidence_type": "在线原生视图",
+    "notes": "修正头像居中和相机占位；资料／年龄／封面编辑"
+  },
+  {
+    "number": 21,
+    "prototype": "缺省.png",
+    "prototype_path": "/Users/shangbao666/Desktop/图库-37/海外A面20 2/缺省.png",
+    "capture": "screens/21-message-empty-component.png",
+    "capture_path": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/climbing-runtime/screens/21-message-empty-component.png",
+    "capture_sha256": "cc4857792c0ee430964acc868446a4a8620a50dab59c51ab5db3bb220bfafe11",
+    "evidence_type": "最终原生空态组件",
+    "notes": "淡紫盒子／黄色角色和Nothing here；仅背景与空态组件，不是完整消息导航截图"
+  },
+  {
+    "number": 22,
+    "prototype": "聊天.png",
+    "prototype_path": "/Users/shangbao666/Desktop/图库-37/海外A面20 2/聊天.png",
+    "capture": "screens/22-chat.png",
+    "capture_path": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/climbing-runtime/screens/22-chat.png",
+    "capture_sha256": "494495ea2c8c6f9d747b453775641b719112c0c07f80eb15390fcf84bdc9b269",
+    "evidence_type": "在线原生视图",
+    "notes": "修复重复系统导航条和顶部空白；固定输入栏和右上角操作"
+  },
+  {
+    "number": 23,
+    "prototype": "视频(1).png",
+    "prototype_path": "/Users/shangbao666/Desktop/图库-37/海外A面20 2/视频(1).png",
+    "capture": "screens/23-voice-layout.png",
+    "capture_path": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/climbing-runtime/screens/23-voice-layout.png",
+    "capture_sha256": "321011394413455142ad29f3efca9c3c6cd2ef3553a3053aff7c952efe5df046",
+    "evidence_type": "通话初始原生视图",
+    "notes": "按已约定界面范围；截图在权限启动前，不据此声称远端通话"
+  },
+  {
+    "number": 24,
+    "prototype": "视频(2).png",
+    "prototype_path": "/Users/shangbao666/Desktop/图库-37/海外A面20 2/视频(2).png",
+    "capture": "screens/24-tutorials.png",
+    "capture_path": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/climbing-runtime/screens/24-tutorials.png",
+    "capture_sha256": "3d01d01c531a94a904195a6e519586d51d83199bd71bd145c601577b688e5d86",
+    "evidence_type": "在线原生视图",
+    "notes": "教程卡片与真实观看记录"
+  },
+  {
+    "number": 25,
+    "prototype": "视频.png",
+    "prototype_path": "/Users/shangbao666/Desktop/图库-37/海外A面20 2/视频.png",
+    "capture": "screens/25-video-layout.png",
+    "capture_path": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/climbing-runtime/screens/25-video-layout.png",
+    "capture_sha256": "4b5f5f33b1a09076af6077a4ae632007b525861bf5fbad76fcedfd22ee0cbccf",
+    "evidence_type": "通话初始原生视图",
+    "notes": "对方区域＋本人小框；修正中部身份和背景；沿用界面验收范围"
+  },
+  {
+    "number": 26,
+    "prototype": "视频详情.png",
+    "prototype_path": "/Users/shangbao666/Desktop/图库-37/海外A面20 2/视频详情.png",
+    "capture": "screens/26-tutorial-playing.png",
+    "capture_path": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/climbing-runtime/screens/26-tutorial-playing.png",
+    "capture_sha256": "3339641697f5c78bdbe7669804d796412c46a2495256aa195b73577f63f7a9c9",
+    "evidence_type": "实际在线播放",
+    "notes": "生产播放器实际完整播放30秒并保存完成进度"
+  },
+  {
+    "number": 27,
+    "prototype": "设置.png",
+    "prototype_path": "/Users/shangbao666/Desktop/图库-37/海外A面20 2/设置.png",
+    "capture": "screens/27-settings.png",
+    "capture_path": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/climbing-runtime/screens/27-settings.png",
+    "capture_sha256": "5c9bb750b6227fadab4b94eae385451821a80c804bfbd1e1bdd5af9618ceea80",
+    "evidence_type": "在线原生视图",
+    "notes": "Blacklist、协议、支持、退出和账号删除入口"
+  },
+  {
+    "number": 28,
+    "prototype": "话题.png",
+    "prototype_path": "/Users/shangbao666/Desktop/图库-37/海外A面20 2/话题.png",
+    "capture": "screens/28-topic.png",
+    "capture_path": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/climbing-runtime/screens/28-topic.png",
+    "capture_sha256": "3e0bb6cd129f9fe8905425288e3dee5c87f7b26f8fc02b499e04bad62908676d",
+    "evidence_type": "在线原生视图",
+    "notes": "话题与实际动态；不伪造内容和互动数"
+  },
+  {
+    "number": 29,
+    "prototype": "账号.png",
+    "prototype_path": "/Users/shangbao666/Desktop/图库-37/海外A面20 2/账号.png",
+    "capture": "screens/29-email-login.png",
+    "capture_path": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/climbing-runtime/screens/29-email-login.png",
+    "capture_sha256": "46d978501892175946b4e2d4f895b062a786caa0fa4bccedab09c212887c2a88",
+    "evidence_type": "原生视图＋认证API",
+    "notes": "修正字段和按钮纵向间距；显隐／忘记密码／新用户分流"
+  },
+  {
+    "number": 30,
+    "prototype": "金币.png",
+    "prototype_path": "/Users/shangbao666/Desktop/图库-37/海外A面20 2/金币.png",
+    "capture": "screens/30-coin-store.png",
+    "capture_path": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/climbing-runtime/screens/30-coin-store.png",
+    "capture_sha256": "84f4ab894677aa4881576543e761caf1c4a7cb08aa221ad92582046a4506daf1",
+    "evidence_type": "在线原生视图",
+    "notes": "保留8个真实SKU及价格／数量，取代原型重复占位档位"
+  },
+  {
+    "number": 31,
+    "prototype": "首页(1).png",
+    "prototype_path": "/Users/shangbao666/Desktop/图库-37/海外A面20 2/首页(1).png",
+    "capture": "screens/31-home.png",
+    "capture_path": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/climbing-runtime/screens/31-home.png",
+    "capture_sha256": "5e00360e7704e6c18e16e1e0bf0cfe8a008fd5a95da37cc89dc164515b896d7a",
+    "evidence_type": "在线原生视图",
+    "notes": "修正渐变头图、斜体标题、Trend／Follow下划线和底部图标"
+  },
+  {
+    "number": 32,
+    "prototype": "首页.png",
+    "prototype_path": "/Users/shangbao666/Desktop/图库-37/海外A面20 2/首页.png",
+    "capture": "screens/31-home.png",
+    "capture_path": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/climbing-runtime/screens/31-home.png",
+    "capture_sha256": "5e00360e7704e6c18e16e1e0bf0cfe8a008fd5a95da37cc89dc164515b896d7a",
+    "evidence_type": "同一Home视口＋滚动结构",
+    "notes": "长图对应同一Home滚动内容；没有将单屏截图冒称完整长图"
+  }
+]

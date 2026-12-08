@@ -1,0 +1,14 @@
+{
+  "removed_references": [
+    "PushNotificationsViewController.swift",
+    "SocialProfileEditor.swift"
+  ],
+  "added_sources": [
+    "Kiko/UI/ScreenControls.swift",
+    "Kiko/Features/Account/AccountStatusViewController.swift",
+    "Kiko/Features/Account/AccountCanvasViewController.swift"
+  ],
+  "build_settings_unchanged": true,
+  "target_attributes_unchanged": true,
+  "regenerated": false
+}

@@ -1,0 +1,73 @@
+{
+  "project_ref": "dmbxaalmrqnypjprlwbx",
+  "checked_at": "2026-12-03T06:38:19.753Z",
+  "scope": "anonymous authentication/API-key/method/RPC denials only; malformed bodies establish no authenticated field-validation coverage; no users, reports, email, moderation or account changes",
+  "results": [
+    {
+      "name": "wrong_method",
+      "status": 405,
+      "code": "method_not_allowed",
+      "passed": true
+    },
+    {
+      "name": "missing_api_key",
+      "status": 401,
+      "code": "invalid_api_key",
+      "passed": true
+    },
+    {
+      "name": "missing_user_session",
+      "status": 401,
+      "code": "invalid_session",
+      "passed": true
+    },
+    {
+      "name": "malformed_user_session",
+      "status": 401,
+      "code": "invalid_session",
+      "passed": true
+    },
+    {
+      "name": "anonymous_owner_injection_authentication_denied",
+      "status": 401,
+      "code": "invalid_session",
+      "passed": true
+    },
+    {
+      "name": "anonymous_status_injection_authentication_denied",
+      "status": 401,
+      "code": "invalid_session",
+      "passed": true
+    },
+    {
+      "name": "anonymous_ambiguous_cursor_authentication_denied",
+      "status": 401,
+      "code": "invalid_session",
+      "passed": true
+    },
+    {
+      "name": "anonymous_raw_body_denied",
+      "status": 401,
+      "code": "invalid_session",
+      "passed": true
+    },
+    {
+      "name": "anonymous_raw_body_denied",
+      "status": 401,
+      "code": "invalid_session",
+      "passed": true
+    },
+    {
+      "name": "anonymous_support_action_denied",
+      "status": 401,
+      "code": "42501",
+      "passed": true
+    },
+    {
+      "name": "anonymous_support_review_report_denied",
+      "status": 401,
+      "code": "42501",
+      "passed": true
+    }
+  ]
+}

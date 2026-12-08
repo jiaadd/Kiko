@@ -1,0 +1,26 @@
+[
+  {
+    "path": "Kiko/Features/Social/CallViewController.swift",
+    "sha256": "0dcc9ccc10695a7f51992c269f7ebb80339958ca2afdc516b4745d47ad3f92c7"
+  },
+  {
+    "path": "Kiko/Features/Social/ChatViewController.swift",
+    "sha256": "8c52026343f1d491dce52e90649eaa3350c696f5f41052835013802c06b565ab"
+  },
+  {
+    "path": "Kiko/Features/Wallet/WalletPayments.swift",
+    "sha256": "271b34ce923f04f3aaa8600fbd14d5dab9a2540bea03b9d6044101d572b4fa31"
+  },
+  {
+    "path": "Kiko/Features/Wallet/WalletViewController.swift",
+    "sha256": "b62e8788dfa232580f4b3d5c832a39f6ac4702929206661047c40a4499bdb762"
+  },
+  {
+    "path": "KikoTests/CallPresentationTests.swift",
+    "sha256": "fabc5e6135e48e068124c8fa9abcb37019c6d6e6392ae369deac41ae070c14c6"
+  },
+  {
+    "path": "KikoTests/WalletTransactionTests.swift",
+    "sha256": "b0d0a96dc5cff7ef7ad743d3993d92dfade1c92c01836200089de25a29274769"
+  }
+]

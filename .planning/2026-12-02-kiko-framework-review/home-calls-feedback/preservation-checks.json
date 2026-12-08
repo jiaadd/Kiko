@@ -1,0 +1,12 @@
+{
+  "profiles_unchanged": 22,
+  "auth_users": 22,
+  "only_approved_balance_change": {
+    "owner": "Avery Quinn",
+    "before": 500,
+    "after": 203
+  },
+  "catalog_matches_unchanged_local_config": true,
+  "products": 8,
+  "reserved_all_zero": true
+}

@@ -1,0 +1,17 @@
+✔ generation bounds reject days, budget, style, unknown owner and price (2.612292ms)
+✔ update requires operation identity, positive revision and complete valid document (0.725945ms)
+✔ plan normalization preserves every day and checklist state but rejects missing days and duplicate ids (0.780208ms)
+✔ provider sends only trip fields to fixed free model and converts model checklist (32.465691ms)
+✔ provider rejects truncation, invalid JSON, incomplete days, tools and missing key (2.730645ms)
+✔ generation uses persisted draft and fenced finish then session-checked status (16.262045ms)
+✔ exact retry and free reads never invoke provider (5.040189ms)
+✔ provider failure releases through finisher and returns authoritative status (2.444185ms)
+✔ anonymous generation cannot reach RPC or provider (0.761773ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 179.223878

@@ -1,0 +1,118 @@
+running 12 tests from ./supabase/functions/community/comment_safety_test.js
+Comment report binds verified actor/session and exact actual-comment contract ... FAILED (33ms)
+Comment report rejects missing comment before Auth/RPC ... FAILED (1ms)
+Comment report rejects missing UUID before Auth/RPC ... FAILED (1ms)
+Comment report rejects retarget field before Auth/RPC ... FAILED (615µs)
+Comment report rejects injected author before Auth/RPC ... FAILED (609µs)
+Comment report rejects invented reason before Auth/RPC ... FAILED (569µs)
+Comment report rejects nonstring details before Auth/RPC ... FAILED (524µs)
+Comment report rejects oversized details before Auth/RPC ... FAILED (622µs)
+Comment report rejects private outcome before Auth/RPC ... FAILED (723µs)
+Community safely presents comment_unavailable without upstream diagnostics ... FAILED (767µs)
+Community safely presents content_not_allowed without upstream diagnostics ... FAILED (463µs)
+Community safely presents report_conflict without upstream diagnostics ... FAILED (397µs)
+
+ ERRORS 
+
+Comment report binds verified actor/session and exact actual-comment contract => ./supabase/functions/community/comment_safety_test.js:21:6
+error: Error: 400 != 200
+const eq=(a,b)=>{if(JSON.stringify(a)!==JSON.stringify(b))throw Error(`${JSON.stringify(a)} != ${JSON.stringify(b)}`);};
+                                                                ^
+    at eq (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/comment_safety_test.js:4:65)
+    at file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/comment_safety_test.js:22:63
+
+Comment report rejects missing comment before Auth/RPC => ./supabase/functions/community/comment_safety_test.js:27:8
+error: Error: "invalid_action" != "invalid_input"
+const eq=(a,b)=>{if(JSON.stringify(a)!==JSON.stringify(b))throw Error(`${JSON.stringify(a)} != ${JSON.stringify(b)}`);};
+                                                                ^
+    at eq (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/comment_safety_test.js:4:65)
+    at file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/comment_safety_test.js:28:101
+
+Comment report rejects missing UUID before Auth/RPC => ./supabase/functions/community/comment_safety_test.js:27:8
+error: Error: "invalid_action" != "invalid_input"
+const eq=(a,b)=>{if(JSON.stringify(a)!==JSON.stringify(b))throw Error(`${JSON.stringify(a)} != ${JSON.stringify(b)}`);};
+                                                                ^
+    at eq (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/comment_safety_test.js:4:65)
+    at file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/comment_safety_test.js:28:101
+
+Comment report rejects retarget field before Auth/RPC => ./supabase/functions/community/comment_safety_test.js:27:8
+error: Error: "invalid_action" != "invalid_input"
+const eq=(a,b)=>{if(JSON.stringify(a)!==JSON.stringify(b))throw Error(`${JSON.stringify(a)} != ${JSON.stringify(b)}`);};
+                                                                ^
+    at eq (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/comment_safety_test.js:4:65)
+    at file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/comment_safety_test.js:28:101
+
+Comment report rejects injected author before Auth/RPC => ./supabase/functions/community/comment_safety_test.js:27:8
+error: Error: "invalid_action" != "invalid_input"
+const eq=(a,b)=>{if(JSON.stringify(a)!==JSON.stringify(b))throw Error(`${JSON.stringify(a)} != ${JSON.stringify(b)}`);};
+                                                                ^
+    at eq (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/comment_safety_test.js:4:65)
+    at file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/comment_safety_test.js:28:101
+
+Comment report rejects invented reason before Auth/RPC => ./supabase/functions/community/comment_safety_test.js:27:8
+error: Error: "invalid_action" != "invalid_input"
+const eq=(a,b)=>{if(JSON.stringify(a)!==JSON.stringify(b))throw Error(`${JSON.stringify(a)} != ${JSON.stringify(b)}`);};
+                                                                ^
+    at eq (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/comment_safety_test.js:4:65)
+    at file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/comment_safety_test.js:28:101
+
+Comment report rejects nonstring details before Auth/RPC => ./supabase/functions/community/comment_safety_test.js:27:8
+error: Error: "invalid_action" != "invalid_input"
+const eq=(a,b)=>{if(JSON.stringify(a)!==JSON.stringify(b))throw Error(`${JSON.stringify(a)} != ${JSON.stringify(b)}`);};
+                                                                ^
+    at eq (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/comment_safety_test.js:4:65)
+    at file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/comment_safety_test.js:28:101
+
+Comment report rejects oversized details before Auth/RPC => ./supabase/functions/community/comment_safety_test.js:27:8
+error: Error: "invalid_action" != "invalid_input"
+const eq=(a,b)=>{if(JSON.stringify(a)!==JSON.stringify(b))throw Error(`${JSON.stringify(a)} != ${JSON.stringify(b)}`);};
+                                                                ^
+    at eq (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/comment_safety_test.js:4:65)
+    at file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/comment_safety_test.js:28:101
+
+Comment report rejects private outcome before Auth/RPC => ./supabase/functions/community/comment_safety_test.js:27:8
+error: Error: "invalid_action" != "invalid_input"
+const eq=(a,b)=>{if(JSON.stringify(a)!==JSON.stringify(b))throw Error(`${JSON.stringify(a)} != ${JSON.stringify(b)}`);};
+                                                                ^
+    at eq (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/comment_safety_test.js:4:65)
+    at file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/comment_safety_test.js:28:101
+
+Community safely presents comment_unavailable without upstream diagnostics => ./supabase/functions/community/comment_safety_test.js:34:8
+error: Error: 400 != 404
+const eq=(a,b)=>{if(JSON.stringify(a)!==JSON.stringify(b))throw Error(`${JSON.stringify(a)} != ${JSON.stringify(b)}`);};
+                                                                ^
+    at eq (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/comment_safety_test.js:4:65)
+    at file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/comment_safety_test.js:35:59
+
+Community safely presents content_not_allowed without upstream diagnostics => ./supabase/functions/community/comment_safety_test.js:34:8
+error: Error: {"code":"invalid_action","message":"Unknown community action."} != {"code":"content_not_allowed","message":"This text is not allowed. Please edit it and try again."}
+const eq=(a,b)=>{if(JSON.stringify(a)!==JSON.stringify(b))throw Error(`${JSON.stringify(a)} != ${JSON.stringify(b)}`);};
+                                                                ^
+    at eq (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/comment_safety_test.js:4:65)
+    at file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/comment_safety_test.js:35:84
+
+Community safely presents report_conflict without upstream diagnostics => ./supabase/functions/community/comment_safety_test.js:34:8
+error: Error: 400 != 409
+const eq=(a,b)=>{if(JSON.stringify(a)!==JSON.stringify(b))throw Error(`${JSON.stringify(a)} != ${JSON.stringify(b)}`);};
+                                                                ^
+    at eq (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/comment_safety_test.js:4:65)
+    at file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/comment_safety_test.js:35:59
+
+ FAILURES 
+
+Comment report binds verified actor/session and exact actual-comment contract => ./supabase/functions/community/comment_safety_test.js:21:6
+Comment report rejects missing comment before Auth/RPC => ./supabase/functions/community/comment_safety_test.js:27:8
+Comment report rejects missing UUID before Auth/RPC => ./supabase/functions/community/comment_safety_test.js:27:8
+Comment report rejects retarget field before Auth/RPC => ./supabase/functions/community/comment_safety_test.js:27:8
+Comment report rejects injected author before Auth/RPC => ./supabase/functions/community/comment_safety_test.js:27:8
+Comment report rejects invented reason before Auth/RPC => ./supabase/functions/community/comment_safety_test.js:27:8
+Comment report rejects nonstring details before Auth/RPC => ./supabase/functions/community/comment_safety_test.js:27:8
+Comment report rejects oversized details before Auth/RPC => ./supabase/functions/community/comment_safety_test.js:27:8
+Comment report rejects private outcome before Auth/RPC => ./supabase/functions/community/comment_safety_test.js:27:8
+Community safely presents comment_unavailable without upstream diagnostics => ./supabase/functions/community/comment_safety_test.js:34:8
+Community safely presents content_not_allowed without upstream diagnostics => ./supabase/functions/community/comment_safety_test.js:34:8
+Community safely presents report_conflict without upstream diagnostics => ./supabase/functions/community/comment_safety_test.js:34:8
+
+FAILED | 0 passed | 12 failed (49ms)
+
+error: Test failed

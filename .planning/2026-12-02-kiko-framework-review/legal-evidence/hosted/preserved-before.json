@@ -1,0 +1,6 @@
+{
+  "Kiko.xcodeproj/project.pbxproj": "8ace361e6ba6f4751f0119f0feaa9919007fc77c8230daace728fe268e4039e6",
+  "Kiko/Resources/Info.plist": "66ed11012c0e51570d5f7e18480516eb45186d1840c95044bf284f5918a9df48",
+  "Kiko/Resources/Kiko.entitlements": "1ce1d5318b6b651120900344f31e9f35046590a422b902fb95c26d61789f06d2",
+  "scripts/generate_project.rb": "fa5dadac700128fce6da9c69c1701d78df02ae524e54b60351acdfa646027038"
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "path": "/media-credits",
+    "status": 200,
+    "bytes": 13235,
+    "sha256": "cd6019356cc0f229ec41ccbafd66a85e5e8b7dd3ab098c5147de985283c6bdf4"
+  },
+  {
+    "path": "/support",
+    "status": 200,
+    "bytes": 14480,
+    "sha256": "4e7443fcdd84e134943d1fd34321c3511610121d1cdabf9c835cc2c7d92aa468"
+  },
+  {
+    "path": "/",
+    "status": 200,
+    "bytes": 7040,
+    "sha256": "925fd4f42c5ce6646dc0ae1c682a00c6799137e4187b28b0abe1e6d3c136b69d"
+  },
+  {
+    "path": "/terms",
+    "status": 200,
+    "bytes": 6786,
+    "sha256": "383768a4ce1dd88fc30531dc4e045c5712da309dcc8371f35b3c34c9e9cbc1f9"
+  }
+]

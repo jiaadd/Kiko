@@ -1,0 +1,241 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -xctestrun /tmp/kiko-runtime-dec08-dd/Build/Products/KikoLiveAcceptance-private.xctestrun -destination "platform=iOS Simulator,id=3419437A-FE5C-44A4-8204-CA2D2C6D87DC" -parallel-testing-enabled NO -resultBundlePath /tmp/kiko-live-ui10.xcresult "-only-testing:KikoLiveUITests/KikoLiveAcceptanceUITests/test06SavedWalletSettingsAndDeletion" test-without-building
+
+2026-12-08 12:18:16.284 xcodebuild[40675:422213] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+Writing result bundle at path:
+	/tmp/kiko-live-ui10.xcresult
+
+2026-12-08 12:18:16.296 xcodebuild[40675:422213] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-08 12:18:16.583 xcodebuild[40675:422213] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-08 12:18:19.319982+0800 KikoLiveUITests-Runner[40682:422516] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-08 12:18:20.274.
+Test Suite 'KikoLiveUITests.xctest' started at 2026-12-08 12:18:20.275.
+Test Suite 'KikoLiveAcceptanceUITests' started at 2026-12-08 12:18:20.275.
+Test Case '-[KikoLiveUITests.KikoLiveAcceptanceUITests test06SavedWalletSettingsAndDeletion]' started.
+    t =     0.00s Start Test at 2026-12-08 12:18:20.277
+    t =     0.09s Set Up
+    t =     0.09s Open com.kiko.app
+    t =     0.10s     Launch com.kiko.app
+    t =     1.53s         Setting up automation session
+    t =     3.12s         Wait for com.kiko.app to idle
+    t =     4.54s Waiting 20.0s for "kiko.tab.2" Button to exist
+    t =     5.55s     Checking `Expect predicate `existsNoRetry == 1` for object "kiko.tab.2" Button`
+    t =     5.55s         Checking existence of `"kiko.tab.2" Button`
+    t =     5.63s Tap "kiko.tab.2" Button
+    t =     5.63s     Wait for com.kiko.app to idle
+    t =     5.64s     Find the "kiko.tab.2" Button
+    t =     5.69s     Check for interrupting elements affecting "kiko.tab.2" Button
+    t =     5.74s     Synthesize event
+    t =     6.05s     Wait for com.kiko.app to idle
+    t =     6.87s Waiting 20.0s for "Saved posts" Button to exist
+    t =     7.88s     Checking `Expect predicate `existsNoRetry == 1` for object "Saved posts" Button`
+    t =     7.89s         Checking existence of `"Saved posts" Button`
+    t =     7.95s Tap "Saved posts" Button
+    t =     7.95s     Wait for com.kiko.app to idle
+    t =     7.96s     Find the "Saved posts" Button
+    t =     8.00s     Check for interrupting elements affecting "Saved posts" Button
+    t =     8.05s     Synthesize event
+    t =     8.35s     Wait for com.kiko.app to idle
+    t =     9.35s Waiting 20.0s for StaticText (First Match) to exist
+    t =    10.38s     Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
+    t =    10.38s         Checking existence of `StaticText (First Match)`
+    t =    10.71s Added attachment named '40-saved-live-post'
+    t =    10.71s Tap Button (First Match)
+    t =    10.71s     Wait for com.kiko.app to idle
+    t =    10.72s     Find the Button (First Match)
+    t =    10.77s     Check for interrupting elements affecting "BackButton" Button
+    t =    10.83s     Synthesize event
+    t =    11.15s     Wait for com.kiko.app to idle
+    t =    12.06s Waiting 20.0s for "Coin store" Button to exist
+    t =    13.08s     Checking `Expect predicate `existsNoRetry == 1` for object "Coin store" Button`
+    t =    13.08s         Checking existence of `"Coin store" Button`
+    t =    13.14s Tap "Coin store" Button
+    t =    13.14s     Wait for com.kiko.app to idle
+    t =    13.14s     Find the "Coin store" Button
+    t =    13.19s     Check for interrupting elements affecting "Coin store" Button
+    t =    13.23s     Synthesize event
+    t =    13.53s     Wait for com.kiko.app to idle
+    t =    13.88s Waiting 20.0s for "wallet.continue" Button to exist
+    t =    14.90s     Checking `Expect predicate `existsNoRetry == 1` for object "wallet.continue" Button`
+    t =    14.90s         Checking existence of `"wallet.continue" Button`
+    t =    14.97s Waiting 35.0s for "Select 100 Coins" Button to exist
+    t =    16.05s     Checking `Expect predicate `existsNoRetry == 1` for object "Select 100 Coins" Button`
+    t =    16.05s         Checking existence of `"Select 100 Coins" Button`
+    t =    16.34s Added attachment named '41-wallet-products'
+    t =    16.34s Tap "Back" Button
+    t =    16.34s     Wait for com.kiko.app to idle
+    t =    16.34s     Find the "Back" Button
+    t =    16.40s     Check for interrupting elements affecting "Back" Button
+    t =    16.45s     Synthesize event
+    t =    16.75s     Wait for com.kiko.app to idle
+    t =    17.22s Find the "kiko.tab.2" Button
+    t =    17.30s Waiting 20.0s for "kiko.tab.2" Button to exist
+    t =    18.30s     Checking `Expect predicate `existsNoRetry == 1` for object "kiko.tab.2" Button`
+    t =    18.30s         Checking existence of `"kiko.tab.2" Button`
+    t =    18.35s Tap "kiko.tab.2" Button
+    t =    18.35s     Wait for com.kiko.app to idle
+    t =    18.36s     Find the "kiko.tab.2" Button
+    t =    18.41s     Check for interrupting elements affecting "kiko.tab.2" Button
+    t =    18.45s     Synthesize event
+    t =    18.75s     Wait for com.kiko.app to idle
+    t =    18.76s Swipe down Target Application 'com.kiko.app'
+    t =    18.76s     Wait for com.kiko.app to idle
+    t =    18.77s     Find the Target Application 'com.kiko.app'
+    t =    18.81s     Check for interrupting elements affecting "Kiko" Application
+    t =    18.85s     Synthesize event
+    t =    19.27s     Wait for com.kiko.app to idle
+    t =    19.77s Swipe down Target Application 'com.kiko.app'
+    t =    19.77s     Wait for com.kiko.app to idle
+    t =    19.78s     Find the Target Application 'com.kiko.app'
+    t =    19.82s     Check for interrupting elements affecting "Kiko" Application
+    t =    19.86s     Synthesize event
+    t =    20.29s     Wait for com.kiko.app to idle
+    t =    20.79s Waiting 20.0s for "Setting" Button to exist
+    t =    21.80s     Checking `Expect predicate `existsNoRetry == 1` for object "Setting" Button`
+    t =    21.80s         Checking existence of `"Setting" Button`
+    t =    21.85s Tap "Setting" Button
+    t =    21.85s     Wait for com.kiko.app to idle
+    t =    22.03s     Find the "Setting" Button
+    t =    22.08s     Check for interrupting elements affecting "Setting" Button
+    t =    22.13s     Synthesize event
+    t =    22.44s     Wait for com.kiko.app to idle
+    t =    23.04s Waiting 20.0s for "Privacy agreement" Button to exist
+    t =    24.07s     Checking `Expect predicate `existsNoRetry == 1` for object "Privacy agreement" Button`
+    t =    24.07s         Checking existence of `"Privacy agreement" Button`
+    t =    24.13s Tap "Privacy agreement" Button
+    t =    24.13s     Wait for com.kiko.app to idle
+    t =    24.13s     Find the "Privacy agreement" Button
+    t =    24.19s     Check for interrupting elements affecting "Privacy agreement" Button
+    t =    24.24s     Synthesize event
+    t =    24.55s     Wait for com.kiko.app to idle
+    t =    25.03s Waiting 20.0s for "Close" Button to exist
+    t =    26.05s     Checking `Expect predicate `existsNoRetry == 1` for object "Close" Button`
+    t =    26.05s         Checking existence of `"Close" Button`
+    t =    26.44s Added attachment named '42-settings-privacy'
+    t =    26.44s Tap "Close" Button
+    t =    26.44s     Wait for com.kiko.app to idle
+    t =    26.45s     Find the "Close" Button
+    t =    26.59s     Check for interrupting elements affecting "Close" Button
+    t =    26.70s     Synthesize event
+    t =    27.03s     Wait for com.kiko.app to idle
+    t =    27.39s Tap "Community Guidelines" Button
+    t =    27.39s     Wait for com.kiko.app to idle
+    t =    27.40s     Find the "Community Guidelines" Button
+    t =    27.45s     Check for interrupting elements affecting "Community Guidelines" Button
+    t =    27.50s     Synthesize event
+    t =    27.80s     Wait for com.kiko.app to idle
+    t =    28.16s Waiting 20.0s for "Climb together" StaticText to exist
+    t =    29.18s     Checking `Expect predicate `existsNoRetry == 1` for object "Climb together" StaticText`
+    t =    29.18s         Checking existence of `"Climb together" StaticText`
+    t =    29.43s Added attachment named '43-community-guidelines'
+    t =    29.44s Tap Button (First Match)
+    t =    29.44s     Wait for com.kiko.app to idle
+    t =    29.44s     Find the Button (First Match)
+    t =    29.49s     Check for interrupting elements affecting "BackButton" Button
+    t =    29.53s     Synthesize event
+    t =    29.85s     Wait for com.kiko.app to idle
+    t =    30.19s Tap "Deletion of account" Button
+    t =    30.19s     Wait for com.kiko.app to idle
+    t =    30.20s     Find the "Deletion of account" Button
+    t =    30.26s     Check for interrupting elements affecting "Deletion of account" Button
+    t =    30.32s     Synthesize event
+    t =    30.63s     Wait for com.kiko.app to idle
+    t =    31.52s Waiting 20.0s for "Type DELETE" TextField to exist
+    t =    32.55s     Checking `Expect predicate `existsNoRetry == 1` for object "Type DELETE" TextField`
+    t =    32.55s         Checking existence of `"Type DELETE" TextField`
+    t =    32.60s Waiting 20.0s for "Type DELETE" TextField to exist
+    t =    33.62s     Checking `Expect predicate `existsNoRetry == 1` for object "Type DELETE" TextField`
+    t =    33.62s         Checking existence of `"Type DELETE" TextField`
+    t =    33.66s Tap "Type DELETE" TextField
+    t =    33.66s     Wait for com.kiko.app to idle
+    t =    33.67s     Find the "Type DELETE" TextField
+    t =    33.71s     Check for interrupting elements affecting "Type DELETE" TextField
+    t =    33.75s     Synthesize event
+    t =    34.05s     Wait for com.kiko.app to idle
+    t =    34.32s Type 'DELETE' into "Type DELETE" TextField
+    t =    34.32s     Wait for com.kiko.app to idle
+    t =    34.69s     Find the "Type DELETE" TextField
+    t =    34.80s     Check for interrupting elements affecting "Type DELETE" TextField
+    t =    34.89s     Synthesize event
+    t =    35.20s     Wait for com.kiko.app to idle
+    t =    35.21s Tap "Request account deletion" Button
+    t =    35.21s     Wait for com.kiko.app to idle
+    t =    35.22s     Find the "Request account deletion" Button
+    t =    35.33s     Check for interrupting elements affecting "Request account deletion" Button
+    t =    35.41s     Synthesize event
+    t =    35.72s     Wait for com.kiko.app to idle
+    t =    36.16s Waiting 20.0s for "Delete your account?" Alert to exist
+    t =    37.18s     Checking `Expect predicate `existsNoRetry == 1` for object "Delete your account?" Alert`
+    t =    37.18s         Checking existence of `"Delete your account?" Alert`
+    t =    37.48s Added attachment named '44-delete-confirmation'
+    t =    37.48s Tap "Request deletion" Button
+    t =    37.48s     Wait for com.kiko.app to idle
+    t =    37.49s     Find the "Request deletion" Button
+    t =    37.54s     Check for interrupting elements affecting "Request deletion" Button
+    t =    37.61s     Synthesize event
+    t =    37.92s     Wait for com.kiko.app to idle
+    t =    38.84s Waiting 40.0s for "Next" Button to exist
+    t =    39.85s     Checking `Expect predicate `existsNoRetry == 1` for object "Next" Button`
+    t =    39.85s         Checking existence of `"Next" Button`
+    t =    39.88s Waiting 2.0s for "Next" Button to exist
+    t =    40.88s     Checking `Expect predicate `existsNoRetry == 1` for object "Next" Button`
+    t =    40.89s         Checking existence of `"Next" Button`
+    t =    40.91s Tap "Next" Button
+    t =    40.91s     Wait for com.kiko.app to idle
+    t =    40.91s     Find the "Next" Button
+    t =    40.94s     Check for interrupting elements affecting "Next" Button
+    t =    40.97s     Synthesize event
+    t =    41.26s     Wait for com.kiko.app to idle
+    t =    41.27s Waiting 2.0s for "Next" Button to exist
+    t =    42.29s     Checking `Expect predicate `existsNoRetry == 1` for object "Next" Button`
+    t =    42.29s         Checking existence of `"Next" Button`
+    t =    42.31s Tap "Next" Button
+    t =    42.31s     Wait for com.kiko.app to idle
+    t =    42.32s     Find the "Next" Button
+    t =    42.34s     Check for interrupting elements affecting "Next" Button
+    t =    42.37s     Synthesize event
+    t =    42.67s     Wait for com.kiko.app to idle
+    t =    42.68s Waiting 2.0s for "Next" Button to exist
+    t =    43.69s     Checking `Expect predicate `existsNoRetry == 1` for object "Next" Button`
+    t =    43.70s         Checking existence of `"Next" Button`
+    t =    43.72s         Capturing element debug description
+    t =    44.68s     Checking `Expect predicate `existsNoRetry == 1` for object "Next" Button`
+    t =    44.68s         Checking existence of `"Next" Button`
+    t =    44.70s         Capturing element debug description
+    t =    44.71s     Checking existence of `"Next" Button`
+    t =    44.72s Collecting debug information to assist test failure triage
+    t =    44.73s     Requesting snapshot of accessibility hierarchy for app with pid 40688
+    t =    44.75s Checking existence of `"Get Start" Button`
+    t =    44.77s Tap "Get Start" Button
+    t =    44.77s     Wait for com.kiko.app to idle
+    t =    44.78s     Find the "Get Start" Button
+    t =    44.80s     Check for interrupting elements affecting "Get Start" Button
+    t =    44.83s     Synthesize event
+    t =    45.14s     Wait for com.kiko.app to idle
+    t =    45.15s Waiting 20.0s for "Log In" Button to exist
+    t =    46.15s     Checking `Expect predicate `existsNoRetry == 1` for object "Log In" Button`
+    t =    46.15s         Checking existence of `"Log In" Button`
+    t =    46.18s Waiting 20.0s for StaticText (First Match) to exist
+    t =    47.19s     Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
+    t =    47.20s         Checking existence of `StaticText (First Match)`
+    t =    47.52s Added attachment named '45-account-deletion-accepted'
+2026-12-08 12:19:07.802771+0800 KikoLiveUITests-Runner[40682:422516] KIKO_STAGE:native_deletion_accepted
+    t =    47.53s Tear Down
+Test Case '-[KikoLiveUITests.KikoLiveAcceptanceUITests test06SavedWalletSettingsAndDeletion]' passed (47.987 seconds).
+Test Suite 'KikoLiveAcceptanceUITests' passed at 2026-12-08 12:19:08.264.
+	 Executed 1 test, with 0 failures (0 unexpected) in 47.987 (47.989) seconds
+Test Suite 'KikoLiveUITests.xctest' passed at 2026-12-08 12:19:08.265.
+	 Executed 1 test, with 0 failures (0 unexpected) in 47.987 (47.991) seconds
+Test Suite 'Selected tests' passed at 2026-12-08 12:19:08.266.
+	 Executed 1 test, with 0 failures (0 unexpected) in 47.987 (47.993) seconds
+2026-12-08 12:19:08.638 xcodebuild[40675:422213] [MT] IDETestOperationsObserverDebug: 51.958 elapsed -- Testing started completed.
+2026-12-08 12:19:08.638 xcodebuild[40675:422213] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-08 12:19:08.638 xcodebuild[40675:422213] [MT] IDETestOperationsObserverDebug: 51.958 sec, +51.958 sec -- end
+
+Test session results, code coverage, and logs:
+	/tmp/kiko-live-ui10.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

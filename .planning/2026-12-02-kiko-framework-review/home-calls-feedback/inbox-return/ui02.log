@@ -1,0 +1,276 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -xctestrun /tmp/kiko-inbox-ui-dd/Build/Products/KikoInboxAcceptance-private.xctestrun -destination "platform=iOS Simulator,id=5D4EB8A2-728A-4A44-8DA6-BA43B0EDF2C5" -parallel-testing-enabled NO -resultBundlePath /tmp/kiko-inbox-ui-private/ui02.xcresult test-without-building
+
+2026-12-08 14:41:38.119 xcodebuild[61008:742717] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+Writing result bundle at path:
+	/tmp/kiko-inbox-ui-private/ui02.xcresult
+
+2026-12-08 14:41:38.131 xcodebuild[61008:742717] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-08 14:41:38.663 xcodebuild[61008:742717] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-08 14:41:39.775 xcodebuild[61008:742717] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-08 14:41:40.042 xcodebuild[61008:742717] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-08 14:42:09.510193+0800 KikoInboxUITests-Runner[61221:745732] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'All tests' started at 2026-12-08 14:42:15.587.
+Test Suite 'KikoInboxUITests.xctest' started at 2026-12-08 14:42:15.588.
+Test Suite 'KikoInboxAcceptanceUITests' started at 2026-12-08 14:42:15.588.
+Test Case '-[KikoInboxUITests.KikoInboxAcceptanceUITests testRepeatedConversationBackKeepsInboxAndUpdatesLatestMessage]' started.
+    t =     0.00s Start Test at 2026-12-08 14:42:15.593
+    t =     0.46s Set Up
+    t =     0.46s Open com.kiko.app
+    t =     0.46s     Launch com.kiko.app
+    t =     2.93s         Setting up automation session
+    t =     5.26s         Wait for com.kiko.app to idle
+    t =     6.90s Waiting 4.0s for "kiko.tab.1" Button to exist
+    t =     7.92s     Checking `Expect predicate `existsNoRetry == 1` for object "kiko.tab.1" Button`
+    t =     7.92s         Checking existence of `"kiko.tab.1" Button`
+    t =     8.18s Waiting 40.0s for "kiko.tab.1" Button to exist
+    t =     9.19s     Checking `Expect predicate `existsNoRetry == 1` for object "kiko.tab.1" Button`
+    t =     9.19s         Checking existence of `"kiko.tab.1" Button`
+    t =     9.27s Tap "kiko.tab.1" Button
+    t =     9.27s     Wait for com.kiko.app to idle
+    t =     9.28s     Find the "kiko.tab.1" Button
+    t =     9.36s     Check for interrupting elements affecting "kiko.tab.1" Button
+    t =     9.45s     Synthesize event
+    t =     9.88s     Wait for com.kiko.app to idle
+    t =    10.18s Tap "Chats" Button
+    t =    10.18s     Wait for com.kiko.app to idle
+    t =    10.97s     Find the "Chats" Button
+    t =    11.05s     Check for interrupting elements affecting "Chats" Button
+    t =    11.12s     Synthesize event
+    t =    11.45s     Wait for com.kiko.app to idle
+    t =    11.46s Waiting 30.0s for "Inbox QA Partner" StaticText to exist
+    t =    12.48s     Checking `Expect predicate `existsNoRetry == 1` for object "Inbox QA Partner" StaticText`
+    t =    12.48s         Checking existence of `"Inbox QA Partner" StaticText`
+    t =    12.54s Find the Target Application 'com.kiko.app'
+    t =    13.15s Added attachment named '01-inbox-before-return'
+    t =    13.16s Find the Cell (First Match)
+    t =    13.29s Tap "Inbox QA Partner" StaticText
+    t =    13.29s     Wait for com.kiko.app to idle
+    t =    13.30s     Find the "Inbox QA Partner" StaticText
+    t =    13.36s     Check for interrupting elements affecting "Inbox QA Partner" StaticText
+    t =    13.42s     Synthesize event
+    t =    13.74s     Wait for com.kiko.app to idle
+    t =    14.32s Waiting 30.0s for "Message" TextView to exist
+    t =    15.33s     Checking `Expect predicate `existsNoRetry == 1` for object "Message" TextView`
+    t =    15.33s         Checking existence of `"Message" TextView`
+2026-12-08 14:42:31.262771+0800 KikoInboxUITests-Runner[61221:745938] [connection] nw_socket_set_connection_idle [C1.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-08 14:42:31.635886+0800 KikoInboxUITests-Runner[61221:745942] [connection] nw_socket_set_connection_idle [C1.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+    t =    16.06s Waiting 30.0s for "Inbox 9A3534 return latest message 0" StaticText to exist
+    t =    17.07s     Checking `Expect predicate `existsNoRetry == 1` for object "Inbox 9A3534 return latest message 0" StaticText`
+    t =    17.07s         Checking existence of `"Inbox 9A3534 return latest message 0" StaticText`
+    t =    17.14s         Capturing element debug description
+    t =    18.06s     Checking `Expect predicate `existsNoRetry == 1` for object "Inbox 9A3534 return latest message 0" StaticText`
+    t =    18.06s         Checking existence of `"Inbox 9A3534 return latest message 0" StaticText`
+    t =    18.17s Tap "Back" Button
+    t =    18.17s     Wait for com.kiko.app to idle
+    t =    18.18s     Find the "Back" Button
+    t =    18.26s     Check for interrupting elements affecting "Back" Button
+    t =    18.34s     Synthesize event
+    t =    18.67s     Wait for com.kiko.app to idle
+    t =    19.07s Waiting 5.0s for "Chats" Button to exist
+    t =    20.07s     Checking `Expect predicate `existsNoRetry == 1` for object "Chats" Button`
+    t =    20.07s         Checking existence of `"Chats" Button`
+    t =    20.13s Waiting 5.0s for "Inbox QA Partner" StaticText to exist
+    t =    21.15s     Checking `Expect predicate `existsNoRetry == 1` for object "Inbox QA Partner" StaticText`
+    t =    21.15s         Checking existence of `"Inbox QA Partner" StaticText`
+    t =    21.23s Checking existence of `ActivityIndicator (First Match)`
+    t =    21.35s Waiting 20.0s for "Inbox 9A3534 return latest message 0" StaticText to exist
+    t =    22.37s     Checking `Expect predicate `existsNoRetry == 1` for object "Inbox 9A3534 return latest message 0" StaticText`
+    t =    22.37s         Checking existence of `"Inbox 9A3534 return latest message 0" StaticText`
+    t =    22.43s Find the Cell (First Match)
+    t =    22.51s Get number of matches for: Descendants matching type Cell
+    t =    22.55s Find the Target Application 'com.kiko.app'
+    t =    23.16s Added attachment named '02-inbox-return-0'
+    t =    23.16s Tap "Inbox QA Partner" StaticText
+    t =    23.16s     Wait for com.kiko.app to idle
+    t =    23.18s     Find the "Inbox QA Partner" StaticText
+    t =    23.26s     Check for interrupting elements affecting "Inbox QA Partner" StaticText
+    t =    23.34s     Synthesize event
+    t =    23.67s     Wait for com.kiko.app to idle
+    t =    24.15s Waiting 30.0s for "Message" TextView to exist
+    t =    25.17s     Checking `Expect predicate `existsNoRetry == 1` for object "Message" TextView`
+    t =    25.17s         Checking existence of `"Message" TextView`
+2026-12-08 14:42:40.872269+0800 KikoInboxUITests-Runner[61221:745938] [connection] nw_socket_set_connection_idle [C1.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-08 14:42:41.295749+0800 KikoInboxUITests-Runner[61221:745936] [connection] nw_socket_set_connection_idle [C1.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+    t =    25.71s Waiting 30.0s for "Inbox 9A3534 return latest message 1" StaticText to exist
+    t =    26.72s     Checking `Expect predicate `existsNoRetry == 1` for object "Inbox 9A3534 return latest message 1" StaticText`
+    t =    26.72s         Checking existence of `"Inbox 9A3534 return latest message 1" StaticText`
+    t =    26.79s         Capturing element debug description
+    t =    27.72s     Checking `Expect predicate `existsNoRetry == 1` for object "Inbox 9A3534 return latest message 1" StaticText`
+    t =    27.72s         Checking existence of `"Inbox 9A3534 return latest message 1" StaticText`
+    t =    27.81s Tap "Back" Button
+    t =    27.81s     Wait for com.kiko.app to idle
+    t =    27.82s     Find the "Back" Button
+    t =    27.90s     Check for interrupting elements affecting "Back" Button
+    t =    27.96s     Synthesize event
+    t =    28.28s     Wait for com.kiko.app to idle
+    t =    28.68s Waiting 5.0s for "Chats" Button to exist
+    t =    29.69s     Checking `Expect predicate `existsNoRetry == 1` for object "Chats" Button`
+    t =    29.69s         Checking existence of `"Chats" Button`
+    t =    29.75s Waiting 5.0s for "Inbox QA Partner" StaticText to exist
+    t =    30.77s     Checking `Expect predicate `existsNoRetry == 1` for object "Inbox QA Partner" StaticText`
+    t =    30.77s         Checking existence of `"Inbox QA Partner" StaticText`
+    t =    30.83s Checking existence of `ActivityIndicator (First Match)`
+    t =    30.94s Waiting 20.0s for "Inbox 9A3534 return latest message 1" StaticText to exist
+    t =    31.97s     Checking `Expect predicate `existsNoRetry == 1` for object "Inbox 9A3534 return latest message 1" StaticText`
+    t =    31.97s         Checking existence of `"Inbox 9A3534 return latest message 1" StaticText`
+    t =    32.03s Find the Cell (First Match)
+    t =    32.15s Get number of matches for: Descendants matching type Cell
+    t =    32.21s Tap "Inbox QA Partner" StaticText
+    t =    32.21s     Wait for com.kiko.app to idle
+    t =    32.22s     Find the "Inbox QA Partner" StaticText
+    t =    32.28s     Check for interrupting elements affecting "Inbox QA Partner" StaticText
+    t =    32.35s     Synthesize event
+    t =    32.68s     Wait for com.kiko.app to idle
+    t =    33.11s Waiting 30.0s for "Message" TextView to exist
+    t =    34.13s     Checking `Expect predicate `existsNoRetry == 1` for object "Message" TextView`
+    t =    34.13s         Checking existence of `"Message" TextView`
+2026-12-08 14:42:49.824432+0800 KikoInboxUITests-Runner[61221:745939] [connection] nw_socket_set_connection_idle [C1.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-08 14:42:50.133781+0800 KikoInboxUITests-Runner[61221:745938] [connection] nw_socket_set_connection_idle [C1.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+    t =    34.55s Waiting 30.0s for "Inbox 9A3534 return latest message 2" StaticText to exist
+    t =    35.58s     Checking `Expect predicate `existsNoRetry == 1` for object "Inbox 9A3534 return latest message 2" StaticText`
+    t =    35.58s         Checking existence of `"Inbox 9A3534 return latest message 2" StaticText`
+    t =    35.67s Tap "Back" Button
+    t =    35.68s     Wait for com.kiko.app to idle
+    t =    35.68s     Find the "Back" Button
+    t =    35.76s     Check for interrupting elements affecting "Back" Button
+    t =    35.82s     Synthesize event
+    t =    36.13s     Wait for com.kiko.app to idle
+    t =    36.52s Waiting 5.0s for "Chats" Button to exist
+    t =    37.53s     Checking `Expect predicate `existsNoRetry == 1` for object "Chats" Button`
+    t =    37.53s         Checking existence of `"Chats" Button`
+    t =    37.58s Waiting 5.0s for "Inbox QA Partner" StaticText to exist
+    t =    38.59s     Checking `Expect predicate `existsNoRetry == 1` for object "Inbox QA Partner" StaticText`
+    t =    38.59s         Checking existence of `"Inbox QA Partner" StaticText`
+    t =    38.64s Checking existence of `ActivityIndicator (First Match)`
+    t =    38.73s Waiting 20.0s for "Inbox 9A3534 return latest message 2" StaticText to exist
+    t =    39.73s     Checking `Expect predicate `existsNoRetry == 1` for object "Inbox 9A3534 return latest message 2" StaticText`
+    t =    39.73s         Checking existence of `"Inbox 9A3534 return latest message 2" StaticText`
+    t =    39.78s Find the Cell (First Match)
+    t =    39.84s Get number of matches for: Descendants matching type Cell
+    t =    39.88s Tap "Inbox QA Partner" StaticText
+    t =    39.88s     Wait for com.kiko.app to idle
+    t =    39.89s     Find the "Inbox QA Partner" StaticText
+    t =    39.94s     Check for interrupting elements affecting "Inbox QA Partner" StaticText
+    t =    39.99s     Synthesize event
+    t =    40.31s     Wait for com.kiko.app to idle
+    t =    40.75s Waiting 30.0s for "Message" TextView to exist
+    t =    41.77s     Checking `Expect predicate `existsNoRetry == 1` for object "Message" TextView`
+    t =    41.77s         Checking existence of `"Message" TextView`
+2026-12-08 14:42:57.444216+0800 KikoInboxUITests-Runner[61221:745942] [connection] nw_socket_set_connection_idle [C1.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-08 14:42:57.764391+0800 KikoInboxUITests-Runner[61221:745942] [connection] nw_socket_set_connection_idle [C1.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+    t =    42.18s Waiting 30.0s for "Inbox 9A3534 return latest message 3" StaticText to exist
+    t =    43.19s     Checking `Expect predicate `existsNoRetry == 1` for object "Inbox 9A3534 return latest message 3" StaticText`
+    t =    43.19s         Checking existence of `"Inbox 9A3534 return latest message 3" StaticText`
+    t =    43.28s Tap "Back" Button
+    t =    43.28s     Wait for com.kiko.app to idle
+    t =    43.29s     Find the "Back" Button
+    t =    43.36s     Check for interrupting elements affecting "Back" Button
+    t =    43.42s     Synthesize event
+    t =    43.73s     Wait for com.kiko.app to idle
+    t =    44.10s Waiting 5.0s for "Chats" Button to exist
+    t =    45.12s     Checking `Expect predicate `existsNoRetry == 1` for object "Chats" Button`
+    t =    45.12s         Checking existence of `"Chats" Button`
+    t =    45.16s Waiting 5.0s for "Inbox QA Partner" StaticText to exist
+    t =    46.17s     Checking `Expect predicate `existsNoRetry == 1` for object "Inbox QA Partner" StaticText`
+    t =    46.17s         Checking existence of `"Inbox QA Partner" StaticText`
+    t =    46.21s Checking existence of `ActivityIndicator (First Match)`
+    t =    46.31s Waiting 20.0s for "Inbox 9A3534 return latest message 3" StaticText to exist
+    t =    47.32s     Checking `Expect predicate `existsNoRetry == 1` for object "Inbox 9A3534 return latest message 3" StaticText`
+    t =    47.32s         Checking existence of `"Inbox 9A3534 return latest message 3" StaticText`
+    t =    47.39s Find the Cell (First Match)
+    t =    47.48s Get number of matches for: Descendants matching type Cell
+    t =    47.51s Tap "Inbox QA Partner" StaticText
+    t =    47.51s     Wait for com.kiko.app to idle
+    t =    47.52s     Find the "Inbox QA Partner" StaticText
+    t =    47.58s     Check for interrupting elements affecting "Inbox QA Partner" StaticText
+    t =    47.64s     Synthesize event
+    t =    47.96s     Wait for com.kiko.app to idle
+    t =    48.40s Waiting 30.0s for "Message" TextView to exist
+    t =    49.40s     Checking `Expect predicate `existsNoRetry == 1` for object "Message" TextView`
+    t =    49.40s         Checking existence of `"Message" TextView`
+2026-12-08 14:43:05.099032+0800 KikoInboxUITests-Runner[61221:745942] [connection] nw_socket_set_connection_idle [C1.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-08 14:43:05.430412+0800 KikoInboxUITests-Runner[61221:745938] [connection] nw_socket_set_connection_idle [C1.1.1.1:4] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+    t =    49.84s Waiting 30.0s for "Inbox 9A3534 return latest message 4" StaticText to exist
+    t =    50.86s     Checking `Expect predicate `existsNoRetry == 1` for object "Inbox 9A3534 return latest message 4" StaticText`
+    t =    50.86s         Checking existence of `"Inbox 9A3534 return latest message 4" StaticText`
+    t =    50.96s Tap "Back" Button
+    t =    50.96s     Wait for com.kiko.app to idle
+    t =    50.97s     Find the "Back" Button
+    t =    51.04s     Check for interrupting elements affecting "Back" Button
+    t =    51.11s     Synthesize event
+    t =    51.42s     Wait for com.kiko.app to idle
+    t =    51.81s Waiting 5.0s for "Chats" Button to exist
+    t =    52.82s     Checking `Expect predicate `existsNoRetry == 1` for object "Chats" Button`
+    t =    52.83s         Checking existence of `"Chats" Button`
+    t =    52.88s Waiting 5.0s for "Inbox QA Partner" StaticText to exist
+    t =    53.88s     Checking `Expect predicate `existsNoRetry == 1` for object "Inbox QA Partner" StaticText`
+    t =    53.88s         Checking existence of `"Inbox QA Partner" StaticText`
+    t =    53.93s Checking existence of `ActivityIndicator (First Match)`
+    t =    54.02s Waiting 20.0s for "Inbox 9A3534 return latest message 4" StaticText to exist
+    t =    55.04s     Checking `Expect predicate `existsNoRetry == 1` for object "Inbox 9A3534 return latest message 4" StaticText`
+    t =    55.04s         Checking existence of `"Inbox 9A3534 return latest message 4" StaticText`
+    t =    55.10s Find the Cell (First Match)
+    t =    55.20s Get number of matches for: Descendants matching type Cell
+    t =    55.24s Find the Target Application 'com.kiko.app'
+    t =    55.69s Added attachment named '02-inbox-return-4'
+    t =    55.70s Tap "Notification" Button
+    t =    55.70s     Wait for com.kiko.app to idle
+    t =    55.71s     Find the "Notification" Button
+    t =    55.76s     Check for interrupting elements affecting "Notification" Button
+    t =    55.81s     Synthesize event
+    t =    56.13s     Wait for com.kiko.app to idle
+    t =    56.42s Tap "All" Button
+    t =    56.42s     Wait for com.kiko.app to idle
+    t =    56.43s     Find the "All" Button
+    t =    56.51s     Check for interrupting elements affecting "All" Button
+    t =    56.58s     Synthesize event
+    t =    56.90s     Wait for com.kiko.app to idle
+    t =    57.19s Waiting 30.0s for "Inbox QA Partner" StaticText to exist
+    t =    58.19s     Checking `Expect predicate `existsNoRetry == 1` for object "Inbox QA Partner" StaticText`
+    t =    58.19s         Checking existence of `"Inbox QA Partner" StaticText`
+    t =    58.24s Terminate com.kiko.app:61274
+    t =    59.31s Open com.kiko.app
+    t =    59.31s     Launch com.kiko.app
+    t =    59.73s         Setting up automation session
+    t =    62.35s         Wait for com.kiko.app to idle
+    t =    64.02s Waiting 30.0s for "kiko.tab.1" Button to exist
+    t =    65.04s     Checking `Expect predicate `existsNoRetry == 1` for object "kiko.tab.1" Button`
+    t =    65.04s         Checking existence of `"kiko.tab.1" Button`
+    t =    65.67s Tap "kiko.tab.1" Button
+    t =    65.67s     Wait for com.kiko.app to idle
+    t =    65.69s     Find the "kiko.tab.1" Button
+    t =    65.80s     Check for interrupting elements affecting "kiko.tab.1" Button
+    t =    65.89s     Synthesize event
+    t =    66.23s     Wait for com.kiko.app to idle
+    t =    67.46s Tap "Chats" Button
+    t =    67.47s     Wait for com.kiko.app to idle
+    t =    67.50s     Find the "Chats" Button
+    t =    67.61s     Check for interrupting elements affecting "Chats" Button
+    t =    67.70s     Synthesize event
+    t =    68.03s     Wait for com.kiko.app to idle
+    t =    68.04s Waiting 30.0s for "Inbox 9A3534 return latest message 4" StaticText to exist
+    t =    69.07s     Checking `Expect predicate `existsNoRetry == 1` for object "Inbox 9A3534 return latest message 4" StaticText`
+    t =    69.07s         Checking existence of `"Inbox 9A3534 return latest message 4" StaticText`
+    t =    69.13s Find the Target Application 'com.kiko.app'
+    t =    69.64s Added attachment named '03-inbox-relaunch-fresh-data'
+    t =    69.65s Added attachment named 'back-navigation-timings'
+    t =    69.65s Tear Down
+Test Case '-[KikoInboxUITests.KikoInboxAcceptanceUITests testRepeatedConversationBackKeepsInboxAndUpdatesLatestMessage]' passed (70.079 seconds).
+Test Suite 'KikoInboxAcceptanceUITests' passed at 2026-12-08 14:43:25.672.
+	 Executed 1 test, with 0 failures (0 unexpected) in 70.079 (70.083) seconds
+Test Suite 'KikoInboxUITests.xctest' passed at 2026-12-08 14:43:25.673.
+	 Executed 1 test, with 0 failures (0 unexpected) in 70.079 (70.085) seconds
+Test Suite 'All tests' passed at 2026-12-08 14:43:25.675.
+	 Executed 1 test, with 0 failures (0 unexpected) in 70.079 (70.088) seconds
+2026-12-08 14:43:26.152 xcodebuild[61008:742717] [MT] IDETestOperationsObserverDebug: 107.390 elapsed -- Testing started completed.
+2026-12-08 14:43:26.152 xcodebuild[61008:742717] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-08 14:43:26.152 xcodebuild[61008:742717] [MT] IDETestOperationsObserverDebug: 107.390 sec, +107.390 sec -- end
+
+Test session results, code coverage, and logs:
+	/tmp/kiko-inbox-ui-private/ui02.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

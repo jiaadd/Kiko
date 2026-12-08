@@ -1,0 +1,14 @@
+{
+  "user_id": "5b9c5755-5446-4182-8c9d-1d7a2fb52cc4",
+  "email": "reviewer.1208.287d@kiko.invalid",
+  "display_name": "Kiko Reviewer",
+  "normal_password_login": true,
+  "own_profile_read": true,
+  "available_coins": 500,
+  "reserved_coins": 0,
+  "promotional_500_entries": 1,
+  "product_count": 8,
+  "retained_for_user_review": true,
+  "not_disposable_qa": true,
+  "temporary_verification_sessions_closed": 3
+}

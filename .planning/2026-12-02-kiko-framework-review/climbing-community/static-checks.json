@@ -1,0 +1,18 @@
+{
+  "json_files_valid": 49,
+  "asset_filenames_exist": true,
+  "plist_privacy_entitlements_valid": true,
+  "lesson_artwork_and_media_hashes": 4,
+  "h264_mp4s_decode_locally": 4,
+  "ios_build_run_performed": false,
+  "scope": "Syntax, project structure, resources and configuration only; not iOS typechecking, compilation, XCTest execution or runtime.",
+  "launch_storyboard_xml_valid": true,
+  "swift_syntax_parse_files": 111,
+  "app_sources": 92,
+  "test_sources": 19,
+  "project_membership_valid": true,
+  "all_target_build_settings_match_before": true,
+  "new_native_regression_cases_written": 5,
+  "new_native_regression_cases_executed": 0,
+  "ios_typecheck_performed": false
+}

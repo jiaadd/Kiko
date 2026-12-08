@@ -1,0 +1,76 @@
+{
+  "verified": [
+    {
+      "name": "Emma Brooks",
+      "post_id": "263ffe2c-7aa1-49b7-9f3b-ea9d04616c19",
+      "post_image_bytes": 292306,
+      "avatar_bytes": 292306,
+      "stored_bytes_exact": true
+    },
+    {
+      "name": "Ethan Walker",
+      "post_id": "9dacabc2-bdd2-49c1-b3e7-8c0e0535fd9c",
+      "post_image_bytes": 178708,
+      "avatar_bytes": 178708,
+      "stored_bytes_exact": true
+    },
+    {
+      "name": "Chloe Martin",
+      "post_id": "500ee158-9d3b-4a33-bb50-fda90339de25",
+      "post_image_bytes": 349626,
+      "avatar_bytes": 349626,
+      "stored_bytes_exact": true
+    },
+    {
+      "name": "Ryan Parker",
+      "post_id": "57430867-85e1-4fe7-839e-72326ea6ef32",
+      "post_image_bytes": 389259,
+      "avatar_bytes": 389259,
+      "stored_bytes_exact": true
+    },
+    {
+      "name": "Olivia Hayes",
+      "post_id": "fbc5ea59-4797-4ca2-ad7e-34e8fdcb1a68",
+      "post_image_bytes": 575453,
+      "avatar_bytes": 575453,
+      "stored_bytes_exact": true
+    },
+    {
+      "name": "Liam Carter",
+      "post_id": "2751939c-ac6c-400b-8d02-625ae88c7a5f",
+      "post_image_bytes": 192546,
+      "avatar_bytes": 192546,
+      "stored_bytes_exact": true
+    },
+    {
+      "name": "Zoe Evans",
+      "post_id": "a7a12e03-89b1-420b-9aaa-d5bd1e871030",
+      "post_image_bytes": 175837,
+      "avatar_bytes": 175837,
+      "stored_bytes_exact": true
+    },
+    {
+      "name": "Leo Morgan",
+      "post_id": "104400f8-cf73-47b2-9ac0-04dad3946f9c",
+      "post_image_bytes": 136937,
+      "avatar_bytes": 136937,
+      "stored_bytes_exact": true
+    },
+    {
+      "name": "Hannah Cole",
+      "post_id": "30b03117-45f0-4f74-8028-4f49d83b0d3c",
+      "post_image_bytes": 514206,
+      "avatar_bytes": 514206,
+      "stored_bytes_exact": true
+    },
+    {
+      "name": "Julian Rossi",
+      "post_id": "4722f595-08de-4555-9eed-f2d12a8e552d",
+      "post_image_bytes": 296477,
+      "avatar_bytes": 296477,
+      "stored_bytes_exact": true
+    }
+  ],
+  "temporary_sessions_closed": 10,
+  "error": null
+}

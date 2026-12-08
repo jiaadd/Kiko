@@ -1,0 +1,20 @@
+[
+  {
+    "suffix": "",
+    "status": 200,
+    "bytes": 13499,
+    "sha256": "4e3a00caf7eceaeadb2de50e293468dbd2093af0585053c4626b870d4013743a"
+  },
+  {
+    "suffix": "/terms",
+    "status": 200,
+    "bytes": 11849,
+    "sha256": "64c958c2ed4bd9926c192b67cd6ff0bc98a86bfb77bd6975967d4f36d4414de8"
+  },
+  {
+    "suffix": "/support",
+    "status": 200,
+    "bytes": 5800,
+    "sha256": "545a5378213fcb8bb6142482e0ebe42538907d9d0e36e029e23a61b461102463"
+  }
+]

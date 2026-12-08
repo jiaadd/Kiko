@@ -1,0 +1,151 @@
+{
+  "version": "2026-12-07",
+  "bucket": "kiko-climbing",
+  "lessons": [
+    {
+      "id": "read-a-boulder",
+      "category": "bouldering",
+      "title": "Read a boulder",
+      "summary": "Notice the sequence before you start.",
+      "body": "Watch this indoor bouldering sequence once without copying the moves. On a second viewing, notice how the climber pauses and looks at the holds. At your own venue, ask an instructor how route markings and difficulty grades work. Choose an appropriate route with venue staff. This observation video is not practical instruction.",
+      "artwork": "climb_guide_boulder",
+      "video_url": "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/public/kiko-climbing/lessons/read-a-boulder-e21b1e2878e0.mp4",
+      "poster_url": "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/public/kiko-climbing/lessons/read-a-boulder-89e3313e1494.jpg",
+      "duration_seconds": 30,
+      "credit": "Footage: Cryptic C62, \"Indoor_Bouldering_V3_Rock_Spot.webm\" (Wikimedia Commons), CC BY-SA 3.0. Excerpt 0-30s; transcoded, muted and poster frame extracted by Kiko. No endorsement implied.",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Indoor_Bouldering_V3_Rock_Spot.webm",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sort_order": 1
+    },
+    {
+      "id": "watch-the-footwork",
+      "category": "technique",
+      "title": "Watch the footwork",
+      "summary": "Observe how movement changes with each foothold.",
+      "body": "Watch the climber's feet in this excerpt. Notice when a foot moves and when the body pauses. Use those observations as questions for a qualified climbing instructor rather than copying an unfamiliar move. Practice only exercises suited to you and approved by your venue.",
+      "artwork": "climb_guide_technique",
+      "video_url": "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/public/kiko-climbing/lessons/watch-the-footwork-f0bfe8bd1e05.mp4",
+      "poster_url": "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/public/kiko-climbing/lessons/watch-the-footwork-5ee991e9ec4f.jpg",
+      "duration_seconds": 30,
+      "credit": "Footage: Cryptic C62, \"Indoor_Bouldering_V3_Rock_Spot.webm\" (Wikimedia Commons), CC BY-SA 3.0. Excerpt 16-46s; transcoded, muted and poster frame extracted by Kiko. No endorsement implied.",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Indoor_Bouldering_V3_Rock_Spot.webm",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sort_order": 2
+    },
+    {
+      "id": "build-a-calm-routine",
+      "category": "training",
+      "title": "Build a calm routine",
+      "summary": "Make room for rest and reflection.",
+      "body": "This outdoor sequence is an observation exercise. Notice the pauses between movements. After a supervised session, reflect on one thing you learned and one question for your instructor. Build your own routine around suitable sessions, rest and venue guidance. Stop and seek appropriate help if you feel pain or unwell. The footage is not a training prescription.",
+      "artwork": "climb_guide_training",
+      "video_url": "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/public/kiko-climbing/lessons/build-a-calm-routine-79b91d6be673.mp4",
+      "poster_url": "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/public/kiko-climbing/lessons/build-a-calm-routine-791ebd663835.jpg",
+      "duration_seconds": 30,
+      "credit": "Footage: Dong Hoon Jung, \"Rock_Climbing.webm\" (Wikimedia Commons), CC BY 3.0. Excerpt 20-50s; transcoded, muted and poster frame extracted by Kiko. No endorsement implied.",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rock_Climbing.webm",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "sort_order": 3
+    },
+    {
+      "id": "plan-before-climbing",
+      "category": "safety",
+      "title": "Plan before climbing",
+      "summary": "Learn with qualified guidance.",
+      "body": "Use this outdoor footage to identify questions, not as a demonstration of safe rope systems. Climbing can cause serious injury or death. Learn practical skills from a qualified instructor, follow venue rules and ask staff about equipment and local procedures. Do not use a short video as a substitute for hands-on instruction. British Mountaineering Council beginner guidance: https://thebmc.co.uk/en/how-to-start-indoor-climbing",
+      "artwork": "climb_guide_safety",
+      "video_url": "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/public/kiko-climbing/lessons/plan-before-climbing-6eadd3471efb.mp4",
+      "poster_url": "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/public/kiko-climbing/lessons/plan-before-climbing-844d38ddb1f8.jpg",
+      "duration_seconds": 30,
+      "credit": "Footage: Dong Hoon Jung, \"Rock_Climbing.webm\" (Wikimedia Commons), CC BY 3.0. Excerpt 75-105s; transcoded, muted and poster frame extracted by Kiko. No endorsement implied.",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rock_Climbing.webm",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "sort_order": 4
+    }
+  ],
+  "assets": [
+    {
+      "file": "read-a-boulder-e21b1e2878e0.mp4",
+      "path": "lessons/read-a-boulder-e21b1e2878e0.mp4",
+      "sha256": "e21b1e2878e0b62a2fb2001923b27beec502c9034c3497c33750e92c79aa428b",
+      "bytes": 259627,
+      "mime": "video/mp4"
+    },
+    {
+      "file": "read-a-boulder-89e3313e1494.jpg",
+      "path": "lessons/read-a-boulder-89e3313e1494.jpg",
+      "sha256": "89e3313e1494f4d800a10255c697488b83153b847825b78dc5b9a7a4461b5f9f",
+      "bytes": 9919,
+      "mime": "image/jpeg"
+    },
+    {
+      "file": "watch-the-footwork-f0bfe8bd1e05.mp4",
+      "path": "lessons/watch-the-footwork-f0bfe8bd1e05.mp4",
+      "sha256": "f0bfe8bd1e05d19c4fca499c4db8e12681badd79bc8c740a0e436dafbbb6e302",
+      "bytes": 290028,
+      "mime": "video/mp4"
+    },
+    {
+      "file": "watch-the-footwork-5ee991e9ec4f.jpg",
+      "path": "lessons/watch-the-footwork-5ee991e9ec4f.jpg",
+      "sha256": "5ee991e9ec4fa89fd59e4efdf82487ce2d9b11c54aa92c79f17bae80497860a6",
+      "bytes": 10953,
+      "mime": "image/jpeg"
+    },
+    {
+      "file": "build-a-calm-routine-79b91d6be673.mp4",
+      "path": "lessons/build-a-calm-routine-79b91d6be673.mp4",
+      "sha256": "79b91d6be67390b80fdc7f5e8c7acb7060d5817aff3f9372e953c359714650dc",
+      "bytes": 3323425,
+      "mime": "video/mp4"
+    },
+    {
+      "file": "build-a-calm-routine-791ebd663835.jpg",
+      "path": "lessons/build-a-calm-routine-791ebd663835.jpg",
+      "sha256": "791ebd663835f475eca0556a4691db1b654ee92741b43d59a7d820d07340d056",
+      "bytes": 134525,
+      "mime": "image/jpeg"
+    },
+    {
+      "file": "plan-before-climbing-6eadd3471efb.mp4",
+      "path": "lessons/plan-before-climbing-6eadd3471efb.mp4",
+      "sha256": "6eadd3471efb89dc03a020ef09cf27328b093b295805d11095df71cc4ba8a00f",
+      "bytes": 4060056,
+      "mime": "video/mp4"
+    },
+    {
+      "file": "plan-before-climbing-844d38ddb1f8.jpg",
+      "path": "lessons/plan-before-climbing-844d38ddb1f8.jpg",
+      "sha256": "844d38ddb1f81c769fe5acf522d605d2013f2d833bdf2b5ba891dd8531325b77",
+      "bytes": 121091,
+      "mime": "image/jpeg"
+    }
+  ],
+  "notes": "Only the video excerpts and derived poster frames inherit the source media license. Original observation notes are by Kiko. These materials do not certify climbing competence.",
+  "bundled_category_art": [
+    {
+      "asset": "climb_guide_boulder",
+      "source": "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/public/kiko-climbing/lessons/read-a-boulder-89e3313e1494.jpg",
+      "author_credit": "Footage: Cryptic C62, \"Indoor_Bouldering_V3_Rock_Spot.webm\" (Wikimedia Commons), CC BY-SA 3.0. Excerpt 0-30s; transcoded, muted and poster frame extracted by Kiko. No endorsement implied.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "asset": "climb_guide_technique",
+      "source": "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/public/kiko-climbing/lessons/watch-the-footwork-5ee991e9ec4f.jpg",
+      "author_credit": "Footage: Cryptic C62, \"Indoor_Bouldering_V3_Rock_Spot.webm\" (Wikimedia Commons), CC BY-SA 3.0. Excerpt 16-46s; transcoded, muted and poster frame extracted by Kiko. No endorsement implied.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "asset": "climb_guide_training",
+      "source": "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/public/kiko-climbing/lessons/build-a-calm-routine-791ebd663835.jpg",
+      "author_credit": "Footage: Dong Hoon Jung, \"Rock_Climbing.webm\" (Wikimedia Commons), CC BY 3.0. Excerpt 20-50s; transcoded, muted and poster frame extracted by Kiko. No endorsement implied.",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "asset": "climb_guide_safety",
+      "source": "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/public/kiko-climbing/lessons/plan-before-climbing-844d38ddb1f8.jpg",
+      "author_credit": "Footage: Dong Hoon Jung, \"Rock_Climbing.webm\" (Wikimedia Commons), CC BY 3.0. Excerpt 75-105s; transcoded, muted and poster frame extracted by Kiko. No endorsement implied.",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/"
+    }
+  ]
+}

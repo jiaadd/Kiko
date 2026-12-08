@@ -1,0 +1,36 @@
+{
+  "devicesAndConfigurations": [
+    {
+      "device": {
+        "architecture": "x86_64",
+        "deviceId": "3419437A-FE5C-44A4-8204-CA2D2C6D87DC",
+        "deviceName": "Kiko Acceptance 1208",
+        "modelName": "iPhone 17 Pro",
+        "osBuildNumber": "23A8464",
+        "osVersion": "26.0.1",
+        "platform": "iOS Simulator"
+      },
+      "expectedFailures": 0,
+      "failedTests": 0,
+      "passedTests": 1,
+      "skippedTests": 0,
+      "testPlanConfiguration": {
+        "configurationId": "1",
+        "configurationName": "Test Scheme Action"
+      }
+    }
+  ],
+  "environmentDescription": "KikoLiveAcceptance \u00b7 Built with macOS 15.8.1",
+  "expectedFailures": 0,
+  "failedTests": 0,
+  "finishTime": 1796702920.95,
+  "passedTests": 1,
+  "result": "Passed",
+  "skippedTests": 0,
+  "startTime": 1796702846.12,
+  "statistics": [],
+  "testFailures": [],
+  "title": "Test - KikoLiveAcceptance",
+  "topInsights": [],
+  "totalTestCount": 1
+}

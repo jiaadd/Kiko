@@ -1,0 +1,68 @@
+{
+  "checked_at": "2026-12-03T10:02:00.670290+00:00",
+  "scope": "12 reviewed anonymous denials plus relation GET net schema exposure; no real Auth/token/challenge/valid capability/provider/native",
+  "script_exit_code": 0,
+  "script_evidence": "exec session82653 stdout:12denials completed; wrapper failed afterward at the separate OpenAPI-root schema assertion. No probe rerun.",
+  "results": [
+    {
+      "output": "/functions/v1/push: 405",
+      "passed": true
+    },
+    {
+      "output": "/functions/v1/push: 401",
+      "passed": true
+    },
+    {
+      "output": "/functions/v1/push: 401",
+      "passed": true
+    },
+    {
+      "output": "/functions/v1/push: 401",
+      "passed": true
+    },
+    {
+      "output": "/functions/v1/push-detach: 400",
+      "passed": true
+    },
+    {
+      "output": "/functions/v1/push-worker: 403",
+      "passed": true
+    },
+    {
+      "output": "/functions/v1/push-worker: 403",
+      "passed": true
+    },
+    {
+      "output": "push_action: 42501",
+      "passed": true
+    },
+    {
+      "output": "push_detach: 42501",
+      "passed": true
+    },
+    {
+      "output": "push_claim: 42501",
+      "passed": true
+    },
+    {
+      "output": "push_step: 42501",
+      "passed": true
+    },
+    {
+      "output": "push_configure: 42501",
+      "passed": true
+    },
+    {
+      "name": "net_schema_not_exposed",
+      "path": "/rest/v1/http_request_queue?select=id&limit=0",
+      "status": 406,
+      "code": "PGRST106",
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "Script Edge assertions accept expected curated code or42501; status/denial evidence does not independently attest exact curated Edge code. RPC5 assertions strictly require42501.",
+    "Initial exposure probe targeted OpenAPI root, whose response is not a relation schema check; wrapper assertion failed. Corrected GET uses zero-row relation request and returned406/PGRST106.",
+    "No positive account/device/worker/provider/native acceptance."
+  ]
+}

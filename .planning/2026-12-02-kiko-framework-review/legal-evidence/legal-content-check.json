@@ -1,0 +1,28 @@
+{
+  "privacy.html": {
+    "sections": 11,
+    "links": [
+      "https://developers.openai.com/api/docs/guides/your-data",
+      "https://openai.com/policies/privacy-policy/",
+      "https://supabase.com/legal/privacy-resources/data-residency-and-transfers-faq",
+      "https://supabase.com/privacy",
+      "https://www.apple.com/legal/privacy/",
+      "mailto:yhxy@kiko.com",
+      "terms.html"
+    ],
+    "sha256": "c1cadc91cf69739b7d73943fc049985775b392089c699470f89d800c34418761",
+    "valid_en_html_structure": true,
+    "no_remote_assets_or_scripts": true
+  },
+  "terms.html": {
+    "sections": 11,
+    "links": [
+      "https://support.apple.com/en-us/118223",
+      "mailto:yhxy@kiko.com",
+      "privacy.html"
+    ],
+    "sha256": "6e300b80db7224c346ae8eb7a0e5d76fb1dbdced0a73f3ae9ff4c7db5e3e372f",
+    "valid_en_html_structure": true,
+    "no_remote_assets_or_scripts": true
+  }
+}

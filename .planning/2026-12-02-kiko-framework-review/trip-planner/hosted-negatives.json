@@ -1,0 +1,27 @@
+[
+  {
+    "label": "client owner injection",
+    "status": 400,
+    "code": "invalid_request"
+  },
+  {
+    "label": "client model injection",
+    "status": 400,
+    "code": "invalid_request"
+  },
+  {
+    "label": "client finish injection",
+    "status": 400,
+    "code": "invalid_request"
+  },
+  {
+    "label": "authenticated direct trip_action",
+    "status": 403,
+    "code": "42501"
+  },
+  {
+    "label": "authenticated direct trip_finish",
+    "status": 403,
+    "code": "42501"
+  }
+]

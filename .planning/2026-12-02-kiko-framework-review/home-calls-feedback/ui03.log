@@ -1,0 +1,661 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project Kiko.xcodeproj -scheme KikoFeedbackAcceptance -configuration Debug -destination "platform=iOS Simulator,id=BD60EEAC-9AD4-4E40-B5B3-EDF4DB996891" -derivedDataPath /tmp/kiko-feedback-ui-dd -parallel-testing-enabled NO -resultBundlePath /Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/home-calls-feedback/ui03.xcresult test
+
+Writing result bundle at path:
+	/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/home-calls-feedback/ui03.xcresult
+
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (2 targets)
+    Target 'KikoFeedbackUITests' in project 'Kiko'
+        ➜ Explicit dependency on target 'Kiko' in project 'Kiko'
+    Target 'Kiko' in project 'Kiko' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/ibtool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/shangbao666/Desktop/Project/Kiko/Kiko/Resources/PrototypeArt.xcassets /Users/shangbao666/Desktop/Project/Kiko/Kiko/Resources/Climbing.xcassets
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+Build description signature: 8f709ef7860151c896e1ed36e9dae2d4
+Build description path: /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/XCBuildData/8f709ef7860151c896e1ed36e9dae2d4.xcbuilddata
+ProcessProductPackaging /Users/shangbao666/Desktop/Project/Kiko/Kiko/Resources/Kiko.entitlements /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app-Simulated.xcent (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    
+    Entitlements:
+    
+    {
+    "application-identifier" = "JPTS6M4T5B.com.kiko.app";
+    "aps-environment" = development;
+}
+    
+    builtin-productPackagingUtility /Users/shangbao666/Desktop/Project/Kiko/Kiko/Resources/Kiko.entitlements -entitlements -format xml -o /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app-Simulated.xcent
+
+ProcessProductPackagingDER /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app-Simulated.xcent /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app-Simulated.xcent.der (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    /usr/bin/derq query -f xml -i /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app-Simulated.xcent -o /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app-Simulated.xcent.der --raw
+
+ProcessProductPackaging /Users/shangbao666/Desktop/Project/Kiko/Kiko/Resources/Kiko.entitlements /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app.xcent (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    
+    Entitlements:
+    
+    {
+}
+    
+    builtin-productPackagingUtility /Users/shangbao666/Desktop/Project/Kiko/Kiko/Resources/Kiko.entitlements -entitlements -format xml -o /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app.xcent
+
+ProcessProductPackagingDER /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app.xcent /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app.xcent.der (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    /usr/bin/derq query -f xml -i /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app.xcent -o /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app.xcent.der --raw
+
+ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk /tmp/kiko-feedback-ui-dd/SDKStatCaches.noindex/iphonesimulator26.0-23A339-26257891a6c027eb51374368541b8346.sdkstatcache
+    cd /Users/shangbao666/Desktop/Project/Kiko/Kiko.xcodeproj
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -o /tmp/kiko-feedback-ui-dd/SDKStatCaches.noindex/iphonesimulator26.0-23A339-26257891a6c027eb51374368541b8346.sdkstatcache
+
+Ld /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko.debug.dylib normal (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios16.0-simulator -dynamiclib -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -O0 -L/tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator -F/tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator -filelist /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.LinkFileList -install_name @rpath/Kiko.debug.dylib -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -dead_strip -Xlinker -object_path_lto -Xlinker /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.swiftmodule @/tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko-linker-args.resp -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -framework Foundation -Xlinker -no_adhoc_codesign -o /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko.debug.dylib
+
+ConstructStubExecutorLinkFileList /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-ExecutorLinkFileList-normal-x86_64.txt (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    construct-stub-executor-link-file-list /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko.debug.dylib /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-ExecutorLinkFileList-normal-x86_64.txt
+note: Using stub executor library with Swift entry point. (in target 'Kiko' from project 'Kiko')
+
+Ld /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko normal (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios16.0-simulator -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -O0 -L/tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator -F/tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-DebugDylibPath-normal-x86_64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-DebugDylibInstallName-normal-x86_64.txt -Xlinker -filelist -Xlinker /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko-ExecutorLinkFileList-normal-x86_64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app-Simulated.xcent.der /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko.debug.dylib -Xlinker -no_adhoc_codesign -o /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko
+
+ExtractAppIntentsMetadata (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name Kiko --sdk-root /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk --xcode-version 17A400 --platform-family iOS --deployment-target 16.0 --bundle-identifier com.kiko.app --output /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app --target-triple x86_64-apple-ios16.0-simulator --binary-file /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko --dependency-file /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko_dependency_info.dat --stringsdata-file /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.SwiftFileList --metadata-file-list /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.DependencyMetadataFileList --static-metadata-file-list /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.DependencyStaticMetadataFileList --swift-const-vals-list /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Objects-normal/x86_64/Kiko.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-08 14:02:45.474 appintentsmetadataprocessor[55371:628336] Starting appintentsmetadataprocessor export
+2026-12-08 14:02:45.477 appintentsmetadataprocessor[55371:628336] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+ProcessInfoPlistFile /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Info.plist /Users/shangbao666/Desktop/Project/Kiko/Kiko/Resources/Info.plist (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    builtin-infoPlistUtility /Users/shangbao666/Desktop/Project/Kiko/Kiko/Resources/Info.plist -producttype com.apple.product-type.application -genpkginfo /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/LaunchScreen-SBPartialInfo.plist -additionalcontentfile /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/assetcatalog_generated_info.plist -o /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Info.plist
+
+ProcessProductPackaging "" /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/KikoFeedbackUITests.xctest-Simulated.xcent (in target 'KikoFeedbackUITests' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    
+    Entitlements:
+    
+    {
+    "application-identifier" = "JPTS6M4T5B.com.kiko.app.feedbackuitests.xctrunner";
+    "keychain-access-groups" =     (
+        "JPTS6M4T5B.com.kiko.app.feedbackuitests.xctrunner"
+    );
+}
+    
+    builtin-productPackagingUtility -entitlements -format xml -o /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/KikoFeedbackUITests.xctest-Simulated.xcent
+
+ProcessProductPackagingDER /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/KikoFeedbackUITests.xctest-Simulated.xcent /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/KikoFeedbackUITests.xctest-Simulated.xcent.der (in target 'KikoFeedbackUITests' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    /usr/bin/derq query -f xml -i /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/KikoFeedbackUITests.xctest-Simulated.xcent -o /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/KikoFeedbackUITests.xctest-Simulated.xcent.der --raw
+
+SwiftDriver KikoFeedbackUITests normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'KikoFeedbackUITests' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    builtin-SwiftDriver -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name KikoFeedbackUITests -Onone -enforce-exclusivity\=checked @/tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/Objects-normal/x86_64/KikoFeedbackUITests.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -strict-concurrency\=targeted -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -target x86_64-apple-ios16.0-simulator -g -module-cache-path /tmp/kiko-feedback-ui-dd/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /tmp/kiko-feedback-ui-dd/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk/Developer/Library/Frameworks -parse-as-library -c -j12 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/kiko-feedback-ui-dd/SDKStatCaches.noindex/iphonesimulator26.0-23A339-26257891a6c027eb51374368541b8346.sdkstatcache -output-file-map /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/Objects-normal/x86_64/KikoFeedbackUITests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/kiko-feedback-ui-dd/ModuleCache.noindex -sdk-module-cache-path /tmp/kiko-feedback-ui-dd/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/Objects-normal/x86_64/KikoFeedbackUITests.swiftmodule -validate-clang-modules-once -clang-build-session-file /tmp/kiko-feedback-ui-dd/ModuleCache.noindex/Session.modulevalidation -Xcc -I/tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/Objects-normal/x86_64/KikoFeedbackUITests_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/KikoFeedbackUITests-generated-files.hmap -Xcc -I/tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/KikoFeedbackUITests-own-target-headers.hmap -Xcc -I/tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/KikoFeedbackUITests-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/KikoFeedbackUITests-project-headers.hmap -Xcc -I/tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/DerivedSources-normal/x86_64 -Xcc -I/tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/DerivedSources/x86_64 -Xcc -I/tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/Objects-normal/x86_64/KikoFeedbackUITests-Swift.h -working-directory /Users/shangbao666/Desktop/Project/Kiko -experimental-emit-module-separately -disable-cmo
+
+CopySwiftLibs /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko.debug.dylib --scan-folder /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Frameworks --scan-folder /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app/PlugIns --scan-folder /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app/SystemExtensions --scan-folder /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Extensions --scan-folder /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk/System/Library/Frameworks/Foundation.framework --platform iphonesimulator --toolchain /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+
+CodeSign /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko.debug.dylib (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko.debug.dylib
+
+CodeSign /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --entitlements /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/Kiko.build/Kiko.app.xcent --timestamp\=none --generate-entitlement-der /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app
+
+Validate /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app (in target 'Kiko' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    builtin-validationUtility /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/Kiko.app -shallow-bundle -infoplist-subpath Info.plist
+
+ProcessInfoPlistFile /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/KikoFeedbackUITests-Runner.app/PlugIns/KikoFeedbackUITests.xctest/Info.plist /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/empty-KikoFeedbackUITests.plist (in target 'KikoFeedbackUITests' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    builtin-infoPlistUtility /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/empty-KikoFeedbackUITests.plist -producttype com.apple.product-type.bundle.ui-testing -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/ProductTypeInfoPlistAdditions.plist -o /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/KikoFeedbackUITests-Runner.app/PlugIns/KikoFeedbackUITests.xctest/Info.plist
+
+SwiftEmitModule normal x86_64 Emitting\ module\ for\ KikoFeedbackUITests (in target 'KikoFeedbackUITests' from project 'Kiko')
+
+SwiftCompile normal x86_64 /tmp/KikoFeedbackAcceptanceUITests.swift (in target 'KikoFeedbackUITests' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    
+
+SwiftCompile normal x86_64 Compiling\ KikoFeedbackAcceptanceUITests.swift /tmp/KikoFeedbackAcceptanceUITests.swift (in target 'KikoFeedbackUITests' from project 'Kiko')
+SwiftCompile normal x86_64 /tmp/KikoFeedbackAcceptanceUITests.swift (in target 'KikoFeedbackUITests' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    
+
+SwiftDriverJobDiscovery normal x86_64 Emitting module for KikoFeedbackUITests (in target 'KikoFeedbackUITests' from project 'Kiko')
+
+SwiftDriver\ Compilation\ Requirements KikoFeedbackUITests normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'KikoFeedbackUITests' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name KikoFeedbackUITests -Onone -enforce-exclusivity\=checked @/tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/Objects-normal/x86_64/KikoFeedbackUITests.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -strict-concurrency\=targeted -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -target x86_64-apple-ios16.0-simulator -g -module-cache-path /tmp/kiko-feedback-ui-dd/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /tmp/kiko-feedback-ui-dd/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk/Developer/Library/Frameworks -parse-as-library -c -j12 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/kiko-feedback-ui-dd/SDKStatCaches.noindex/iphonesimulator26.0-23A339-26257891a6c027eb51374368541b8346.sdkstatcache -output-file-map /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/Objects-normal/x86_64/KikoFeedbackUITests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/kiko-feedback-ui-dd/ModuleCache.noindex -sdk-module-cache-path /tmp/kiko-feedback-ui-dd/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/Objects-normal/x86_64/KikoFeedbackUITests.swiftmodule -validate-clang-modules-once -clang-build-session-file /tmp/kiko-feedback-ui-dd/ModuleCache.noindex/Session.modulevalidation -Xcc -I/tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/Objects-normal/x86_64/KikoFeedbackUITests_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/KikoFeedbackUITests-generated-files.hmap -Xcc -I/tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/KikoFeedbackUITests-own-target-headers.hmap -Xcc -I/tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/KikoFeedbackUITests-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/KikoFeedbackUITests-project-headers.hmap -Xcc -I/tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/DerivedSources-normal/x86_64 -Xcc -I/tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/DerivedSources/x86_64 -Xcc -I/tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/Objects-normal/x86_64/KikoFeedbackUITests-Swift.h -working-directory /Users/shangbao666/Desktop/Project/Kiko -experimental-emit-module-separately -disable-cmo
+
+Copy /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/KikoFeedbackUITests.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/Objects-normal/x86_64/KikoFeedbackUITests.swiftsourceinfo (in target 'KikoFeedbackUITests' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/Objects-normal/x86_64/KikoFeedbackUITests.swiftsourceinfo /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/KikoFeedbackUITests.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo
+
+Copy /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/KikoFeedbackUITests.swiftmodule/x86_64-apple-ios-simulator.swiftmodule /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/Objects-normal/x86_64/KikoFeedbackUITests.swiftmodule (in target 'KikoFeedbackUITests' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/Objects-normal/x86_64/KikoFeedbackUITests.swiftmodule /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/KikoFeedbackUITests.swiftmodule/x86_64-apple-ios-simulator.swiftmodule
+
+Copy /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/KikoFeedbackUITests.swiftmodule/x86_64-apple-ios-simulator.abi.json /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/Objects-normal/x86_64/KikoFeedbackUITests.abi.json (in target 'KikoFeedbackUITests' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/Objects-normal/x86_64/KikoFeedbackUITests.abi.json /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/KikoFeedbackUITests.swiftmodule/x86_64-apple-ios-simulator.abi.json
+
+SwiftDriverJobDiscovery normal x86_64 Compiling KikoFeedbackAcceptanceUITests.swift (in target 'KikoFeedbackUITests' from project 'Kiko')
+
+SwiftDriver\ Compilation KikoFeedbackUITests normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'KikoFeedbackUITests' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    builtin-Swift-Compilation -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name KikoFeedbackUITests -Onone -enforce-exclusivity\=checked @/tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/Objects-normal/x86_64/KikoFeedbackUITests.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -strict-concurrency\=targeted -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -target x86_64-apple-ios16.0-simulator -g -module-cache-path /tmp/kiko-feedback-ui-dd/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /tmp/kiko-feedback-ui-dd/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk/Developer/Library/Frameworks -parse-as-library -c -j12 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/kiko-feedback-ui-dd/SDKStatCaches.noindex/iphonesimulator26.0-23A339-26257891a6c027eb51374368541b8346.sdkstatcache -output-file-map /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/Objects-normal/x86_64/KikoFeedbackUITests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/kiko-feedback-ui-dd/ModuleCache.noindex -sdk-module-cache-path /tmp/kiko-feedback-ui-dd/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/Objects-normal/x86_64/KikoFeedbackUITests.swiftmodule -validate-clang-modules-once -clang-build-session-file /tmp/kiko-feedback-ui-dd/ModuleCache.noindex/Session.modulevalidation -Xcc -I/tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/Objects-normal/x86_64/KikoFeedbackUITests_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/KikoFeedbackUITests-generated-files.hmap -Xcc -I/tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/KikoFeedbackUITests-own-target-headers.hmap -Xcc -I/tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/KikoFeedbackUITests-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/KikoFeedbackUITests-project-headers.hmap -Xcc -I/tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/DerivedSources-normal/x86_64 -Xcc -I/tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/DerivedSources/x86_64 -Xcc -I/tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/Objects-normal/x86_64/KikoFeedbackUITests-Swift.h -working-directory /Users/shangbao666/Desktop/Project/Kiko -experimental-emit-module-separately -disable-cmo
+
+Ld /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/KikoFeedbackUITests-Runner.app/PlugIns/KikoFeedbackUITests.xctest/KikoFeedbackUITests normal (in target 'KikoFeedbackUITests' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios16.0-simulator -bundle -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk -O0 -L/tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator -L/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F/tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator -iframework /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -iframework /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk/Developer/Library/Frameworks -filelist /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/Objects-normal/x86_64/KikoFeedbackUITests.LinkFileList -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @loader_path/Frameworks -dead_strip -Xlinker -object_path_lto -Xlinker /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/Objects-normal/x86_64/KikoFeedbackUITests_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/Objects-normal/x86_64/KikoFeedbackUITests_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/Objects-normal/x86_64/KikoFeedbackUITests.swiftmodule @/tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/Objects-normal/x86_64/KikoFeedbackUITests-linker-args.resp -Xlinker -needed_framework -Xlinker XCTest -framework XCTest -Xlinker -needed-lXCTestSwiftSupport -lXCTestSwiftSupport -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/KikoFeedbackUITests.xctest-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/KikoFeedbackUITests.xctest-Simulated.xcent.der -framework Foundation -Xlinker -no_adhoc_codesign -o /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/KikoFeedbackUITests-Runner.app/PlugIns/KikoFeedbackUITests.xctest/KikoFeedbackUITests
+
+CopySwiftLibs /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/KikoFeedbackUITests-Runner.app/PlugIns/KikoFeedbackUITests.xctest (in target 'KikoFeedbackUITests' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/KikoFeedbackUITests-Runner.app/PlugIns/KikoFeedbackUITests.xctest/KikoFeedbackUITests --scan-folder /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/KikoFeedbackUITests-Runner.app/PlugIns/KikoFeedbackUITests.xctest/Frameworks --scan-folder /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/KikoFeedbackUITests-Runner.app/PlugIns/KikoFeedbackUITests.xctest/PlugIns --scan-folder /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/KikoFeedbackUITests-Runner.app/PlugIns/KikoFeedbackUITests.xctest/SystemExtensions --scan-folder /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/KikoFeedbackUITests-Runner.app/PlugIns/KikoFeedbackUITests.xctest/Extensions --scan-folder /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework --platform iphonesimulator --toolchain /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/KikoFeedbackUITests-Runner.app/PlugIns/KikoFeedbackUITests.xctest/Frameworks --strip-bitcode --scan-executable /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib --strip-bitcode-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+
+ExtractAppIntentsMetadata (in target 'KikoFeedbackUITests' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name KikoFeedbackUITests --sdk-root /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.0.sdk --xcode-version 17A400 --platform-family iOS --deployment-target 16.0 --bundle-identifier com.kiko.app.feedbackuitests --output /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/KikoFeedbackUITests-Runner.app/PlugIns/KikoFeedbackUITests.xctest --target-triple x86_64-apple-ios16.0-simulator --binary-file /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/KikoFeedbackUITests-Runner.app/PlugIns/KikoFeedbackUITests.xctest/KikoFeedbackUITests --dependency-file /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/Objects-normal/x86_64/KikoFeedbackUITests_dependency_info.dat --stringsdata-file /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/Objects-normal/x86_64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/Objects-normal/x86_64/KikoFeedbackUITests.SwiftFileList --metadata-file-list /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/KikoFeedbackUITests.DependencyMetadataFileList --static-metadata-file-list /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/KikoFeedbackUITests.DependencyStaticMetadataFileList --swift-const-vals-list /tmp/kiko-feedback-ui-dd/Build/Intermediates.noindex/Kiko.build/Debug-iphonesimulator/KikoFeedbackUITests.build/Objects-normal/x86_64/KikoFeedbackUITests.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-08 14:02:46.964 appintentsmetadataprocessor[55380:628402] Starting appintentsmetadataprocessor export
+2026-12-08 14:02:46.968 appintentsmetadataprocessor[55380:628402] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+CodeSign /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/KikoFeedbackUITests-Runner.app/PlugIns/KikoFeedbackUITests.xctest (in target 'KikoFeedbackUITests' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/KikoFeedbackUITests-Runner.app/PlugIns/KikoFeedbackUITests.xctest
+
+CodeSign /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/KikoFeedbackUITests-Runner.app (in target 'KikoFeedbackUITests' from project 'Kiko')
+    cd /Users/shangbao666/Desktop/Project/Kiko
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/KikoFeedbackUITests-Runner.app
+/tmp/kiko-feedback-ui-dd/Build/Products/Debug-iphonesimulator/KikoFeedbackUITests-Runner.app: replacing existing signature
+
+2026-12-08 14:03:19.044224+0800 KikoFeedbackUITests-Runner[55621:631592] [Default] Running tests...
+2026-12-08 14:03:19.302798+0800 KikoFeedbackUITests-Runner[55621:631733] [General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+2026-12-08 14:03:19.339359+0800 KikoFeedbackUITests-Runner[55621:631733] [General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'All tests' started at 2026-12-08 14:03:24.420.
+Test Suite 'KikoFeedbackUITests.xctest' started at 2026-12-08 14:03:24.422.
+Test Suite 'KikoFeedbackAcceptanceUITests' started at 2026-12-08 14:03:24.422.
+Test Case '-[KikoFeedbackUITests.KikoFeedbackAcceptanceUITests test01ContentAndLikes]' started.
+    t =     0.00s Start Test at 2026-12-08 14:03:24.426
+    t =     0.39s Set Up
+    t =     0.40s Open com.kiko.app
+    t =     0.40s     Launch com.kiko.app
+    t =     2.67s         Setting up automation session
+    t =     4.33s         Wait for com.kiko.app to idle
+    t =     5.79s Waiting 30.0s for "kiko.tab.0" Button to exist
+    t =     6.80s     Checking `Expect predicate `existsNoRetry == 1` for object "kiko.tab.0" Button`
+    t =     6.80s         Checking existence of `"kiko.tab.0" Button`
+    t =     7.03s Tap "kiko.tab.0" Button
+    t =     7.03s     Wait for com.kiko.app to idle
+    t =     7.04s     Find the "kiko.tab.0" Button
+    t =     7.11s     Check for interrupting elements affecting "kiko.tab.0" Button
+    t =     7.18s     Synthesize event
+    t =     7.60s     Wait for com.kiko.app to idle
+    t =     7.61s Waiting 30.0s for "Open topic Bouldering" Button to exist
+    t =     8.69s     Checking `Expect predicate `existsNoRetry == 1` for object "Open topic Bouldering" Button`
+    t =     8.69s         Checking existence of `"Open topic Bouldering" Button`
+    t =     8.99s Find the Target Application 'com.kiko.app'
+    t =     9.59s Added attachment named '01-home-topics'
+    t =     9.59s Waiting 30.0s for "Open topic Outdoor" Button to exist
+    t =    10.61s     Checking `Expect predicate `existsNoRetry == 1` for object "Open topic Outdoor" Button`
+    t =    10.62s         Checking existence of `"Open topic Outdoor" Button`
+    t =    10.82s Tap "Open topic Outdoor" Button
+    t =    10.82s     Wait for com.kiko.app to idle
+    t =    10.83s     Find the "Open topic Outdoor" Button
+    t =    11.03s     Check for interrupting elements affecting "Open topic Outdoor" Button
+    t =    11.19s     Synthesize event
+    t =    11.50s     Wait for com.kiko.app to idle
+    t =    12.72s Waiting 30.0s for "Post options" Button to exist
+    t =    13.74s     Checking `Expect predicate `existsNoRetry == 1` for object "Post options" Button`
+    t =    13.74s         Checking existence of `"Post options" Button`
+    t =    13.81s Checking existence of `"Share your first climbing story." StaticText`
+    t =    13.87s Find the Target Application 'com.kiko.app'
+    t =    14.19s Added attachment named '02-topic-Outdoor'
+    t =    14.19s Waiting 30.0s for Button (First Match) to exist
+    t =    15.20s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    15.20s         Checking existence of `Button (First Match)`
+    t =    15.26s Tap Button (First Match)
+    t =    15.26s     Wait for com.kiko.app to idle
+    t =    15.27s     Find the Button (First Match)
+    t =    15.33s     Check for interrupting elements affecting "BackButton" Button
+    t =    15.40s     Synthesize event
+    t =    15.72s     Wait for com.kiko.app to idle
+    t =    16.80s Waiting 30.0s for "Open topic Bouldering" Button to exist
+    t =    17.82s     Checking `Expect predicate `existsNoRetry == 1` for object "Open topic Bouldering" Button`
+    t =    17.82s         Checking existence of `"Open topic Bouldering" Button`
+    t =    18.02s Waiting 30.0s for "Open topic Bouldering" Button to exist
+    t =    19.05s     Checking `Expect predicate `existsNoRetry == 1` for object "Open topic Bouldering" Button`
+    t =    19.05s         Checking existence of `"Open topic Bouldering" Button`
+    t =    19.25s Tap "Open topic Bouldering" Button
+    t =    19.25s     Wait for com.kiko.app to idle
+    t =    19.25s     Find the "Open topic Bouldering" Button
+    t =    19.46s     Check for interrupting elements affecting "Open topic Bouldering" Button
+    t =    19.62s     Synthesize event
+    t =    19.94s     Wait for com.kiko.app to idle
+    t =    20.69s Waiting 30.0s for "Post options" Button to exist
+    t =    21.69s     Checking `Expect predicate `existsNoRetry == 1` for object "Post options" Button`
+    t =    21.69s         Checking existence of `"Post options" Button`
+    t =    21.79s Checking existence of `"Share your first climbing story." StaticText`
+    t =    21.87s Find the Target Application 'com.kiko.app'
+    t =    22.23s Added attachment named '02-topic-Bouldering'
+    t =    22.24s Waiting 30.0s for Button (First Match) to exist
+    t =    23.25s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    23.26s         Checking existence of `Button (First Match)`
+    t =    23.33s Tap Button (First Match)
+    t =    23.33s     Wait for com.kiko.app to idle
+    t =    23.33s     Find the Button (First Match)
+    t =    23.42s     Check for interrupting elements affecting "BackButton" Button
+    t =    23.50s     Synthesize event
+    t =    23.84s     Wait for com.kiko.app to idle
+    t =    24.84s Waiting 30.0s for "Open topic Bouldering" Button to exist
+    t =    25.84s     Checking `Expect predicate `existsNoRetry == 1` for object "Open topic Bouldering" Button`
+    t =    25.84s         Checking existence of `"Open topic Bouldering" Button`
+    t =    26.05s Waiting 30.0s for "Open topic Training" Button to exist
+    t =    27.06s     Checking `Expect predicate `existsNoRetry == 1` for object "Open topic Training" Button`
+    t =    27.06s         Checking existence of `"Open topic Training" Button`
+    t =    27.27s Tap "Open topic Training" Button
+    t =    27.27s     Wait for com.kiko.app to idle
+    t =    27.28s     Find the "Open topic Training" Button
+    t =    27.46s     Check for interrupting elements affecting "Open topic Training" Button
+    t =    27.58s     Synthesize event
+    t =    27.88s     Wait for com.kiko.app to idle
+    t =    28.55s Waiting 30.0s for "Post options" Button to exist
+    t =    29.56s     Checking `Expect predicate `existsNoRetry == 1` for object "Post options" Button`
+    t =    29.56s         Checking existence of `"Post options" Button`
+    t =    29.62s Checking existence of `"Share your first climbing story." StaticText`
+    t =    29.68s Find the Target Application 'com.kiko.app'
+    t =    29.98s Added attachment named '02-topic-Training'
+    t =    29.98s Waiting 30.0s for Button (First Match) to exist
+    t =    30.99s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    30.99s         Checking existence of `Button (First Match)`
+    t =    31.05s Tap Button (First Match)
+    t =    31.05s     Wait for com.kiko.app to idle
+    t =    31.05s     Find the Button (First Match)
+    t =    31.12s     Check for interrupting elements affecting "BackButton" Button
+    t =    31.19s     Synthesize event
+    t =    31.54s     Wait for com.kiko.app to idle
+    t =    32.60s Waiting 30.0s for "Open topic Bouldering" Button to exist
+    t =    33.61s     Checking `Expect predicate `existsNoRetry == 1` for object "Open topic Bouldering" Button`
+    t =    33.61s         Checking existence of `"Open topic Bouldering" Button`
+    t =    33.81s Waiting 30.0s for "Open topic First Send" Button to exist
+    t =    34.84s     Checking `Expect predicate `existsNoRetry == 1` for object "Open topic First Send" Button`
+    t =    34.84s         Checking existence of `"Open topic First Send" Button`
+    t =    35.03s Tap "Open topic First Send" Button
+    t =    35.03s     Wait for com.kiko.app to idle
+    t =    35.04s     Find the "Open topic First Send" Button
+    t =    35.20s     Check for interrupting elements affecting "Open topic First Send" Button
+    t =    35.32s     Synthesize event
+    t =    35.62s     Wait for com.kiko.app to idle
+    t =    36.30s Waiting 30.0s for "Post options" Button to exist
+    t =    37.30s     Checking `Expect predicate `existsNoRetry == 1` for object "Post options" Button`
+    t =    37.30s         Checking existence of `"Post options" Button`
+    t =    37.37s Checking existence of `"Share your first climbing story." StaticText`
+    t =    37.42s Find the Target Application 'com.kiko.app'
+    t =    37.73s Added attachment named '02-topic-First Send'
+    t =    37.73s Waiting 30.0s for Button (First Match) to exist
+    t =    38.74s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    38.74s         Checking existence of `Button (First Match)`
+    t =    38.79s Tap Button (First Match)
+    t =    38.79s     Wait for com.kiko.app to idle
+    t =    38.80s     Find the Button (First Match)
+    t =    38.86s     Check for interrupting elements affecting "BackButton" Button
+    t =    38.92s     Synthesize event
+    t =    39.25s     Wait for com.kiko.app to idle
+    t =    40.28s Waiting 30.0s for "Open topic Bouldering" Button to exist
+    t =    41.30s     Checking `Expect predicate `existsNoRetry == 1` for object "Open topic Bouldering" Button`
+    t =    41.30s         Checking existence of `"Open topic Bouldering" Button`
+    t =    41.46s Find the Button (First Match)
+    t =    41.66s Swipe up ScrollView (First Match)
+    t =    41.66s     Wait for com.kiko.app to idle
+    t =    41.66s     Find the ScrollView (First Match)
+    t =    41.69s     Check for interrupting elements affecting ScrollView
+    t =    41.81s     Synthesize event
+    t =    42.28s     Wait for com.kiko.app to idle
+    t =    44.38s Find the Button (First Match)
+    t =    44.62s Waiting 30.0s for Button (First Match) to exist
+    t =    45.64s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    45.64s         Checking existence of `Button (First Match)`
+    t =    45.83s Find the Button (First Match)
+    t =    46.02s Find the Button (First Match)
+    t =    46.25s Find the Button (First Match)
+    t =    46.46s Tap Button (First Match)
+    t =    46.46s     Wait for com.kiko.app to idle
+    t =    46.47s     Find the Button (First Match)
+    t =    46.86s     Check for interrupting elements affecting "Like, 0 likes" Button
+    t =    46.98s     Synthesize event
+    t =    47.28s     Wait for com.kiko.app to idle
+    t =    47.29s Waiting 30.0s for Button (First Match) to exist
+    t =    48.30s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    48.30s         Checking existence of `Button (First Match)`
+    t =    48.54s Find the Button (First Match)
+    t =    51.94s Find the "Unlike, 1 likes" Button
+    t =    52.12s Find the Target Application 'com.kiko.app'
+    t =    52.46s Added attachment named '03-like-kept-scroll'
+    t =    52.47s Tap "Unlike, 1 likes" Button
+    t =    52.47s     Wait for com.kiko.app to idle
+    t =    52.48s     Find the "Unlike, 1 likes" Button
+    t =    52.65s     Check for interrupting elements affecting "Unlike, 1 likes" Button
+    t =    52.76s     Synthesize event
+    t =    53.06s     Wait for com.kiko.app to idle
+    t =    53.06s Waiting 30.0s for "Like, 0 likes" Button to exist
+    t =    54.13s     Checking `Expect predicate `existsNoRetry == 1` for object "Like, 0 likes" Button`
+    t =    54.13s         Checking existence of `"Like, 0 likes" Button`
+    t =    54.33s Waiting 30.0s for "kiko.tab.2" Button to exist
+    t =    55.34s     Checking `Expect predicate `existsNoRetry == 1` for object "kiko.tab.2" Button`
+    t =    55.34s         Checking existence of `"kiko.tab.2" Button`
+    t =    55.51s Tap "kiko.tab.2" Button
+    t =    55.51s     Wait for com.kiko.app to idle
+    t =    55.51s     Find the "kiko.tab.2" Button
+    t =    55.65s     Check for interrupting elements affecting "kiko.tab.2" Button
+    t =    55.76s     Synthesize event
+    t =    56.06s     Wait for com.kiko.app to idle
+    t =    57.17s Waiting 30.0s for "Avery Quinn" StaticText to exist
+    t =    58.19s     Checking `Expect predicate `existsNoRetry == 1` for object "Avery Quinn" StaticText`
+    t =    58.19s         Checking existence of `"Avery Quinn" StaticText`
+    t =    58.25s Find the Button (First Match)
+    t =    58.35s Swipe up ScrollView (First Match)
+    t =    58.35s     Wait for com.kiko.app to idle
+    t =    58.35s     Find the ScrollView (First Match)
+    t =    58.41s     Check for interrupting elements affecting ScrollView
+    t =    58.46s     Synthesize event
+    t =    58.93s     Wait for com.kiko.app to idle
+    t =    59.43s Find the Button (First Match)
+    t =    59.55s Get number of matches for: Elements matching predicate 'label BEGINSWITH "First-send goals:"'
+    t =    59.60s Get number of matches for: Elements matching predicate 'label BEGINSWITH "Training notes:"'
+    t =    59.65s Get number of matches for: Elements matching predicate 'label BEGINSWITH "Bouldering inspiration:"'
+    t =    59.69s Find the Target Application 'com.kiko.app'
+    t =    59.97s Added attachment named '04-personal-trend-three-posts'
+    t =    59.98s Tear Down
+Test Case '-[KikoFeedbackUITests.KikoFeedbackAcceptanceUITests test01ContentAndLikes]' passed (60.390 seconds).
+Test Case '-[KikoFeedbackUITests.KikoFeedbackAcceptanceUITests test02CallHistory]' started.
+    t =     0.00s Start Test at 2026-12-08 14:04:24.816
+    t =     0.14s Set Up
+    t =     0.14s Open com.kiko.app
+    t =     0.15s     Launch com.kiko.app
+    t =     0.15s         Terminate com.kiko.app:55662
+    t =     1.64s         Setting up automation session
+    t =     2.92s         Wait for com.kiko.app to idle
+    t =     4.41s Waiting 1.0s for Alert (First Match) to exist
+    t =     5.41s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =     5.41s         Checking existence of `Alert (First Match)`
+    t =     5.61s         Capturing element debug description
+    t =     5.61s     Checking existence of `Alert (First Match)`
+    t =     5.72s Collecting debug information to assist test failure triage
+    t =     5.72s     Requesting snapshot of accessibility hierarchy for app with pid 55393
+    t =     5.84s Checking existence of `"End call" Button`
+    t =     5.91s Waiting 1.0s for Alert (First Match) to exist
+    t =     6.91s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =     6.91s         Checking existence of `Alert (First Match)`
+    t =     7.05s         Capturing element debug description
+    t =     7.05s     Checking existence of `Alert (First Match)`
+    t =     7.28s Collecting debug information to assist test failure triage
+    t =     7.28s     Requesting snapshot of accessibility hierarchy for app with pid 55393
+    t =     7.37s Checking existence of `"End call" Button`
+    t =     7.54s Waiting 1.0s for Alert (First Match) to exist
+    t =     8.55s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =     8.55s         Checking existence of `Alert (First Match)`
+    t =     8.64s         Capturing element debug description
+    t =     8.64s     Checking existence of `Alert (First Match)`
+    t =     8.74s Collecting debug information to assist test failure triage
+    t =     8.74s     Requesting snapshot of accessibility hierarchy for app with pid 55393
+    t =     8.83s Checking existence of `"End call" Button`
+    t =     8.97s Waiting 1.0s for Alert (First Match) to exist
+    t =     9.98s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =     9.98s         Checking existence of `Alert (First Match)`
+    t =    10.07s         Capturing element debug description
+    t =    10.08s     Checking existence of `Alert (First Match)`
+    t =    10.16s Collecting debug information to assist test failure triage
+    t =    10.16s     Requesting snapshot of accessibility hierarchy for app with pid 55393
+    t =    10.25s Checking existence of `"End call" Button`
+    t =    10.39s Waiting 30.0s for "kiko.tab.1" Button to exist
+    t =    11.41s     Checking `Expect predicate `existsNoRetry == 1` for object "kiko.tab.1" Button`
+    t =    11.41s         Checking existence of `"kiko.tab.1" Button`
+    t =    11.57s Tap "kiko.tab.1" Button
+    t =    11.57s     Wait for com.kiko.app to idle
+    t =    11.57s     Find the "kiko.tab.1" Button
+    t =    11.76s     Check for interrupting elements affecting "kiko.tab.1" Button
+    t =    11.89s     Synthesize event
+    t =    12.19s     Wait for com.kiko.app to idle
+    t =    12.97s Tap "Chats" Button
+    t =    12.97s     Wait for com.kiko.app to idle
+    t =    12.98s     Find the "Chats" Button
+    t =    13.03s     Check for interrupting elements affecting "Chats" Button
+    t =    13.08s     Synthesize event
+    t =    13.38s     Wait for com.kiko.app to idle
+    t =    13.39s Waiting 30.0s for Cell (First Match) to exist
+    t =    14.41s     Checking `Expect predicate `existsNoRetry == 1` for object Cell (First Match)`
+    t =    14.41s         Checking existence of `Cell (First Match)`
+    t =    14.46s Tap Cell (First Match)
+    t =    14.46s     Wait for com.kiko.app to idle
+    t =    14.46s     Find the Cell (First Match)
+    t =    14.50s     Check for interrupting elements affecting Cell
+    t =    14.57s     Synthesize event
+    t =    14.87s     Wait for com.kiko.app to idle
+    t =    15.29s Waiting 30.0s for "Audio call" Button to exist
+    t =    16.30s     Checking `Expect predicate `existsNoRetry == 1` for object "Audio call" Button`
+    t =    16.30s         Checking existence of `"Audio call" Button`
+    t =    16.37s Find the "Audio call" Button
+    t =    16.40s Tap "Audio call" Button
+    t =    16.40s     Wait for com.kiko.app to idle
+    t =    16.41s     Find the "Audio call" Button
+    t =    16.45s     Check for interrupting elements affecting "Audio call" Button
+    t =    16.48s     Synthesize event
+    t =    16.78s     Wait for com.kiko.app to idle
+    t =    17.07s Waiting 1.0s for Alert (First Match) to exist
+    t =    18.07s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    18.08s         Checking existence of `Alert (First Match)`
+    t =    18.21s         Capturing element debug description
+    t =    18.21s     Checking existence of `Alert (First Match)`
+    t =    18.33s Collecting debug information to assist test failure triage
+    t =    18.33s     Requesting snapshot of accessibility hierarchy for app with pid 55393
+    t =    18.41s Checking existence of `"End call" Button`
+    t =    18.43s Waiting 30.0s for "End call" Button to exist
+    t =    19.45s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    19.45s         Checking existence of `"End call" Button`
+    t =    19.47s Find the Target Application 'com.kiko.app'
+    t =    19.77s Added attachment named '05-audio-call'
+    t =    19.77s Tap "End call" Button
+    t =    19.77s     Wait for com.kiko.app to idle
+    t =    19.78s     Find the "End call" Button
+    t =    19.80s     Check for interrupting elements affecting "End call" Button
+    t =    19.84s     Synthesize event
+    t =    20.14s     Wait for com.kiko.app to idle
+    t =    20.51s Waiting 30.0s for "Outgoing voice call · Canceled" StaticText to exist
+    t =    21.53s     Checking `Expect predicate `existsNoRetry == 1` for object "Outgoing voice call · Canceled" StaticText`
+    t =    21.53s         Checking existence of `"Outgoing voice call · Canceled" StaticText`
+    t =    21.63s Find the Target Application 'com.kiko.app'
+    t =    21.90s Added attachment named '06-voice-canceled-history'
+    t =    21.90s Waiting 30.0s for "Video call" Button to exist
+    t =    22.91s     Checking `Expect predicate `existsNoRetry == 1` for object "Video call" Button`
+    t =    22.91s         Checking existence of `"Video call" Button`
+    t =    22.97s Tap "Video call" Button
+    t =    22.97s     Wait for com.kiko.app to idle
+    t =    23.02s     Find the "Video call" Button
+    t =    23.06s     Check for interrupting elements affecting "Video call" Button
+    t =    23.10s     Synthesize event
+    t =    23.40s     Wait for com.kiko.app to idle
+    t =    23.74s Waiting 1.0s for Alert (First Match) to exist
+    t =    24.75s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    24.75s         Checking existence of `Alert (First Match)`
+    t =    24.93s         Capturing element debug description
+    t =    24.93s     Checking existence of `Alert (First Match)`
+    t =    25.04s Collecting debug information to assist test failure triage
+    t =    25.04s     Requesting snapshot of accessibility hierarchy for app with pid 55393
+    t =    25.14s Checking existence of `"End call" Button`
+    t =    25.19s Waiting 1.0s for Alert (First Match) to exist
+    t =    26.20s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    26.20s         Checking existence of `Alert (First Match)`
+    t =    26.29s         Capturing element debug description
+    t =    26.29s     Checking existence of `Alert (First Match)`
+    t =    26.38s Collecting debug information to assist test failure triage
+    t =    26.38s     Requesting snapshot of accessibility hierarchy for app with pid 55393
+    t =    26.47s Checking existence of `"End call" Button`
+    t =    26.52s Waiting 1.0s for Alert (First Match) to exist
+    t =    27.52s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    27.52s         Checking existence of `Alert (First Match)`
+    t =    27.62s         Capturing element debug description
+    t =    27.62s     Checking existence of `Alert (First Match)`
+    t =    27.71s Collecting debug information to assist test failure triage
+    t =    27.71s     Requesting snapshot of accessibility hierarchy for app with pid 55393
+    t =    27.80s Checking existence of `"End call" Button`
+    t =    27.85s Waiting 1.0s for Alert (First Match) to exist
+    t =    28.85s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    28.85s         Checking existence of `Alert (First Match)`
+    t =    29.03s         Capturing element debug description
+    t =    29.04s     Checking existence of `Alert (First Match)`
+    t =    29.15s Collecting debug information to assist test failure triage
+    t =    29.15s     Requesting snapshot of accessibility hierarchy for app with pid 55393
+    t =    29.24s Checking existence of `"End call" Button`
+    t =    29.30s Waiting 30.0s for "End call" Button to exist
+    t =    30.31s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    30.31s         Checking existence of `"End call" Button`
+    t =    30.37s         Capturing element debug description
+    t =    31.30s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    31.30s         Checking existence of `"End call" Button`
+    t =    31.36s         Capturing element debug description
+    t =    32.38s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    32.38s         Checking existence of `"End call" Button`
+    t =    32.44s         Capturing element debug description
+    t =    33.35s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    33.35s         Checking existence of `"End call" Button`
+    t =    33.41s         Capturing element debug description
+    t =    34.33s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    34.33s         Checking existence of `"End call" Button`
+    t =    34.39s         Capturing element debug description
+    t =    35.31s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    35.31s         Checking existence of `"End call" Button`
+    t =    35.37s         Capturing element debug description
+    t =    36.38s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    36.38s         Checking existence of `"End call" Button`
+    t =    36.44s         Capturing element debug description
+    t =    37.35s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    37.35s         Checking existence of `"End call" Button`
+    t =    37.40s         Capturing element debug description
+    t =    38.32s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    38.32s         Checking existence of `"End call" Button`
+    t =    38.38s         Capturing element debug description
+    t =    39.40s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    39.40s         Checking existence of `"End call" Button`
+    t =    39.45s         Capturing element debug description
+    t =    40.36s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    40.36s         Checking existence of `"End call" Button`
+    t =    40.42s         Capturing element debug description
+    t =    41.35s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    41.35s         Checking existence of `"End call" Button`
+    t =    41.41s         Capturing element debug description
+    t =    42.32s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    42.32s         Checking existence of `"End call" Button`
+    t =    42.39s         Capturing element debug description
+    t =    43.30s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    43.30s         Checking existence of `"End call" Button`
+    t =    43.36s         Capturing element debug description
+    t =    44.37s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    44.37s         Checking existence of `"End call" Button`
+    t =    44.42s         Capturing element debug description
+    t =    45.35s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    45.35s         Checking existence of `"End call" Button`
+    t =    45.41s         Capturing element debug description
+    t =    46.33s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    46.33s         Checking existence of `"End call" Button`
+    t =    46.39s         Capturing element debug description
+    t =    47.31s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    47.31s         Checking existence of `"End call" Button`
+    t =    47.37s         Capturing element debug description
+    t =    48.30s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    48.30s         Checking existence of `"End call" Button`
+    t =    48.36s         Capturing element debug description
+    t =    49.38s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    49.39s         Checking existence of `"End call" Button`
+    t =    49.45s         Capturing element debug description
+    t =    50.35s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    50.35s         Checking existence of `"End call" Button`
+    t =    50.41s         Capturing element debug description
+    t =    51.33s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    51.33s         Checking existence of `"End call" Button`
+    t =    51.38s         Capturing element debug description
+    t =    52.30s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    52.30s         Checking existence of `"End call" Button`
+    t =    52.36s         Capturing element debug description
+    t =    53.37s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    53.37s         Checking existence of `"End call" Button`
+    t =    53.42s         Capturing element debug description
+    t =    54.33s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    54.33s         Checking existence of `"End call" Button`
+    t =    54.38s         Capturing element debug description
+    t =    55.30s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    55.30s         Checking existence of `"End call" Button`
+    t =    55.35s         Capturing element debug description
+    t =    56.35s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    56.35s         Checking existence of `"End call" Button`
+    t =    56.40s         Capturing element debug description
+    t =    57.31s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    57.31s         Checking existence of `"End call" Button`
+    t =    57.38s         Capturing element debug description
+    t =    58.38s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    58.38s         Checking existence of `"End call" Button`
+    t =    58.44s         Capturing element debug description
+    t =    59.30s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    59.30s         Checking existence of `"End call" Button`
+    t =    59.36s         Capturing element debug description
+    t =    59.36s     Checking existence of `"End call" Button`
+    t =    59.41s Collecting debug information to assist test failure triage
+    t =    59.41s     Requesting snapshot of accessibility hierarchy for app with pid 55752
+/tmp/KikoFeedbackAcceptanceUITests.swift:6: error: -[KikoFeedbackUITests.KikoFeedbackAcceptanceUITests test02CallHistory] : XCTAssertTrue failed - "End call" Button
+    t =    60.04s Tear Down
+Test Case '-[KikoFeedbackUITests.KikoFeedbackAcceptanceUITests test02CallHistory]' failed (60.404 seconds).
+Test Suite 'KikoFeedbackAcceptanceUITests' failed at 2026-12-08 14:05:25.221.
+	 Executed 2 tests, with 1 failure (0 unexpected) in 120.795 (120.799) seconds
+Test Suite 'KikoFeedbackUITests.xctest' failed at 2026-12-08 14:05:25.222.
+	 Executed 2 tests, with 1 failure (0 unexpected) in 120.795 (120.800) seconds
+Test Suite 'All tests' failed at 2026-12-08 14:05:25.223.
+	 Executed 2 tests, with 1 failure (0 unexpected) in 120.795 (120.803) seconds
+2026-12-08 14:05:52.150 xcodebuild[55345:628064] [MT] IDETestOperationsObserverDebug: 184.972 elapsed -- Testing started completed.
+2026-12-08 14:05:52.151 xcodebuild[55345:628064] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-08 14:05:52.151 xcodebuild[55345:628064] [MT] IDETestOperationsObserverDebug: 184.972 sec, +184.972 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/home-calls-feedback/ui03.xcresult
+
+** TEST FAILED **
+
+Testing started

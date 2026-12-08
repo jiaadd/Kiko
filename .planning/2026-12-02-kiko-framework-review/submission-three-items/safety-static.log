@@ -1,0 +1,2 @@
+supabase/migrations/20261204082026_comment_safety.sql SQL 27 PLpgSQL 8
+supabase/tests/comment_safety_regression.sql SQL 52 PLpgSQL 17

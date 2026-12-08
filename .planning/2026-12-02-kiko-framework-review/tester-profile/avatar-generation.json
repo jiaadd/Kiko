@@ -1,0 +1,9 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "use_case": "photorealistic-natural",
+  "fictional_person": true,
+  "prompt": "Use case: photorealistic-natural. Asset type: square travel community profile avatar. Create a completely original fictional adult traveler named Alex Rivers, about 28 years old, short slightly wavy dark hair, warm brown eyes, light olive skin, relaxed friendly smile, olive outdoor overshirt over cream T-shirt, backpack straps. Candid head-and-shoulders travel portrait on a softly blurred Mediterranean hillside path, warm afternoon natural light. Face centered and clearly readable within circular avatar crop, full head and shoulders visible, realistic skin texture, subtle imperfect smartphone photography, understated and approachable. No text, logos, watermarks, collage, UI. Do not resemble any specific real person.",
+  "original_path": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/tester-profile/alex-avatar-original.png",
+  "upload_path": "/Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/tester-profile/alex-avatar.jpg",
+  "preparation": "JPEG encoding and resize to 720px for 1MiB API limit; original preserved"
+}

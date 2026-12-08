@@ -1,0 +1,58 @@
+[
+  {
+    "path": "Kiko/Core/AccountStore.swift",
+    "sha256": "aed54926f93b6b3d1c8ba2cb6d6a9cec61e96675bff4a63015621cd0af444a14"
+  },
+  {
+    "path": "Kiko/Features/Account/LoginViewController.swift",
+    "sha256": "e2f25e9838184ba9e067c55bbc15fe8a15b8e843d3f303354dd8d658b7f76f7e"
+  },
+  {
+    "path": "Kiko/App/AppCoordinator.swift",
+    "sha256": "c9b234b915259bedccbda3c8708100b2149fff13971736f31bce8ab313bd84ac"
+  },
+  {
+    "path": "KikoTests/AccountStoreTests.swift",
+    "sha256": "ae782142d808094767814b70894fda00a0a303e572e4dbb703a386acf3edbd8e"
+  },
+  {
+    "path": "Kiko/Resources/Legal/terms.html",
+    "sha256": "0e05552214d3845a17fb4a64781fdc9e4b935269148acfc654db632b446735a1"
+  },
+  {
+    "path": "supabase/functions/privacy/documents.js",
+    "sha256": "3ec85bfae3ef486282b5333876382c7cc1fdeddbfa397a9caafc1309c7d40bec"
+  },
+  {
+    "path": "supabase/tests/privacy_test.mjs",
+    "sha256": "1f464f0bdaadf6ff1e519eecfa519a31085d2a2cbf87f43858b7a0de6f6c65c9"
+  },
+  {
+    "path": "supabase/operations/20261208_email_continue_faq.sql",
+    "sha256": "648764cbb2ab69f0d0f1f9787459b666416cdd41eba6b5f948adb9936f4e0475"
+  },
+  {
+    "path": "README.md",
+    "sha256": "ef7cfe73276182638996b5a1e9eeb7e090f44c07e97f94ed87cc370ac4a11067"
+  },
+  {
+    "path": "docs/\u90ae\u7bb1\u767b\u5f55\u540c\u6b65-2026-12-08.md",
+    "sha256": "0bc7125ce70e4b7f3e26efb5ecf103acb9fa48b80f5fbe0f94ac6714075f2823"
+  },
+  {
+    "path": ".planning/2026-12-02-kiko-framework-review/task_plan.md",
+    "sha256": "d1f597aeea5ecfc61e69de06b5288d928e0a35c41d1e7d5821f8644401a33f89"
+  },
+  {
+    "path": ".planning/2026-12-02-kiko-framework-review/progress.md",
+    "sha256": "26b37466f6831b54d1fd995dede6516ec0cae0f22534c9b7e203368256c676be"
+  },
+  {
+    "path": ".planning/2026-12-02-kiko-framework-review/findings.md",
+    "sha256": "174f1bb2e1281051eeef67866c26629027a3ee9e7ca8d329b7f9d3f2eb745d85"
+  },
+  {
+    "path": ".planning/2026-12-02-kiko-framework-review/email-continue-plan.md",
+    "sha256": "2fafec73e1e841f78b63161536ff59651935b0807c44ca94524229abe1686079"
+  }
+]

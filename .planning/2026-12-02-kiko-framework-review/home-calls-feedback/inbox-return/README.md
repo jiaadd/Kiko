@@ -1,0 +1,3 @@
+# Message return refresh evidence — 2026-12-08
+
+Final:168 native /0fail /0skip; final one UI case with5 enter/back cycles /0fail. RED2 genuine failures, earlier GREEN168 and first UI case also passed. See docs/会话返回刷新修复-2026-12-08.md. Final ordinary build16files match final UI build,132canonical source entries/5changes; original installed16unchanged. New held artifact build/acceptance-20261208-inbox-return/Kiko.app, no installation. QA accounts/messages purged,22retained profiles/wallets unchanged;3h deletion safety tail ongoing. No persistent content cache. Private raw UI results/environment removed after selected screenshots/summary export. UI timings include automation overhead; runtime UUID not separately captured.

@@ -1,0 +1,26 @@
+[
+  {
+    "path": "Kiko/Features/Social/SocialModels.swift",
+    "sha256": "8277c4bde0967e4a9588df3e11098a2130409c69153a27b583996fc6174a2ef0"
+  },
+  {
+    "path": "Kiko/Features/Social/ConversationsViewController.swift",
+    "sha256": "fcf438412d491a567045e03f95638e8aaf5b5562918d569ef681f31040443c1f"
+  },
+  {
+    "path": "Kiko/Features/Social/CallViewController.swift",
+    "sha256": "881f9e37429b3fa7470a2144f7a326701b0b07667464e82e58184eb6fcdf0f54"
+  },
+  {
+    "path": "Kiko/Features/Social/ChatViewController.swift",
+    "sha256": "6822a5cc13207ce9dcccffa9f4e7834be5f4401c9394a1837a9df584770a40ee"
+  },
+  {
+    "path": "KikoTests/SocialModelTests.swift",
+    "sha256": "317d7552622e9102c3ddf48c4ee8eb8335501e9345e01904291ffa1ed2d61546"
+  },
+  {
+    "path": "KikoTests/CallPresentationTests.swift",
+    "sha256": "fabc5e6135e48e068124c8fa9abcb37019c6d6e6392ae369deac41ae070c14c6"
+  }
+]

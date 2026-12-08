@@ -1,0 +1,72 @@
+{
+  "schema_version": 2,
+  "economy_version": "2026-12-07-climbing",
+  "integration_status": "backend_transaction_checks_passed_ios_static_only",
+  "currency": "diamonds",
+  "display_name": "Coins",
+  "balance_source": "supabase_server",
+  "persist_wallet_on_device": false,
+  "expires": false,
+  "paid_actions": [
+    {
+      "action": "publish_photo_or_video",
+      "diamonds": 99,
+      "english_label": "Share now - 99 Coins",
+      "idempotency_key": "user_id:post_id:publish",
+      "reserve_on": "submission_accepted",
+      "commit_on": "published",
+      "release_on": [
+        "upload_failed",
+        "submission_failed",
+        "moderation_rejected",
+        "cancelled_before_publication",
+        "publication_failed"
+      ],
+      "repeat_charge_on_retry": false,
+      "charge_for_caption_edit": false,
+      "refund_on_user_delete_after_publication": false,
+      "price_source": "short_videos.publication_cost_immutable_snapshot"
+    }
+  ],
+  "free_actions": [
+    "browse_posts",
+    "play_video",
+    "view_guides",
+    "play_tutorial",
+    "record_learning_progress",
+    "view_achievements",
+    "view_topics",
+    "save_post",
+    "view_saved_posts",
+    "view_help_and_support",
+    "contact_support",
+    "view_report_status",
+    "like",
+    "comment",
+    "follow",
+    "unfollow",
+    "view_following",
+    "view_followers",
+    "direct_text_or_photo_message",
+    "private_friend_remark",
+    "view_profile",
+    "edit_profile",
+    "block",
+    "unblock",
+    "report",
+    "voice_call_presentation",
+    "video_call_presentation"
+  ],
+  "recharge": {
+    "catalog_file": "diamond-products.json",
+    "credit_source": "server_verified_apple_transaction",
+    "idempotency_key": "apple_transaction_id",
+    "quantity_source": "server_order_catalog_snapshot",
+    "atomic_purchase_ledger_balance_update": true,
+    "finish_transaction_after": "server_credit_confirmed",
+    "retry_failed_credit_without_repurchase": true,
+    "credit_to_original_order_owner": true,
+    "credit_on_cancel_or_failure": false
+  },
+  "historical_records": "Historical fees and balances are retained. No check-in, AI or trip-planner entry is part of the current product."
+}

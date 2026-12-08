@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-04",
+  "base_url": "https://tp-api.chinadatapay.com:8000",
+  "requested_model": "qwen3-embedding-8b",
+  "models_http_status": 200,
+  "listed_model_count": 87,
+  "requested_model_present": true,
+  "chat_completions_http_status": 200,
+  "response_object": "list",
+  "first_data_object": "embedding",
+  "embedding_dimensions": 4096,
+  "generated_assistant_text": false,
+  "uses_synthetic_test_input_only": true,
+  "secret_persisted": false,
+  "application_or_cloud_configuration_changed": false,
+  "awaiting": "Resolved: user insisted on a free chat provider; SiliconFlow China selected, separate key configured and real synthetic chat tested. See free-ai-evidence.",
+  "official_model_reference": "https://huggingface.co/Qwen/Qwen3-Embedding-8B",
+  "followup_plan": "siliconflow-free-ai-plan.md"
+}

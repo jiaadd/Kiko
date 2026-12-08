@@ -1,0 +1,92 @@
+{
+  "scope": "anonymous denials only; no positive deletion/worker/provider acceptance",
+  "results": [
+    {
+      "name": "method",
+      "status": 405,
+      "code": "method_not_allowed",
+      "passed": true
+    },
+    {
+      "name": "key",
+      "status": 401,
+      "code": "invalid_api_key",
+      "passed": true
+    },
+    {
+      "name": "session",
+      "status": 401,
+      "code": "invalid_session",
+      "passed": true
+    },
+    {
+      "name": "owner_injection_before_body",
+      "status": 401,
+      "code": "invalid_session",
+      "passed": true
+    },
+    {
+      "name": "malformed_body_before_auth",
+      "status": 401,
+      "code": "invalid_session",
+      "passed": true
+    },
+    {
+      "name": "worker_method",
+      "status": 405,
+      "code": "method_not_allowed",
+      "passed": true
+    },
+    {
+      "name": "worker_malformed",
+      "status": 403,
+      "code": "invalid_wake",
+      "passed": true
+    },
+    {
+      "name": "worker_unknown",
+      "status": 403,
+      "code": "invalid_wake",
+      "passed": true
+    },
+    {
+      "name": "account_deletion_action",
+      "status": 401,
+      "code": "42501",
+      "passed": true
+    },
+    {
+      "name": "account_deletion_pending",
+      "status": 401,
+      "code": "42501",
+      "passed": true
+    },
+    {
+      "name": "account_deletion_claim",
+      "status": 401,
+      "code": "42501",
+      "passed": true
+    },
+    {
+      "name": "account_deletion_step",
+      "status": 401,
+      "code": "42501",
+      "passed": true
+    },
+    {
+      "name": "net_schema_not_exposed_to_data_api",
+      "status": 406,
+      "code": "PGRST106",
+      "passed": true,
+      "details": "Invalid schema: net"
+    }
+  ],
+  "checked_at": "2026-12-03T08:23:45.370546+00:00",
+  "project_ref": "dmbxaalmrqnypjprlwbx",
+  "limitations": [
+    "Authentication precedes body validation; anonymous owner/JSON denial is not positive authenticated allowlist coverage.",
+    "Unknown wake only; no valid capability or worker claim/step was invoked.",
+    "Schema exposure GET only; no net.http_post invocation.",
+    "All test bodies and positive native/provider/deletion scenarios remain unexecuted."
+  ]
+}

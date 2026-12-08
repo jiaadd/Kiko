@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+  <defs>
+    <linearGradient id="launch-gradient" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#A7E7F8"/>
+      <stop offset="0.48" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FFDA99"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#launch-gradient)" d="M0 0h390v844H0z"/>
+</svg>

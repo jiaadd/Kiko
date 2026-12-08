@@ -1,0 +1,49 @@
+{
+  "project_ref": "dmbxaalmrqnypjprlwbx",
+  "checked_at": "2026-12-02T10:14:36.302Z",
+  "scope": "invalid input and unauthorized boundaries only; no account/content/upload/checkin/balance writes",
+  "results": [
+    {
+      "name": "missing_api_key",
+      "status": 401,
+      "code": "invalid_api_key",
+      "passed": true
+    },
+    {
+      "name": "missing_user_session",
+      "status": 401,
+      "code": "invalid_session",
+      "passed": true
+    },
+    {
+      "name": "malformed_user_session",
+      "status": 401,
+      "code": "invalid_session",
+      "passed": true
+    },
+    {
+      "name": "client_actor_spoof_rejected",
+      "status": 400,
+      "code": "invalid_input",
+      "passed": true
+    },
+    {
+      "name": "client_moderation_denied",
+      "status": 403,
+      "code": "forbidden",
+      "passed": true
+    },
+    {
+      "name": "anonymous_community_rpc_denied",
+      "status": 401,
+      "code": "42501",
+      "passed": true
+    },
+    {
+      "name": "anonymous_moderation_rpc_denied",
+      "status": 401,
+      "code": "42501",
+      "passed": true
+    }
+  ]
+}

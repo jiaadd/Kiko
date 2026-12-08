@@ -1,0 +1,16 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: first USD value comes from catalog
+    at check (file:///Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/wallet-reference-price/sql-regression.mjs:6:44)
+    at file:///Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/wallet-reference-price/sql-regression.mjs:24:3 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.22.3

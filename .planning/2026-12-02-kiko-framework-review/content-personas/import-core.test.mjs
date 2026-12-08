@@ -1,0 +1,17 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
+import {createHandler} from './import-core.mjs';
+const hash=b=>createHash('sha256').update(b).digest('hex');
+const jpeg=Buffer.from([255,216,255,0,255,217]);
+let writes;
+const setup=(extra={})=>{writes=0;return createHandler({capabilityHash:hash('private-job'),expiresAt:2000,requesterID:'owner',manifest:{target:{avatar:{sha256:hash(jpeg),id:'fixed-uuid'}}},now:()=>1000,authenticate:async token=>token==='Bearer valid'?'owner':null,write:async()=>{writes++;return {ok:true}},...extra})};
+const request=(body={},headers={})=>new Request('https://example.invalid/import',{method:'POST',headers:{'content-type':'application/json',authorization:'Bearer valid','x-import-capability':'private-job',...headers},body:JSON.stringify({user_id:'target',session_id:'live-session',kind:'avatar',image_base64:jpeg.toString('base64'),...body})});
+test('denies missing capability before mutation',async()=>{const h=setup();assert.equal((await h(request({}, {'x-import-capability':''}))).status,403);assert.equal(writes,0)});
+test('denies expired job',async()=>{const h=setup({now:()=>2001});assert.equal((await h(request())).status,410);assert.equal(writes,0)});
+test('denies another requester',async()=>{const h=setup({authenticate:async()=> 'another'});assert.equal((await h(request())).status,403);assert.equal(writes,0)});
+test('denies unknown target and kind',async()=>{const h=setup();assert.equal((await h(request({user_id:'other'}))).status,400);assert.equal((await h(request({kind:'unknown'}))).status,400);assert.equal(writes,0)});
+test('denies mismatched image and extra fields',async()=>{const h=setup();assert.equal((await h(request({image_base64:Buffer.from([255,216,255,1,255,217]).toString('base64')}))).status,400);assert.equal((await h(request({action:'arbitrary'}))).status,400);assert.equal(writes,0)});
+test('denies oversized declared or streamed body',async()=>{const h=setup();assert.equal((await h(request({}, {'content-length':'2000000'}))).status,413);assert.equal((await h(request({padding:'x'.repeat(1500001)}))).status,413);assert.equal(writes,0)});
+test('imports only exact approved image',async()=>{const h=setup();const r=await h(request());assert.equal(r.status,200);assert.equal(writes,1);assert.deepEqual(await r.json(),{ok:true})});
+test('upstream failures return safe error without secrets',async()=>{const h=setup({write:async()=>{throw new Error('server-secret')}});const r=await h(request());assert.equal(r.status,503);assert.ok(!(await r.text()).includes('server-secret'))});

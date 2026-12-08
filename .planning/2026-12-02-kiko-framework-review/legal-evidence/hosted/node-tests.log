@@ -1,0 +1,16 @@
+✔ anonymous privacy returns the current English body with all 11 sections (94.260235ms)
+✔ terms returns its own body and public crosslink (0.960676ms)
+✔ GET and HEAD disable caching and MIME guessing (1.487532ms)
+✔ write methods cannot modify public documents (1.122209ms)
+✔ unknown document paths fail closed with 404 (2.052793ms)
+✔ query strings and a single trailing slash preserve the selected document (1.304304ms)
+✔ public protocol body remains within native UTF8 response limit (0.256532ms)
+✔ configuration uses this project and the public function is explicitly anonymous (0.639573ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 228.802937

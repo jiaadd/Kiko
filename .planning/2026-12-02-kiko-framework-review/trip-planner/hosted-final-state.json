@@ -1,0 +1,46 @@
+{
+  "qa_auth": 0,
+  "qa_trips": 0,
+  "retained": {
+    "saved": 6,
+    "wallet": {
+      "reserved": 0,
+      "available": 475,
+      "refund_debt": 0
+    },
+    "friends": 3,
+    "comments": 44,
+    "profiles": 11,
+    "blacklist": 0,
+    "published": 13,
+    "ai_requests": 5,
+    "pending_reports": 1
+  },
+  "qa_ledger": 0,
+  "qa_storage": 0,
+  "qa_wallets": 0,
+  "qa_profiles": 0,
+  "qa_sessions": 0,
+  "deletion_jobs": [
+    {
+      "phase": "purged",
+      "last_error": null,
+      "request_id": "f543668d-bd13-42bd-b707-ec5b373fa7f5",
+      "finished_at": null
+    },
+    {
+      "phase": "purged",
+      "last_error": null,
+      "request_id": "77bd2723-2e5e-42d3-b1ea-b7cdc3c0c2eb",
+      "finished_at": null
+    }
+  ],
+  "qa_trip_edits": 0,
+  "qa_ai_consents": 0,
+  "qa_ai_requests": 0,
+  "qa_trip_requests": 0,
+  "qa_ai_conversations": 0,
+  "total_remaining_trips": 0,
+  "total_remaining_trip_edits": 0,
+  "total_remaining_trip_requests": 0
+}

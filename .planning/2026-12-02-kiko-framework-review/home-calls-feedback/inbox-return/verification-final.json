@@ -1,0 +1,20 @@
+{
+  "native_passed": 168,
+  "native_failed": 0,
+  "native_skipped": 0,
+  "final_ui_cases_passed": 1,
+  "final_enter_back_cycles": 5,
+  "canonical_source_files": 132,
+  "changed_swift_files": 5,
+  "ordinary_build_passed": true,
+  "artifact_matches_ui_build_16_files": true,
+  "original_install_unchanged": true,
+  "project_signing_restored": true,
+  "qa_auth_profiles_messages_purged": true,
+  "qa_safety_tail_pending": true,
+  "retained_22_profile_wallet_hashes_unchanged": true,
+  "secret_scan_passed": true,
+  "private_files_removed": true,
+  "owned_qa_simulator_deleted": true,
+  "installation_held": true
+}

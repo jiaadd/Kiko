@@ -1,0 +1,33 @@
+[
+  {
+    "name": "Public privacy",
+    "status": 200,
+    "sha256": "2e52f050fd2846421cef1712842b9016a7095e0b8ace9ac5fdbfa0154850c91e"
+  },
+  {
+    "name": "Public /terms",
+    "status": 200,
+    "sha256": "32f041de99a9047f788d45aa50369c7a5c720afae682b25c3d7ef6d4af825eb4"
+  },
+  {
+    "name": "Public /support",
+    "status": 200,
+    "sha256": "a47d3d2905f45f61dd6e171d1e0cba5b72a71463c0bdd1ff79670c0a576b56b7"
+  },
+  {
+    "name": "Anonymous companion denied",
+    "status": 401
+  },
+  {
+    "name": "Catalog importer closed GET",
+    "status": 410
+  },
+  {
+    "name": "Catalog importer closed POST",
+    "status": 410
+  },
+  {
+    "name": "Original photo is not public",
+    "status": 400
+  }
+]

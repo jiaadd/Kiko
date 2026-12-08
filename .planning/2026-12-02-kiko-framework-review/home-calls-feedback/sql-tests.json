@@ -1,0 +1,25 @@
+[
+  {
+    "call_history_result": {
+      "checks": [
+        "abandoned attempt derives timeout from server time",
+        "blocked history has no call identity leak",
+        "blocked peer cannot create calls",
+        "call participates in normal read receipts",
+        "clients cannot forge call metadata",
+        "conversation preview uses normal newest call message",
+        "expired session rejected",
+        "finish retry does not duplicate",
+        "outgoing cancellation persisted",
+        "outsider cannot create history",
+        "peer cannot forge caller cancellation",
+        "peer sees missed call in normal history",
+        "same UUID cannot change type",
+        "start retry creates one message",
+        "timeout cannot become connected or canceled",
+        "typed call start"
+      ],
+      "passed": 16
+    }
+  }
+]

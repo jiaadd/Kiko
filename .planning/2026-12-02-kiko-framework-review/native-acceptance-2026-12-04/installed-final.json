@@ -1,0 +1,10 @@
+{
+  "simulator": "BD60EEAC-9AD4-4E40-B5B3-EDF4DB996891",
+  "bundleID": "com.kiko.app",
+  "launchPID": 46895,
+  "installedBundle": "/Users/shangbao666/Library/Developer/CoreSimulator/Devices/BD60EEAC-9AD4-4E40-B5B3-EDF4DB996891/data/Containers/Bundle/Application/D7721449-2CC9-401C-9F92-69252BC57FBD/Kiko.app",
+  "fileCount": 49,
+  "mismatches": [],
+  "businessUUID": "UUID: E1C3F5F7-CA8E-3523-A7F0-46433C6208B8 (x86_64) /tmp/kiko-native-20261204-derived/Build/Products/Debug-iphonesimulator/Kiko.app/Kiko.debug.dylib",
+  "testsUUID": "UUID: 83C71637-1BD0-3C21-A017-6E7A4FAAD445 (x86_64) /tmp/kiko-native-20261204-derived/Build/Products/Debug-iphonesimulator/Kiko.app/PlugIns/KikoTests.xctest/KikoTests"
+}

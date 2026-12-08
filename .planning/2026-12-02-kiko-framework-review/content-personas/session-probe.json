@@ -1,0 +1,7 @@
+{
+  "auth_user_http": 200,
+  "database_session_live": true,
+  "direct_social_http": 200,
+  "old_persistent_helper": "401 invalid_session",
+  "conclusion": "Persistent REPL helper retained the earlier revoked session closure; no product code changed. New checks receive the current token explicitly."
+}

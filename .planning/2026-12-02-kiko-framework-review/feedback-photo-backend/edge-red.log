@@ -1,0 +1,112 @@
+running 26 tests from ./supabase/functions/community/photo_regression_test.js
+Photo preparation accepts 1–9 ordered JPEG manifest entries without video fields ... FAILED (1ms)
+Photo preparation rejects zero images before Auth ... ok (34ms)
+Photo preparation rejects ten images before Auth ... ok (634µs)
+Photo preparation rejects fractional byte size before Auth ... ok (631µs)
+Photo preparation rejects oversized image before Auth ... ok (556µs)
+Photo preparation rejects zero dimension before Auth ... ok (598µs)
+Photo preparation rejects manifest path injection before Auth ... ok (457µs)
+Photo preparation rejects server attestation before Auth ... ok (470µs)
+Photo preparation rejects mixed video fields before Auth ... ok (443µs)
+Photo preparation rejects unknown media type before Auth ... ok (477µs)
+Photo preparation rejects image array on video before Auth ... ok (568µs)
+Photo prepare returns ordered no-upsert targets with no secret or raw paths ... FAILED (764µs)
+Photo resume validates retained first image and signs only missing second image ... FAILED (633µs)
+Photo signer race revalidates retained JPEG and keeps its target null ... FAILED (644µs)
+Photo submit rejects second-image stored size before financial submit ... ok (3ms)
+Photo submit rejects second-image stored MIME before financial submit ... ok (674µs)
+Photo submit rejects second-image JPEG signature before financial submit ... FAILED (878µs)
+Photo submit requires every image before attestation and signs ordered image reads for 60s ... FAILED (899µs)
+Photo feed signs images and safely nulls one failed signature ... FAILED (1ms)
+Photo mine signs images and safely nulls one failed signature ... FAILED (800µs)
+Photo saved signs images and safely nulls one failed signature ... FAILED (828µs)
+Photo like signs images and safely nulls one failed signature ... FAILED (839µs)
+Photo save signs images and safely nulls one failed signature ... FAILED (778µs)
+Photo detail signs images and safely nulls one failed signature ... FAILED (790µs)
+Photo Saved tombstone never leaks or signs image paths ... ok (533µs)
+Deleting a photo post sends every server-derived path to Storage cleanup once ... ok (813µs)
+
+ ERRORS 
+
+Photo preparation accepts 1–9 ordered JPEG manifest entries without video fields => ./supabase/functions/community/photo_regression_test.js:45:6
+error: Error: Check the request fields.
+const fail = (status,code,message) => {throw new ApiError(status,code,message);};
+                                             ^
+    at fail (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/index.js:114:46)
+    at invalid (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/index.js:115:21)
+    at validateBody (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/index.js:119:69)
+    at file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/photo_regression_test.js:46:8
+
+Photo prepare returns ordered no-upsert targets with no secret or raw paths => ./supabase/functions/community/photo_regression_test.js:56:6
+error: Error: 400 != 200
+    at equal (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/photo_regression_test.js:3:92)
+    at file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/photo_regression_test.js:57:51
+
+Photo resume validates retained first image and signs only missing second image => ./supabase/functions/community/photo_regression_test.js:62:6
+error: Error: 400 != 200
+    at equal (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/photo_regression_test.js:3:92)
+    at file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/photo_regression_test.js:63:71
+
+Photo signer race revalidates retained JPEG and keeps its target null => ./supabase/functions/community/photo_regression_test.js:67:6
+error: Error: 400 != 200
+    at equal (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/photo_regression_test.js:3:92)
+    at file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/photo_regression_test.js:68:62
+
+Photo submit rejects second-image JPEG signature before financial submit => ./supabase/functions/community/photo_regression_test.js:70:171
+error: Error: "upload_incomplete" != "invalid_media"
+    at equal (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/photo_regression_test.js:3:92)
+    at file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/photo_regression_test.js:71:115
+
+Photo submit requires every image before attestation and signs ordered image reads for 60s => ./supabase/functions/community/photo_regression_test.js:74:6
+error: Error: 400 != 200
+    at equal (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/photo_regression_test.js:3:92)
+    at file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/photo_regression_test.js:75:86
+
+Photo feed signs images and safely nulls one failed signature => ./supabase/functions/community/photo_regression_test.js:80:73
+error: Error: [] != ["https://example.supabase.co/storage/v1/object/sign/kiko-videos/11111111-1111-4111-8111-111111111111/33333333-3333-4333-8333-333333333333/image-1.jpg?token=read",null]
+    at equal (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/photo_regression_test.js:3:92)
+    at file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/photo_regression_test.js:83:59
+
+Photo mine signs images and safely nulls one failed signature => ./supabase/functions/community/photo_regression_test.js:80:73
+error: Error: [] != ["https://example.supabase.co/storage/v1/object/sign/kiko-videos/11111111-1111-4111-8111-111111111111/33333333-3333-4333-8333-333333333333/image-1.jpg?token=read",null]
+    at equal (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/photo_regression_test.js:3:92)
+    at file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/photo_regression_test.js:83:59
+
+Photo saved signs images and safely nulls one failed signature => ./supabase/functions/community/photo_regression_test.js:80:73
+error: Error: [] != ["https://example.supabase.co/storage/v1/object/sign/kiko-videos/11111111-1111-4111-8111-111111111111/33333333-3333-4333-8333-333333333333/image-1.jpg?token=read",null]
+    at equal (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/photo_regression_test.js:3:92)
+    at file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/photo_regression_test.js:83:59
+
+Photo like signs images and safely nulls one failed signature => ./supabase/functions/community/photo_regression_test.js:80:73
+error: Error: [] != ["https://example.supabase.co/storage/v1/object/sign/kiko-videos/11111111-1111-4111-8111-111111111111/33333333-3333-4333-8333-333333333333/image-1.jpg?token=read",null]
+    at equal (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/photo_regression_test.js:3:92)
+    at file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/photo_regression_test.js:83:59
+
+Photo save signs images and safely nulls one failed signature => ./supabase/functions/community/photo_regression_test.js:80:73
+error: Error: [] != ["https://example.supabase.co/storage/v1/object/sign/kiko-videos/11111111-1111-4111-8111-111111111111/33333333-3333-4333-8333-333333333333/image-1.jpg?token=read",null]
+    at equal (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/photo_regression_test.js:3:92)
+    at file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/photo_regression_test.js:83:59
+
+Photo detail signs images and safely nulls one failed signature => ./supabase/functions/community/photo_regression_test.js:80:73
+error: Error: [] != ["https://example.supabase.co/storage/v1/object/sign/kiko-videos/11111111-1111-4111-8111-111111111111/33333333-3333-4333-8333-333333333333/image-1.jpg?token=read",null]
+    at equal (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/photo_regression_test.js:3:92)
+    at file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/community/photo_regression_test.js:83:59
+
+ FAILURES 
+
+Photo preparation accepts 1–9 ordered JPEG manifest entries without video fields => ./supabase/functions/community/photo_regression_test.js:45:6
+Photo prepare returns ordered no-upsert targets with no secret or raw paths => ./supabase/functions/community/photo_regression_test.js:56:6
+Photo resume validates retained first image and signs only missing second image => ./supabase/functions/community/photo_regression_test.js:62:6
+Photo signer race revalidates retained JPEG and keeps its target null => ./supabase/functions/community/photo_regression_test.js:67:6
+Photo submit rejects second-image JPEG signature before financial submit => ./supabase/functions/community/photo_regression_test.js:70:171
+Photo submit requires every image before attestation and signs ordered image reads for 60s => ./supabase/functions/community/photo_regression_test.js:74:6
+Photo feed signs images and safely nulls one failed signature => ./supabase/functions/community/photo_regression_test.js:80:73
+Photo mine signs images and safely nulls one failed signature => ./supabase/functions/community/photo_regression_test.js:80:73
+Photo saved signs images and safely nulls one failed signature => ./supabase/functions/community/photo_regression_test.js:80:73
+Photo like signs images and safely nulls one failed signature => ./supabase/functions/community/photo_regression_test.js:80:73
+Photo save signs images and safely nulls one failed signature => ./supabase/functions/community/photo_regression_test.js:80:73
+Photo detail signs images and safely nulls one failed signature => ./supabase/functions/community/photo_regression_test.js:80:73
+
+FAILED | 14 passed | 12 failed (64ms)
+
+error: Test failed

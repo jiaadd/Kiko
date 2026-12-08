@@ -1,0 +1,88 @@
+running 4 tests from ./supabase/tests/support_test.js
+Focus1 auth precedes malformed and oversized request bodies ... ok (43ms)
+Focus2 caller cannot choose owner, review status or ambiguous cursor ... ok (1ms)
+Focus3 collision-safe cursor accepts lossless six-digit timestamps ... ok (345µs)
+Focus1 real Auth identity and session bind RPC; Focus2 owner injection never reaches database ... FAILED (2ms)
+------- post-test output -------
+(node:78831) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+----- post-test output end -----
+running 17 tests from ./supabase/tests/commerce_test.js
+Apple verified fields: product/token/quantity/environment/type/id cannot be swapped ... ok (1ms)
+public fields cannot smuggle internal financial proof ... ok (755µs)
+missing Supabase configuration fails closed ... ok (11ms)
+current authenticated identity is bound to verified getUser, not forged JWT subject ... ok (4ms)
+anonymous sign-ins cannot purchase even though Auth returns a UUID ... ok (1ms)
+missing Apple keys preserve authenticated snapshot/order and never finish or settle verification ... ok (4ms)
+REFUND: older direct signed state retries with empty SQL state ... ok (1ms)
+REFUND: equal-time contradictory direct signed state retries with empty SQL state ... ok (444µs)
+REFUND: older direct signed state retries with settled SQL state ... ok (369µs)
+REFUND: equal-time contradictory direct signed state retries with settled SQL state ... ok (432µs)
+REFUND_REVERSED: older direct signed state retries with empty SQL state ... ok (398µs)
+REFUND_REVERSED: equal-time contradictory direct signed state retries with empty SQL state ... ok (1ms)
+REFUND_REVERSED: older direct signed state retries with settled SQL state ... ok (458µs)
+REFUND_REVERSED: equal-time contradictory direct signed state retries with settled SQL state ... ok (295µs)
+newer verified direct reversal may supersede historical revoked nested evidence ... ok (408µs)
+uncertain outer Apple notification verifier failure is retryable without settlement or ACK ... ok (601µs)
+uncertain nested Apple notification verifier failure is retryable without settlement or ACK ... ok (384µs)
+running 24 tests from ./supabase/tests/assistant_test.js
+strict allowlists reject internal pricing/model/context and malformed cursor ... ok (24ms)
+only current SiliconFlow consent authorizes the new provider ... ok (342µs)
+current consent version without the exact recipient cannot authorize a stale client ... ok (384µs)
+provider returns one completed assistant answer and discards reasoning metadata ... ok (1ms)
+provider answer limit counts Unicode characters ... ok (1ms)
+provider rejects incomplete, nontext, embedding, multiple, tool and refusal responses ... ok (866µs)
+missing SiliconFlow key stays unavailable without reading another vendor secret or making HTTP ... ok (652µs)
+invalid auth must not reach assistant RPC or return wallet/history ... ok (15ms)
+authenticated malformed bodies reject after Auth but before RPC or provider ... ok (16ms)
+authenticated consent forwards the explicitly confirmed SiliconFlow recipient to RPC ... ok (2ms)
+missing provider with valid backend permits bootstrap/status and passes false gate ... ok (792µs)
+getUser subject binding and token expiry prevent RPC ... ok (1ms)
+lost response retry returns existing state; only the holder of work generates ... ok (1ms)
+provider exception attempts release and invalid session result exposes no wallet ... ok (816µs)
+uncertain answer save attempts fenced release and returns curated error ... ok (1ms)
+provider fixes China endpoint, free model, secret, timeout and minimal request options ... ok (729µs)
+provider sends only last six complete pairs and no profile metadata ... ok (649µs)
+provider drops oldest whole pairs to retain at most 16000 Unicode context characters ... ok (2ms)
+malformed context and invalid questions fail before provider HTTP ... ok (585µs)
+provider HTTP errors make one attempt with no retry or paid fallback ... ok (875µs)
+provider redirect and timeout errors are curated and never retried ... ok (570µs)
+provider accepts the byte cap and rejects oversized, invalid UTF-8 or malformed JSON ... ok (7ms)
+provider 429 causes one fenced release with no answer save or regeneration ... ok (1ms)
+truncated provider output releases while reasoning metadata never reaches saved answer ... ok (1ms)
+running 6 tests from ./supabase/tests/account_deletion_test.js
+testOwnerAndBodyAllowlist ... ok (48ms)
+testNonceAndLeaseReplay ... ok (1ms)
+testPartialStorageRetryAndAuthoritativeRecheck ... ok (1ms)
+testDeadlineLeavesLeaseForRetry ... ok (533µs)
+testLoginPendingNeverReturnsSession ... ok (3ms)
+testInvalidLeaseNeverRemovesStorage ... ok (818µs)
+running 12 tests from ./supabase/tests/push_test.js
+testAuthBeforeBodyAndNoOwnerSelection ... ok (60ms)
+testBindingRetryCannotResurrect ... ok (3ms)
+testWorkerReplayAndPartialCascadeAnchor ... ok (2ms)
+testUnreadAndPendingSourceSuppression ... ok (539µs)
+testProviderPayloadAndDeadline ... ok (696µs)
+testProvider410VersionAndTimestamp ... ok (127µs)
+testProviderPositivePayloadUsesFixedHostAndOriginalDeadline ... ok (653µs)
+testColdDeniedPermissionUsesExactStatusVersionWithoutProvider ... ok (2ms)
+testDetachIsCapabilityOnlyAndHasNoUnknownOracle ... ok (886µs)
+testStatusSelectsOnlyRequestedEnvironmentAfterAuthPreflight ... ok (2ms)
+testWorkerFourConcurrentMaximumAndRemainingBudget ... ok (831µs)
+testReadyProviderStallAbortsAtRemainingBudgetAndOriginalExpiry ... ok (1ms)
+
+ ERRORS 
+
+Focus1 real Auth identity and session bind RPC; Focus2 owner injection never reaches database => ./supabase/tests/support_test.js:16:6
+error: Error: valid read failed
+const assert=(v,m)=>{if(!v)throw new Error(m);};
+                                 ^
+    at assert (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/tests/support_test.js:3:34)
+    at file:///Users/shangbao666/Desktop/Project/Kiko/supabase/tests/support_test.js:25:51
+
+ FAILURES 
+
+Focus1 real Auth identity and session bind RPC; Focus2 owner injection never reaches database => ./supabase/tests/support_test.js:16:6
+
+FAILED | 62 passed | 1 failed (1s)
+
+error: Test failed

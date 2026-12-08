@@ -1,0 +1,60 @@
+{
+  "recorded_at": "2026-12-03T08:31:50.409657+00:00",
+  "scope": "Syntax/AST/project/source identity only. Worker commands attributed to immutable reports; no build, typecheck or test body execution.",
+  "task1_report": ".superpowers/sdd/account-deletion-plan/task-1-report.md",
+  "task1": {
+    "node_check_files": 9,
+    "exit_code": 0,
+    "migration_initial_sql_plpgsql": [
+      52,
+      22
+    ],
+    "regression_sql_plpgsql": [
+      27,
+      9
+    ],
+    "config": "two exact function entries structurally checked; full TOML parse unavailable in Python3.9"
+  },
+  "task2_report": ".superpowers/sdd/account-deletion-plan/task-2-report.md",
+  "task2": {
+    "swift5_parse_files": 14,
+    "exit_code": 0,
+    "ruby_syntax_files": 2,
+    "project_app_sources": 61,
+    "project_test_sources": 12
+  },
+  "final_fix_report": ".superpowers/sdd/account-deletion-plan/final-fix-report.md",
+  "final_fix": {
+    "swift5_parse_files": 8,
+    "exit_code": 0,
+    "migration_final_sql_plpgsql": [
+      53,
+      22
+    ],
+    "explicit_revoke_AST": true,
+    "ruby_project_structure": "61 app /12 test; no build"
+  },
+  "root_source_identity": {
+    "reviewed_changes": 34,
+    "delivery_docs_updated_after_freeze": 2,
+    "non_doc_reviewed_bytes_equal": true,
+    "unchanged_prior_migration_and_edge_sources": 23,
+    "migration_renamed_byte_identically": "82be117e9c31002c25ca3f1866358c1a33133d1cec1c06188f81fba072716b50"
+  },
+  "review_status": "F2/M1/M2 addressed; F1 main pending/profile paths addressed but cold invalid initial refresh notice remains explicitly parked after one final fix wave and one scoped rereview.",
+  "unexecuted": [
+    "Swift/XCTest test bodies",
+    "JS test bodies",
+    "SQL regression bodies",
+    "typecheck/build/native/simulator",
+    "positive Auth/deletion/worker/Storage concurrency",
+    "Apple/OpenAI/APNs/mail provider acceptance"
+  ],
+  "root_delivery_check": {
+    "project_structure": "61 app /12 test; no build performed",
+    "manifest_files": 159,
+    "manifest_current_bytes_equal": true,
+    "module_links_resolve": true,
+    "delivery_json_parse": true
+  }
+}

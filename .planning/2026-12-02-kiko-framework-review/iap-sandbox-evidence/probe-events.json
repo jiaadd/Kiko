@@ -1,0 +1,40 @@
+[
+  {
+    "bundle" : "im.seex.sao2",
+    "can_make_payments" : true,
+    "event" : "started",
+    "local_storekit_configuration" : false,
+    "requested_product" : "neiku_30",
+    "time" : "2026-12-04T01:54:09Z",
+    "wallet_backend_attached" : false
+  },
+  {
+    "count" : 1,
+    "event" : "products_response",
+    "products" : [
+      {
+        "id" : "neiku_30",
+        "price" : "$4.99",
+        "title" : "30元平台充值卡"
+      }
+    ],
+    "time" : "2026-12-04T01:54:11Z"
+  },
+  {
+    "event" : "payment_added",
+    "time" : "2026-12-04T01:54:20Z",
+    "verified_credit" : false
+  },
+  {
+    "event" : "transaction_callback",
+    "state" : "purchasing",
+    "time" : "2026-12-04T01:54:20Z",
+    "verified_credit" : false
+  },
+  {
+    "event" : "transaction_callback",
+    "state" : "failed",
+    "time" : "2026-12-04T01:54:50Z",
+    "verified_credit" : false
+  }
+]

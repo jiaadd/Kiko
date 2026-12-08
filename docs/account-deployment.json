@@ -1,0 +1,142 @@
+{
+  "checked_at": "2026-12-02T09:32:07.866Z",
+  "project": {
+    "name": "Kiko",
+    "ref": "dmbxaalmrqnypjprlwbx",
+    "organization": "Thingtill Org",
+    "account": "company",
+    "region": "ap-southeast-1"
+  },
+  "migration": {
+    "version": "20261202091410",
+    "name": "account_foundation",
+    "sha256": "2ded133d2238e0ea64b891e45e87c17a9dc1451efe10c7a42bf244b958f9f01f"
+  },
+  "edge_function": {
+    "id": "cf43418b-1d8d-40f8-93fa-6e1df4a9722a",
+    "name": "account",
+    "version": 4,
+    "status": "ACTIVE",
+    "verify_jwt": false,
+    "body_authentication": "environment-resolved public API key + password/ticket, mandatory email rate limit",
+    "source_sha256": "d8e8aef07682364899429c2fa788edbed7d53c6ae25ed0351bc25da33feb5073",
+    "remote_source_matches_local": true,
+    "temporary_diagnostics_removed": true
+  },
+  "schema": {
+    "tables": [
+      {
+        "rls": true,
+        "table": "profiles",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "table": "account_rate_limits",
+        "schema": "private"
+      }
+    ],
+    "policies": [
+      {
+        "name": "profiles_update_own",
+        "check": "(( SELECT auth.uid() AS uid) = id)",
+        "roles": [
+          "authenticated"
+        ],
+        "table": "profiles",
+        "using": "(( SELECT auth.uid() AS uid) = id)",
+        "command": "UPDATE"
+      },
+      {
+        "name": "profiles_select_own",
+        "check": null,
+        "roles": [
+          "authenticated"
+        ],
+        "table": "profiles",
+        "using": "(( SELECT auth.uid() AS uid) = id)",
+        "command": "SELECT"
+      }
+    ],
+    "triggers": [
+      "on_auth_user_created_create_profile",
+      "on_profile_update_touch_timestamp"
+    ],
+    "migrations": [
+      {
+        "name": "account_foundation",
+        "version": "20261202091410"
+      }
+    ],
+    "profile_grants": [
+      {
+        "role": "authenticated",
+        "column": "avatar_url",
+        "privilege": "SELECT"
+      },
+      {
+        "role": "authenticated",
+        "column": "avatar_url",
+        "privilege": "UPDATE"
+      },
+      {
+        "role": "authenticated",
+        "column": "created_at",
+        "privilege": "SELECT"
+      },
+      {
+        "role": "authenticated",
+        "column": "display_name",
+        "privilege": "SELECT"
+      },
+      {
+        "role": "authenticated",
+        "column": "display_name",
+        "privilege": "UPDATE"
+      },
+      {
+        "role": "authenticated",
+        "column": "id",
+        "privilege": "SELECT"
+      },
+      {
+        "role": "authenticated",
+        "column": "updated_at",
+        "privilege": "SELECT"
+      }
+    ]
+  },
+  "rpc_execute": {
+    "anon": false,
+    "authenticated": false,
+    "service_role": true
+  },
+  "post_probe_auth_users": 0,
+  "post_probe_profiles": 0,
+  "checks": {
+    "ios_build": false,
+    "ios_run": false,
+    "typecheck": false,
+    "xctest_executed": false,
+    "deno_tests_executed": false,
+    "swift_syntax": "passed",
+    "js_syntax": "passed",
+    "project_references": "passed",
+    "plist_pbxproj": "passed",
+    "json_scheme_xml": "passed",
+    "static_review": "passed_after_fixes",
+    "server_boundary_probes": 6,
+    "full_signup_login_recovery": "not_verified"
+  },
+  "issues": {
+    "security": "complete",
+    "performance": "complete",
+    "health": "complete",
+    "warning_or_critical": 0,
+    "info": [
+      "Auth default fixed DB connection allocation",
+      "private rate table intentionally has no client policies",
+      "new cleanup index not yet used by business traffic"
+    ]
+  }
+}

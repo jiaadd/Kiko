@@ -1,0 +1,45 @@
+✔ anonymous support GET serves help without reflecting request credentials or query data (67.863704ms)
+✔ support HEAD has the same public headers as GET and an empty body (1.09002ms)
+✔ support accepts only its canonical or local function path and a single trailing slash (1.970317ms)
+✔ current climbing legal responses keep their published UTF8 bytes and complete headers (4.209322ms)
+✔ anonymous privacy returns the current English climbing policy with all 9 sections (1.739059ms)
+✔ terms returns its own body and public crosslink (0.453991ms)
+✔ terms describe email Continue and automatic registration without a second confirmation screen (0.177541ms)
+✔ GET and HEAD disable caching and MIME guessing (0.594086ms)
+✔ write methods cannot modify public documents (2.51186ms)
+✔ unknown document paths fail closed with 404 (2.612669ms)
+✔ query strings and a single trailing slash preserve the selected document (1.029228ms)
+✔ public protocol body remains within native UTF8 response limit (0.27229ms)
+✔ configuration uses this project and the public function is explicitly anonymous (2.717136ms)
+✖ media credits stay publicly available outside post captions and retain immutable attribution (3.064502ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 13
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 239.272659
+
+✖ failing tests:
+
+test at supabase/tests/privacy_test.mjs:154:1
+✖ media credits stay publicly available outside post captions and retain immutable attribution (3.064502ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  404 !== 200
+  
+      at TestContext.<anonymous> (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/tests/privacy_test.mjs:156:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 404,
+    expected: 200,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

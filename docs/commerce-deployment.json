@@ -1,0 +1,1086 @@
+{
+  "recorded_at": "2026-12-03T04:27:25.912Z",
+  "project_ref": "dmbxaalmrqnypjprlwbx",
+  "account": "company",
+  "region": "ap-southeast-1",
+  "migration": {
+    "version": "20261203042413",
+    "name": "commerce_wallet",
+    "reviewed_local_filename": "20261203032043_commerce_wallet.sql",
+    "current_local_filename": "20261203042413_commerce_wallet.sql",
+    "source_sha256": "93f01a46d3790b06241da0a750860ffd85436a22d3da4e6ebb12ab567f0a47dc",
+    "rename_only_content_unchanged": true
+  },
+  "deployed_sources": [
+    {
+      "metadata": {
+        "id": "ea088a00-b378-4c7b-a0d4-2f7709a3f66d",
+        "slug": "commerce",
+        "name": "commerce",
+        "status": "ACTIVE",
+        "version": 1,
+        "created_at": 1796271860932,
+        "updated_at": 1796271860932,
+        "verify_jwt": false,
+        "import_map": true,
+        "entrypoint_path": "/tmp/user_fn_dmbxaalmrqnypjprlwbx_ea088a00-b378-4c7b-a0d4-2f7709a3f66d_1/source/commerce/index.js",
+        "import_map_path": "/tmp/user_fn_dmbxaalmrqnypjprlwbx_ea088a00-b378-4c7b-a0d4-2f7709a3f66d_1/source/commerce/deno.json",
+        "ezbr_sha256": "538f3c0674ee00d6e793c79195518c2a4a8435dd2d6bc596f2e6551ff28a9bb7"
+      },
+      "files": [
+        {
+          "name": "commerce/index.js",
+          "exact_match": true
+        },
+        {
+          "name": "commerce/core.js",
+          "exact_match": true
+        },
+        {
+          "name": "commerce/apple.js",
+          "exact_match": true
+        },
+        {
+          "name": "commerce/roots.js",
+          "exact_match": true
+        },
+        {
+          "name": "commerce/deno.json",
+          "exact_match": true
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "id": "1cfe0b1e-1d81-43b6-9f41-0ad9111c4d22",
+        "slug": "commerce-notifications",
+        "name": "commerce-notifications",
+        "status": "ACTIVE",
+        "version": 1,
+        "created_at": 1796271869700,
+        "updated_at": 1796271869700,
+        "verify_jwt": false,
+        "import_map": true,
+        "entrypoint_path": "/tmp/user_fn_dmbxaalmrqnypjprlwbx_1cfe0b1e-1d81-43b6-9f41-0ad9111c4d22_1/source/commerce-notifications/index.js",
+        "import_map_path": "/tmp/user_fn_dmbxaalmrqnypjprlwbx_1cfe0b1e-1d81-43b6-9f41-0ad9111c4d22_1/source/commerce-notifications/deno.json",
+        "ezbr_sha256": "6019bc764c9396f1a745a6d717afc494abfc370802f8db73c694cbf267ac2457"
+      },
+      "files": [
+        {
+          "name": "commerce-notifications/index.js",
+          "exact_match": true
+        },
+        {
+          "name": "commerce/core.js",
+          "exact_match": true
+        },
+        {
+          "name": "commerce/apple.js",
+          "exact_match": true
+        },
+        {
+          "name": "commerce/roots.js",
+          "exact_match": true
+        },
+        {
+          "name": "commerce-notifications/deno.json",
+          "exact_match": true
+        }
+      ]
+    }
+  ],
+  "readback": {
+    "counts": {
+      "ledger": 0,
+      "videos": 0,
+      "catalog": 8,
+      "wallets": 0,
+      "checkins": 0,
+      "messages": 0,
+      "profiles": 0,
+      "auth_users": 0,
+      "commerce_orders": 0,
+      "commerce_transactions": 0,
+      "commerce_notifications": 0
+    },
+    "tables": [
+      {
+        "rls": true,
+        "name": "account_rate_limits",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "checkins",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "commerce_catalog",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "commerce_notifications",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "commerce_orders",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "commerce_transactions",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "diamond_ledger",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "social_reads",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "social_reports",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "social_uploads",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "wallets",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "content_reports",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "destinations",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "profiles",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "short_videos",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "social_conversations",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "social_events",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "social_messages",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "social_notifications",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "user_blocks",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "user_follows",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "video_comments",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "video_likes",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "video_saves",
+        "schema": "public"
+      }
+    ],
+    "migrations": [
+      {
+        "name": "account_foundation",
+        "version": "20261202091410"
+      },
+      {
+        "name": "community_media",
+        "version": "20261202101335"
+      },
+      {
+        "name": "social_messages",
+        "version": "20261203030026"
+      },
+      {
+        "name": "commerce_wallet",
+        "version": "20261203042413"
+      }
+    ],
+    "ledger_columns": [
+      "user_id",
+      "event_key",
+      "kind",
+      "amount",
+      "created_at"
+    ],
+    "server_version": "17.12",
+    "wallet_columns": [
+      {
+        "name": "user_id",
+        "type": "uuid"
+      },
+      {
+        "name": "available",
+        "type": "integer"
+      },
+      {
+        "name": "reserved",
+        "type": "integer"
+      },
+      {
+        "name": "last_checkin",
+        "type": "date"
+      },
+      {
+        "name": "checkin_day",
+        "type": "integer"
+      },
+      {
+        "name": "refund_debt",
+        "type": "integer"
+      }
+    ],
+    "commerce_catalog": [
+      {
+        "diamonds": 100,
+        "product_id": "pbpzlrnnkragkmfg",
+        "reference_usd": 0.99,
+        "catalog_version": "2026-12-02-v1"
+      },
+      {
+        "diamonds": 220,
+        "product_id": "emqmswdiwbjbocjp",
+        "reference_usd": 1.99,
+        "catalog_version": "2026-12-02-v1"
+      },
+      {
+        "diamonds": 600,
+        "product_id": "ddpfjppcryvuodbh",
+        "reference_usd": 4.99,
+        "catalog_version": "2026-12-02-v1"
+      },
+      {
+        "diamonds": 1300,
+        "product_id": "krgmnrtzjuqnmbgl",
+        "reference_usd": 9.99,
+        "catalog_version": "2026-12-02-v1"
+      },
+      {
+        "diamonds": 2100,
+        "product_id": "com.kiko.app.diamonds.1499",
+        "reference_usd": 14.99,
+        "catalog_version": "2026-12-02-v1"
+      },
+      {
+        "diamonds": 3000,
+        "product_id": "phllaidngjzvqgtk",
+        "reference_usd": 19.99,
+        "catalog_version": "2026-12-02-v1"
+      },
+      {
+        "diamonds": 8000,
+        "product_id": "gsofsesdhpprvomo",
+        "reference_usd": 49.99,
+        "catalog_version": "2026-12-02-v1"
+      },
+      {
+        "diamonds": 18000,
+        "product_id": "pbfdatssjvzbjusw",
+        "reference_usd": 99.99,
+        "catalog_version": "2026-12-02-v1"
+      }
+    ],
+    "commerce_triggers": [
+      {
+        "name": "commerce_absorb_debt",
+        "definition": "CREATE TRIGGER commerce_absorb_debt BEFORE UPDATE ON private.wallets FOR EACH ROW EXECUTE FUNCTION private.commerce_absorb_debt()"
+      }
+    ],
+    "commerce_functions": [
+      {
+        "args": "",
+        "name": "commerce_absorb_debt",
+        "config": [
+          "search_path=\"\""
+        ],
+        "source": "\ndeclare paid integer;begin\n paid:=least(old.refund_debt,greatest(new.available-old.available,0));\n if paid>0 then new.available:=new.available-paid;new.refund_debt:=new.refund_debt-paid;end if;\n return new;\nend ",
+        "definer": false,
+        "definition": "CREATE OR REPLACE FUNCTION private.commerce_absorb_debt()\n RETURNS trigger\n LANGUAGE plpgsql\n SET search_path TO ''\nAS $function$\ndeclare paid integer;begin\n paid:=least(old.refund_debt,greatest(new.available-old.available,0));\n if paid>0 then new.available:=new.available-paid;new.refund_debt:=new.refund_debt-paid;end if;\n return new;\nend $function$\n",
+        "anon_execute": false,
+        "service_execute": false,
+        "authenticated_execute": false
+      },
+      {
+        "args": "p_user_id uuid, p_session_id uuid, p_action text, p_payload jsonb",
+        "name": "commerce_action",
+        "config": [
+          "search_path=\"\""
+        ],
+        "source": "\ndeclare o private.commerce_orders;c private.commerce_catalog;items jsonb;tail jsonb;n integer;begin\n if not private.social_live(p_user_id,p_session_id) then raise exception 'invalid_session';end if;\n insert into private.wallets(user_id) values(p_user_id) on conflict do nothing;\n perform 1 from private.wallets where user_id=p_user_id for update;\n if not private.social_live(p_user_id,p_session_id) then raise exception 'invalid_session';end if;\n if p_action='snapshot' then\n return jsonb_build_object('wallet',private.community_wallet(p_user_id),'catalog_version',(select min(catalog_version) from private.commerce_catalog),'products',(select jsonb_agg(jsonb_build_object('product_id',product_id,'diamonds',diamonds) order by diamonds) from private.commerce_catalog));\n elsif p_action='begin_order' then\n select * into o from private.commerce_orders where user_id=p_user_id and request_id=(p_payload->>'request_id')::uuid;\n if found then if o.product_id<>p_payload->>'product_id' then raise exception 'order_conflict';end if;\n else\n select * into c from private.commerce_catalog where product_id=p_payload->>'product_id';if not found then raise exception 'invalid_product';end if;\n insert into private.commerce_orders(user_id,request_id,product_id,diamonds,catalog_version) values(p_user_id,(p_payload->>'request_id')::uuid,c.product_id,c.diamonds,c.catalog_version) returning * into o;\n end if;\n return jsonb_build_object('order_id',o.id,'app_account_token',o.id,'product_id',o.product_id,'diamonds',o.diamonds,'catalog_version',o.catalog_version);\n elsif p_action='history' then\n n:=coalesce((p_payload->>'limit')::integer,20);if n not between 1 and 20 then raise exception 'invalid_input';end if;\n select coalesce(jsonb_agg(to_jsonb(x) order by x.created_at desc,x.event_key desc),'[]') into items from\n (select event_key,kind,amount,created_at from private.diamond_ledger where user_id=p_user_id and\n (not(p_payload ? 'cursor') or (created_at,event_key)<((p_payload->'cursor'->>'timestamp')::timestamptz,p_payload->'cursor'->>'event_key')) order by created_at desc,event_key desc limit n+1) x;\n if jsonb_array_length(items)>n then items:=items-n;tail:=items->(n-1);end if;\n return jsonb_build_object('items',items)||case when tail is null then '{}'::jsonb else jsonb_build_object('next_cursor',jsonb_build_object('timestamp',tail->>'created_at','event_key',tail->>'event_key')) end;\n else raise exception 'invalid_action';end if;\nend ",
+        "definer": true,
+        "definition": "CREATE OR REPLACE FUNCTION public.commerce_action(p_user_id uuid, p_session_id uuid, p_action text, p_payload jsonb DEFAULT '{}'::jsonb)\n RETURNS jsonb\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO ''\nAS $function$\ndeclare o private.commerce_orders;c private.commerce_catalog;items jsonb;tail jsonb;n integer;begin\n if not private.social_live(p_user_id,p_session_id) then raise exception 'invalid_session';end if;\n insert into private.wallets(user_id) values(p_user_id) on conflict do nothing;\n perform 1 from private.wallets where user_id=p_user_id for update;\n if not private.social_live(p_user_id,p_session_id) then raise exception 'invalid_session';end if;\n if p_action='snapshot' then\n return jsonb_build_object('wallet',private.community_wallet(p_user_id),'catalog_version',(select min(catalog_version) from private.commerce_catalog),'products',(select jsonb_agg(jsonb_build_object('product_id',product_id,'diamonds',diamonds) order by diamonds) from private.commerce_catalog));\n elsif p_action='begin_order' then\n select * into o from private.commerce_orders where user_id=p_user_id and request_id=(p_payload->>'request_id')::uuid;\n if found then if o.product_id<>p_payload->>'product_id' then raise exception 'order_conflict';end if;\n else\n select * into c from private.commerce_catalog where product_id=p_payload->>'product_id';if not found then raise exception 'invalid_product';end if;\n insert into private.commerce_orders(user_id,request_id,product_id,diamonds,catalog_version) values(p_user_id,(p_payload->>'request_id')::uuid,c.product_id,c.diamonds,c.catalog_version) returning * into o;\n end if;\n return jsonb_build_object('order_id',o.id,'app_account_token',o.id,'product_id',o.product_id,'diamonds',o.diamonds,'catalog_version',o.catalog_version);\n elsif p_action='history' then\n n:=coalesce((p_payload->>'limit')::integer,20);if n not between 1 and 20 then raise exception 'invalid_input';end if;\n select coalesce(jsonb_agg(to_jsonb(x) order by x.created_at desc,x.event_key desc),'[]') into items from\n (select event_key,kind,amount,created_at from private.diamond_ledger where user_id=p_user_id and\n (not(p_payload ? 'cursor') or (created_at,event_key)<((p_payload->'cursor'->>'timestamp')::timestamptz,p_payload->'cursor'->>'event_key')) order by created_at desc,event_key desc limit n+1) x;\n if jsonb_array_length(items)>n then items:=items-n;tail:=items->(n-1);end if;\n return jsonb_build_object('items',items)||case when tail is null then '{}'::jsonb else jsonb_build_object('next_cursor',jsonb_build_object('timestamp',tail->>'created_at','event_key',tail->>'event_key')) end;\n else raise exception 'invalid_action';end if;\nend $function$\n",
+        "anon_execute": false,
+        "service_execute": true,
+        "authenticated_execute": false
+      },
+      {
+        "args": "p_user_id uuid, p_session_id uuid, p_tx jsonb, p_notification jsonb",
+        "name": "commerce_settle",
+        "config": [
+          "search_path=\"\""
+        ],
+        "source": "\ndeclare o private.commerce_orders;t private.commerce_transactions;w private.wallets;was boolean;rev boolean:=(p_tx->>'revoked')::boolean;changed boolean:=false;outcome text;delta integer;stamp bigint:=(p_tx->>'state_time')::bigint;begin\n if p_notification is null and not private.social_live(p_user_id,p_session_id) then raise exception 'invalid_session';end if;\n -- Same transaction serializes before wallet; legacy code never takes commerce locks.\n perform pg_catalog.pg_advisory_xact_lock(pg_catalog.hashtextextended('commerce:'||(p_tx->>'transaction_id'),4091));\n select * into o from private.commerce_orders where id=(p_tx->>'order_id')::uuid;\n if not found then raise exception 'order_unavailable';end if;\n if o.product_id<>p_tx->>'product_id' then raise exception 'transaction_mismatch';end if;\n if not private.social_available(o.user_id) then raise exception 'order_unavailable';end if;\n insert into private.wallets(user_id) values(o.user_id) on conflict do nothing;\n select * into w from private.wallets where user_id=o.user_id for update;\n if p_notification is null and not private.social_live(p_user_id,p_session_id) then raise exception 'invalid_session';end if;\n select * into t from private.commerce_transactions where transaction_id=p_tx->>'transaction_id';\n was:=found;\n if was and (t.order_id<>o.id or t.environment<>p_tx->>'environment') then raise exception 'transaction_mismatch';end if;\n if not was then\n insert into private.commerce_transactions values(p_tx->>'transaction_id',o.id,p_tx->>'environment',rev,stamp,now());\n if not rev then delta:=o.diamonds;changed:=true;end if;\n elsif stamp>t.state_time then\n update private.commerce_transactions set revoked=rev,state_time=stamp,updated_at=now() where transaction_id=t.transaction_id;\n if t.revoked<>rev then delta:=case when rev then -o.diamonds else o.diamonds end;changed:=true;end if;\n else rev:=t.revoked;end if;\n if p_notification is not null then\n insert into private.commerce_notifications(notification_uuid,notification_type,transaction_id) values((p_notification->>'uuid')::uuid,p_notification->>'type',p_tx->>'transaction_id') on conflict do nothing;\n end if;\n if changed then\n if delta>0 then update private.wallets set available=available+delta where user_id=o.user_id;\n else update private.wallets set available=greatest(available+delta,0),refund_debt=refund_debt+greatest(-delta-available,0) where user_id=o.user_id;end if;\n insert into private.diamond_ledger(user_id,event_key,kind,amount) values(o.user_id,'apple:'||(p_tx->>'transaction_id')||':'||stamp::text,\n case when delta<0 then 'refund' when was then 'refund_reversal' else 'purchase' end,abs(delta));\n end if;\n outcome:=case when rev then 'revoked' when changed then 'credited' else 'already_credited' end;\n if p_user_id is distinct from o.user_id then return jsonb_build_object('transaction_id',p_tx->>'transaction_id','finish_transaction',true,'outcome',case when rev then 'revoked' else 'credited_elsewhere' end);end if;\n return jsonb_build_object('transaction_id',p_tx->>'transaction_id','finish_transaction',true,'outcome',outcome,'wallet',private.community_wallet(o.user_id));\nend ",
+        "definer": true,
+        "definition": "CREATE OR REPLACE FUNCTION public.commerce_settle(p_user_id uuid, p_session_id uuid, p_tx jsonb, p_notification jsonb DEFAULT NULL::jsonb)\n RETURNS jsonb\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO ''\nAS $function$\ndeclare o private.commerce_orders;t private.commerce_transactions;w private.wallets;was boolean;rev boolean:=(p_tx->>'revoked')::boolean;changed boolean:=false;outcome text;delta integer;stamp bigint:=(p_tx->>'state_time')::bigint;begin\n if p_notification is null and not private.social_live(p_user_id,p_session_id) then raise exception 'invalid_session';end if;\n -- Same transaction serializes before wallet; legacy code never takes commerce locks.\n perform pg_catalog.pg_advisory_xact_lock(pg_catalog.hashtextextended('commerce:'||(p_tx->>'transaction_id'),4091));\n select * into o from private.commerce_orders where id=(p_tx->>'order_id')::uuid;\n if not found then raise exception 'order_unavailable';end if;\n if o.product_id<>p_tx->>'product_id' then raise exception 'transaction_mismatch';end if;\n if not private.social_available(o.user_id) then raise exception 'order_unavailable';end if;\n insert into private.wallets(user_id) values(o.user_id) on conflict do nothing;\n select * into w from private.wallets where user_id=o.user_id for update;\n if p_notification is null and not private.social_live(p_user_id,p_session_id) then raise exception 'invalid_session';end if;\n select * into t from private.commerce_transactions where transaction_id=p_tx->>'transaction_id';\n was:=found;\n if was and (t.order_id<>o.id or t.environment<>p_tx->>'environment') then raise exception 'transaction_mismatch';end if;\n if not was then\n insert into private.commerce_transactions values(p_tx->>'transaction_id',o.id,p_tx->>'environment',rev,stamp,now());\n if not rev then delta:=o.diamonds;changed:=true;end if;\n elsif stamp>t.state_time then\n update private.commerce_transactions set revoked=rev,state_time=stamp,updated_at=now() where transaction_id=t.transaction_id;\n if t.revoked<>rev then delta:=case when rev then -o.diamonds else o.diamonds end;changed:=true;end if;\n else rev:=t.revoked;end if;\n if p_notification is not null then\n insert into private.commerce_notifications(notification_uuid,notification_type,transaction_id) values((p_notification->>'uuid')::uuid,p_notification->>'type',p_tx->>'transaction_id') on conflict do nothing;\n end if;\n if changed then\n if delta>0 then update private.wallets set available=available+delta where user_id=o.user_id;\n else update private.wallets set available=greatest(available+delta,0),refund_debt=refund_debt+greatest(-delta-available,0) where user_id=o.user_id;end if;\n insert into private.diamond_ledger(user_id,event_key,kind,amount) values(o.user_id,'apple:'||(p_tx->>'transaction_id')||':'||stamp::text,\n case when delta<0 then 'refund' when was then 'refund_reversal' else 'purchase' end,abs(delta));\n end if;\n outcome:=case when rev then 'revoked' when changed then 'credited' else 'already_credited' end;\n if p_user_id is distinct from o.user_id then return jsonb_build_object('transaction_id',p_tx->>'transaction_id','finish_transaction',true,'outcome',case when rev then 'revoked' else 'credited_elsewhere' end);end if;\n return jsonb_build_object('transaction_id',p_tx->>'transaction_id','finish_transaction',true,'outcome',outcome,'wallet',private.community_wallet(o.user_id));\nend $function$\n",
+        "anon_execute": false,
+        "service_execute": true,
+        "authenticated_execute": false
+      },
+      {
+        "args": "a uuid",
+        "name": "community_wallet",
+        "config": [
+          "search_path=\"\""
+        ],
+        "source": "\n select jsonb_build_object('available',available,'reserved',reserved,'refund_debt',refund_debt,\n 'server_time',now(),'next_reset_at',((now() at time zone 'UTC')::date+1)::timestamp at time zone 'UTC',\n 'claimed_today',coalesce(last_checkin=(now() at time zone 'UTC')::date,false),\n 'next_day',case when last_checkin in ((now() at time zone 'UTC')::date,(now() at time zone 'UTC')::date-1) and checkin_day<7 then checkin_day+1 else 1 end,\n 'next_reward',(array[10,10,10,10,15,20,25])[case when last_checkin in ((now() at time zone 'UTC')::date,(now() at time zone 'UTC')::date-1) and checkin_day<7 then checkin_day+1 else 1 end]) from private.wallets where user_id=a;\n",
+        "definer": false,
+        "definition": "CREATE OR REPLACE FUNCTION private.community_wallet(a uuid)\n RETURNS jsonb\n LANGUAGE sql\n STABLE\n SET search_path TO ''\nAS $function$\n select jsonb_build_object('available',available,'reserved',reserved,'refund_debt',refund_debt,\n 'server_time',now(),'next_reset_at',((now() at time zone 'UTC')::date+1)::timestamp at time zone 'UTC',\n 'claimed_today',coalesce(last_checkin=(now() at time zone 'UTC')::date,false),\n 'next_day',case when last_checkin in ((now() at time zone 'UTC')::date,(now() at time zone 'UTC')::date-1) and checkin_day<7 then checkin_day+1 else 1 end,\n 'next_reward',(array[10,10,10,10,15,20,25])[case when last_checkin in ((now() at time zone 'UTC')::date,(now() at time zone 'UTC')::date-1) and checkin_day<7 then checkin_day+1 else 1 end]) from private.wallets where user_id=a;\n$function$\n",
+        "anon_execute": false,
+        "service_execute": false,
+        "authenticated_execute": false
+      }
+    ],
+    "commerce_table_grants": [],
+    "commerce_table_policies": []
+  },
+  "post_probe_counts": {
+    "ledger": 0,
+    "videos": 0,
+    "wallets": 0,
+    "checkins": 0,
+    "messages": 0,
+    "profiles": 0,
+    "auth_users": 0,
+    "commerce_orders": 0,
+    "commerce_transactions": 0,
+    "commerce_notifications": 0
+  },
+  "functions": [
+    {
+      "id": "2414bcf4-4238-455b-ada7-941423418f93",
+      "slug": "community",
+      "name": "community",
+      "status": "ACTIVE",
+      "version": 2,
+      "created_at": 1796206425643,
+      "updated_at": 1796266850067,
+      "verify_jwt": false,
+      "import_map": false,
+      "entrypoint_path": "file:///tmp/user_fn_dmbxaalmrqnypjprlwbx_2414bcf4-4238-455b-ada7-941423418f93_2/source/index.js",
+      "ezbr_sha256": "c4733584f754544f570eb4ac19a5947b4b3ee9e72938ec644012166e22ba547c"
+    },
+    {
+      "id": "1cfe0b1e-1d81-43b6-9f41-0ad9111c4d22",
+      "slug": "commerce-notifications",
+      "name": "commerce-notifications",
+      "status": "ACTIVE",
+      "version": 1,
+      "created_at": 1796271869700,
+      "updated_at": 1796271869700,
+      "verify_jwt": false,
+      "import_map": true,
+      "entrypoint_path": "file:///tmp/user_fn_dmbxaalmrqnypjprlwbx_1cfe0b1e-1d81-43b6-9f41-0ad9111c4d22_1/source/commerce-notifications/index.js",
+      "import_map_path": "file:///tmp/user_fn_dmbxaalmrqnypjprlwbx_1cfe0b1e-1d81-43b6-9f41-0ad9111c4d22_1/source/commerce-notifications/deno.json",
+      "ezbr_sha256": "6019bc764c9396f1a745a6d717afc494abfc370802f8db73c694cbf267ac2457"
+    },
+    {
+      "id": "cf43418b-1d8d-40f8-93fa-6e1df4a9722a",
+      "slug": "account",
+      "name": "account",
+      "status": "ACTIVE",
+      "version": 4,
+      "created_at": 1796202916730,
+      "updated_at": 1796203793134,
+      "verify_jwt": false,
+      "import_map": false,
+      "entrypoint_path": "file:///tmp/user_fn_dmbxaalmrqnypjprlwbx_cf43418b-1d8d-40f8-93fa-6e1df4a9722a_4/source/index.js",
+      "ezbr_sha256": "7cac92663deacf1c4d6c2cf01419aab756651da809042ad07ca145673404cdc1"
+    },
+    {
+      "id": "ea088a00-b378-4c7b-a0d4-2f7709a3f66d",
+      "slug": "commerce",
+      "name": "commerce",
+      "status": "ACTIVE",
+      "version": 1,
+      "created_at": 1796271860932,
+      "updated_at": 1796271860932,
+      "verify_jwt": false,
+      "import_map": true,
+      "entrypoint_path": "file:///tmp/user_fn_dmbxaalmrqnypjprlwbx_ea088a00-b378-4c7b-a0d4-2f7709a3f66d_1/source/commerce/index.js",
+      "import_map_path": "file:///tmp/user_fn_dmbxaalmrqnypjprlwbx_ea088a00-b378-4c7b-a0d4-2f7709a3f66d_1/source/commerce/deno.json",
+      "ezbr_sha256": "538f3c0674ee00d6e793c79195518c2a4a8435dd2d6bc596f2e6551ff28a9bb7"
+    },
+    {
+      "id": "66c4b1c7-ea64-421a-8d49-05efd56e42a3",
+      "slug": "social",
+      "name": "social",
+      "status": "ACTIVE",
+      "version": 1,
+      "created_at": 1796266861182,
+      "updated_at": 1796266861182,
+      "verify_jwt": false,
+      "import_map": false,
+      "entrypoint_path": "file:///tmp/user_fn_dmbxaalmrqnypjprlwbx_66c4b1c7-ea64-421a-8d49-05efd56e42a3_1/source/index.js",
+      "ezbr_sha256": "21ce78fe29d794c71668258e21b02ee276bbd8151620dc729dc94cdbc7d04df0"
+    }
+  ],
+  "issues": {
+    "issues": [
+      {
+        "id": "authenticated_security_definer_function_executable",
+        "title": "Signed-In Users Can Execute SECURITY DEFINER Function",
+        "description": "Detects `SECURITY DEFINER` functions that are callable by signed-in users. Revoke `EXECUTE`, switch the function to `SECURITY INVOKER`, or move it out of your exposed API schema if signed-in users should not call it.",
+        "severity": "warning",
+        "category": "security",
+        "source": "lint",
+        "docs_url": "https://supabase.com/docs/guides/database/database-linter?lint=0029_authenticated_security_definer_function_executable",
+        "affected_count": 1,
+        "affected": [
+          {
+            "id": "authenticated_security_definer_function_executable_public_social_event_session_",
+            "resource": {
+              "type": "function",
+              "name": "social_event_session()",
+              "schema": "public"
+            },
+            "detail": "Function `public.social_event_session()` can be executed by the `authenticated` role as a `SECURITY DEFINER` function via `/rest/v1/rpc/social_event_session`. Revoke `EXECUTE` or switch it to `SECURITY INVOKER` if that is not intentional.",
+            "severity": "warning"
+          }
+        ]
+      },
+      {
+        "id": "auth_db_connections_absolute",
+        "title": "Auth DB Connection Strategy is not Percentage",
+        "description": "Using a percentage based allocation connection strategy for Auth can help to improve the server's performance when increasing instance size.",
+        "severity": "info",
+        "category": "performance",
+        "source": "lint",
+        "docs_url": "https://supabase.com/docs/guides/deployment/going-into-prod",
+        "affected_count": 1,
+        "affected": [
+          {
+            "id": "auth_db_connections_absolute",
+            "resource": {
+              "type": "auth",
+              "name": "Auth",
+              "schema": null
+            },
+            "detail": "Your project's Auth server is configured to use at most 10 connections. Increasing the instance size without manually adjusting this number will not improve the performance of the Auth server. Switch to a percentage based connection allocation strategy instead.",
+            "severity": "info"
+          }
+        ]
+      },
+      {
+        "id": "rls_enabled_no_policy",
+        "title": "RLS Enabled No Policy",
+        "description": "Detects cases where row level security (RLS) has been enabled on a table but no RLS policies have been created.",
+        "severity": "info",
+        "category": "security",
+        "source": "lint",
+        "docs_url": "https://supabase.com/docs/guides/database/database-linter?lint=0008_rls_enabled_no_policy",
+        "affected_count": 22,
+        "affected": [
+          {
+            "id": "rls_enabled_no_policy_private_account_rate_limits",
+            "resource": {
+              "type": "table",
+              "name": "account_rate_limits",
+              "schema": "private"
+            },
+            "detail": "Table `private.account_rate_limits` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_checkins",
+            "resource": {
+              "type": "table",
+              "name": "checkins",
+              "schema": "private"
+            },
+            "detail": "Table `private.checkins` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_commerce_catalog",
+            "resource": {
+              "type": "table",
+              "name": "commerce_catalog",
+              "schema": "private"
+            },
+            "detail": "Table `private.commerce_catalog` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_commerce_notifications",
+            "resource": {
+              "type": "table",
+              "name": "commerce_notifications",
+              "schema": "private"
+            },
+            "detail": "Table `private.commerce_notifications` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_commerce_orders",
+            "resource": {
+              "type": "table",
+              "name": "commerce_orders",
+              "schema": "private"
+            },
+            "detail": "Table `private.commerce_orders` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_commerce_transactions",
+            "resource": {
+              "type": "table",
+              "name": "commerce_transactions",
+              "schema": "private"
+            },
+            "detail": "Table `private.commerce_transactions` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_diamond_ledger",
+            "resource": {
+              "type": "table",
+              "name": "diamond_ledger",
+              "schema": "private"
+            },
+            "detail": "Table `private.diamond_ledger` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_social_reads",
+            "resource": {
+              "type": "table",
+              "name": "social_reads",
+              "schema": "private"
+            },
+            "detail": "Table `private.social_reads` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_social_reports",
+            "resource": {
+              "type": "table",
+              "name": "social_reports",
+              "schema": "private"
+            },
+            "detail": "Table `private.social_reports` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_social_uploads",
+            "resource": {
+              "type": "table",
+              "name": "social_uploads",
+              "schema": "private"
+            },
+            "detail": "Table `private.social_uploads` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_wallets",
+            "resource": {
+              "type": "table",
+              "name": "wallets",
+              "schema": "private"
+            },
+            "detail": "Table `private.wallets` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_public_content_reports",
+            "resource": {
+              "type": "table",
+              "name": "content_reports",
+              "schema": "public"
+            },
+            "detail": "Table `public.content_reports` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_public_destinations",
+            "resource": {
+              "type": "table",
+              "name": "destinations",
+              "schema": "public"
+            },
+            "detail": "Table `public.destinations` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_public_short_videos",
+            "resource": {
+              "type": "table",
+              "name": "short_videos",
+              "schema": "public"
+            },
+            "detail": "Table `public.short_videos` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_public_social_conversations",
+            "resource": {
+              "type": "table",
+              "name": "social_conversations",
+              "schema": "public"
+            },
+            "detail": "Table `public.social_conversations` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_public_social_messages",
+            "resource": {
+              "type": "table",
+              "name": "social_messages",
+              "schema": "public"
+            },
+            "detail": "Table `public.social_messages` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_public_social_notifications",
+            "resource": {
+              "type": "table",
+              "name": "social_notifications",
+              "schema": "public"
+            },
+            "detail": "Table `public.social_notifications` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_public_user_blocks",
+            "resource": {
+              "type": "table",
+              "name": "user_blocks",
+              "schema": "public"
+            },
+            "detail": "Table `public.user_blocks` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_public_user_follows",
+            "resource": {
+              "type": "table",
+              "name": "user_follows",
+              "schema": "public"
+            },
+            "detail": "Table `public.user_follows` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_public_video_comments",
+            "resource": {
+              "type": "table",
+              "name": "video_comments",
+              "schema": "public"
+            },
+            "detail": "Table `public.video_comments` has RLS enabled, but no policies exist",
+            "severity": "info"
+          }
+        ]
+      },
+      {
+        "id": "unindexed_foreign_keys",
+        "title": "Unindexed foreign keys",
+        "description": "Identifies foreign key constraints without a covering index, which can impact database performance.",
+        "severity": "info",
+        "category": "performance",
+        "source": "lint",
+        "docs_url": "https://supabase.com/docs/guides/database/database-linter?lint=0001_unindexed_foreign_keys",
+        "affected_count": 7,
+        "affected": [
+          {
+            "id": "unindexed_foreign_keys_private_commerce_transactions_commerce_transactions_order_id_fkey",
+            "resource": {
+              "type": "table",
+              "name": "commerce_transactions",
+              "schema": "private"
+            },
+            "detail": "Table `private.commerce_transactions` has a foreign key `commerce_transactions_order_id_fkey` without a covering index. This can lead to suboptimal query performance.",
+            "severity": "info"
+          },
+          {
+            "id": "unindexed_foreign_keys_private_social_reads_social_reads_user_id_fkey",
+            "resource": {
+              "type": "table",
+              "name": "social_reads",
+              "schema": "private"
+            },
+            "detail": "Table `private.social_reads` has a foreign key `social_reads_user_id_fkey` without a covering index. This can lead to suboptimal query performance.",
+            "severity": "info"
+          },
+          {
+            "id": "unindexed_foreign_keys_private_social_reports_social_reports_author_id_fkey",
+            "resource": {
+              "type": "table",
+              "name": "social_reports",
+              "schema": "private"
+            },
+            "detail": "Table `private.social_reports` has a foreign key `social_reports_author_id_fkey` without a covering index. This can lead to suboptimal query performance.",
+            "severity": "info"
+          },
+          {
+            "id": "unindexed_foreign_keys_private_social_reports_social_reports_message_id_fkey",
+            "resource": {
+              "type": "table",
+              "name": "social_reports",
+              "schema": "private"
+            },
+            "detail": "Table `private.social_reports` has a foreign key `social_reports_message_id_fkey` without a covering index. This can lead to suboptimal query performance.",
+            "severity": "info"
+          },
+          {
+            "id": "unindexed_foreign_keys_private_social_uploads_social_uploads_conversation_id_fkey",
+            "resource": {
+              "type": "table",
+              "name": "social_uploads",
+              "schema": "private"
+            },
+            "detail": "Table `private.social_uploads` has a foreign key `social_uploads_conversation_id_fkey` without a covering index. This can lead to suboptimal query performance.",
+            "severity": "info"
+          },
+          {
+            "id": "unindexed_foreign_keys_public_social_notifications_social_notifications_actor_id_fkey",
+            "resource": {
+              "type": "table",
+              "name": "social_notifications",
+              "schema": "public"
+            },
+            "detail": "Table `public.social_notifications` has a foreign key `social_notifications_actor_id_fkey` without a covering index. This can lead to suboptimal query performance.",
+            "severity": "info"
+          },
+          {
+            "id": "unindexed_foreign_keys_public_social_notifications_social_notifications_video_id_fkey",
+            "resource": {
+              "type": "table",
+              "name": "social_notifications",
+              "schema": "public"
+            },
+            "detail": "Table `public.social_notifications` has a foreign key `social_notifications_video_id_fkey` without a covering index. This can lead to suboptimal query performance.",
+            "severity": "info"
+          }
+        ]
+      },
+      {
+        "id": "unused_index",
+        "title": "Unused Index",
+        "description": "Detects if an index has never been used and may be a candidate for removal.",
+        "severity": "info",
+        "category": "performance",
+        "source": "lint",
+        "docs_url": "https://supabase.com/docs/guides/database/database-linter?lint=0005_unused_index",
+        "affected_count": 23,
+        "affected": [
+          {
+            "id": "unused_index_private_social_reports_social_reports_rate",
+            "resource": {
+              "type": "table",
+              "name": "social_reports",
+              "schema": "private"
+            },
+            "detail": "Index `social_reports_rate` on table `private.social_reports` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_private_social_uploads_uploads_rate",
+            "resource": {
+              "type": "table",
+              "name": "social_uploads",
+              "schema": "private"
+            },
+            "detail": "Index `uploads_rate` on table `private.social_uploads` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_content_reports_reports_owner_idx",
+            "resource": {
+              "type": "table",
+              "name": "content_reports",
+              "schema": "public"
+            },
+            "detail": "Index `reports_owner_idx` on table `public.content_reports` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_content_reports_reports_video_idx",
+            "resource": {
+              "type": "table",
+              "name": "content_reports",
+              "schema": "public"
+            },
+            "detail": "Index `reports_video_idx` on table `public.content_reports` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_short_videos_videos_destination_idx",
+            "resource": {
+              "type": "table",
+              "name": "short_videos",
+              "schema": "public"
+            },
+            "detail": "Index `videos_destination_idx` on table `public.short_videos` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_short_videos_videos_feed_idx",
+            "resource": {
+              "type": "table",
+              "name": "short_videos",
+              "schema": "public"
+            },
+            "detail": "Index `videos_feed_idx` on table `public.short_videos` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_short_videos_videos_owner_idx",
+            "resource": {
+              "type": "table",
+              "name": "short_videos",
+              "schema": "public"
+            },
+            "detail": "Index `videos_owner_idx` on table `public.short_videos` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_social_conversations_conversations_high",
+            "resource": {
+              "type": "table",
+              "name": "social_conversations",
+              "schema": "public"
+            },
+            "detail": "Index `conversations_high` on table `public.social_conversations` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_social_conversations_conversations_low",
+            "resource": {
+              "type": "table",
+              "name": "social_conversations",
+              "schema": "public"
+            },
+            "detail": "Index `conversations_low` on table `public.social_conversations` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_social_events_events_recipient",
+            "resource": {
+              "type": "table",
+              "name": "social_events",
+              "schema": "public"
+            },
+            "detail": "Index `events_recipient` on table `public.social_events` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_social_messages_messages_page",
+            "resource": {
+              "type": "table",
+              "name": "social_messages",
+              "schema": "public"
+            },
+            "detail": "Index `messages_page` on table `public.social_messages` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_social_messages_messages_sender_rate",
+            "resource": {
+              "type": "table",
+              "name": "social_messages",
+              "schema": "public"
+            },
+            "detail": "Index `messages_sender_rate` on table `public.social_messages` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_social_notifications_notifications_page",
+            "resource": {
+              "type": "table",
+              "name": "social_notifications",
+              "schema": "public"
+            },
+            "detail": "Index `notifications_page` on table `public.social_notifications` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_user_blocks_blocks_author_idx",
+            "resource": {
+              "type": "table",
+              "name": "user_blocks",
+              "schema": "public"
+            },
+            "detail": "Index `blocks_author_idx` on table `public.user_blocks` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_user_blocks_blocks_page",
+            "resource": {
+              "type": "table",
+              "name": "user_blocks",
+              "schema": "public"
+            },
+            "detail": "Index `blocks_page` on table `public.user_blocks` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_user_follows_followers_page",
+            "resource": {
+              "type": "table",
+              "name": "user_follows",
+              "schema": "public"
+            },
+            "detail": "Index `followers_page` on table `public.user_follows` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_user_follows_follows_author_idx",
+            "resource": {
+              "type": "table",
+              "name": "user_follows",
+              "schema": "public"
+            },
+            "detail": "Index `follows_author_idx` on table `public.user_follows` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_user_follows_follows_page",
+            "resource": {
+              "type": "table",
+              "name": "user_follows",
+              "schema": "public"
+            },
+            "detail": "Index `follows_page` on table `public.user_follows` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_video_comments_comments_owner_idx",
+            "resource": {
+              "type": "table",
+              "name": "video_comments",
+              "schema": "public"
+            },
+            "detail": "Index `comments_owner_idx` on table `public.video_comments` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_video_comments_comments_video_idx",
+            "resource": {
+              "type": "table",
+              "name": "video_comments",
+              "schema": "public"
+            },
+            "detail": "Index `comments_video_idx` on table `public.video_comments` has not been used",
+            "severity": "info"
+          }
+        ]
+      }
+    ],
+    "checks": [
+      {
+        "type": "security",
+        "status": "complete"
+      },
+      {
+        "type": "performance",
+        "status": "complete"
+      },
+      {
+        "type": "health",
+        "status": "complete"
+      }
+    ]
+  },
+  "checks": {
+    "swift_syntax_parse": {
+      "files": 55,
+      "swift_version": 5,
+      "exit_code": 0
+    },
+    "project_structure": {
+      "app_swift": 46,
+      "test_swift": 9,
+      "exit_code": 0
+    },
+    "config_asset_dependency_json_lock": 17,
+    "js_syntax_files": 7,
+    "sql_ast": {
+      "statements": 24,
+      "plpgsql": 5,
+      "regression_statements": 3,
+      "regression_plpgsql": 1
+    },
+    "source_regression_methods": 20,
+    "negative_probes": {
+      "passed": 12,
+      "total": 12,
+      "report": "commerce-boundary-probes.json"
+    },
+    "reviews": {
+      "final": "../.superpowers/sdd/wallet-storekit-plan/final-review.md",
+      "scoped_fix": "../.superpowers/sdd/wallet-storekit-plan/final-fix-rereview.md",
+      "all_findings_addressed": true
+    },
+    "source_manifest": "commerce-source-manifest.json"
+  },
+  "limits": {
+    "ios_build": false,
+    "typecheck": false,
+    "test_body_execution": false,
+    "app_runtime": false,
+    "simulator": false,
+    "actual_storekit_products": false,
+    "system_purchase_sheet": false,
+    "verified_apple_signature_or_ocsp": false,
+    "financial_fixture_or_positive_purchase": false,
+    "apple_credentials_configured": false
+  }
+}

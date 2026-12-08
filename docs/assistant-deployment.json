@@ -1,0 +1,1134 @@
+{
+  "checked_at": "2026-12-03T05:30:28.373Z",
+  "project_ref": "dmbxaalmrqnypjprlwbx",
+  "account": "company",
+  "region": "ap-southeast-1",
+  "migration": {
+    "version": "20261203052933",
+    "name": "ai_assistant",
+    "reviewed_cli_name": "20261203043111_ai_assistant.sql",
+    "sha256": "3ef7f21edc70e27adf6f1b13b76a6d34f99cd80630433a08b33d8f4566a14600"
+  },
+  "edge": {
+    "id": "7a418196-cf7c-4a1c-9724-7805abdf230e",
+    "slug": "assistant",
+    "name": "assistant",
+    "status": "ACTIVE",
+    "version": 1,
+    "created_at": 1796275780991,
+    "updated_at": 1796275780991,
+    "verify_jwt": false,
+    "import_map": false,
+    "entrypoint_path": "/tmp/user_fn_dmbxaalmrqnypjprlwbx_7a418196-cf7c-4a1c-9724-7805abdf230e_1/source/assistant/index.js",
+    "ezbr_sha256": "02095c29e52a35cc2e00f835093b9169a3416093a28998133a316a5f42d2d90a",
+    "files": [
+      {
+        "name": "assistant/index.js"
+      },
+      {
+        "name": "assistant/core.js"
+      },
+      {
+        "name": "assistant/provider.js"
+      }
+    ]
+  },
+  "source_proof": {
+    "sql_function_bodies": [
+      {
+        "name": "private.assistant_conversation",
+        "exact_body_match": true
+      },
+      {
+        "name": "private.assistant_expire",
+        "exact_body_match": true
+      },
+      {
+        "name": "private.assistant_reap",
+        "exact_body_match": true
+      },
+      {
+        "name": "private.assistant_request",
+        "exact_body_match": true
+      },
+      {
+        "name": "public.assistant_action",
+        "exact_body_match": true
+      },
+      {
+        "name": "public.assistant_finish",
+        "exact_body_match": true
+      }
+    ],
+    "edge_files": [
+      {
+        "name": "assistant/core.js",
+        "exact_content_match": true
+      },
+      {
+        "name": "assistant/index.js",
+        "exact_content_match": true
+      },
+      {
+        "name": "assistant/provider.js",
+        "exact_content_match": true
+      }
+    ],
+    "prior_functions": [
+      {
+        "name": "commerce",
+        "unchanged": true,
+        "version": 1
+      },
+      {
+        "name": "social",
+        "unchanged": true,
+        "version": 1
+      },
+      {
+        "name": "community",
+        "unchanged": true,
+        "version": 2
+      },
+      {
+        "name": "commerce-notifications",
+        "unchanged": true,
+        "version": 1
+      },
+      {
+        "name": "account",
+        "unchanged": true,
+        "version": 4
+      }
+    ]
+  },
+  "database": {
+    "counts": {
+      "ledger": 0,
+      "videos": 0,
+      "wallets": 0,
+      "checkins": 0,
+      "messages": 0,
+      "profiles": 0,
+      "auth_users": 0,
+      "ai_consents": 0,
+      "ai_requests": 0,
+      "commerce_orders": 0,
+      "ai_conversations": 0,
+      "commerce_transactions": 0,
+      "commerce_notifications": 0
+    },
+    "tables": [
+      {
+        "rls": true,
+        "name": "account_rate_limits",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "ai_consents",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "ai_conversations",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "ai_requests",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "checkins",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "commerce_catalog",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "commerce_notifications",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "commerce_orders",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "commerce_transactions",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "diamond_ledger",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "social_reads",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "social_reports",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "social_uploads",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "wallets",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "content_reports",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "destinations",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "profiles",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "short_videos",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "social_conversations",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "social_events",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "social_messages",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "social_notifications",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "user_blocks",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "user_follows",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "video_comments",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "video_likes",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "video_saves",
+        "schema": "public"
+      }
+    ],
+    "indexes": [
+      {
+        "indexdef": "CREATE UNIQUE INDEX ai_consents_pkey ON private.ai_consents USING btree (user_id)",
+        "indexname": "ai_consents_pkey",
+        "tablename": "ai_consents",
+        "schemaname": "private",
+        "tablespace": null
+      },
+      {
+        "indexdef": "CREATE UNIQUE INDEX ai_conversations_pkey ON private.ai_conversations USING btree (id)",
+        "indexname": "ai_conversations_pkey",
+        "tablename": "ai_conversations",
+        "schemaname": "private",
+        "tablespace": null
+      },
+      {
+        "indexdef": "CREATE UNIQUE INDEX ai_conversations_user_id_creation_request_id_key ON private.ai_conversations USING btree (user_id, creation_request_id)",
+        "indexname": "ai_conversations_user_id_creation_request_id_key",
+        "tablename": "ai_conversations",
+        "schemaname": "private",
+        "tablespace": null
+      },
+      {
+        "indexdef": "CREATE UNIQUE INDEX ai_conversations_user_id_id_key ON private.ai_conversations USING btree (user_id, id)",
+        "indexname": "ai_conversations_user_id_id_key",
+        "tablename": "ai_conversations",
+        "schemaname": "private",
+        "tablespace": null
+      },
+      {
+        "indexdef": "CREATE INDEX ai_conversations_owner_page ON private.ai_conversations USING btree (user_id, created_at DESC, id DESC)",
+        "indexname": "ai_conversations_owner_page",
+        "tablename": "ai_conversations",
+        "schemaname": "private",
+        "tablespace": null
+      },
+      {
+        "indexdef": "CREATE UNIQUE INDEX ai_requests_pkey ON private.ai_requests USING btree (user_id, request_id)",
+        "indexname": "ai_requests_pkey",
+        "tablename": "ai_requests",
+        "schemaname": "private",
+        "tablespace": null
+      },
+      {
+        "indexdef": "CREATE UNIQUE INDEX ai_one_pending ON private.ai_requests USING btree (user_id) WHERE (status = 'pending'::text)",
+        "indexname": "ai_one_pending",
+        "tablename": "ai_requests",
+        "schemaname": "private",
+        "tablespace": null
+      },
+      {
+        "indexdef": "CREATE INDEX ai_requests_history ON private.ai_requests USING btree (user_id, conversation_id, created_at DESC, request_id DESC)",
+        "indexname": "ai_requests_history",
+        "tablename": "ai_requests",
+        "schemaname": "private",
+        "tablespace": null
+      },
+      {
+        "indexdef": "CREATE INDEX ai_requests_expiry ON private.ai_requests USING btree (expires_at, user_id) WHERE (status = 'pending'::text)",
+        "indexname": "ai_requests_expiry",
+        "tablename": "ai_requests",
+        "schemaname": "private",
+        "tablespace": null
+      }
+    ],
+    "cron_job": [
+      {
+        "id": 1,
+        "name": "kiko-assistant-expiry",
+        "active": true,
+        "command": "select private.assistant_reap()",
+        "database": "postgres",
+        "schedule": "* * * * *",
+        "username": "postgres"
+      }
+    ],
+    "cron_runs": [
+      {
+        "status": "succeeded",
+        "end_time": "2026-12-03T05:30:00.037339+00:00",
+        "start_time": "2026-12-03T05:30:00.034365+00:00",
+        "return_message": "1 row"
+      }
+    ],
+    "migrations": [
+      {
+        "name": "account_foundation",
+        "version": "20261202091410"
+      },
+      {
+        "name": "community_media",
+        "version": "20261202101335"
+      },
+      {
+        "name": "social_messages",
+        "version": "20261203030026"
+      },
+      {
+        "name": "commerce_wallet",
+        "version": "20261203042413"
+      },
+      {
+        "name": "ai_assistant",
+        "version": "20261203052933"
+      }
+    ],
+    "ledger_kind": "CHECK ((kind = ANY (ARRAY['checkin'::text, 'reserve'::text, 'commit'::text, 'release'::text, 'purchase'::text, 'refund'::text, 'refund_reversal'::text, 'ai_reserve'::text, 'ai_commit'::text, 'ai_release'::text])))",
+    "ai_constraints": [
+      {
+        "name": "ai_consents_pkey",
+        "table": "ai_consents",
+        "definition": "PRIMARY KEY (user_id)"
+      },
+      {
+        "name": "ai_consents_user_id_fkey",
+        "table": "ai_consents",
+        "definition": "FOREIGN KEY (user_id) REFERENCES profiles(id) ON DELETE CASCADE"
+      },
+      {
+        "name": "ai_consents_version_check",
+        "table": "ai_consents",
+        "definition": "CHECK ((version = 'openai-v1'::text))"
+      },
+      {
+        "name": "ai_conversations_pkey",
+        "table": "ai_conversations",
+        "definition": "PRIMARY KEY (id)"
+      },
+      {
+        "name": "ai_conversations_title_check",
+        "table": "ai_conversations",
+        "definition": "CHECK (((char_length(title) >= 1) AND (char_length(title) <= 60)))"
+      },
+      {
+        "name": "ai_conversations_user_id_creation_request_id_key",
+        "table": "ai_conversations",
+        "definition": "UNIQUE (user_id, creation_request_id)"
+      },
+      {
+        "name": "ai_conversations_user_id_fkey",
+        "table": "ai_conversations",
+        "definition": "FOREIGN KEY (user_id) REFERENCES profiles(id) ON DELETE CASCADE"
+      },
+      {
+        "name": "ai_conversations_user_id_id_key",
+        "table": "ai_conversations",
+        "definition": "UNIQUE (user_id, id)"
+      },
+      {
+        "name": "ai_requests_check",
+        "table": "ai_requests",
+        "definition": "CHECK ((((status = 'pending'::text) AND (answer IS NULL) AND (completed_at IS NULL) AND (error_code IS NULL)) OR ((status = 'completed'::text) AND (answer IS NOT NULL) AND ((char_length(btrim(answer)) >= 1) AND (char_length(btrim(answer)) <= 12000)) AND (completed_at IS NOT NULL) AND (error_code IS NULL)) OR ((status = 'failed'::text) AND (answer IS NULL) AND (completed_at IS NOT NULL) AND (error_code IS NOT NULL))))"
+      },
+      {
+        "name": "ai_requests_consent_version_check",
+        "table": "ai_requests",
+        "definition": "CHECK ((consent_version = 'openai-v1'::text))"
+      },
+      {
+        "name": "ai_requests_pkey",
+        "table": "ai_requests",
+        "definition": "PRIMARY KEY (user_id, request_id)"
+      },
+      {
+        "name": "ai_requests_price_check",
+        "table": "ai_requests",
+        "definition": "CHECK ((price = 5))"
+      },
+      {
+        "name": "ai_requests_question_check",
+        "table": "ai_requests",
+        "definition": "CHECK (((char_length(question) >= 1) AND (char_length(question) <= 2000)))"
+      },
+      {
+        "name": "ai_requests_status_check",
+        "table": "ai_requests",
+        "definition": "CHECK ((status = ANY (ARRAY['pending'::text, 'completed'::text, 'failed'::text])))"
+      },
+      {
+        "name": "ai_requests_user_id_conversation_id_fkey",
+        "table": "ai_requests",
+        "definition": "FOREIGN KEY (user_id, conversation_id) REFERENCES private.ai_conversations(user_id, id) ON DELETE CASCADE"
+      },
+      {
+        "name": "ai_requests_user_id_fkey",
+        "table": "ai_requests",
+        "definition": "FOREIGN KEY (user_id) REFERENCES profiles(id) ON DELETE CASCADE"
+      }
+    ],
+    "cron_extension": {
+      "name": "pg_cron",
+      "schema": "pg_catalog",
+      "version": "1.6.4"
+    },
+    "server_version": "17.12",
+    "assistant_functions": [
+      {
+        "args": "c private.ai_conversations",
+        "name": "assistant_conversation",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "source": "\n select jsonb_build_object('id',c.id,'title',c.title,'created_at',c.created_at);\n",
+        "definer": false,
+        "definition": "CREATE OR REPLACE FUNCTION private.assistant_conversation(c private.ai_conversations)\n RETURNS jsonb\n LANGUAGE sql\n STABLE\n SET search_path TO ''\nAS $function$\n select jsonb_build_object('id',c.id,'title',c.title,'created_at',c.created_at);\n$function$\n",
+        "anon_execute": false,
+        "service_execute": false,
+        "authenticated_execute": false
+      },
+      {
+        "args": "u uuid",
+        "name": "assistant_expire",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "source": "\ndeclare r private.ai_requests;reason text;begin\n perform 1 from private.wallets where user_id=u for update skip locked;if not found then return;end if;\n for r in select * from private.ai_requests where user_id=u and status='pending' for update loop\n reason:=case when r.expires_at<=clock_timestamp() then 'request_expired'\n when not private.social_live(u,r.session_id) or r.token_expires_at<=clock_timestamp() then 'invalid_session'\n when not exists(select 1 from private.ai_consents where user_id=u and accepted and version=r.consent_version) then 'consent_required' end;\n if reason is not null then\n update private.ai_requests set status='failed',error_code=reason,completed_at=clock_timestamp(),fence=gen_random_uuid() where user_id=u and request_id=r.request_id and status='pending' and fence=r.fence;\n if found then\n update private.wallets set available=available+5,reserved=reserved-5 where user_id=u;\n insert into private.diamond_ledger(user_id,event_key,kind,amount) values(u,'ai:'||r.request_id||':release','ai_release',5);\n end if;end if;\n end loop;\nend ",
+        "definer": true,
+        "definition": "CREATE OR REPLACE FUNCTION private.assistant_expire(u uuid)\n RETURNS void\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO ''\nAS $function$\ndeclare r private.ai_requests;reason text;begin\n perform 1 from private.wallets where user_id=u for update skip locked;if not found then return;end if;\n for r in select * from private.ai_requests where user_id=u and status='pending' for update loop\n reason:=case when r.expires_at<=clock_timestamp() then 'request_expired'\n when not private.social_live(u,r.session_id) or r.token_expires_at<=clock_timestamp() then 'invalid_session'\n when not exists(select 1 from private.ai_consents where user_id=u and accepted and version=r.consent_version) then 'consent_required' end;\n if reason is not null then\n update private.ai_requests set status='failed',error_code=reason,completed_at=clock_timestamp(),fence=gen_random_uuid() where user_id=u and request_id=r.request_id and status='pending' and fence=r.fence;\n if found then\n update private.wallets set available=available+5,reserved=reserved-5 where user_id=u;\n insert into private.diamond_ledger(user_id,event_key,kind,amount) values(u,'ai:'||r.request_id||':release','ai_release',5);\n end if;end if;\n end loop;\nend $function$\n",
+        "anon_execute": false,
+        "service_execute": true,
+        "authenticated_execute": false
+      },
+      {
+        "args": "",
+        "name": "assistant_reap",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "source": "\ndeclare u uuid;begin\n for u in select user_id from private.ai_requests where status='pending' and expires_at<=clock_timestamp() order by expires_at limit 100 loop\n perform private.assistant_expire(u);\n end loop;\nend ",
+        "definer": true,
+        "definition": "CREATE OR REPLACE FUNCTION private.assistant_reap()\n RETURNS void\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO ''\nAS $function$\ndeclare u uuid;begin\n for u in select user_id from private.ai_requests where status='pending' and expires_at<=clock_timestamp() order by expires_at limit 100 loop\n perform private.assistant_expire(u);\n end loop;\nend $function$\n",
+        "anon_execute": false,
+        "service_execute": false,
+        "authenticated_execute": false
+      },
+      {
+        "args": "r private.ai_requests",
+        "name": "assistant_request",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "source": "\n select jsonb_build_object('request_id',r.request_id,'conversation_id',r.conversation_id,'question',r.question,'answer',r.answer,'status',r.status,'error_code',r.error_code,'created_at',r.created_at,'completed_at',r.completed_at);\n",
+        "definer": false,
+        "definition": "CREATE OR REPLACE FUNCTION private.assistant_request(r private.ai_requests)\n RETURNS jsonb\n LANGUAGE sql\n STABLE\n SET search_path TO ''\nAS $function$\n select jsonb_build_object('request_id',r.request_id,'conversation_id',r.conversation_id,'question',r.question,'answer',r.answer,'status',r.status,'error_code',r.error_code,'created_at',r.created_at,'completed_at',r.completed_at);\n$function$\n",
+        "anon_execute": false,
+        "service_execute": false,
+        "authenticated_execute": false
+      },
+      {
+        "args": "p_user_id uuid, p_session_id uuid, p_action text, p_payload jsonb, p_provider_ready boolean, p_token_expires timestamp with time zone",
+        "name": "assistant_action",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "public",
+        "source": "\ndeclare r private.ai_requests;c private.ai_conversations;v jsonb;items jsonb:='[]';tail jsonb;n integer:=0;lim integer:=coalesce((p_payload->>'limit')::int,20);ct timestamptz:=(p_payload->'cursor'->>'timestamp')::timestamptz;ci uuid:=(p_payload->'cursor'->>'id')::uuid;q text;ctx jsonb;begin\n if not private.social_live(p_user_id,p_session_id) then raise exception 'invalid_session';end if;\n insert into private.wallets(user_id) values(p_user_id) on conflict do nothing;\n perform 1 from private.wallets where user_id=p_user_id for update;\n if not private.social_live(p_user_id,p_session_id) then raise exception 'invalid_session';end if;\n perform private.assistant_expire(p_user_id);\n if p_action='bootstrap' then\n select * into r from private.ai_requests where user_id=p_user_id and status='pending';\n if r.request_id is not null then select * into c from private.ai_conversations where user_id=p_user_id and id=r.conversation_id;\n else select * into c from private.ai_conversations where user_id=p_user_id order by created_at desc,id desc limit 1;end if;\n return jsonb_build_object('wallet',private.community_wallet(p_user_id),'price',5,'provider','OpenAI','provider_ready',p_provider_ready,'consent_version','openai-v1','consent_accepted',coalesce((select accepted from private.ai_consents where user_id=p_user_id and version='openai-v1'),false),'latest_conversation',case when c.id is not null then private.assistant_conversation(c) end,'pending_request',case when r.request_id is not null then private.assistant_request(r) end);\n elsif p_action in ('accept_consent','revoke_consent') then\n if p_action='accept_consent' and p_payload->>'version' is distinct from 'openai-v1' then raise exception 'invalid_request';end if;\n insert into private.ai_consents(user_id,version,accepted) values(p_user_id,'openai-v1',p_action='accept_consent') on conflict(user_id) do update set version=excluded.version,accepted=excluded.accepted,updated_at=clock_timestamp();\n perform private.assistant_expire(p_user_id);\n return jsonb_build_object('consent_accepted',p_action='accept_consent','consent_version','openai-v1');\n elsif p_action='create_conversation' then\n insert into private.ai_conversations(user_id,creation_request_id) values(p_user_id,(p_payload->>'request_id')::uuid) on conflict(user_id,creation_request_id) do nothing;\n select * into c from private.ai_conversations where user_id=p_user_id and creation_request_id=(p_payload->>'request_id')::uuid;\n return jsonb_build_object('conversation',private.assistant_conversation(c));\n elsif p_action='conversations' then\n for c in select * from private.ai_conversations where user_id=p_user_id and (ct is null or (created_at,id)<(ct,ci)) order by created_at desc,id desc limit lim+1 loop\n n:=n+1;if n>lim then return jsonb_build_object('items',items,'next_cursor',tail);end if;\n items:=items||jsonb_build_array(private.assistant_conversation(c));tail:=jsonb_build_object('timestamp',c.created_at,'id',c.id);\n end loop;return jsonb_build_object('items',items);\n elsif p_action='history' then\n if not exists(select 1 from private.ai_conversations where user_id=p_user_id and id=(p_payload->>'conversation_id')::uuid) then raise exception 'not_found';end if;\n for r in select * from private.ai_requests where user_id=p_user_id and conversation_id=(p_payload->>'conversation_id')::uuid and (ct is null or (created_at,request_id)<(ct,ci)) order by created_at desc,request_id desc limit lim+1 loop\n n:=n+1;if n>lim then return jsonb_build_object('items',items,'next_cursor',tail);end if;\n items:=items||jsonb_build_array(private.assistant_request(r));tail:=jsonb_build_object('timestamp',r.created_at,'id',r.request_id);\n end loop;return jsonb_build_object('items',items);\n elsif p_action='status' then\n select * into r from private.ai_requests where user_id=p_user_id and request_id=(p_payload->>'request_id')::uuid;\n if not found then raise exception 'not_found';end if;\n return jsonb_build_object('request',private.assistant_request(r),'wallet',private.community_wallet(p_user_id));\n elsif p_action='submit' then\n q:=btrim(p_payload->>'question');if q is null or char_length(q) not between 1 and 2000 then raise exception 'invalid_request';end if;\n select * into r from private.ai_requests where user_id=p_user_id and request_id=(p_payload->>'request_id')::uuid;\n if found then\n if r.conversation_id<>(p_payload->>'conversation_id')::uuid or r.question<>q then raise exception 'request_conflict';end if;\n return jsonb_build_object('request',private.assistant_request(r),'wallet',private.community_wallet(p_user_id));end if;\n if not exists(select 1 from private.ai_conversations where user_id=p_user_id and id=(p_payload->>'conversation_id')::uuid) then raise exception 'not_found';end if;\n if not exists(select 1 from private.ai_consents where user_id=p_user_id and version='openai-v1' and accepted) then raise exception 'consent_required';end if;\n if not p_provider_ready then raise exception 'provider_unavailable';end if;\n if p_token_expires is null or p_token_expires<=clock_timestamp() then raise exception 'invalid_session';end if;\n if exists(select 1 from private.ai_requests where user_id=p_user_id and status='pending') then raise exception 'request_in_progress';end if;\n if (select available from private.wallets where user_id=p_user_id)<5 then raise exception 'insufficient_diamonds';end if;\n insert into private.ai_requests(user_id,request_id,conversation_id,question,session_id,token_expires_at,consent_version) values(p_user_id,(p_payload->>'request_id')::uuid,(p_payload->>'conversation_id')::uuid,q,p_session_id,p_token_expires,'openai-v1') returning * into r;\n update private.wallets set available=available-5,reserved=reserved+5 where user_id=p_user_id;\n insert into private.diamond_ledger(user_id,event_key,kind,amount) values(p_user_id,'ai:'||r.request_id||':reserve','ai_reserve',5);\n update private.ai_conversations set title=left(q,60) where user_id=p_user_id and id=r.conversation_id and not exists(select 1 from private.ai_requests where user_id=p_user_id and conversation_id=r.conversation_id and request_id<>r.request_id);\n select coalesce(jsonb_agg(jsonb_build_object('question',x.question,'answer',x.answer) order by x.created_at,x.request_id),'[]') into ctx from (select * from private.ai_requests where user_id=p_user_id and conversation_id=r.conversation_id and status='completed' order by created_at desc,request_id desc limit 6) x;\n return jsonb_build_object('request',private.assistant_request(r),'wallet',private.community_wallet(p_user_id),'_work',jsonb_build_object('fence',r.fence,'context',ctx));\n end if;raise exception 'invalid_request';\nend ",
+        "definer": true,
+        "definition": "CREATE OR REPLACE FUNCTION public.assistant_action(p_user_id uuid, p_session_id uuid, p_action text, p_payload jsonb DEFAULT '{}'::jsonb, p_provider_ready boolean DEFAULT false, p_token_expires timestamp with time zone DEFAULT NULL::timestamp with time zone)\n RETURNS jsonb\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO ''\nAS $function$\ndeclare r private.ai_requests;c private.ai_conversations;v jsonb;items jsonb:='[]';tail jsonb;n integer:=0;lim integer:=coalesce((p_payload->>'limit')::int,20);ct timestamptz:=(p_payload->'cursor'->>'timestamp')::timestamptz;ci uuid:=(p_payload->'cursor'->>'id')::uuid;q text;ctx jsonb;begin\n if not private.social_live(p_user_id,p_session_id) then raise exception 'invalid_session';end if;\n insert into private.wallets(user_id) values(p_user_id) on conflict do nothing;\n perform 1 from private.wallets where user_id=p_user_id for update;\n if not private.social_live(p_user_id,p_session_id) then raise exception 'invalid_session';end if;\n perform private.assistant_expire(p_user_id);\n if p_action='bootstrap' then\n select * into r from private.ai_requests where user_id=p_user_id and status='pending';\n if r.request_id is not null then select * into c from private.ai_conversations where user_id=p_user_id and id=r.conversation_id;\n else select * into c from private.ai_conversations where user_id=p_user_id order by created_at desc,id desc limit 1;end if;\n return jsonb_build_object('wallet',private.community_wallet(p_user_id),'price',5,'provider','OpenAI','provider_ready',p_provider_ready,'consent_version','openai-v1','consent_accepted',coalesce((select accepted from private.ai_consents where user_id=p_user_id and version='openai-v1'),false),'latest_conversation',case when c.id is not null then private.assistant_conversation(c) end,'pending_request',case when r.request_id is not null then private.assistant_request(r) end);\n elsif p_action in ('accept_consent','revoke_consent') then\n if p_action='accept_consent' and p_payload->>'version' is distinct from 'openai-v1' then raise exception 'invalid_request';end if;\n insert into private.ai_consents(user_id,version,accepted) values(p_user_id,'openai-v1',p_action='accept_consent') on conflict(user_id) do update set version=excluded.version,accepted=excluded.accepted,updated_at=clock_timestamp();\n perform private.assistant_expire(p_user_id);\n return jsonb_build_object('consent_accepted',p_action='accept_consent','consent_version','openai-v1');\n elsif p_action='create_conversation' then\n insert into private.ai_conversations(user_id,creation_request_id) values(p_user_id,(p_payload->>'request_id')::uuid) on conflict(user_id,creation_request_id) do nothing;\n select * into c from private.ai_conversations where user_id=p_user_id and creation_request_id=(p_payload->>'request_id')::uuid;\n return jsonb_build_object('conversation',private.assistant_conversation(c));\n elsif p_action='conversations' then\n for c in select * from private.ai_conversations where user_id=p_user_id and (ct is null or (created_at,id)<(ct,ci)) order by created_at desc,id desc limit lim+1 loop\n n:=n+1;if n>lim then return jsonb_build_object('items',items,'next_cursor',tail);end if;\n items:=items||jsonb_build_array(private.assistant_conversation(c));tail:=jsonb_build_object('timestamp',c.created_at,'id',c.id);\n end loop;return jsonb_build_object('items',items);\n elsif p_action='history' then\n if not exists(select 1 from private.ai_conversations where user_id=p_user_id and id=(p_payload->>'conversation_id')::uuid) then raise exception 'not_found';end if;\n for r in select * from private.ai_requests where user_id=p_user_id and conversation_id=(p_payload->>'conversation_id')::uuid and (ct is null or (created_at,request_id)<(ct,ci)) order by created_at desc,request_id desc limit lim+1 loop\n n:=n+1;if n>lim then return jsonb_build_object('items',items,'next_cursor',tail);end if;\n items:=items||jsonb_build_array(private.assistant_request(r));tail:=jsonb_build_object('timestamp',r.created_at,'id',r.request_id);\n end loop;return jsonb_build_object('items',items);\n elsif p_action='status' then\n select * into r from private.ai_requests where user_id=p_user_id and request_id=(p_payload->>'request_id')::uuid;\n if not found then raise exception 'not_found';end if;\n return jsonb_build_object('request',private.assistant_request(r),'wallet',private.community_wallet(p_user_id));\n elsif p_action='submit' then\n q:=btrim(p_payload->>'question');if q is null or char_length(q) not between 1 and 2000 then raise exception 'invalid_request';end if;\n select * into r from private.ai_requests where user_id=p_user_id and request_id=(p_payload->>'request_id')::uuid;\n if found then\n if r.conversation_id<>(p_payload->>'conversation_id')::uuid or r.question<>q then raise exception 'request_conflict';end if;\n return jsonb_build_object('request',private.assistant_request(r),'wallet',private.community_wallet(p_user_id));end if;\n if not exists(select 1 from private.ai_conversations where user_id=p_user_id and id=(p_payload->>'conversation_id')::uuid) then raise exception 'not_found';end if;\n if not exists(select 1 from private.ai_consents where user_id=p_user_id and version='openai-v1' and accepted) then raise exception 'consent_required';end if;\n if not p_provider_ready then raise exception 'provider_unavailable';end if;\n if p_token_expires is null or p_token_expires<=clock_timestamp() then raise exception 'invalid_session';end if;\n if exists(select 1 from private.ai_requests where user_id=p_user_id and status='pending') then raise exception 'request_in_progress';end if;\n if (select available from private.wallets where user_id=p_user_id)<5 then raise exception 'insufficient_diamonds';end if;\n insert into private.ai_requests(user_id,request_id,conversation_id,question,session_id,token_expires_at,consent_version) values(p_user_id,(p_payload->>'request_id')::uuid,(p_payload->>'conversation_id')::uuid,q,p_session_id,p_token_expires,'openai-v1') returning * into r;\n update private.wallets set available=available-5,reserved=reserved+5 where user_id=p_user_id;\n insert into private.diamond_ledger(user_id,event_key,kind,amount) values(p_user_id,'ai:'||r.request_id||':reserve','ai_reserve',5);\n update private.ai_conversations set title=left(q,60) where user_id=p_user_id and id=r.conversation_id and not exists(select 1 from private.ai_requests where user_id=p_user_id and conversation_id=r.conversation_id and request_id<>r.request_id);\n select coalesce(jsonb_agg(jsonb_build_object('question',x.question,'answer',x.answer) order by x.created_at,x.request_id),'[]') into ctx from (select * from private.ai_requests where user_id=p_user_id and conversation_id=r.conversation_id and status='completed' order by created_at desc,request_id desc limit 6) x;\n return jsonb_build_object('request',private.assistant_request(r),'wallet',private.community_wallet(p_user_id),'_work',jsonb_build_object('fence',r.fence,'context',ctx));\n end if;raise exception 'invalid_request';\nend $function$\n",
+        "anon_execute": false,
+        "service_execute": true,
+        "authenticated_execute": false
+      },
+      {
+        "args": "p_user_id uuid, p_request_id uuid, p_fence uuid, p_answer text, p_error text",
+        "name": "assistant_finish",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "public",
+        "source": "\ndeclare r private.ai_requests;reason text;begin\n perform 1 from private.wallets where user_id=p_user_id for update;\n select * into r from private.ai_requests where user_id=p_user_id and request_id=p_request_id for update;\n if not found then raise exception 'not_found';end if;\n if r.status='pending' and r.fence=p_fence then\n reason:=case when r.expires_at<=clock_timestamp() then 'request_expired'\n when not private.social_live(p_user_id,r.session_id) or r.token_expires_at<=clock_timestamp() then 'invalid_session'\n when not exists(select 1 from private.ai_consents where user_id=p_user_id and accepted and version=r.consent_version) then 'consent_required'\n when p_error is not null or p_answer is null or char_length(btrim(p_answer)) not between 1 and 12000 then 'generation_failed' end;\n if reason is null then\n update private.ai_requests set status='completed',answer=btrim(p_answer),completed_at=clock_timestamp(),fence=gen_random_uuid() where user_id=p_user_id and request_id=p_request_id;\n update private.wallets set reserved=reserved-5 where user_id=p_user_id;\n insert into private.diamond_ledger(user_id,event_key,kind,amount) values(p_user_id,'ai:'||p_request_id||':commit','ai_commit',5);\n else\n update private.ai_requests set status='failed',error_code=reason,completed_at=clock_timestamp(),fence=gen_random_uuid() where user_id=p_user_id and request_id=p_request_id;\n update private.wallets set available=available+5,reserved=reserved-5 where user_id=p_user_id;\n insert into private.diamond_ledger(user_id,event_key,kind,amount) values(p_user_id,'ai:'||p_request_id||':release','ai_release',5);\n end if;end if;\n -- Returning an error marker instead of raising preserves the release transaction.\n if not private.social_live(p_user_id,r.session_id) or r.token_expires_at<=clock_timestamp() then return jsonb_build_object('_invalid_session',true);end if;\n select * into r from private.ai_requests where user_id=p_user_id and request_id=p_request_id;\n return jsonb_build_object('request',private.assistant_request(r),'wallet',private.community_wallet(p_user_id));\nend ",
+        "definer": true,
+        "definition": "CREATE OR REPLACE FUNCTION public.assistant_finish(p_user_id uuid, p_request_id uuid, p_fence uuid, p_answer text DEFAULT NULL::text, p_error text DEFAULT NULL::text)\n RETURNS jsonb\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO ''\nAS $function$\ndeclare r private.ai_requests;reason text;begin\n perform 1 from private.wallets where user_id=p_user_id for update;\n select * into r from private.ai_requests where user_id=p_user_id and request_id=p_request_id for update;\n if not found then raise exception 'not_found';end if;\n if r.status='pending' and r.fence=p_fence then\n reason:=case when r.expires_at<=clock_timestamp() then 'request_expired'\n when not private.social_live(p_user_id,r.session_id) or r.token_expires_at<=clock_timestamp() then 'invalid_session'\n when not exists(select 1 from private.ai_consents where user_id=p_user_id and accepted and version=r.consent_version) then 'consent_required'\n when p_error is not null or p_answer is null or char_length(btrim(p_answer)) not between 1 and 12000 then 'generation_failed' end;\n if reason is null then\n update private.ai_requests set status='completed',answer=btrim(p_answer),completed_at=clock_timestamp(),fence=gen_random_uuid() where user_id=p_user_id and request_id=p_request_id;\n update private.wallets set reserved=reserved-5 where user_id=p_user_id;\n insert into private.diamond_ledger(user_id,event_key,kind,amount) values(p_user_id,'ai:'||p_request_id||':commit','ai_commit',5);\n else\n update private.ai_requests set status='failed',error_code=reason,completed_at=clock_timestamp(),fence=gen_random_uuid() where user_id=p_user_id and request_id=p_request_id;\n update private.wallets set available=available+5,reserved=reserved-5 where user_id=p_user_id;\n insert into private.diamond_ledger(user_id,event_key,kind,amount) values(p_user_id,'ai:'||p_request_id||':release','ai_release',5);\n end if;end if;\n -- Returning an error marker instead of raising preserves the release transaction.\n if not private.social_live(p_user_id,r.session_id) or r.token_expires_at<=clock_timestamp() then return jsonb_build_object('_invalid_session',true);end if;\n select * into r from private.ai_requests where user_id=p_user_id and request_id=p_request_id;\n return jsonb_build_object('request',private.assistant_request(r),'wallet',private.community_wallet(p_user_id));\nend $function$\n",
+        "anon_execute": false,
+        "service_execute": true,
+        "authenticated_execute": false
+      }
+    ],
+    "client_table_grants": [],
+    "client_table_policies": []
+  },
+  "advisors": {
+    "issues": [
+      {
+        "id": "authenticated_security_definer_function_executable",
+        "title": "Signed-In Users Can Execute SECURITY DEFINER Function",
+        "description": "Detects `SECURITY DEFINER` functions that are callable by signed-in users. Revoke `EXECUTE`, switch the function to `SECURITY INVOKER`, or move it out of your exposed API schema if signed-in users should not call it.",
+        "severity": "warning",
+        "category": "security",
+        "source": "lint",
+        "docs_url": "https://supabase.com/docs/guides/database/database-linter?lint=0029_authenticated_security_definer_function_executable",
+        "affected_count": 1,
+        "affected": [
+          {
+            "id": "authenticated_security_definer_function_executable_public_social_event_session_",
+            "resource": {
+              "type": "function",
+              "name": "social_event_session()",
+              "schema": "public"
+            },
+            "detail": "Function `public.social_event_session()` can be executed by the `authenticated` role as a `SECURITY DEFINER` function via `/rest/v1/rpc/social_event_session`. Revoke `EXECUTE` or switch it to `SECURITY INVOKER` if that is not intentional.",
+            "severity": "warning"
+          }
+        ]
+      },
+      {
+        "id": "auth_db_connections_absolute",
+        "title": "Auth DB Connection Strategy is not Percentage",
+        "description": "Using a percentage based allocation connection strategy for Auth can help to improve the server's performance when increasing instance size.",
+        "severity": "info",
+        "category": "performance",
+        "source": "lint",
+        "docs_url": "https://supabase.com/docs/guides/deployment/going-into-prod",
+        "affected_count": 1,
+        "affected": [
+          {
+            "id": "auth_db_connections_absolute",
+            "resource": {
+              "type": "auth",
+              "name": "Auth",
+              "schema": null
+            },
+            "detail": "Your project's Auth server is configured to use at most 10 connections. Increasing the instance size without manually adjusting this number will not improve the performance of the Auth server. Switch to a percentage based connection allocation strategy instead.",
+            "severity": "info"
+          }
+        ]
+      },
+      {
+        "id": "rls_enabled_no_policy",
+        "title": "RLS Enabled No Policy",
+        "description": "Detects cases where row level security (RLS) has been enabled on a table but no RLS policies have been created.",
+        "severity": "info",
+        "category": "security",
+        "source": "lint",
+        "docs_url": "https://supabase.com/docs/guides/database/database-linter?lint=0008_rls_enabled_no_policy",
+        "affected_count": 25,
+        "affected": [
+          {
+            "id": "rls_enabled_no_policy_private_account_rate_limits",
+            "resource": {
+              "type": "table",
+              "name": "account_rate_limits",
+              "schema": "private"
+            },
+            "detail": "Table `private.account_rate_limits` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_ai_consents",
+            "resource": {
+              "type": "table",
+              "name": "ai_consents",
+              "schema": "private"
+            },
+            "detail": "Table `private.ai_consents` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_ai_conversations",
+            "resource": {
+              "type": "table",
+              "name": "ai_conversations",
+              "schema": "private"
+            },
+            "detail": "Table `private.ai_conversations` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_ai_requests",
+            "resource": {
+              "type": "table",
+              "name": "ai_requests",
+              "schema": "private"
+            },
+            "detail": "Table `private.ai_requests` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_checkins",
+            "resource": {
+              "type": "table",
+              "name": "checkins",
+              "schema": "private"
+            },
+            "detail": "Table `private.checkins` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_commerce_catalog",
+            "resource": {
+              "type": "table",
+              "name": "commerce_catalog",
+              "schema": "private"
+            },
+            "detail": "Table `private.commerce_catalog` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_commerce_notifications",
+            "resource": {
+              "type": "table",
+              "name": "commerce_notifications",
+              "schema": "private"
+            },
+            "detail": "Table `private.commerce_notifications` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_commerce_orders",
+            "resource": {
+              "type": "table",
+              "name": "commerce_orders",
+              "schema": "private"
+            },
+            "detail": "Table `private.commerce_orders` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_commerce_transactions",
+            "resource": {
+              "type": "table",
+              "name": "commerce_transactions",
+              "schema": "private"
+            },
+            "detail": "Table `private.commerce_transactions` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_diamond_ledger",
+            "resource": {
+              "type": "table",
+              "name": "diamond_ledger",
+              "schema": "private"
+            },
+            "detail": "Table `private.diamond_ledger` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_social_reads",
+            "resource": {
+              "type": "table",
+              "name": "social_reads",
+              "schema": "private"
+            },
+            "detail": "Table `private.social_reads` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_social_reports",
+            "resource": {
+              "type": "table",
+              "name": "social_reports",
+              "schema": "private"
+            },
+            "detail": "Table `private.social_reports` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_social_uploads",
+            "resource": {
+              "type": "table",
+              "name": "social_uploads",
+              "schema": "private"
+            },
+            "detail": "Table `private.social_uploads` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_wallets",
+            "resource": {
+              "type": "table",
+              "name": "wallets",
+              "schema": "private"
+            },
+            "detail": "Table `private.wallets` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_public_content_reports",
+            "resource": {
+              "type": "table",
+              "name": "content_reports",
+              "schema": "public"
+            },
+            "detail": "Table `public.content_reports` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_public_destinations",
+            "resource": {
+              "type": "table",
+              "name": "destinations",
+              "schema": "public"
+            },
+            "detail": "Table `public.destinations` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_public_short_videos",
+            "resource": {
+              "type": "table",
+              "name": "short_videos",
+              "schema": "public"
+            },
+            "detail": "Table `public.short_videos` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_public_social_conversations",
+            "resource": {
+              "type": "table",
+              "name": "social_conversations",
+              "schema": "public"
+            },
+            "detail": "Table `public.social_conversations` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_public_social_messages",
+            "resource": {
+              "type": "table",
+              "name": "social_messages",
+              "schema": "public"
+            },
+            "detail": "Table `public.social_messages` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_public_social_notifications",
+            "resource": {
+              "type": "table",
+              "name": "social_notifications",
+              "schema": "public"
+            },
+            "detail": "Table `public.social_notifications` has RLS enabled, but no policies exist",
+            "severity": "info"
+          }
+        ]
+      },
+      {
+        "id": "unindexed_foreign_keys",
+        "title": "Unindexed foreign keys",
+        "description": "Identifies foreign key constraints without a covering index, which can impact database performance.",
+        "severity": "info",
+        "category": "performance",
+        "source": "lint",
+        "docs_url": "https://supabase.com/docs/guides/database/database-linter?lint=0001_unindexed_foreign_keys",
+        "affected_count": 7,
+        "affected": [
+          {
+            "id": "unindexed_foreign_keys_private_commerce_transactions_commerce_transactions_order_id_fkey",
+            "resource": {
+              "type": "table",
+              "name": "commerce_transactions",
+              "schema": "private"
+            },
+            "detail": "Table `private.commerce_transactions` has a foreign key `commerce_transactions_order_id_fkey` without a covering index. This can lead to suboptimal query performance.",
+            "severity": "info"
+          },
+          {
+            "id": "unindexed_foreign_keys_private_social_reads_social_reads_user_id_fkey",
+            "resource": {
+              "type": "table",
+              "name": "social_reads",
+              "schema": "private"
+            },
+            "detail": "Table `private.social_reads` has a foreign key `social_reads_user_id_fkey` without a covering index. This can lead to suboptimal query performance.",
+            "severity": "info"
+          },
+          {
+            "id": "unindexed_foreign_keys_private_social_reports_social_reports_author_id_fkey",
+            "resource": {
+              "type": "table",
+              "name": "social_reports",
+              "schema": "private"
+            },
+            "detail": "Table `private.social_reports` has a foreign key `social_reports_author_id_fkey` without a covering index. This can lead to suboptimal query performance.",
+            "severity": "info"
+          },
+          {
+            "id": "unindexed_foreign_keys_private_social_reports_social_reports_message_id_fkey",
+            "resource": {
+              "type": "table",
+              "name": "social_reports",
+              "schema": "private"
+            },
+            "detail": "Table `private.social_reports` has a foreign key `social_reports_message_id_fkey` without a covering index. This can lead to suboptimal query performance.",
+            "severity": "info"
+          },
+          {
+            "id": "unindexed_foreign_keys_private_social_uploads_social_uploads_conversation_id_fkey",
+            "resource": {
+              "type": "table",
+              "name": "social_uploads",
+              "schema": "private"
+            },
+            "detail": "Table `private.social_uploads` has a foreign key `social_uploads_conversation_id_fkey` without a covering index. This can lead to suboptimal query performance.",
+            "severity": "info"
+          },
+          {
+            "id": "unindexed_foreign_keys_public_social_notifications_social_notifications_actor_id_fkey",
+            "resource": {
+              "type": "table",
+              "name": "social_notifications",
+              "schema": "public"
+            },
+            "detail": "Table `public.social_notifications` has a foreign key `social_notifications_actor_id_fkey` without a covering index. This can lead to suboptimal query performance.",
+            "severity": "info"
+          },
+          {
+            "id": "unindexed_foreign_keys_public_social_notifications_social_notifications_video_id_fkey",
+            "resource": {
+              "type": "table",
+              "name": "social_notifications",
+              "schema": "public"
+            },
+            "detail": "Table `public.social_notifications` has a foreign key `social_notifications_video_id_fkey` without a covering index. This can lead to suboptimal query performance.",
+            "severity": "info"
+          }
+        ]
+      },
+      {
+        "id": "unused_index",
+        "title": "Unused Index",
+        "description": "Detects if an index has never been used and may be a candidate for removal.",
+        "severity": "info",
+        "category": "performance",
+        "source": "lint",
+        "docs_url": "https://supabase.com/docs/guides/database/database-linter?lint=0005_unused_index",
+        "affected_count": 26,
+        "affected": [
+          {
+            "id": "unused_index_private_ai_conversations_ai_conversations_owner_page",
+            "resource": {
+              "type": "table",
+              "name": "ai_conversations",
+              "schema": "private"
+            },
+            "detail": "Index `ai_conversations_owner_page` on table `private.ai_conversations` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_private_ai_requests_ai_requests_expiry",
+            "resource": {
+              "type": "table",
+              "name": "ai_requests",
+              "schema": "private"
+            },
+            "detail": "Index `ai_requests_expiry` on table `private.ai_requests` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_private_ai_requests_ai_requests_history",
+            "resource": {
+              "type": "table",
+              "name": "ai_requests",
+              "schema": "private"
+            },
+            "detail": "Index `ai_requests_history` on table `private.ai_requests` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_private_social_reports_social_reports_rate",
+            "resource": {
+              "type": "table",
+              "name": "social_reports",
+              "schema": "private"
+            },
+            "detail": "Index `social_reports_rate` on table `private.social_reports` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_private_social_uploads_uploads_rate",
+            "resource": {
+              "type": "table",
+              "name": "social_uploads",
+              "schema": "private"
+            },
+            "detail": "Index `uploads_rate` on table `private.social_uploads` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_content_reports_reports_owner_idx",
+            "resource": {
+              "type": "table",
+              "name": "content_reports",
+              "schema": "public"
+            },
+            "detail": "Index `reports_owner_idx` on table `public.content_reports` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_content_reports_reports_video_idx",
+            "resource": {
+              "type": "table",
+              "name": "content_reports",
+              "schema": "public"
+            },
+            "detail": "Index `reports_video_idx` on table `public.content_reports` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_short_videos_videos_destination_idx",
+            "resource": {
+              "type": "table",
+              "name": "short_videos",
+              "schema": "public"
+            },
+            "detail": "Index `videos_destination_idx` on table `public.short_videos` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_short_videos_videos_feed_idx",
+            "resource": {
+              "type": "table",
+              "name": "short_videos",
+              "schema": "public"
+            },
+            "detail": "Index `videos_feed_idx` on table `public.short_videos` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_short_videos_videos_owner_idx",
+            "resource": {
+              "type": "table",
+              "name": "short_videos",
+              "schema": "public"
+            },
+            "detail": "Index `videos_owner_idx` on table `public.short_videos` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_social_conversations_conversations_high",
+            "resource": {
+              "type": "table",
+              "name": "social_conversations",
+              "schema": "public"
+            },
+            "detail": "Index `conversations_high` on table `public.social_conversations` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_social_conversations_conversations_low",
+            "resource": {
+              "type": "table",
+              "name": "social_conversations",
+              "schema": "public"
+            },
+            "detail": "Index `conversations_low` on table `public.social_conversations` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_social_events_events_recipient",
+            "resource": {
+              "type": "table",
+              "name": "social_events",
+              "schema": "public"
+            },
+            "detail": "Index `events_recipient` on table `public.social_events` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_social_messages_messages_page",
+            "resource": {
+              "type": "table",
+              "name": "social_messages",
+              "schema": "public"
+            },
+            "detail": "Index `messages_page` on table `public.social_messages` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_social_messages_messages_sender_rate",
+            "resource": {
+              "type": "table",
+              "name": "social_messages",
+              "schema": "public"
+            },
+            "detail": "Index `messages_sender_rate` on table `public.social_messages` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_social_notifications_notifications_page",
+            "resource": {
+              "type": "table",
+              "name": "social_notifications",
+              "schema": "public"
+            },
+            "detail": "Index `notifications_page` on table `public.social_notifications` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_user_blocks_blocks_author_idx",
+            "resource": {
+              "type": "table",
+              "name": "user_blocks",
+              "schema": "public"
+            },
+            "detail": "Index `blocks_author_idx` on table `public.user_blocks` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_user_blocks_blocks_page",
+            "resource": {
+              "type": "table",
+              "name": "user_blocks",
+              "schema": "public"
+            },
+            "detail": "Index `blocks_page` on table `public.user_blocks` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_user_follows_followers_page",
+            "resource": {
+              "type": "table",
+              "name": "user_follows",
+              "schema": "public"
+            },
+            "detail": "Index `followers_page` on table `public.user_follows` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_user_follows_follows_author_idx",
+            "resource": {
+              "type": "table",
+              "name": "user_follows",
+              "schema": "public"
+            },
+            "detail": "Index `follows_author_idx` on table `public.user_follows` has not been used",
+            "severity": "info"
+          }
+        ]
+      }
+    ],
+    "checks": [
+      {
+        "type": "security",
+        "status": "complete"
+      },
+      {
+        "type": "performance",
+        "status": "complete"
+      },
+      {
+        "type": "health",
+        "status": "complete"
+      }
+    ]
+  },
+  "scope": "reviewed DDL/Edge deployment, source/ACL/RLS/cron/readback only; no authenticated positive chat/provider/native acceptance; unauthorized probes recorded separately",
+  "probe_report": "assistant-boundary-probes.json",
+  "after_probes": {
+  "ledger": 0,
+  "videos": 0,
+  "wallets": 0,
+  "checkins": 0,
+  "messages": 0,
+  "profiles": 0,
+  "auth_users": 0,
+  "checked_at": "2026-12-03T05:31:10.49777+00:00",
+  "ai_consents": 0,
+  "ai_requests": 0,
+  "commerce_orders": 0,
+  "ai_conversations": 0,
+  "commerce_transactions": 0,
+  "commerce_notifications": 0
+}
+}

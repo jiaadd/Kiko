@@ -1,0 +1,175 @@
+✖ generation bounds reject days, budget, style, unknown owner and price (5.671598ms)
+✖ update requires operation identity, positive revision and complete valid document (0.393105ms)
+✖ plan normalization preserves every day and checklist state but rejects missing days and duplicate ids (0.210604ms)
+✖ provider sends only trip fields to fixed free model and converts model checklist (0.839475ms)
+✔ provider rejects truncation, invalid JSON, incomplete days, tools and missing key (0.72043ms)
+✖ generation uses persisted draft and fenced finish then session-checked status (32.442317ms)
+✖ exact retry and free reads never invoke provider (0.628757ms)
+✖ provider failure releases through finisher and returns authoritative status (0.557079ms)
+✖ anonymous generation cannot reach RPC or provider (0.600377ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 1
+ℹ fail 8
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 155.854169
+
+✖ failing tests:
+
+test at supabase/tests/trip_planner_test.mjs:8:1
+✖ generation bounds reject days, budget, style, unknown owner and price (5.671598ms)
+  AssertionError [ERR_ASSERTION]: Got unwanted exception.
+  Actual message: "Trip Planner is not implemented"
+      at TestContext.<anonymous> (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/tests/trip_planner_test.mjs:11:9)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: Error: Trip Planner is not implemented
+        at validateRequest (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/trip-planner/core.js:2:41)
+        at file:///Users/shangbao666/Desktop/Project/Kiko/supabase/tests/trip_planner_test.mjs:11:26
+        at getActual (node:assert:611:5)
+        at strict.doesNotThrow (node:assert:779:32)
+        at TestContext.<anonymous> (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/tests/trip_planner_test.mjs:11:9)
+        at Test.runInAsyncScope (node:async_hooks:227:14)
+        at Test.run (node:internal/test_runner/test:1402:25)
+        at Test.start (node:internal/test_runner/test:1262:17)
+        at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17),
+    expected: undefined,
+    operator: 'doesNotThrow',
+    diff: 'simple'
+  }
+
+test at supabase/tests/trip_planner_test.mjs:13:1
+✖ update requires operation identity, positive revision and complete valid document (0.393105ms)
+  AssertionError [ERR_ASSERTION]: Got unwanted exception.
+  Actual message: "Trip Planner is not implemented"
+      at TestContext.<anonymous> (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/tests/trip_planner_test.mjs:16:9)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: Error: Trip Planner is not implemented
+        at validateRequest (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/trip-planner/core.js:2:41)
+        at file:///Users/shangbao666/Desktop/Project/Kiko/supabase/tests/trip_planner_test.mjs:16:26
+        at getActual (node:assert:611:5)
+        at strict.doesNotThrow (node:assert:779:32)
+        at TestContext.<anonymous> (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/tests/trip_planner_test.mjs:16:9)
+        at Test.runInAsyncScope (node:async_hooks:227:14)
+        at Test.run (node:internal/test_runner/test:1402:25)
+        at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+        at Test.postRun (node:internal/test_runner/test:1542:19)
+        at Test.run (node:internal/test_runner/test:1467:12),
+    expected: undefined,
+    operator: 'doesNotThrow',
+    diff: 'simple'
+  }
+
+test at supabase/tests/trip_planner_test.mjs:18:1
+✖ plan normalization preserves every day and checklist state but rejects missing days and duplicate ids (0.210604ms)
+  Error: Trip Planner is not implemented
+      at normalizePlan (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/functions/trip-planner/provider.js:2:39)
+      at TestContext.<anonymous> (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/tests/trip_planner_test.mjs:19:19)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7)
+
+test at supabase/tests/trip_planner_test.mjs:22:1
+✖ provider sends only trip fields to fixed free model and converts model checklist (0.839475ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  false !== true
+  
+      at TestContext.<anonymous> (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/tests/trip_planner_test.mjs:26:9)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at supabase/tests/trip_planner_test.mjs:46:1
+✖ generation uses persisted draft and fenced finish then session-checked status (32.442317ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  503 !== 200
+  
+      at TestContext.<anonymous> (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/tests/trip_planner_test.mjs:48:71)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 503,
+    expected: 200,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at supabase/tests/trip_planner_test.mjs:53:1
+✖ exact retry and free reads never invoke provider (0.628757ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  503 !== 200
+  
+      at TestContext.<anonymous> (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/tests/trip_planner_test.mjs:55:166)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 503,
+    expected: 200,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at supabase/tests/trip_planner_test.mjs:58:1
+✖ provider failure releases through finisher and returns authoritative status (0.557079ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  503 !== 200
+  
+      at TestContext.<anonymous> (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/tests/trip_planner_test.mjs:60:71)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 503,
+    expected: 200,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at supabase/tests/trip_planner_test.mjs:62:1
+✖ anonymous generation cannot reach RPC or provider (0.600377ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  503 !== 401
+  
+      at TestContext.<anonymous> (file:///Users/shangbao666/Desktop/Project/Kiko/supabase/tests/trip_planner_test.mjs:63:103)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 503,
+    expected: 401,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

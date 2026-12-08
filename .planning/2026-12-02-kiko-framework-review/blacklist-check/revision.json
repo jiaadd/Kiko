@@ -1,0 +1,10 @@
+{
+  "at": "2026-12-04T07:30:14.763Z",
+  "sourceFiles": 189,
+  "sourceDifferences": [],
+  "sourceBasis": "../wallet-reference-price/source-final.json",
+  "installedFiles": 49,
+  "installedBundleUnchanged": true,
+  "priorTestRun": "../wallet-reference-price/native-tests01.log",
+  "nativeBuildOrSourceChangeThisCheck": false
+}

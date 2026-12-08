@@ -1,0 +1,17 @@
+{
+  "report_id": "d408fbe3-f34a-4ab0-b3ad-58ce29d9b22a",
+  "checks": [
+    "new_email_0_routes_to_register",
+    "new_email_1_routes_to_register",
+    "mutual_follow_is_friend",
+    "friend_visible_to_both_owners",
+    "private_remark_saved",
+    "remark_not_leaked_to_peer",
+    "bidirectional_private_messages_read_back",
+    "actual_photo_upload_submission",
+    "photo_submission_reserves_99",
+    "photo_submit_retry_idempotent",
+    "member_report_visible_in_my_reports",
+    "member_report_detail_read_back"
+  ]
+}

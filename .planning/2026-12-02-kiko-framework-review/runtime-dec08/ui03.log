@@ -1,0 +1,232 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -xctestrun /tmp/kiko-runtime-dec08-dd/Build/Products/KikoLiveAcceptance-private.xctestrun -destination "platform=iOS Simulator,id=3419437A-FE5C-44A4-8204-CA2D2C6D87DC" -parallel-testing-enabled NO -resultBundlePath /tmp/kiko-live-ui03.xcresult "-only-testing:KikoLiveUITests/KikoLiveAcceptanceUITests/test02ChatSettingsAndExistingLogin" test-without-building
+
+2026-12-08 12:00:39.490 xcodebuild[37349:357826] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+Writing result bundle at path:
+	/tmp/kiko-live-ui03.xcresult
+
+2026-12-08 12:00:39.502 xcodebuild[37349:357826] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-08 12:00:39.821 xcodebuild[37349:357826] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-08 12:00:42.435369+0800 KikoLiveUITests-Runner[37360:358110] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-08 12:00:43.416.
+Test Suite 'KikoLiveUITests.xctest' started at 2026-12-08 12:00:43.417.
+Test Suite 'KikoLiveAcceptanceUITests' started at 2026-12-08 12:00:43.417.
+Test Case '-[KikoLiveUITests.KikoLiveAcceptanceUITests test02ChatSettingsAndExistingLogin]' started.
+    t =     0.00s Start Test at 2026-12-08 12:00:43.419
+    t =     0.09s Set Up
+    t =     0.09s Open com.kiko.app
+    t =     0.09s     Launch com.kiko.app
+    t =     1.55s         Setting up automation session
+    t =     3.05s         Wait for com.kiko.app to idle
+    t =     4.43s Waiting 20.0s for "kiko.tab.1" Button to exist
+    t =     5.45s     Checking `Expect predicate `existsNoRetry == 1` for object "kiko.tab.1" Button`
+    t =     5.45s         Checking existence of `"kiko.tab.1" Button`
+    t =     5.50s         Capturing element debug description
+    t =     6.50s     Checking `Expect predicate `existsNoRetry == 1` for object "kiko.tab.1" Button`
+    t =     6.50s         Checking existence of `"kiko.tab.1" Button`
+    t =     6.56s Tap "kiko.tab.1" Button
+    t =     6.56s     Wait for com.kiko.app to idle
+    t =     6.57s     Find the "kiko.tab.1" Button
+    t =     6.62s     Check for interrupting elements affecting "kiko.tab.1" Button
+    t =     6.66s     Synthesize event
+    t =     6.96s     Wait for com.kiko.app to idle
+    t =     7.74s Waiting 20.0s for Cell (First Match) to exist
+    t =     8.76s     Checking `Expect predicate `existsNoRetry == 1` for object Cell (First Match)`
+    t =     8.77s         Checking existence of `Cell (First Match)`
+    t =     8.82s Tap Cell (First Match)
+    t =     8.82s     Wait for com.kiko.app to idle
+    t =     8.82s     Find the Cell (First Match)
+    t =     8.86s     Check for interrupting elements affecting Cell
+    t =     8.90s     Synthesize event
+    t =     9.20s     Wait for com.kiko.app to idle
+    t =     9.60s Waiting 20.0s for "Message" TextView to exist
+    t =    10.63s     Checking `Expect predicate `existsNoRetry == 1` for object "Message" TextView`
+    t =    10.63s         Checking existence of `"Message" TextView`
+    t =    10.70s Waiting 20.0s for "Reply from QA partner" StaticText to exist
+    t =    11.73s     Checking `Expect predicate `existsNoRetry == 1` for object "Reply from QA partner" StaticText`
+    t =    11.73s         Checking existence of `"Reply from QA partner" StaticText`
+    t =    11.99s Added attachment named '18-chat-history-reopened'
+2026-12-08 12:00:55.413390+0800 KikoLiveUITests-Runner[37360:358110] KIKO_STAGE:before_audio
+    t =    12.00s Find the "Audio call" Button
+2026-12-08 12:00:55.453391+0800 KikoLiveUITests-Runner[37360:358110] KIKO_DEBUG:audio_enabled=1
+    t =    12.04s Tap "Audio call" Button
+    t =    12.04s     Wait for com.kiko.app to idle
+    t =    12.04s     Find the "Audio call" Button
+    t =    12.08s     Check for interrupting elements affecting "Audio call" Button
+    t =    12.11s     Synthesize event
+    t =    12.41s     Wait for com.kiko.app to idle
+    t =    12.71s Waiting 8.0s for Alert (First Match) to exist
+    t =    13.73s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    13.73s         Checking existence of `Alert (First Match)`
+    t =    14.05s Added attachment named 'permission-microphone'
+    t =    14.05s Checking existence of `Button (First Match)`
+    t =    14.12s Tap Button (First Match)
+    t =    14.12s     Wait for com.apple.springboard to idle
+    t =    14.12s     Find the Button (First Match)
+    t =    14.19s     Check for interrupting elements affecting "允许" Button
+    t =    14.28s     Synthesize event
+    t =    14.58s     Wait for com.apple.springboard to idle
+2026-12-08 12:00:58.233838+0800 KikoLiveUITests-Runner[37360:358110] KIKO_CHECK:actual_microphone_prompt_accepted
+    t =    14.82s Checking existence of `"End call" Button`
+    t =    14.87s Checking existence of `Alert (First Match)`
+    t =    14.94s Find the "Audio call" Button
+    t =    15.25s Added attachment named '19-after-audio-request'
+    t =    15.25s Requesting snapshot of accessibility hierarchy for app with pid 37372
+    t =    15.67s Requesting snapshot of accessibility hierarchy for app with pid 37372
+2026-12-08 12:00:59.190968+0800 KikoLiveUITests-Runner[37360:358110] KIKO_TREE:Attributes: Application, 0x10dc0f4e0, pid: 37372, label: 'Kiko'
+Element subtree:
+ →Application, 0x10dc0f4e0, pid: 37372, label: 'Kiko'
+    Window (Main), 0x10dc11240, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x10dc11600, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x10dc11720, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x10dc11360, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x10dc11480, {{0.0, 0.0}, {402.0, 874.0}}
+          Other, 0x10dc11840, {{0.0, 0.0}, {402.0, 874.0}}
+            Other, 0x10dc11960, {{0.0, 0.0}, {402.0, 874.0}}
+              Other, 0x10dc11a80, {{0.0, 0.0}, {402.0, 874.0}}
+                NavigationBar, 0x10dc11ba0, {{0.0, 62.0}, {402.0, 54.0}}, identifier: 'Kiko.CallView'
+                  Button, 0x10dc11cc0, {{16.0, 62.0}, {44.0, 44.0}}, identifier: 'BackButton', label: 'Back'
+                Other, 0x10dc11de0, {{0.0, 0.0}, {402.0, 874.0}}
+                  Other, 0x10dc11f00, {{0.0, 0.0}, {402.0, 874.0}}
+                    Other, 0x10dc12020, {{0.0, 0.0}, {402.0, 874.
+    t =    15.77s Waiting 20.0s for "End call" Button to exist
+    t =    16.80s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    16.80s         Checking existence of `"End call" Button`
+    t =    17.09s Added attachment named '20-audio-call'
+    t =    17.09s Tap "Mute microphone" Button
+    t =    17.10s     Wait for com.kiko.app to idle
+    t =    17.10s     Find the "Mute microphone" Button
+    t =    17.13s     Check for interrupting elements affecting "Mute microphone" Button
+    t =    17.16s     Synthesize event
+    t =    17.47s     Wait for com.kiko.app to idle
+    t =    17.75s Checking existence of `"Unmute microphone" Button`
+    t =    17.77s Tap "End call" Button
+    t =    17.77s     Wait for com.kiko.app to idle
+    t =    17.78s     Find the "End call" Button
+    t =    17.80s     Check for interrupting elements affecting "End call" Button
+    t =    17.83s     Synthesize event
+    t =    18.14s     Wait for com.kiko.app to idle
+    t =    18.53s Waiting 20.0s for "Video call" Button to exist
+    t =    19.56s     Checking `Expect predicate `existsNoRetry == 1` for object "Video call" Button`
+    t =    19.56s         Checking existence of `"Video call" Button`
+    t =    19.60s Tap "Video call" Button
+    t =    19.60s     Wait for com.kiko.app to idle
+    t =    19.61s     Find the "Video call" Button
+    t =    19.65s     Check for interrupting elements affecting "Video call" Button
+    t =    19.68s     Synthesize event
+    t =    19.99s     Wait for com.kiko.app to idle
+    t =    20.27s Waiting 8.0s for Alert (First Match) to exist
+    t =    21.30s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    21.30s         Checking existence of `Alert (First Match)`
+    t =    21.57s Added attachment named 'permission-camera'
+    t =    21.58s Checking existence of `Button (First Match)`
+    t =    21.64s Tap Button (First Match)
+    t =    21.64s     Wait for com.apple.springboard to idle
+    t =    21.65s     Find the Button (First Match)
+    t =    21.71s     Check for interrupting elements affecting "允许" Button
+    t =    21.78s     Synthesize event
+    t =    22.08s     Wait for com.apple.springboard to idle
+2026-12-08 12:01:05.739955+0800 KikoLiveUITests-Runner[37360:358110] KIKO_CHECK:actual_camera_prompt_accepted
+    t =    22.32s Waiting 20.0s for "End call" Button to exist
+    t =    23.35s     Checking `Expect predicate `existsNoRetry == 1` for object "End call" Button`
+    t =    23.35s         Checking existence of `"End call" Button`
+    t =    23.65s Added attachment named '21-video-call'
+    t =    23.65s Tap "End call" Button
+    t =    23.66s     Wait for com.kiko.app to idle
+    t =    23.66s     Find the "End call" Button
+    t =    23.69s     Check for interrupting elements affecting "End call" Button
+    t =    23.72s     Synthesize event
+    t =    24.03s     Wait for com.kiko.app to idle
+    t =    24.42s Waiting 20.0s for "Open profile" Button to exist
+    t =    25.45s     Checking `Expect predicate `existsNoRetry == 1` for object "Open profile" Button`
+    t =    25.45s         Checking existence of `"Open profile" Button`
+    t =    25.49s Tap "Open profile" Button
+    t =    25.49s     Wait for com.kiko.app to idle
+    t =    25.49s     Find the "Open profile" Button
+    t =    25.53s     Check for interrupting elements affecting "Open profile" Button
+    t =    25.57s     Synthesize event
+    t =    25.87s     Wait for com.kiko.app to idle
+    t =    26.25s Waiting 20.0s for "Member options" Button to exist
+    t =    27.27s     Checking `Expect predicate `existsNoRetry == 1` for object "Member options" Button`
+    t =    27.27s         Checking existence of `"Member options" Button`
+    t =    27.34s Tap "Member options" Button
+    t =    27.34s     Wait for com.kiko.app to idle
+    t =    27.35s     Find the "Member options" Button
+    t =    27.41s     Check for interrupting elements affecting "Member options" Button
+    t =    27.47s     Synthesize event
+    t =    27.80s     Wait for com.kiko.app to idle
+    t =    29.01s Tap "Set remark" Button
+    t =    29.01s     Wait for com.kiko.app to idle
+    t =    29.02s     Find the "Set remark" Button
+    t =    29.11s     Check for interrupting elements affecting "Set remark" Button
+    t =    29.19s     Synthesize event
+    t =    29.49s     Wait for com.kiko.app to idle
+    t =    29.89s Waiting 20.0s for "Private remark" Alert to exist
+    t =    30.92s     Checking `Expect predicate `existsNoRetry == 1` for object "Private remark" Alert`
+    t =    30.92s         Checking existence of `"Private remark" Alert`
+    t =    31.13s Waiting 20.0s for TextField (First Match) to exist
+    t =    32.16s     Checking `Expect predicate `existsNoRetry == 1` for object TextField (First Match)`
+    t =    32.16s         Checking existence of `TextField (First Match)`
+    t =    32.26s Tap TextField (First Match)
+    t =    32.26s     Wait for com.kiko.app to idle
+    t =    32.27s     Find the TextField (First Match)
+    t =    32.34s     Check for interrupting elements affecting "Up to 40 characters" TextField
+    t =    32.45s     Synthesize event
+    t =    32.77s     Wait for com.kiko.app to idle
+    t =    33.49s Type 'QA Climb Buddy' into "Up to 40 characters" TextField
+    t =    33.49s     Wait for com.kiko.app to idle
+    t =    33.49s     Find the "Up to 40 characters" TextField
+    t =    33.60s     Check for interrupting elements affecting "Up to 40 characters" TextField
+    t =    33.73s     Synthesize event
+    t =    34.17s     Wait for com.kiko.app to idle
+    t =    34.33s Tap "Save" Button
+    t =    34.33s     Wait for com.kiko.app to idle
+    t =    34.34s     Find the "Save" Button
+    t =    34.47s     Check for interrupting elements affecting "Save" Button
+    t =    34.58s     Synthesize event
+    t =    34.90s     Wait for com.kiko.app to idle
+    t =    35.30s Waiting 20.0s for "QA Climb Buddy" StaticText to exist
+    t =    36.31s     Checking `Expect predicate `existsNoRetry == 1` for object "QA Climb Buddy" StaticText`
+    t =    36.32s         Checking existence of `"QA Climb Buddy" StaticText`
+    t =    36.61s Added attachment named '22-remark'
+2026-12-08 12:01:20.031870+0800 KikoLiveUITests-Runner[37360:358110] KIKO_STAGE:remark_saved
+    t =    36.61s Tap "Member options" Button
+    t =    36.62s     Wait for com.kiko.app to idle
+    t =    36.62s     Find the "Member options" Button
+    t =    36.70s     Check for interrupting elements affecting "Member options" Button
+    t =    36.78s     Synthesize event
+    t =    37.12s     Wait for com.kiko.app to idle
+    t =    37.97s Tap "Report member" Button
+    t =    37.97s     Wait for com.kiko.app to idle
+    t =    37.98s     Find the "Report member" Button
+    t =    39.02s         Find the "Report member" Button (retry 1)
+    t =    40.06s         Find the "Report member" Button (retry 2)
+    t =    40.11s Requesting snapshot of accessibility hierarchy for app with pid 37372
+/tmp/KikoLiveAcceptanceUITests.swift:110: error: -[KikoLiveUITests.KikoLiveAcceptanceUITests test02ChatSettingsAndExistingLogin] : Failed to tap "Report member" Button: No matches found for Elements matching predicate '"Report member" IN identifiers' from input {(
+    Button, label: 'Back',
+    Button, label: 'Audio call',
+    Button, label: 'Video call',
+    Button, label: 'Conversation options',
+    Button, label: 'Open profile',
+    Button, label: 'Attach photo',
+    Button, label: 'Send message'
+)}
+    t =    40.42s Tear Down
+Test Case '-[KikoLiveUITests.KikoLiveAcceptanceUITests test02ChatSettingsAndExistingLogin]' failed (40.862 seconds).
+Test Suite 'KikoLiveAcceptanceUITests' failed at 2026-12-08 12:01:24.282.
+	 Executed 1 test, with 1 failure (0 unexpected) in 40.862 (40.864) seconds
+Test Suite 'KikoLiveUITests.xctest' failed at 2026-12-08 12:01:24.283.
+	 Executed 1 test, with 1 failure (0 unexpected) in 40.862 (40.866) seconds
+Test Suite 'Selected tests' failed at 2026-12-08 12:01:24.284.
+	 Executed 1 test, with 1 failure (0 unexpected) in 40.862 (40.868) seconds
+2026-12-08 12:01:49.226 xcodebuild[37349:357826] [MT] IDETestOperationsObserverDebug: 69.311 elapsed -- Testing started completed.
+2026-12-08 12:01:49.226 xcodebuild[37349:357826] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-08 12:01:49.226 xcodebuild[37349:357826] [MT] IDETestOperationsObserverDebug: 69.311 sec, +69.311 sec -- end
+
+Test session results, code coverage, and logs:
+	/tmp/kiko-live-ui03.xcresult
+
+** TEST EXECUTE FAILED **
+
+Testing started

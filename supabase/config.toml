@@ -1,0 +1,65 @@
+[functions.account]
+verify_jwt = false
+entrypoint = './functions/account/index.js'
+
+[functions.community]
+verify_jwt = false
+entrypoint = './functions/community/index.js'
+
+[functions.social]
+verify_jwt = false
+entrypoint = './functions/social/index.js'
+
+# User endpoints validate Auth getUser and a live server session in their body.
+[functions.commerce]
+verify_jwt = false
+entrypoint = './functions/commerce/index.js'
+
+# Apple callbacks authenticate their signed JWS instead of a Kiko user token.
+[functions.commerce-notifications]
+verify_jwt = false
+entrypoint = './functions/commerce-notifications/index.js'
+
+# Private AI actions authenticate the real user and live database session.
+[functions.assistant]
+verify_jwt = false
+entrypoint = './functions/assistant/index.js'
+
+# Body checks the public API key, Auth user, JWT expiry and live database session.
+[functions.trip-planner]
+verify_jwt = false
+entrypoint = './functions/trip-planner/index.js'
+
+[functions.support]
+verify_jwt = false
+entrypoint = './functions/support/index.js'
+
+[functions.account-deletion]
+verify_jwt = false
+entrypoint = './functions/account-deletion/index.js'
+
+[functions.account-deletion-worker]
+verify_jwt = false
+entrypoint = './functions/account-deletion-worker/index.js'
+
+[functions.push]
+verify_jwt = false
+entrypoint = './functions/push/index.js'
+
+[functions.push-detach]
+verify_jwt = false
+entrypoint = './functions/push-detach/index.js'
+
+[functions.push-worker]
+verify_jwt = false
+entrypoint = './functions/push-worker/index.js'
+
+# Public read-only legal documents are available before login and to reviewers.
+[functions.privacy]
+verify_jwt = false
+entrypoint = './functions/privacy/index.js'
+
+# Completed exact-file media import; endpoint now returns410 for every request.
+[functions.climbing-media-import]
+verify_jwt = false
+entrypoint = './functions/climbing-media-import/index.js'

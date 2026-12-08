@@ -1,0 +1,36 @@
+{
+  "scope": "read-only Auth schema/counts, no users/session fixtures or provider calls",
+  "session_count": 0,
+  "session_columns": [
+    {
+      "name": "id",
+      "type": "uuid",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "name": "user_id",
+      "type": "uuid",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "name": "created_at",
+      "type": "timestamp with time zone",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "name": "updated_at",
+      "type": "timestamp with time zone",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "name": "not_after",
+      "type": "timestamp with time zone",
+      "default": null,
+      "nullable": "YES"
+    }
+  ]
+}

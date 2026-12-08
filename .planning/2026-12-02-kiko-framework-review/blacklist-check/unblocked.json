@@ -1,0 +1,15 @@
+{
+  "blacklist": {
+    "status": 200,
+    "body": {
+      "items": [],
+      "next_cursor": null
+    }
+  },
+  "profileStatus": 200,
+  "profileIsFollowing": false,
+  "nativeObservations": {
+    "unblockRowRemoved": true,
+    "leaveAndReenterStillAbsent": true
+  }
+}

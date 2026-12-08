@@ -1,0 +1,1501 @@
+{
+  "checked_at": "2026-12-03T06:37:58.064Z",
+  "project_ref": "dmbxaalmrqnypjprlwbx",
+  "account": "company",
+  "region": "ap-southeast-1",
+  "migration": {
+    "reviewed_cli_path": "supabase/migrations/20261203054859_support_reports.sql",
+    "deployed_version": "20261203063655",
+    "applied_path": "supabase/migrations/20261203063655_support_reports.sql",
+    "sha256": "462286f8c38c56aa151e2a294ff9ef689928960449e92e9c3d1a0be808f986f9"
+  },
+  "function": {
+    "id": "09e13459-4070-43bb-8a38-c5da905bbd96",
+    "slug": "support",
+    "name": "support",
+    "status": "ACTIVE",
+    "version": 1,
+    "created_at": 1796279825180,
+    "updated_at": 1796279825180,
+    "verify_jwt": false,
+    "import_map": false,
+    "entrypoint_path": "file:///tmp/user_fn_dmbxaalmrqnypjprlwbx_09e13459-4070-43bb-8a38-c5da905bbd96_1/source/support/index.js",
+    "ezbr_sha256": "b476d7dc1638964f2856593c52aa3c189d1ef2e86a52db0b4e9a24252bc7754a"
+  },
+  "source_proof": {
+    "edge": [
+      {
+        "name": "support/index.js",
+        "byte_equal": true
+      },
+      {
+        "name": "support/core.js",
+        "byte_equal": true
+      }
+    ],
+    "sql": [
+      {
+        "name": "private.support_audit_immutable",
+        "exact_body_equal": true,
+        "owner": "postgres",
+        "definer": false,
+        "config": [
+          "search_path=\"\""
+        ],
+        "anon": false,
+        "authenticated": false,
+        "service": false
+      },
+      {
+        "name": "private.support_classify_report",
+        "exact_body_equal": true,
+        "owner": "postgres",
+        "definer": false,
+        "config": [
+          "search_path=\"\""
+        ],
+        "anon": false,
+        "authenticated": false,
+        "service": false
+      },
+      {
+        "name": "public.support_action",
+        "exact_body_equal": true,
+        "owner": "postgres",
+        "definer": true,
+        "config": [
+          "search_path=\"\""
+        ],
+        "anon": false,
+        "authenticated": false,
+        "service": true
+      },
+      {
+        "name": "public.support_review_report",
+        "exact_body_equal": true,
+        "owner": "postgres",
+        "definer": true,
+        "config": [
+          "search_path=\"\""
+        ],
+        "anon": false,
+        "authenticated": false,
+        "service": true
+      }
+    ]
+  },
+  "prior_functions": [
+    {
+      "slug": "commerce",
+      "unchanged": true
+    },
+    {
+      "slug": "social",
+      "unchanged": true
+    },
+    {
+      "slug": "assistant",
+      "unchanged": true
+    },
+    {
+      "slug": "community",
+      "unchanged": true
+    },
+    {
+      "slug": "commerce-notifications",
+      "unchanged": true
+    },
+    {
+      "slug": "account",
+      "unchanged": true
+    }
+  ],
+  "catalog": {
+    "views": [
+      {
+        "name": "support_owner_reports",
+        "schema": "private",
+        "options": null,
+        "definition": " SELECT content_reports.id,\n    content_reports.user_id,\n    'video'::text AS source,\n    'video'::text AS target_type,\n    content_reports.reason,\n    content_reports.details,\n    content_reports.created_at,\n    content_reports.status,\n    content_reports.reviewed_at,\n    content_reports.outcome\n   FROM content_reports\nUNION ALL\n SELECT social_reports.id,\n    social_reports.user_id,\n    'social'::text AS source,\n    social_reports.target_type,\n    social_reports.reason,\n    social_reports.details,\n    social_reports.created_at,\n    social_reports.status,\n    social_reports.reviewed_at,\n    social_reports.outcome\n   FROM private.social_reports;",
+        "anon_select": false,
+        "service_select": false,
+        "authenticated_select": false
+      }
+    ],
+    "counts": {
+      "ledger": 0,
+      "videos": 0,
+      "wallets": 0,
+      "messages": 0,
+      "profiles": 0,
+      "auth_users": 0,
+      "ai_requests": 0,
+      "video_reports": 0,
+      "social_reports": 0,
+      "commerce_orders": 0,
+      "support_review_audit": 0,
+      "commerce_transactions": 0
+    },
+    "tables": [
+      {
+        "rls": true,
+        "name": "account_rate_limits",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "ai_consents",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "ai_conversations",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "ai_requests",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "checkins",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "commerce_catalog",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "commerce_notifications",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "commerce_orders",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "commerce_transactions",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "diamond_ledger",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "social_reads",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "social_reports",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "social_uploads",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "support_review_audit",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "support_settings",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "wallets",
+        "schema": "private"
+      },
+      {
+        "rls": true,
+        "name": "content_reports",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "destinations",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "profiles",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "short_videos",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "social_conversations",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "social_events",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "social_messages",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "social_notifications",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "user_blocks",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "user_follows",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "video_comments",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "video_likes",
+        "schema": "public"
+      },
+      {
+        "rls": true,
+        "name": "video_saves",
+        "schema": "public"
+      }
+    ],
+    "columns": [
+      {
+        "name": "id",
+        "type": "uuid",
+        "table": "social_reports",
+        "schema": "private",
+        "default": null,
+        "nullable": "NO"
+      },
+      {
+        "name": "user_id",
+        "type": "uuid",
+        "table": "social_reports",
+        "schema": "private",
+        "default": null,
+        "nullable": "NO"
+      },
+      {
+        "name": "author_id",
+        "type": "uuid",
+        "table": "social_reports",
+        "schema": "private",
+        "default": null,
+        "nullable": "YES"
+      },
+      {
+        "name": "message_id",
+        "type": "uuid",
+        "table": "social_reports",
+        "schema": "private",
+        "default": null,
+        "nullable": "YES"
+      },
+      {
+        "name": "reason",
+        "type": "text",
+        "table": "social_reports",
+        "schema": "private",
+        "default": null,
+        "nullable": "NO"
+      },
+      {
+        "name": "details",
+        "type": "text",
+        "table": "social_reports",
+        "schema": "private",
+        "default": null,
+        "nullable": "NO"
+      },
+      {
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "table": "social_reports",
+        "schema": "private",
+        "default": "now()",
+        "nullable": "NO"
+      },
+      {
+        "name": "status",
+        "type": "text",
+        "table": "social_reports",
+        "schema": "private",
+        "default": "'pending'::text",
+        "nullable": "NO"
+      },
+      {
+        "name": "reviewed_at",
+        "type": "timestamp with time zone",
+        "table": "social_reports",
+        "schema": "private",
+        "default": null,
+        "nullable": "YES"
+      },
+      {
+        "name": "outcome",
+        "type": "text",
+        "table": "social_reports",
+        "schema": "private",
+        "default": null,
+        "nullable": "YES"
+      },
+      {
+        "name": "target_type",
+        "type": "text",
+        "table": "social_reports",
+        "schema": "private",
+        "default": null,
+        "nullable": "NO"
+      },
+      {
+        "name": "operation_id",
+        "type": "uuid",
+        "table": "support_review_audit",
+        "schema": "private",
+        "default": null,
+        "nullable": "NO"
+      },
+      {
+        "name": "payload",
+        "type": "jsonb",
+        "table": "support_review_audit",
+        "schema": "private",
+        "default": null,
+        "nullable": "NO"
+      },
+      {
+        "name": "source",
+        "type": "text",
+        "table": "support_review_audit",
+        "schema": "private",
+        "default": null,
+        "nullable": "NO"
+      },
+      {
+        "name": "report_id",
+        "type": "uuid",
+        "table": "support_review_audit",
+        "schema": "private",
+        "default": null,
+        "nullable": "NO"
+      },
+      {
+        "name": "operator_id",
+        "type": "text",
+        "table": "support_review_audit",
+        "schema": "private",
+        "default": null,
+        "nullable": "NO"
+      },
+      {
+        "name": "private_note",
+        "type": "text",
+        "table": "support_review_audit",
+        "schema": "private",
+        "default": null,
+        "nullable": "NO"
+      },
+      {
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "table": "support_review_audit",
+        "schema": "private",
+        "default": "clock_timestamp()",
+        "nullable": "NO"
+      },
+      {
+        "name": "result",
+        "type": "jsonb",
+        "table": "support_review_audit",
+        "schema": "private",
+        "default": null,
+        "nullable": "NO"
+      },
+      {
+        "name": "singleton",
+        "type": "boolean",
+        "table": "support_settings",
+        "schema": "private",
+        "default": "true",
+        "nullable": "NO"
+      },
+      {
+        "name": "support_email",
+        "type": "text",
+        "table": "support_settings",
+        "schema": "private",
+        "default": null,
+        "nullable": "NO"
+      },
+      {
+        "name": "support_url",
+        "type": "text",
+        "table": "support_settings",
+        "schema": "private",
+        "default": null,
+        "nullable": "YES"
+      },
+      {
+        "name": "faqs",
+        "type": "jsonb",
+        "table": "support_settings",
+        "schema": "private",
+        "default": null,
+        "nullable": "NO"
+      },
+      {
+        "name": "id",
+        "type": "uuid",
+        "table": "content_reports",
+        "schema": "public",
+        "default": null,
+        "nullable": "NO"
+      },
+      {
+        "name": "video_id",
+        "type": "uuid",
+        "table": "content_reports",
+        "schema": "public",
+        "default": null,
+        "nullable": "YES"
+      },
+      {
+        "name": "user_id",
+        "type": "uuid",
+        "table": "content_reports",
+        "schema": "public",
+        "default": null,
+        "nullable": "NO"
+      },
+      {
+        "name": "reason",
+        "type": "text",
+        "table": "content_reports",
+        "schema": "public",
+        "default": null,
+        "nullable": "NO"
+      },
+      {
+        "name": "details",
+        "type": "text",
+        "table": "content_reports",
+        "schema": "public",
+        "default": null,
+        "nullable": "YES"
+      },
+      {
+        "name": "status",
+        "type": "text",
+        "table": "content_reports",
+        "schema": "public",
+        "default": "'pending'::text",
+        "nullable": "NO"
+      },
+      {
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "table": "content_reports",
+        "schema": "public",
+        "default": "now()",
+        "nullable": "NO"
+      },
+      {
+        "name": "reviewed_at",
+        "type": "timestamp with time zone",
+        "table": "content_reports",
+        "schema": "public",
+        "default": null,
+        "nullable": "YES"
+      },
+      {
+        "name": "outcome",
+        "type": "text",
+        "table": "content_reports",
+        "schema": "public",
+        "default": null,
+        "nullable": "YES"
+      }
+    ],
+    "indexes": [
+      {
+        "indexdef": "CREATE UNIQUE INDEX content_reports_pkey ON public.content_reports USING btree (id)",
+        "indexname": "content_reports_pkey",
+        "tablename": "content_reports",
+        "schemaname": "public",
+        "tablespace": null
+      },
+      {
+        "indexdef": "CREATE INDEX reports_video_idx ON public.content_reports USING btree (video_id)",
+        "indexname": "reports_video_idx",
+        "tablename": "content_reports",
+        "schemaname": "public",
+        "tablespace": null
+      },
+      {
+        "indexdef": "CREATE INDEX reports_owner_idx ON public.content_reports USING btree (user_id, created_at)",
+        "indexname": "reports_owner_idx",
+        "tablename": "content_reports",
+        "schemaname": "public",
+        "tablespace": null
+      },
+      {
+        "indexdef": "CREATE INDEX support_content_owner_page ON public.content_reports USING btree (user_id, created_at DESC, id DESC)",
+        "indexname": "support_content_owner_page",
+        "tablename": "content_reports",
+        "schemaname": "public",
+        "tablespace": null
+      },
+      {
+        "indexdef": "CREATE UNIQUE INDEX social_reports_pkey ON private.social_reports USING btree (id)",
+        "indexname": "social_reports_pkey",
+        "tablename": "social_reports",
+        "schemaname": "private",
+        "tablespace": null
+      },
+      {
+        "indexdef": "CREATE INDEX social_reports_rate ON private.social_reports USING btree (user_id, created_at)",
+        "indexname": "social_reports_rate",
+        "tablename": "social_reports",
+        "schemaname": "private",
+        "tablespace": null
+      },
+      {
+        "indexdef": "CREATE INDEX support_social_owner_page ON private.social_reports USING btree (user_id, created_at DESC, id DESC)",
+        "indexname": "support_social_owner_page",
+        "tablename": "social_reports",
+        "schemaname": "private",
+        "tablespace": null
+      },
+      {
+        "indexdef": "CREATE INDEX support_social_author ON private.social_reports USING btree (author_id)",
+        "indexname": "support_social_author",
+        "tablename": "social_reports",
+        "schemaname": "private",
+        "tablespace": null
+      },
+      {
+        "indexdef": "CREATE INDEX support_social_message ON private.social_reports USING btree (message_id)",
+        "indexname": "support_social_message",
+        "tablename": "social_reports",
+        "schemaname": "private",
+        "tablespace": null
+      },
+      {
+        "indexdef": "CREATE UNIQUE INDEX support_settings_pkey ON private.support_settings USING btree (singleton)",
+        "indexname": "support_settings_pkey",
+        "tablename": "support_settings",
+        "schemaname": "private",
+        "tablespace": null
+      },
+      {
+        "indexdef": "CREATE UNIQUE INDEX support_review_audit_pkey ON private.support_review_audit USING btree (operation_id)",
+        "indexname": "support_review_audit_pkey",
+        "tablename": "support_review_audit",
+        "schemaname": "private",
+        "tablespace": null
+      }
+    ],
+    "triggers": [
+      {
+        "name": "support_report_classification",
+        "table": "social_reports",
+        "definition": "CREATE TRIGGER support_report_classification BEFORE INSERT OR UPDATE ON private.social_reports FOR EACH ROW EXECUTE FUNCTION private.support_classify_report()"
+      },
+      {
+        "name": "support_audit_immutable",
+        "table": "support_review_audit",
+        "definition": "CREATE TRIGGER support_audit_immutable BEFORE DELETE OR UPDATE ON private.support_review_audit FOR EACH ROW EXECUTE FUNCTION private.support_audit_immutable()"
+      }
+    ],
+    "functions": [
+      {
+        "args": "",
+        "name": "support_audit_immutable",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "source": " begin raise exception 'audit_immutable';end ",
+        "definer": false,
+        "definition": "CREATE OR REPLACE FUNCTION private.support_audit_immutable()\n RETURNS trigger\n LANGUAGE plpgsql\n SET search_path TO ''\nAS $function$ begin raise exception 'audit_immutable';end $function$\n",
+        "anon_execute": false,
+        "service_execute": false,
+        "authenticated_execute": false
+      },
+      {
+        "args": "",
+        "name": "support_classify_report",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "private",
+        "source": "\nbegin\n if tg_op='INSERT' then new.target_type:=case when new.message_id is null then 'user' else 'message' end;\n elsif new.target_type is distinct from old.target_type then raise exception 'invalid_request';end if;\n return new;\nend ",
+        "definer": false,
+        "definition": "CREATE OR REPLACE FUNCTION private.support_classify_report()\n RETURNS trigger\n LANGUAGE plpgsql\n SET search_path TO ''\nAS $function$\nbegin\n if tg_op='INSERT' then new.target_type:=case when new.message_id is null then 'user' else 'message' end;\n elsif new.target_type is distinct from old.target_type then raise exception 'invalid_request';end if;\n return new;\nend $function$\n",
+        "anon_execute": false,
+        "service_execute": false,
+        "authenticated_execute": false
+      },
+      {
+        "args": "p_user_id uuid, p_session_id uuid, p_action text, p_payload jsonb",
+        "name": "support_action",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "public",
+        "source": "\ndeclare lim int; c jsonb; r record; items jsonb:='[]'; last_cursor jsonb; more boolean:=false; n int:=0; result jsonb;\nbegin\n if not private.social_live(p_user_id,p_session_id) then raise exception 'invalid_session';end if;\n if p_payload is null or jsonb_typeof(p_payload)<>'object' then raise exception 'invalid_request';end if;\n if p_action='bootstrap' and p_payload='{}'::jsonb then\n select jsonb_build_object('support_email',support_email,'support_url',support_url,'faqs',faqs) into result from private.support_settings where singleton;\n if result is null then raise exception 'support_unavailable';end if;\n elsif p_action='report' then\n if exists(select 1 from jsonb_object_keys(p_payload) k where k not in ('id','source')) or p_payload->>'source' not in ('video','social') or p_payload->>'id' is null then raise exception 'invalid_request';end if;\n select to_jsonb(x)-'user_id' into result from private.support_owner_reports x where user_id=p_user_id and id=(p_payload->>'id')::uuid and source=p_payload->>'source';\n if result is null then raise exception 'not_found';end if;result:=jsonb_build_object('report',result);\n elsif p_action='reports' then\n if exists(select 1 from jsonb_object_keys(p_payload) k where k not in ('cursor','limit')) then raise exception 'invalid_request';end if;\n lim:=coalesce((p_payload->>'limit')::int,20);if lim not between 1 and 20 then raise exception 'invalid_request';end if;\n c:=p_payload->'cursor';\n if c is not null and (jsonb_typeof(c)<>'object' or c->>'timestamp' is null or c->>'id' is null or coalesce(c->>'source','') not in ('video','social') or exists(select 1 from jsonb_object_keys(c) k where k not in ('timestamp','id','source'))) then raise exception 'invalid_request';end if;\n for r in select x.* from private.support_owner_reports x where user_id=p_user_id and (c is null or (created_at,id,source)<((c->>'timestamp')::timestamptz,(c->>'id')::uuid,c->>'source')) order by created_at desc,id desc,source desc limit lim+1 loop\n n:=n+1;if n>lim then more:=true;exit;end if;\n items:=items||jsonb_build_array(to_jsonb(r)-'user_id');last_cursor:=jsonb_build_object('timestamp',r.created_at,'id',r.id,'source',r.source);\n end loop;\n result:=jsonb_build_object('items',items);if more then result:=result||jsonb_build_object('next_cursor',last_cursor);end if;\n else raise exception 'invalid_request';end if;\n if not private.social_live(p_user_id,p_session_id) then raise exception 'invalid_session';end if;return result;\nexception when invalid_text_representation or datetime_field_overflow or invalid_datetime_format then raise exception 'invalid_request';\nend ",
+        "definer": true,
+        "definition": "CREATE OR REPLACE FUNCTION public.support_action(p_user_id uuid, p_session_id uuid, p_action text, p_payload jsonb DEFAULT '{}'::jsonb)\n RETURNS jsonb\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO ''\nAS $function$\ndeclare lim int; c jsonb; r record; items jsonb:='[]'; last_cursor jsonb; more boolean:=false; n int:=0; result jsonb;\nbegin\n if not private.social_live(p_user_id,p_session_id) then raise exception 'invalid_session';end if;\n if p_payload is null or jsonb_typeof(p_payload)<>'object' then raise exception 'invalid_request';end if;\n if p_action='bootstrap' and p_payload='{}'::jsonb then\n select jsonb_build_object('support_email',support_email,'support_url',support_url,'faqs',faqs) into result from private.support_settings where singleton;\n if result is null then raise exception 'support_unavailable';end if;\n elsif p_action='report' then\n if exists(select 1 from jsonb_object_keys(p_payload) k where k not in ('id','source')) or p_payload->>'source' not in ('video','social') or p_payload->>'id' is null then raise exception 'invalid_request';end if;\n select to_jsonb(x)-'user_id' into result from private.support_owner_reports x where user_id=p_user_id and id=(p_payload->>'id')::uuid and source=p_payload->>'source';\n if result is null then raise exception 'not_found';end if;result:=jsonb_build_object('report',result);\n elsif p_action='reports' then\n if exists(select 1 from jsonb_object_keys(p_payload) k where k not in ('cursor','limit')) then raise exception 'invalid_request';end if;\n lim:=coalesce((p_payload->>'limit')::int,20);if lim not between 1 and 20 then raise exception 'invalid_request';end if;\n c:=p_payload->'cursor';\n if c is not null and (jsonb_typeof(c)<>'object' or c->>'timestamp' is null or c->>'id' is null or coalesce(c->>'source','') not in ('video','social') or exists(select 1 from jsonb_object_keys(c) k where k not in ('timestamp','id','source'))) then raise exception 'invalid_request';end if;\n for r in select x.* from private.support_owner_reports x where user_id=p_user_id and (c is null or (created_at,id,source)<((c->>'timestamp')::timestamptz,(c->>'id')::uuid,c->>'source')) order by created_at desc,id desc,source desc limit lim+1 loop\n n:=n+1;if n>lim then more:=true;exit;end if;\n items:=items||jsonb_build_array(to_jsonb(r)-'user_id');last_cursor:=jsonb_build_object('timestamp',r.created_at,'id',r.id,'source',r.source);\n end loop;\n result:=jsonb_build_object('items',items);if more then result:=result||jsonb_build_object('next_cursor',last_cursor);end if;\n else raise exception 'invalid_request';end if;\n if not private.social_live(p_user_id,p_session_id) then raise exception 'invalid_session';end if;return result;\nexception when invalid_text_representation or datetime_field_overflow or invalid_datetime_format then raise exception 'invalid_request';\nend $function$\n",
+        "anon_execute": false,
+        "service_execute": true,
+        "authenticated_execute": false
+      },
+      {
+        "args": "p_operation_id uuid, p_source text, p_report_id uuid, p_expected_status text, p_new_status text, p_action text, p_operator_id text, p_private_note text, p_restriction_until timestamp with time zone",
+        "name": "support_review_report",
+        "owner": "postgres",
+        "config": [
+          "search_path=\"\""
+        ],
+        "schema": "public",
+        "source": "\ndeclare payload jsonb; prior private.support_review_audit; target uuid; video_author uuid; target_video uuid; target_message uuid; target_kind text; reporter uuid; current_status text; video public.short_videos; banned timestamptz; result jsonb; safe_outcome text; reviewed timestamptz;\nbegin\n if p_operation_id is null or p_report_id is null or coalesce(p_source,'') not in ('video','social') or coalesce(p_expected_status,'') not in ('pending','reviewing') or coalesce(p_new_status,'') not in ('reviewing','resolved','dismissed') or coalesce(p_action,'') not in ('none','remove_video','restrict_account') or p_operator_id is null or char_length(btrim(p_operator_id)) not between 1 and 120 or p_private_note is null or char_length(p_private_note)>2000 then raise exception 'invalid_request';end if;\n if (p_expected_status='reviewing' and p_new_status='reviewing') or (p_action<>'none' and p_new_status<>'resolved') or (p_action='remove_video' and p_source<>'video') or (p_action<>'restrict_account' and p_restriction_until is not null) then raise exception 'invalid_transition';end if;\n payload:=jsonb_build_object('source',p_source,'report_id',p_report_id,'expected_status',p_expected_status,'new_status',p_new_status,'action',p_action,'operator_id',p_operator_id,'private_note',p_private_note,'restriction_until',p_restriction_until);\n -- Operation mutex precedes all target/report locks; exact retries never reapply actions.\n perform pg_catalog.pg_advisory_xact_lock(pg_catalog.hashtextextended(p_operation_id::text,6096));\n select * into prior from private.support_review_audit where operation_id=p_operation_id;\n if found then if prior.payload<>payload then raise exception 'operation_conflict';end if;return prior.result;end if;\n -- Read the immutable target reference, lock target FIRST, then lock report.\n -- SET NULL deletion updates acquire the same target-before-report order.\n if p_source='video' then\n select video_id,user_id into target,reporter from public.content_reports where id=p_report_id;\n else select author_id,user_id,message_id,target_type into target,reporter,target_message,target_kind from private.social_reports where id=p_report_id;end if;\n target_video:=case when p_source='video' then target else null end;\n if reporter is null then raise exception 'not_found';end if;\n if p_action='remove_video' then\n -- Updating a video also inserts a social hint whose user FK needs this profile.\n -- Match author deletion's profile -> video -> dependent-report lock order.\n select user_id into video_author from public.short_videos where id=target_video;\n if not found then raise exception 'target_unavailable';end if;\n perform 1 from public.profiles where id=video_author for key share;\n if not found then raise exception 'target_unavailable';end if;\n select * into video from public.short_videos where id=target_video and user_id=video_author for update;\n if not found or video.id is distinct from target_video or video.user_id is distinct from video_author or video.status<>'published' or video.reservation_state<>'committed' then raise exception 'target_unavailable';end if;\n elsif p_action='restrict_account' then\n if p_source='video' then select user_id into target from public.short_videos where id=target;end if;\n if target is null or target=reporter then raise exception 'target_unavailable';end if;\n if p_restriction_until is null or p_restriction_until<=clock_timestamp() or p_restriction_until>clock_timestamp()+interval '365 days' then raise exception 'invalid_restriction';end if;\n select banned_until into banned from auth.users where id=target and deleted_at is null for update;\n if not found then raise exception 'target_unavailable';end if;\n -- Profile FK deletion can SET NULL the report; lock its profile before report too.\n perform 1 from public.profiles where id=target for key share;\n if not found then raise exception 'target_unavailable';end if;\n if p_source='video' then\n perform 1 from public.short_videos where id=target_video and user_id=target for key share;\n if not found then raise exception 'target_unavailable';end if;\n elsif target_kind='message' then\n perform 1 from public.social_messages where id=target_message and sender_id=target and sender_id<>reporter for key share;\n if not found then raise exception 'target_unavailable';end if;\n end if;\n end if;\n if p_source='video' then select status into current_status from public.content_reports where id=p_report_id for update;\n else select status into current_status from private.social_reports where id=p_report_id for update;end if;\n if current_status is null then raise exception 'not_found';end if;\n if current_status<>p_expected_status then raise exception 'status_conflict';end if;\n -- Recheck stored target after locks: deletion may have won before our target lock.\n if p_action='restrict_account' then\n if p_source='video' and not exists(select 1 from public.content_reports where id=p_report_id and video_id=target_video) then raise exception 'target_unavailable';end if;\n if p_source='social' and not exists(select 1 from private.social_reports where id=p_report_id and author_id=target and (target_kind='user' or message_id=target_message)) then raise exception 'target_unavailable';end if;\n end if;\n if p_action='remove_video' then update public.short_videos set status='removed' where id=video.id;\n elsif p_action='restrict_account' then update auth.users set banned_until=greatest(coalesce(banned,p_restriction_until),p_restriction_until) where id=target;end if;\n reviewed:=case when p_new_status in ('resolved','dismissed') then clock_timestamp() else null end;\n safe_outcome:=case when p_new_status='dismissed' then 'no_violation' when p_action='remove_video' then 'content_removed' when p_action='restrict_account' then 'action_taken' when p_new_status='resolved' then 'reviewed' else null end;\n if p_source='video' then update public.content_reports set status=p_new_status,reviewed_at=reviewed,outcome=safe_outcome where id=p_report_id;\n else update private.social_reports set status=p_new_status,reviewed_at=reviewed,outcome=safe_outcome where id=p_report_id;end if;\n result:=jsonb_build_object('operation_id',p_operation_id,'source',p_source,'id',p_report_id,'status',p_new_status,'reviewed_at',reviewed,'outcome',safe_outcome);\n insert into private.support_review_audit(operation_id,payload,source,report_id,operator_id,private_note,result) values(p_operation_id,payload,p_source,p_report_id,p_operator_id,p_private_note,result);\n return result;\nend ",
+        "definer": true,
+        "definition": "CREATE OR REPLACE FUNCTION public.support_review_report(p_operation_id uuid, p_source text, p_report_id uuid, p_expected_status text, p_new_status text, p_action text, p_operator_id text, p_private_note text, p_restriction_until timestamp with time zone DEFAULT NULL::timestamp with time zone)\n RETURNS jsonb\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO ''\nAS $function$\ndeclare payload jsonb; prior private.support_review_audit; target uuid; video_author uuid; target_video uuid; target_message uuid; target_kind text; reporter uuid; current_status text; video public.short_videos; banned timestamptz; result jsonb; safe_outcome text; reviewed timestamptz;\nbegin\n if p_operation_id is null or p_report_id is null or coalesce(p_source,'') not in ('video','social') or coalesce(p_expected_status,'') not in ('pending','reviewing') or coalesce(p_new_status,'') not in ('reviewing','resolved','dismissed') or coalesce(p_action,'') not in ('none','remove_video','restrict_account') or p_operator_id is null or char_length(btrim(p_operator_id)) not between 1 and 120 or p_private_note is null or char_length(p_private_note)>2000 then raise exception 'invalid_request';end if;\n if (p_expected_status='reviewing' and p_new_status='reviewing') or (p_action<>'none' and p_new_status<>'resolved') or (p_action='remove_video' and p_source<>'video') or (p_action<>'restrict_account' and p_restriction_until is not null) then raise exception 'invalid_transition';end if;\n payload:=jsonb_build_object('source',p_source,'report_id',p_report_id,'expected_status',p_expected_status,'new_status',p_new_status,'action',p_action,'operator_id',p_operator_id,'private_note',p_private_note,'restriction_until',p_restriction_until);\n -- Operation mutex precedes all target/report locks; exact retries never reapply actions.\n perform pg_catalog.pg_advisory_xact_lock(pg_catalog.hashtextextended(p_operation_id::text,6096));\n select * into prior from private.support_review_audit where operation_id=p_operation_id;\n if found then if prior.payload<>payload then raise exception 'operation_conflict';end if;return prior.result;end if;\n -- Read the immutable target reference, lock target FIRST, then lock report.\n -- SET NULL deletion updates acquire the same target-before-report order.\n if p_source='video' then\n select video_id,user_id into target,reporter from public.content_reports where id=p_report_id;\n else select author_id,user_id,message_id,target_type into target,reporter,target_message,target_kind from private.social_reports where id=p_report_id;end if;\n target_video:=case when p_source='video' then target else null end;\n if reporter is null then raise exception 'not_found';end if;\n if p_action='remove_video' then\n -- Updating a video also inserts a social hint whose user FK needs this profile.\n -- Match author deletion's profile -> video -> dependent-report lock order.\n select user_id into video_author from public.short_videos where id=target_video;\n if not found then raise exception 'target_unavailable';end if;\n perform 1 from public.profiles where id=video_author for key share;\n if not found then raise exception 'target_unavailable';end if;\n select * into video from public.short_videos where id=target_video and user_id=video_author for update;\n if not found or video.id is distinct from target_video or video.user_id is distinct from video_author or video.status<>'published' or video.reservation_state<>'committed' then raise exception 'target_unavailable';end if;\n elsif p_action='restrict_account' then\n if p_source='video' then select user_id into target from public.short_videos where id=target;end if;\n if target is null or target=reporter then raise exception 'target_unavailable';end if;\n if p_restriction_until is null or p_restriction_until<=clock_timestamp() or p_restriction_until>clock_timestamp()+interval '365 days' then raise exception 'invalid_restriction';end if;\n select banned_until into banned from auth.users where id=target and deleted_at is null for update;\n if not found then raise exception 'target_unavailable';end if;\n -- Profile FK deletion can SET NULL the report; lock its profile before report too.\n perform 1 from public.profiles where id=target for key share;\n if not found then raise exception 'target_unavailable';end if;\n if p_source='video' then\n perform 1 from public.short_videos where id=target_video and user_id=target for key share;\n if not found then raise exception 'target_unavailable';end if;\n elsif target_kind='message' then\n perform 1 from public.social_messages where id=target_message and sender_id=target and sender_id<>reporter for key share;\n if not found then raise exception 'target_unavailable';end if;\n end if;\n end if;\n if p_source='video' then select status into current_status from public.content_reports where id=p_report_id for update;\n else select status into current_status from private.social_reports where id=p_report_id for update;end if;\n if current_status is null then raise exception 'not_found';end if;\n if current_status<>p_expected_status then raise exception 'status_conflict';end if;\n -- Recheck stored target after locks: deletion may have won before our target lock.\n if p_action='restrict_account' then\n if p_source='video' and not exists(select 1 from public.content_reports where id=p_report_id and video_id=target_video) then raise exception 'target_unavailable';end if;\n if p_source='social' and not exists(select 1 from private.social_reports where id=p_report_id and author_id=target and (target_kind='user' or message_id=target_message)) then raise exception 'target_unavailable';end if;\n end if;\n if p_action='remove_video' then update public.short_videos set status='removed' where id=video.id;\n elsif p_action='restrict_account' then update auth.users set banned_until=greatest(coalesce(banned,p_restriction_until),p_restriction_until) where id=target;end if;\n reviewed:=case when p_new_status in ('resolved','dismissed') then clock_timestamp() else null end;\n safe_outcome:=case when p_new_status='dismissed' then 'no_violation' when p_action='remove_video' then 'content_removed' when p_action='restrict_account' then 'action_taken' when p_new_status='resolved' then 'reviewed' else null end;\n if p_source='video' then update public.content_reports set status=p_new_status,reviewed_at=reviewed,outcome=safe_outcome where id=p_report_id;\n else update private.social_reports set status=p_new_status,reviewed_at=reviewed,outcome=safe_outcome where id=p_report_id;end if;\n result:=jsonb_build_object('operation_id',p_operation_id,'source',p_source,'id',p_report_id,'status',p_new_status,'reviewed_at',reviewed,'outcome',safe_outcome);\n insert into private.support_review_audit(operation_id,payload,source,report_id,operator_id,private_note,result) values(p_operation_id,payload,p_source,p_report_id,p_operator_id,p_private_note,result);\n return result;\nend $function$\n",
+        "anon_execute": false,
+        "service_execute": true,
+        "authenticated_execute": false
+      }
+    ],
+    "checked_at": "2026-12-03T06:37:16.93968+00:00",
+    "migrations": [
+      {
+        "name": "account_foundation",
+        "version": "20261202091410"
+      },
+      {
+        "name": "community_media",
+        "version": "20261202101335"
+      },
+      {
+        "name": "social_messages",
+        "version": "20261203030026"
+      },
+      {
+        "name": "commerce_wallet",
+        "version": "20261203042413"
+      },
+      {
+        "name": "ai_assistant",
+        "version": "20261203052933"
+      },
+      {
+        "name": "support_reports",
+        "version": "20261203063655"
+      }
+    ],
+    "constraints": [
+      {
+        "name": "social_reports_author_id_fkey",
+        "table": "social_reports",
+        "schema": "private",
+        "definition": "FOREIGN KEY (author_id) REFERENCES profiles(id) ON DELETE SET NULL"
+      },
+      {
+        "name": "social_reports_details_check",
+        "table": "social_reports",
+        "schema": "private",
+        "definition": "CHECK ((char_length(details) <= 1000))"
+      },
+      {
+        "name": "social_reports_message_id_fkey",
+        "table": "social_reports",
+        "schema": "private",
+        "definition": "FOREIGN KEY (message_id) REFERENCES social_messages(id) ON DELETE SET NULL"
+      },
+      {
+        "name": "social_reports_outcome_check",
+        "table": "social_reports",
+        "schema": "private",
+        "definition": "CHECK ((outcome = ANY (ARRAY['reviewed'::text, 'content_removed'::text, 'action_taken'::text, 'no_violation'::text])))"
+      },
+      {
+        "name": "social_reports_pkey",
+        "table": "social_reports",
+        "schema": "private",
+        "definition": "PRIMARY KEY (id)"
+      },
+      {
+        "name": "social_reports_reason_check",
+        "table": "social_reports",
+        "schema": "private",
+        "definition": "CHECK ((reason = ANY (ARRAY['spam'::text, 'nudity'::text, 'violence'::text, 'harassment'::text, 'misinformation'::text, 'other'::text])))"
+      },
+      {
+        "name": "social_reports_status_check",
+        "table": "social_reports",
+        "schema": "private",
+        "definition": "CHECK ((status = ANY (ARRAY['pending'::text, 'reviewing'::text, 'resolved'::text, 'dismissed'::text])))"
+      },
+      {
+        "name": "social_reports_user_id_fkey",
+        "table": "social_reports",
+        "schema": "private",
+        "definition": "FOREIGN KEY (user_id) REFERENCES profiles(id) ON DELETE CASCADE"
+      },
+      {
+        "name": "support_target_type",
+        "table": "social_reports",
+        "schema": "private",
+        "definition": "CHECK ((target_type = ANY (ARRAY['user'::text, 'message'::text])))"
+      },
+      {
+        "name": "support_review_audit_operator_id_check",
+        "table": "support_review_audit",
+        "schema": "private",
+        "definition": "CHECK (((char_length(btrim(operator_id)) >= 1) AND (char_length(btrim(operator_id)) <= 120)))"
+      },
+      {
+        "name": "support_review_audit_pkey",
+        "table": "support_review_audit",
+        "schema": "private",
+        "definition": "PRIMARY KEY (operation_id)"
+      },
+      {
+        "name": "support_review_audit_private_note_check",
+        "table": "support_review_audit",
+        "schema": "private",
+        "definition": "CHECK ((char_length(private_note) <= 2000))"
+      },
+      {
+        "name": "support_review_audit_source_check",
+        "table": "support_review_audit",
+        "schema": "private",
+        "definition": "CHECK ((source = ANY (ARRAY['video'::text, 'social'::text])))"
+      },
+      {
+        "name": "support_settings_faqs_check",
+        "table": "support_settings",
+        "schema": "private",
+        "definition": "CHECK ((jsonb_typeof(faqs) = 'array'::text))"
+      },
+      {
+        "name": "support_settings_pkey",
+        "table": "support_settings",
+        "schema": "private",
+        "definition": "PRIMARY KEY (singleton)"
+      },
+      {
+        "name": "support_settings_singleton_check",
+        "table": "support_settings",
+        "schema": "private",
+        "definition": "CHECK (singleton)"
+      },
+      {
+        "name": "support_settings_support_email_check",
+        "table": "support_settings",
+        "schema": "private",
+        "definition": "CHECK (((support_email ~ '^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}$'::text) AND (support_email !~ '[[:space:][:cntrl:]]'::text) AND (char_length(support_email) <= 254)))"
+      },
+      {
+        "name": "support_settings_support_url_check",
+        "table": "support_settings",
+        "schema": "private",
+        "definition": "CHECK ((support_url ~ '^https://[^[:space:]]+$'::text))"
+      },
+      {
+        "name": "content_reports_details_check",
+        "table": "content_reports",
+        "schema": "public",
+        "definition": "CHECK ((char_length(details) <= 1000))"
+      },
+      {
+        "name": "content_reports_outcome_check",
+        "table": "content_reports",
+        "schema": "public",
+        "definition": "CHECK ((outcome = ANY (ARRAY['reviewed'::text, 'content_removed'::text, 'action_taken'::text, 'no_violation'::text])))"
+      },
+      {
+        "name": "content_reports_pkey",
+        "table": "content_reports",
+        "schema": "public",
+        "definition": "PRIMARY KEY (id)"
+      },
+      {
+        "name": "content_reports_reason_check",
+        "table": "content_reports",
+        "schema": "public",
+        "definition": "CHECK ((reason = ANY (ARRAY['spam'::text, 'nudity'::text, 'violence'::text, 'harassment'::text, 'misinformation'::text, 'other'::text])))"
+      },
+      {
+        "name": "content_reports_status_check",
+        "table": "content_reports",
+        "schema": "public",
+        "definition": "CHECK ((status = ANY (ARRAY['pending'::text, 'reviewing'::text, 'resolved'::text, 'dismissed'::text])))"
+      },
+      {
+        "name": "content_reports_user_id_fkey",
+        "table": "content_reports",
+        "schema": "public",
+        "definition": "FOREIGN KEY (user_id) REFERENCES profiles(id) ON DELETE CASCADE"
+      },
+      {
+        "name": "content_reports_video_id_fkey",
+        "table": "content_reports",
+        "schema": "public",
+        "definition": "FOREIGN KEY (video_id) REFERENCES short_videos(id) ON DELETE SET NULL"
+      }
+    ],
+    "client_grants": [],
+    "configuration": [
+      {
+        "faqs": [
+          {
+            "id": "account",
+            "body": "Sign in with your email and password. Use Forgot password on the login screen to request recovery. Contact support if you cannot regain access; never send your password.",
+            "title": "How do I sign in or recover access?"
+          },
+          {
+            "id": "video",
+            "body": "Uploads must finish before publication. Videos can be unavailable while being reviewed or after removal. Check My videos and retry an interrupted upload from the app.",
+            "title": "Why is my video unavailable?"
+          },
+          {
+            "id": "diamonds",
+            "body": "Check your wallet and daily check-in status. Purchases are credited after server confirmation. For a missing purchase, contact support with your Apple order reference; never send payment card details.",
+            "title": "Where are my Diamonds or purchases?"
+          },
+          {
+            "id": "ai",
+            "body": "You must allow sharing with OpenAI before sending. Completed replies cost 5 Diamonds. You can review chat history and withdraw consent in the assistant. An interrupted reply may need a status check before retrying.",
+            "title": "How does the travel assistant use my questions?"
+          },
+          {
+            "id": "reports",
+            "body": "Open My Reports to see your video, user and message reports. Pending and reviewing reports await review. Resolved or dismissed reports show a safe outcome without private moderation details.",
+            "title": "How can I follow a report?"
+          },
+          {
+            "id": "blocking",
+            "body": "Use Block on their profile or conversation options. Manage blocked people in Settings > Blacklist. Blocking and reporting are separate actions.",
+            "title": "How do I block or unblock someone?"
+          }
+        ],
+        "singleton": true,
+        "support_url": null,
+        "support_email": "yhxy@kiko.com"
+      }
+    ],
+    "client_policies": [],
+    "support_table_privileges": [
+      {
+        "role": "anon",
+        "table": "support_review_audit",
+        "any_access": false
+      },
+      {
+        "role": "authenticated",
+        "table": "support_review_audit",
+        "any_access": false
+      },
+      {
+        "role": "service_role",
+        "table": "support_review_audit",
+        "any_access": false
+      },
+      {
+        "role": "anon",
+        "table": "support_settings",
+        "any_access": false
+      },
+      {
+        "role": "authenticated",
+        "table": "support_settings",
+        "any_access": false
+      },
+      {
+        "role": "service_role",
+        "table": "support_settings",
+        "any_access": false
+      }
+    ]
+  },
+  "issues": {
+    "issues": [
+      {
+        "id": "authenticated_security_definer_function_executable",
+        "title": "Signed-In Users Can Execute SECURITY DEFINER Function",
+        "description": "Detects `SECURITY DEFINER` functions that are callable by signed-in users. Revoke `EXECUTE`, switch the function to `SECURITY INVOKER`, or move it out of your exposed API schema if signed-in users should not call it.",
+        "severity": "warning",
+        "category": "security",
+        "source": "lint",
+        "docs_url": "https://supabase.com/docs/guides/database/database-linter?lint=0029_authenticated_security_definer_function_executable",
+        "affected_count": 1,
+        "affected": [
+          {
+            "id": "authenticated_security_definer_function_executable_public_social_event_session_",
+            "resource": {
+              "type": "function",
+              "name": "social_event_session()",
+              "schema": "public"
+            },
+            "detail": "Function `public.social_event_session()` can be executed by the `authenticated` role as a `SECURITY DEFINER` function via `/rest/v1/rpc/social_event_session`. Revoke `EXECUTE` or switch it to `SECURITY INVOKER` if that is not intentional.",
+            "severity": "warning"
+          }
+        ]
+      },
+      {
+        "id": "auth_db_connections_absolute",
+        "title": "Auth DB Connection Strategy is not Percentage",
+        "description": "Using a percentage based allocation connection strategy for Auth can help to improve the server's performance when increasing instance size.",
+        "severity": "info",
+        "category": "performance",
+        "source": "lint",
+        "docs_url": "https://supabase.com/docs/guides/deployment/going-into-prod",
+        "affected_count": 1,
+        "affected": [
+          {
+            "id": "auth_db_connections_absolute",
+            "resource": {
+              "type": "auth",
+              "name": "Auth",
+              "schema": null
+            },
+            "detail": "Your project's Auth server is configured to use at most 10 connections. Increasing the instance size without manually adjusting this number will not improve the performance of the Auth server. Switch to a percentage based connection allocation strategy instead.",
+            "severity": "info"
+          }
+        ]
+      },
+      {
+        "id": "rls_enabled_no_policy",
+        "title": "RLS Enabled No Policy",
+        "description": "Detects cases where row level security (RLS) has been enabled on a table but no RLS policies have been created.",
+        "severity": "info",
+        "category": "security",
+        "source": "lint",
+        "docs_url": "https://supabase.com/docs/guides/database/database-linter?lint=0008_rls_enabled_no_policy",
+        "affected_count": 27,
+        "affected": [
+          {
+            "id": "rls_enabled_no_policy_private_account_rate_limits",
+            "resource": {
+              "type": "table",
+              "name": "account_rate_limits",
+              "schema": "private"
+            },
+            "detail": "Table `private.account_rate_limits` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_ai_consents",
+            "resource": {
+              "type": "table",
+              "name": "ai_consents",
+              "schema": "private"
+            },
+            "detail": "Table `private.ai_consents` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_ai_conversations",
+            "resource": {
+              "type": "table",
+              "name": "ai_conversations",
+              "schema": "private"
+            },
+            "detail": "Table `private.ai_conversations` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_ai_requests",
+            "resource": {
+              "type": "table",
+              "name": "ai_requests",
+              "schema": "private"
+            },
+            "detail": "Table `private.ai_requests` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_checkins",
+            "resource": {
+              "type": "table",
+              "name": "checkins",
+              "schema": "private"
+            },
+            "detail": "Table `private.checkins` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_commerce_catalog",
+            "resource": {
+              "type": "table",
+              "name": "commerce_catalog",
+              "schema": "private"
+            },
+            "detail": "Table `private.commerce_catalog` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_commerce_notifications",
+            "resource": {
+              "type": "table",
+              "name": "commerce_notifications",
+              "schema": "private"
+            },
+            "detail": "Table `private.commerce_notifications` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_commerce_orders",
+            "resource": {
+              "type": "table",
+              "name": "commerce_orders",
+              "schema": "private"
+            },
+            "detail": "Table `private.commerce_orders` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_commerce_transactions",
+            "resource": {
+              "type": "table",
+              "name": "commerce_transactions",
+              "schema": "private"
+            },
+            "detail": "Table `private.commerce_transactions` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_diamond_ledger",
+            "resource": {
+              "type": "table",
+              "name": "diamond_ledger",
+              "schema": "private"
+            },
+            "detail": "Table `private.diamond_ledger` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_social_reads",
+            "resource": {
+              "type": "table",
+              "name": "social_reads",
+              "schema": "private"
+            },
+            "detail": "Table `private.social_reads` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_social_reports",
+            "resource": {
+              "type": "table",
+              "name": "social_reports",
+              "schema": "private"
+            },
+            "detail": "Table `private.social_reports` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_social_uploads",
+            "resource": {
+              "type": "table",
+              "name": "social_uploads",
+              "schema": "private"
+            },
+            "detail": "Table `private.social_uploads` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_support_review_audit",
+            "resource": {
+              "type": "table",
+              "name": "support_review_audit",
+              "schema": "private"
+            },
+            "detail": "Table `private.support_review_audit` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_support_settings",
+            "resource": {
+              "type": "table",
+              "name": "support_settings",
+              "schema": "private"
+            },
+            "detail": "Table `private.support_settings` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_private_wallets",
+            "resource": {
+              "type": "table",
+              "name": "wallets",
+              "schema": "private"
+            },
+            "detail": "Table `private.wallets` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_public_content_reports",
+            "resource": {
+              "type": "table",
+              "name": "content_reports",
+              "schema": "public"
+            },
+            "detail": "Table `public.content_reports` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_public_destinations",
+            "resource": {
+              "type": "table",
+              "name": "destinations",
+              "schema": "public"
+            },
+            "detail": "Table `public.destinations` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_public_short_videos",
+            "resource": {
+              "type": "table",
+              "name": "short_videos",
+              "schema": "public"
+            },
+            "detail": "Table `public.short_videos` has RLS enabled, but no policies exist",
+            "severity": "info"
+          },
+          {
+            "id": "rls_enabled_no_policy_public_social_conversations",
+            "resource": {
+              "type": "table",
+              "name": "social_conversations",
+              "schema": "public"
+            },
+            "detail": "Table `public.social_conversations` has RLS enabled, but no policies exist",
+            "severity": "info"
+          }
+        ]
+      },
+      {
+        "id": "unindexed_foreign_keys",
+        "title": "Unindexed foreign keys",
+        "description": "Identifies foreign key constraints without a covering index, which can impact database performance.",
+        "severity": "info",
+        "category": "performance",
+        "source": "lint",
+        "docs_url": "https://supabase.com/docs/guides/database/database-linter?lint=0001_unindexed_foreign_keys",
+        "affected_count": 5,
+        "affected": [
+          {
+            "id": "unindexed_foreign_keys_private_commerce_transactions_commerce_transactions_order_id_fkey",
+            "resource": {
+              "type": "table",
+              "name": "commerce_transactions",
+              "schema": "private"
+            },
+            "detail": "Table `private.commerce_transactions` has a foreign key `commerce_transactions_order_id_fkey` without a covering index. This can lead to suboptimal query performance.",
+            "severity": "info"
+          },
+          {
+            "id": "unindexed_foreign_keys_private_social_reads_social_reads_user_id_fkey",
+            "resource": {
+              "type": "table",
+              "name": "social_reads",
+              "schema": "private"
+            },
+            "detail": "Table `private.social_reads` has a foreign key `social_reads_user_id_fkey` without a covering index. This can lead to suboptimal query performance.",
+            "severity": "info"
+          },
+          {
+            "id": "unindexed_foreign_keys_private_social_uploads_social_uploads_conversation_id_fkey",
+            "resource": {
+              "type": "table",
+              "name": "social_uploads",
+              "schema": "private"
+            },
+            "detail": "Table `private.social_uploads` has a foreign key `social_uploads_conversation_id_fkey` without a covering index. This can lead to suboptimal query performance.",
+            "severity": "info"
+          },
+          {
+            "id": "unindexed_foreign_keys_public_social_notifications_social_notifications_actor_id_fkey",
+            "resource": {
+              "type": "table",
+              "name": "social_notifications",
+              "schema": "public"
+            },
+            "detail": "Table `public.social_notifications` has a foreign key `social_notifications_actor_id_fkey` without a covering index. This can lead to suboptimal query performance.",
+            "severity": "info"
+          },
+          {
+            "id": "unindexed_foreign_keys_public_social_notifications_social_notifications_video_id_fkey",
+            "resource": {
+              "type": "table",
+              "name": "social_notifications",
+              "schema": "public"
+            },
+            "detail": "Table `public.social_notifications` has a foreign key `social_notifications_video_id_fkey` without a covering index. This can lead to suboptimal query performance.",
+            "severity": "info"
+          }
+        ]
+      },
+      {
+        "id": "unused_index",
+        "title": "Unused Index",
+        "description": "Detects if an index has never been used and may be a candidate for removal.",
+        "severity": "info",
+        "category": "performance",
+        "source": "lint",
+        "docs_url": "https://supabase.com/docs/guides/database/database-linter?lint=0005_unused_index",
+        "affected_count": 29,
+        "affected": [
+          {
+            "id": "unused_index_private_ai_conversations_ai_conversations_owner_page",
+            "resource": {
+              "type": "table",
+              "name": "ai_conversations",
+              "schema": "private"
+            },
+            "detail": "Index `ai_conversations_owner_page` on table `private.ai_conversations` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_private_ai_requests_ai_requests_history",
+            "resource": {
+              "type": "table",
+              "name": "ai_requests",
+              "schema": "private"
+            },
+            "detail": "Index `ai_requests_history` on table `private.ai_requests` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_private_social_reports_social_reports_rate",
+            "resource": {
+              "type": "table",
+              "name": "social_reports",
+              "schema": "private"
+            },
+            "detail": "Index `social_reports_rate` on table `private.social_reports` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_private_social_reports_support_social_author",
+            "resource": {
+              "type": "table",
+              "name": "social_reports",
+              "schema": "private"
+            },
+            "detail": "Index `support_social_author` on table `private.social_reports` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_private_social_reports_support_social_message",
+            "resource": {
+              "type": "table",
+              "name": "social_reports",
+              "schema": "private"
+            },
+            "detail": "Index `support_social_message` on table `private.social_reports` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_private_social_reports_support_social_owner_page",
+            "resource": {
+              "type": "table",
+              "name": "social_reports",
+              "schema": "private"
+            },
+            "detail": "Index `support_social_owner_page` on table `private.social_reports` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_private_social_uploads_uploads_rate",
+            "resource": {
+              "type": "table",
+              "name": "social_uploads",
+              "schema": "private"
+            },
+            "detail": "Index `uploads_rate` on table `private.social_uploads` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_content_reports_reports_owner_idx",
+            "resource": {
+              "type": "table",
+              "name": "content_reports",
+              "schema": "public"
+            },
+            "detail": "Index `reports_owner_idx` on table `public.content_reports` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_content_reports_reports_video_idx",
+            "resource": {
+              "type": "table",
+              "name": "content_reports",
+              "schema": "public"
+            },
+            "detail": "Index `reports_video_idx` on table `public.content_reports` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_content_reports_support_content_owner_page",
+            "resource": {
+              "type": "table",
+              "name": "content_reports",
+              "schema": "public"
+            },
+            "detail": "Index `support_content_owner_page` on table `public.content_reports` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_short_videos_videos_destination_idx",
+            "resource": {
+              "type": "table",
+              "name": "short_videos",
+              "schema": "public"
+            },
+            "detail": "Index `videos_destination_idx` on table `public.short_videos` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_short_videos_videos_feed_idx",
+            "resource": {
+              "type": "table",
+              "name": "short_videos",
+              "schema": "public"
+            },
+            "detail": "Index `videos_feed_idx` on table `public.short_videos` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_short_videos_videos_owner_idx",
+            "resource": {
+              "type": "table",
+              "name": "short_videos",
+              "schema": "public"
+            },
+            "detail": "Index `videos_owner_idx` on table `public.short_videos` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_social_conversations_conversations_high",
+            "resource": {
+              "type": "table",
+              "name": "social_conversations",
+              "schema": "public"
+            },
+            "detail": "Index `conversations_high` on table `public.social_conversations` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_social_conversations_conversations_low",
+            "resource": {
+              "type": "table",
+              "name": "social_conversations",
+              "schema": "public"
+            },
+            "detail": "Index `conversations_low` on table `public.social_conversations` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_social_events_events_recipient",
+            "resource": {
+              "type": "table",
+              "name": "social_events",
+              "schema": "public"
+            },
+            "detail": "Index `events_recipient` on table `public.social_events` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_social_messages_messages_page",
+            "resource": {
+              "type": "table",
+              "name": "social_messages",
+              "schema": "public"
+            },
+            "detail": "Index `messages_page` on table `public.social_messages` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_social_messages_messages_sender_rate",
+            "resource": {
+              "type": "table",
+              "name": "social_messages",
+              "schema": "public"
+            },
+            "detail": "Index `messages_sender_rate` on table `public.social_messages` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_social_notifications_notifications_page",
+            "resource": {
+              "type": "table",
+              "name": "social_notifications",
+              "schema": "public"
+            },
+            "detail": "Index `notifications_page` on table `public.social_notifications` has not been used",
+            "severity": "info"
+          },
+          {
+            "id": "unused_index_public_user_blocks_blocks_author_idx",
+            "resource": {
+              "type": "table",
+              "name": "user_blocks",
+              "schema": "public"
+            },
+            "detail": "Index `blocks_author_idx` on table `public.user_blocks` has not been used",
+            "severity": "info"
+          }
+        ]
+      }
+    ],
+    "checks": [
+      {
+        "type": "security",
+        "status": "complete"
+      },
+      {
+        "type": "performance",
+        "status": "complete"
+      },
+      {
+        "type": "health",
+        "status": "complete"
+      }
+    ]
+  },
+  "post_probe_readback": {"counts":{"ledger":0,"videos":0,"wallets":0,"messages":0,"profiles":0,"auth_users":0,"ai_requests":0,"video_reports":0,"social_reports":0,"commerce_orders":0,"support_review_audit":0,"commerce_transactions":0},"checked_at":"2026-12-03T06:38:47.657323+00:00","support_configuration_rows":1},
+  "anonymous_boundary_checks": {"file":"docs/support-boundary-probes.json","total":11,"passed":11,"authenticated_field_validation_executed":false},
+  "scope": "reviewed DDL/Edge deployment, source/catalog/RLS/ACL/public configuration readbacks and anonymous-denial probes only; no authenticated positive/native/admin/moderation/deletion/mail acceptance"
+}

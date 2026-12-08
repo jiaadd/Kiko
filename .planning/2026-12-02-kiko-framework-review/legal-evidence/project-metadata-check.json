@@ -1,0 +1,32 @@
+{
+  "preexisting_objects": 220,
+  "added_objects": 7,
+  "allowed_membership_changes": [
+    {
+      "type": "PBXGroup",
+      "added_members": [
+        "701DCAB3B0D007173F047A81"
+      ]
+    },
+    {
+      "type": "PBXGroup",
+      "added_members": [
+        "F25B71C98A760AEFA6A226A9"
+      ]
+    },
+    {
+      "type": "PBXResourcesBuildPhase",
+      "added_members": [
+        "AFE6035C0F27859E05CF16BF",
+        "ED80CAFF28013B66E8FC9713"
+      ]
+    },
+    {
+      "type": "PBXSourcesBuildPhase",
+      "added_members": [
+        "4338A0DF2419CB3BE97734E4"
+      ]
+    }
+  ],
+  "all_existing_build_settings_signing_and_attributes_unchanged": true
+}

@@ -1,0 +1,17 @@
+{
+  "requestID": "1ee02424-c866-42a7-bfa3-c30b4bc70892",
+  "tripID": "987f5f86-0f7a-48e4-ad08-9d5c5d345c1a",
+  "http": 200,
+  "status": "completed",
+  "wallet": {
+    "next_day": 1,
+    "reserved": 0,
+    "available": 40,
+    "next_reward": 10,
+    "refund_debt": 0,
+    "server_time": "2026-12-04T09:44:15.466417+00:00",
+    "claimed_today": false,
+    "next_reset_at": "2026-12-05T00:00:00+00:00"
+  },
+  "elapsedMs": 31315
+}

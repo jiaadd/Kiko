@@ -1,0 +1,15 @@
+node:internal/fs/promises:1345
+  return new FileHandle(await PromisePrototypeThen(
+                        ^
+
+Error: ENOENT: no such file or directory, open '/Users/shangbao666/Desktop/supabase/migrations/20261204070808_wallet_catalog_reference_prices.sql'
+    at async open (node:internal/fs/promises:1345:25)
+    at async Object.readFile (node:internal/fs/promises:2003:14)
+    at async file:///Users/shangbao666/Desktop/Project/Kiko/.planning/2026-12-02-kiko-framework-review/wallet-reference-price/sql-regression.mjs:18:21 {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: '/Users/shangbao666/Desktop/supabase/migrations/20261204070808_wallet_catalog_reference_prices.sql'
+}
+
+Node.js v24.22.3

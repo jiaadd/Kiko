@@ -1,0 +1,12 @@
+{
+  "reviewer": "chat_photo_fix_review",
+  "scope": [
+    "ChatViewController.swift versus pre-fix backup",
+    "SocialAuthorizationTests.swift new stale-row regression"
+  ],
+  "critical": 0,
+  "important": 0,
+  "minor": 0,
+  "read_only": true,
+  "native_validation_by_primary": true
+}

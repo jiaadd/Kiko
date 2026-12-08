@@ -1,0 +1,43 @@
+{
+  "project_ref": "dmbxaalmrqnypjprlwbx",
+  "checked_at": "2026-12-02T09:29:56.379Z",
+  "scope": "invalid inputs, unauthorized RPC, reserved nonexistent email -> registration challenge; no account/session created or email sent; one rate hash may be written",
+  "results": [
+    {
+      "name": "missing_api_key",
+      "status": 401,
+      "code": "invalid_api_key",
+      "passed": true
+    },
+    {
+      "name": "invalid_action",
+      "status": 400,
+      "code": "invalid_action",
+      "passed": true
+    },
+    {
+      "name": "missing_login_fields",
+      "status": 400,
+      "code": "invalid_input",
+      "passed": true
+    },
+    {
+      "name": "anonymous_lookup_denied",
+      "status": 401,
+      "code": "42501",
+      "passed": true
+    },
+    {
+      "name": "anonymous_limiter_denied",
+      "status": 401,
+      "code": "42501",
+      "passed": true
+    },
+    {
+      "name": "unknown_reserved_email_challenge",
+      "status": 200,
+      "code": null,
+      "passed": true
+    }
+  ]
+}

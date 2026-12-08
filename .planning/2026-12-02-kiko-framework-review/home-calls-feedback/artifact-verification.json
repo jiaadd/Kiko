@@ -1,0 +1,9 @@
+{
+  "original_install_preserved": true,
+  "original_files": 16,
+  "qa_tested_install_matches_normal_build": true,
+  "built_files": 16,
+  "final_install_held_per_user": true,
+  "artifact": "/Users/shangbao666/Desktop/Project/Kiko/build/acceptance-20261208/Kiko.app",
+  "business_macho_uuid": "UUID: CF81677F-D6D2-32A0-8195-BBAF39AFF7F1 (x86_64) /Users/shangbao666/Desktop/Project/Kiko/build/acceptance-20261208/Kiko.app/Kiko.debug.dylib"
+}

@@ -1,0 +1,40 @@
+{
+  "checkedAt": "2026-12-04T02:47:04.025Z",
+  "deno": {
+    "command": "/tmp/hihey-deno-2.9.6 test supabase/tests/assistant_test.js",
+    "passed": 24,
+    "failed": 0,
+    "exitCode": 0
+  },
+  "pglite": {
+    "command": "node supabase/tests/free_ai_migration_test.mjs /tmp/hihey-pglite/package/dist/index.js",
+    "passed": 18,
+    "exitCode": 0,
+    "scope": "Real assistant SQL and migration, synthetic minimal session/wallet projection fixtures; no live Auth, concurrency or debt-trigger coverage"
+  },
+  "native": {
+    "swiftGrammar": {
+      "files": 6,
+      "exitCode": 0,
+      "typecheck": false
+    },
+    "projectMembership": {
+      "appSources": 68,
+      "testSources": 14,
+      "exitCode": 0
+    },
+    "newXCTestCasesExecuted": false,
+    "built": false,
+    "ran": false,
+    "simulatorStarted": false,
+    "firstParseAttempt": "A wrong Account/ path failed before source parsing; corrected to actual AccountDeletion/ file, then exit0"
+  },
+  "secretScan": {
+    "textFiles": 4739,
+    "matches": 0,
+    "plainSecretWritten": false
+  },
+  "review": {
+    "independentRecipientFollowup": "No remaining material finding; exact recipient required in Edge, SQL and new native service"
+  }
+}

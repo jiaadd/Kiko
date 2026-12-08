@@ -1,0 +1,20 @@
+{
+  "financialFields": [
+    "available",
+    "reserved",
+    "refund_debt",
+    "claimed_today",
+    "next_day",
+    "next_reward"
+  ],
+  "walletFinancialUnchanged": true,
+  "before": {
+    "available": 475,
+    "reserved": 0
+  },
+  "after": {
+    "available": 475,
+    "reserved": 0
+  },
+  "serverTimeIsExpectedToChange": true
+}

@@ -1,0 +1,144 @@
+--- before/Kiko/Features/Wallet/WalletViewController.swift
++++ Kiko/Features/Wallet/WalletViewController.swift
+@@ -23,7 +23,7 @@
+ final class WalletViewController: UIViewController, CommunityScreenLifecycle {
+     private let service: any WalletServing
+     private let payments: WalletPaymentEngine
+-    private let storeKit: WalletStoreKit
++    private let storeKit: any WalletStorefront
+     private let stack = UIStackView(), rows = UIStackView(), cardRow = UIStackView(), packageTools = UIStackView()
+     private let balance = WalletUI.label("—", style: .largeTitle)
+     private let details = WalletUI.label("Loading wallet…")
+@@ -33,6 +33,8 @@
+     private let continueButton = WalletUI.button("Continue")
+     private var snapshot: WalletSnapshot?
+     private var products: [String: SKProduct] = [:]
++    private enum PackageState { case loading, loaded, failed }
++    private var packageState = PackageState.loading
+     private var selected: String?
+     private var checkoutGeneration = 0
+     private var operation: Task<Void, Never>?, productOperation: Task<Void, Never>?, checkout: Task<Void, Never>?
+@@ -43,7 +45,7 @@
+     convenience init(service: any WalletServing) {
+         self.init(service: service, payments: WalletRuntime.payments, storeKit: WalletStoreKit.shared)
+     }
+-    init(service: any WalletServing, payments: WalletPaymentEngine, storeKit: WalletStoreKit) {
++    init(service: any WalletServing, payments: WalletPaymentEngine, storeKit: any WalletStorefront) {
+         self.service = service; self.payments = payments; self.storeKit = storeKit
+         super.init(nibName: nil, bundle: nil); title = "Recharge"; hidesBottomBarWhenPushed = true
+     }
+@@ -91,12 +93,13 @@
+         [productStatus, retry].forEach { packageTools.addArrangedSubview($0) }; packageTools.spacing = 8; packageTools.alignment = .center
+         let body = UIStackView(arrangedSubviews: [status, packageTools, rows, UIView()]); body.axis = .vertical; body.spacing = 12; body.backgroundColor = .white; body.layer.cornerRadius = 22; body.layer.maskedCorners = [.layerMinXMinYCorner, .layerMaxXMinYCorner]; body.isLayoutMarginsRelativeArrangement = true; body.directionalLayoutMargins = .init(top: 18, leading: 12, bottom: 18, trailing: 12)
+         retry.addAction(UIAction { [weak self] _ in self?.payments.retryPending(); self?.refreshCommunityScreen() }, for: .touchUpInside)
+-        [card, WalletUI.label("Diamonds can be used to post videos and pay for saved AI replies.", style: .footnote)].forEach { child in
++        [card, WalletUI.label("Diamonds can be used to share posts and pay for saved AI replies.", style: .footnote)].forEach { child in
+             let host = UIView(); child.translatesAutoresizingMaskIntoConstraints = false; host.addSubview(child)
+             NSLayoutConstraint.activate([child.topAnchor.constraint(equalTo: host.topAnchor), child.bottomAnchor.constraint(equalTo: host.bottomAnchor), child.leadingAnchor.constraint(equalTo: host.leadingAnchor, constant: 16), child.trailingAnchor.constraint(equalTo: host.trailingAnchor, constant: -16)])
+             stack.addArrangedSubview(host)
+         }
+         stack.addArrangedSubview(body)
++        continueButton.accessibilityIdentifier = "wallet.continue"
+         continueButton.addAction(UIAction { [weak self] _ in self?.purchase() }, for: .touchUpInside)
+         let footer = UIView(); footer.backgroundColor = .white; footer.translatesAutoresizingMaskIntoConstraints = false; view.addSubview(footer)
+         [header, scroll, continueButton].forEach { $0.translatesAutoresizingMaskIntoConstraints = false; view.addSubview($0) }; scroll.addSubview(stack)
+@@ -137,17 +140,23 @@
+     }
+     private func loadProducts(_ catalog: [WalletProduct]) {
+         productGeneration += 1; let epoch = productGeneration; productOperation?.cancel()
+-        products = [:]; productStatus.text = catalog.isEmpty ? "No packages available." : "Loading App Store prices…"; render()
++        let catalogIDs = Set(catalog.map(\.productID))
++        // A balance refresh must not erase still-valid App Store prices or the selection.
++        products = products.filter { catalogIDs.contains($0.key) }
++        packageState = .loading; render()
+         productOperation = Task { [weak self] in
+             guard let self else { return }
+             do {
+                 let values = try await self.storeKit.loadProducts(Set(catalog.map(\.productID)))
+                 guard !self.ended, epoch == self.productGeneration, !Task.isCancelled else { return }
+-                self.products = Dictionary(values.map { ($0.productIdentifier, $0) }, uniquingKeysWith: { _, latest in latest })
+-                self.productStatus.text = catalog.isEmpty ? "No packages available." : values.count < catalog.count ? "Some packages are unavailable in the App Store. Refresh to retry." : "Select a package, then Continue."
++                self.products = Dictionary(values.filter { catalogIDs.contains($0.productIdentifier) }.map { ($0.productIdentifier, $0) }, uniquingKeysWith: { _, latest in latest })
++                self.packageState = .loaded
++                if self.selected.flatMap({ self.products[$0] }).flatMap(WalletStoreKit.price) == nil {
++                    self.selected = catalog.first { self.products[$0.productID].flatMap(WalletStoreKit.price) != nil }?.productID
++                }
+             } catch {
+                 guard !self.ended, epoch == self.productGeneration, !Task.isCancelled else { return }
+-                self.productStatus.text = "App Store prices unavailable. Refresh packages to retry."
++                self.packageState = .failed
+             }
+             self.render()
+         }
+@@ -166,11 +175,24 @@
+         details.isHidden = snapshot.map { $0.wallet.reserved == 0 && ($0.wallet.refundDebt ?? 0) == 0 } ?? false
+         status.text = statusPresentation.render(engineStatus: payments.status, revision: payments.statusRevision)
+         status.isHidden = status.text?.isEmpty != false
++        if !storeKit.canMakePayments {
++            productStatus.text = "In-app purchases are restricted on this device."
++        } else {
++            switch packageState {
++            case .loading: productStatus.text = "Loading App Store prices…"
++            case .failed: productStatus.text = "Couldn't refresh App Store prices. Refresh to retry."
++            case .loaded:
++                if snapshot?.products.isEmpty != false { productStatus.text = "No packages are listed right now." }
++                else if products.isEmpty { productStatus.text = "The App Store returned no packages for this app. Refresh to try again." }
++                else { productStatus.text = "Choose a package, then Continue." }
++            }
++        }
+         rows.arrangedSubviews.forEach { $0.removeFromSuperview() }
+         for item in snapshot?.products ?? [] {
+             let price = products[item.productID].flatMap(WalletStoreKit.price)
+             let amount = WalletUI.label("\(item.diamonds)", style: .title2)
+-            let localized = WalletUI.label(price ?? "Unavailable", style: .body); localized.textColor = PrototypeUI.blue
++            let missingPrice = packageState == .loading ? "Loading price…" : packageState == .failed ? "Price not loaded" : "Not offered in this App Store"
++            let localized = WalletUI.label(price ?? missingPrice, style: .body); localized.textColor = PrototypeUI.blue
+             let labels = UIStackView(arrangedSubviews: [amount, localized]); labels.axis = .vertical; labels.spacing = 4
+             let icon = WalletDiamondArtwork(pile: false); icon.widthAnchor.constraint(equalToConstant: 40).isActive = true; icon.heightAnchor.constraint(equalToConstant: 40).isActive = true
+             let get = PrototypeUI.gradientButton(selected == item.productID ? "Selected" : "GET"); get.titleLabel?.font = UIFont.preferredFont(forTextStyle: .headline); get.titleLabel?.adjustsFontForContentSizeCategory = true
+@@ -179,19 +201,26 @@
+             get.setContentHuggingPriority(.defaultHigh, for: .horizontal)
+             get.setContentCompressionResistancePriority(.required, for: .horizontal)
+             get.isEnabled = price != nil && !buying && !payments.checkoutLocked && !ended
++            get.isSelected = selected == item.productID
++            get.accessibilityLabel = "Select \(item.diamonds) Diamonds"
++            get.accessibilityValue = price.map { selected == item.productID ? "Selected, \($0)" : $0 } ?? missingPrice
+             get.addAction(UIAction { [weak self] _ in self?.selected = item.productID; self?.render() }, for: .touchUpInside)
+             let spacer = UIView(); spacer.isHidden = traitCollection.preferredContentSizeCategory.isAccessibilityCategory
+             let row = UIStackView(arrangedSubviews: [icon, labels, spacer, get]); row.axis = traitCollection.preferredContentSizeCategory.isAccessibilityCategory ? .vertical : .horizontal; row.alignment = .center; row.spacing = 12
+             row.backgroundColor = UIColor(red: 0.99, green: 0.92, blue: 0.80, alpha: 1); row.layer.cornerRadius = 20; row.isLayoutMarginsRelativeArrangement = true; row.directionalLayoutMargins = .init(top: 16, leading: 16, bottom: 16, trailing: 12)
+             row.layer.borderWidth = selected == item.productID ? 2 : 0; row.layer.borderColor = PrototypeUI.blue.cgColor; rows.addArrangedSubview(row)
+         }
+-        continueButton.isEnabled = !ended && !buying && !payments.checkoutLocked && selected.flatMap { products[$0] }.flatMap(WalletStoreKit.price) != nil
+-        continueButton.setTitle(buying ? "Preparing purchase…" : payments.checkoutLocked ? "Purchase pending" : "Continue", for: .normal)
++        continueButton.isEnabled = !ended && !buying && !payments.checkoutLocked && storeKit.canMakePayments && selected.flatMap { products[$0] }.flatMap(WalletStoreKit.price) != nil
++        continueButton.setTitle(buying ? "Preparing purchase…" : payments.checkoutLocked ? "Purchase pending" : !storeKit.canMakePayments ? "Purchases restricted" : "Continue", for: .normal)
+     }
+     private func purchase() {
++        guard !ended else { return }
++        guard storeKit.canMakePayments else {
++            statusPresentation.showPageMessage(WalletStorefrontError.paymentsRestricted.localizedDescription, engineRevision: payments.statusRevision); render(); return
++        }
+         guard !ended, !buying, !payments.checkoutLocked, let selected,
+               let snapshot, let item = snapshot.products.first(where: { $0.productID == selected }),
+-              let product = products[selected], WalletStoreKit.price(product) != nil else { return }
++              products[selected].flatMap(WalletStoreKit.price) != nil else { return }
+         let request = payments.requestID(for: selected)
+         statusPresentation.showPageMessage(nil, engineRevision: payments.statusRevision)
+         buying = true; render(); let epoch = checkoutGeneration
+@@ -206,12 +235,14 @@
+                     self.selected = nil; self.statusPresentation.showPageMessage("Packages changed. Review the refreshed packages before continuing.", engineRevision: self.payments.statusRevision); self.refreshCommunityScreen(); return
+                 }
+                 guard !self.payments.checkoutLocked else { return }
++                // Use the current verified product after async order creation, never a stale price object.
++                guard let product = self.products[selected], WalletStoreKit.price(product) != nil else { throw WalletStorefrontError.productNotLoaded }
+                 self.payments.track(order)
+                 do { try self.storeKit.purchase(product: product, order: order) }
+                 catch { self.payments.abandonCheckout(); throw error }
+             } catch {
+                 guard !self.ended, epoch == self.checkoutGeneration, !Task.isCancelled else { return }
+-                self.statusPresentation.showPageMessage("Couldn't start purchase. Tap Continue to retry safely.", engineRevision: self.payments.statusRevision)
++                self.statusPresentation.showPageMessage((error as? WalletStorefrontError)?.localizedDescription ?? "Couldn't start purchase. Tap Continue to retry safely.", engineRevision: self.payments.statusRevision)
+             }
+         }
+     }

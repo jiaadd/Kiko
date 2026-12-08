@@ -1,0 +1,46 @@
+{
+  "friends": {
+    "status": 200,
+    "body": {
+      "items": [
+        {
+          "id": "e5598155-1c22-4aba-af26-155639694181",
+          "bio": "Ocean air, little cafes and the scenic route. A travel mood board for the next escape. Photo and film credits in posts.",
+          "remark": null,
+          "is_self": false,
+          "cover_url": "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/sign/kiko-social/e5598155-1c22-4aba-af26-155639694181/cover/f321c89b-7b88-4c8a-a2ff-8bd9bc4e104f.jpg?token=eyJraWQiOiJlYzEzZjA3NC1iNGViLTRhZjktYjM5NS1kMTgwNGRhNzYyNGMiLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJraWtvLXNvY2lhbC9lNTU5ODE1NS0xYzIyLTRhYmEtYWYyNi0xNTU2Mzk2OTQxODEvY292ZXIvZjMyMWM4OWItN2I4OC00YzhhLWEyZmYtOGJkOWJjNGUxMDRmLmpwZyIsInNjb3BlIjoiZG93bmxvYWQiLCJpYXQiOjE3OTYzNjU2ODYsImV4cCI6MTc5NjM2NTc0Nn0.H-FP_l1ld3MVdTHPvX5PyLZwwPwlU1gKzeYOe0XhNaK6TEfSsc8P4wdKO3UE9N60-_TaNK68htB0jog0V6df9g",
+          "is_friend": true,
+          "avatar_url": "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/sign/kiko-social/e5598155-1c22-4aba-af26-155639694181/avatar/89b33cec-72a9-4fba-bddb-28fd669c920d.jpg?token=eyJraWQiOiJlYzEzZjA3NC1iNGViLTRhZjktYjM5NS1kMTgwNGRhNzYyNGMiLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJraWtvLXNvY2lhbC9lNTU5ODE1NS0xYzIyLTRhYmEtYWYyNi0xNTU2Mzk2OTQxODEvYXZhdGFyLzg5YjMzY2VjLTcyYTktNGZiYS1iZGRiLTI4ZmQ2NjljOTIwZC5qcGciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzk2MzY1Njg2LCJleHAiOjE3OTYzNjU3NDZ9.sFRW_ezdhHa6-Jci91nPpLrw89jhi0O7h0bJJ9uoX_VES1OA7iLWms9w2NS9KTyDBVf8RGLaktwdjpn3nArT_A",
+          "display_name": "Maya Chen",
+          "friend_count": 2,
+          "is_following": true,
+          "follower_count": 3,
+          "following_count": 4
+        }
+      ],
+      "next_cursor": {
+        "id": "e5598155-1c22-4aba-af26-155639694181",
+        "timestamp": "2026-12-04T05:40:08.78831+00:00"
+      }
+    }
+  },
+  "profile": {
+    "status": 200,
+    "body": {
+      "profile": {
+        "id": "e5598155-1c22-4aba-af26-155639694181",
+        "bio": "Ocean air, little cafes and the scenic route. A travel mood board for the next escape. Photo and film credits in posts.",
+        "remark": null,
+        "is_self": false,
+        "cover_url": "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/sign/kiko-social/e5598155-1c22-4aba-af26-155639694181/cover/f321c89b-7b88-4c8a-a2ff-8bd9bc4e104f.jpg?token=eyJraWQiOiJlYzEzZjA3NC1iNGViLTRhZjktYjM5NS1kMTgwNGRhNzYyNGMiLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJraWtvLXNvY2lhbC9lNTU5ODE1NS0xYzIyLTRhYmEtYWYyNi0xNTU2Mzk2OTQxODEvY292ZXIvZjMyMWM4OWItN2I4OC00YzhhLWEyZmYtOGJkOWJjNGUxMDRmLmpwZyIsInNjb3BlIjoiZG93bmxvYWQiLCJpYXQiOjE3OTYzNjU2ODgsImV4cCI6MTc5NjM2NTc0OH0.o9wlFAV9xYujrDNna92oVBGgWGC1cHSuqPr3_0BgKVugLOFSBExX_cl1HHFq02g-NK_C28li4Anqsoki1qDsBA",
+        "is_friend": true,
+        "avatar_url": "https://dmbxaalmrqnypjprlwbx.supabase.co/storage/v1/object/sign/kiko-social/e5598155-1c22-4aba-af26-155639694181/avatar/89b33cec-72a9-4fba-bddb-28fd669c920d.jpg?token=eyJraWQiOiJlYzEzZjA3NC1iNGViLTRhZjktYjM5NS1kMTgwNGRhNzYyNGMiLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJraWtvLXNvY2lhbC9lNTU5ODE1NS0xYzIyLTRhYmEtYWYyNi0xNTU2Mzk2OTQxODEvYXZhdGFyLzg5YjMzY2VjLTcyYTktNGZiYS1iZGRiLTI4ZmQ2NjljOTIwZC5qcGciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzk2MzY1Njg3LCJleHAiOjE3OTYzNjU3NDd9.W2CheKrtjZ_Rn5uoGpiNYXdr9CwiGxwPRhIqtvSlPmfxUE0blDd1GqKMlI51sJtHQbAY9O2BYq3bVCtSVbFMdg",
+        "display_name": "Maya Chen",
+        "friend_count": 2,
+        "is_following": true,
+        "follower_count": 3,
+        "following_count": 4
+      }
+    }
+  }
+}
