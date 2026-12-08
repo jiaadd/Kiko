@@ -541,11 +541,6 @@
 				TargetAttributes = {
 					1810F4E6BD7645F87B4D079B65B55C2A = {
 						ProvisioningStyle = Automatic;
-						SystemCapabilities = {
-							com.apple.Push = {
-								enabled = 1;
-							};
-						};
 					};
 					1FAC3C587989AED9F5EC272FE4AB31F2 = {
 						ProvisioningStyle = Automatic;
@@ -833,7 +828,6 @@
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Kiko/Resources/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
-				KIKO_PUSH_ENVIRONMENT = development;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				MARKETING_VERSION = 1.0.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.kiko.travelcommunity;
@@ -907,7 +901,6 @@
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Kiko/Resources/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
-				KIKO_PUSH_ENVIRONMENT = production;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				MARKETING_VERSION = 1.0.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.kiko.travelcommunity;

@@ -26,6 +26,20 @@
 
 根目录 YAML 进入远端仓库后，在 Codemagic 选择该分支与 `kiko-ios-app-store`。Codemagic 后台需有名为 `Kiko` 的有效 App Store Connect 集成，以及匹配 `com.kiko.travelcommunity` 的有效 App Store 证书和描述文件。证书／私钥继续保存在 Codemagic 后台，不写入工程。
 
+### 2026-12-08 后台签名资料核对
+
+用户首轮 Codemagic 构建已读取 `codex/foundation-auth` 的 `2df80b3` 和 `Kiko iOS App Store`，在准备签名资料时提示 `No matching profiles found`。实际后台已有 Kiko 分发证书，但尚未导入 Kiko 描述文件。已通过 Kiko 集成拉取苹果已有的 App Store 描述文件，并以引用名 `Kiko` 保存到同一 Codemagic 个人账号。导入后页面显示 `app_store`、`com.kiko.travelcommunity`、到期日 2027-12-08，Certificate 为绿色匹配标记。
+
+此项修正位于 Codemagic 后台，无需为其重新推送源码。助手未重跑构建；完整归档、导出与上传是否成功仍需下一轮构建日志确认。
+
+### 2026-12-08 归档推送权限冲突修正
+
+后续用户提供 `/Users/shangbao666/Downloads/Kiko.log`。第 704–705 行显示已识别描述文件 `Kiko`，但工程仍要求 Push Notifications／`aps-environment`，现有描述文件未包含该权限，导致归档失败。此错误取代前序“尚未匹配描述文件”的诊断。
+
+按用户已明确的“推送不用做”范围，移除应用 entitlements 中的 `aps-environment`、工程 Push capability、Debug／Release 的推送环境变量和 Info 中的推送环境。同步生成脚本及结构检查；未配置推送环境时，推送运行模块直接返回，不再调用 APNs 注册。站内消息及红点使用独立社交数据链路。
+
+静态结构检查先因遗留推送权限失败，修正后通过（65 应用源码／16 测试源码）；plist、Ruby 语法与修改的 Swift 语法解析通过。隔离副本重新生成工程后再次通过结构检查，全部 target build settings 与修正后的原工程一致。未进行原生编译、运行、安装或重新触发 CI。这次涉及源码和工程改动，需提交推送到 `codex/foundation-auth` 后重新构建，不能仅重跑旧提交。
+
 ## Bundle ID 同步
 
 本轮同步主程序和单元测试目标的 Debug／Release 标识、工程生成／检查脚本、URL 类型名称、商品配置中的 Bundle ID 及本地后端验单／推送 Topic 标识。已有 8 个内购商品 ID、价格、Coins 数量不变；包含旧包名前缀的 `com.kiko.app.diamonds.1499` 仍是原商品 ID，不应随 Bundle ID 改写。Keychain 的既有 service 字符串也不是签名 Bundle ID，保留以减少无关身份存储变化。

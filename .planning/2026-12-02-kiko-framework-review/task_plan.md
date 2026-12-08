@@ -4,12 +4,18 @@
 2026-12-07 用户再次改为攀岩社区，以 `/Users/shangbao666/Desktop/图库-37/海外A面20 2/` 全部32张PNG为准。保留Kiko、现有8商品及原用户数据，取消直播；发布成功99 Coins，失败不扣。旧AI方向已由本轮取代。2026-12-08用户为Apple ID 6844414912确认Bundle ID为com.kiko.travelcommunity，取代此前工程com.kiko.app。
 
 ## Next Step
-本地 Codemagic 配置与 Bundle ID 同步已完成并验证；用户将改动推送到连接仓库后，可选择 kiko-ios-app-store。真实远端证书／集成权限及构建上传尚未验证。继续保留原生新版暂不安装要求；后端包名变更仅本地源码，真实 Apple 验单启用时需部署并配置 APPLE_APP_ID 6844414912。
+用户已推送 codex/foundation-auth 的 2df80b3；已导入 Kiko 描述文件。后续 Kiko.log 显示工程遗留推送权限与该 profile 冲突；按既定不做推送范围已移除签名要求并同步生成配置、禁用 APNs 注册，结构／语法／隔离再生检查通过。需用户提交推送本次修改再构建，助手未重跑 CI，归档导出上传尚未通过验证。继续保留原生新版暂不安装要求；后端包名变更仅本地源码，真实 Apple 验单启用时需部署并配置 APPLE_APP_ID 6844414912。
 
 ## Current Phase
-Phase24 complete within local configuration/validation scope; no native build/run/install, remote CI build/upload or backend deployment.
+Phase25 complete within source fix/static validation scope; no native build/run/install or assistant-triggered CI build/upload.
 
 ## Phases
+
+### Phase25: Codemagic 归档推送权限冲突（2026-12-08）
+- [x] 读取用户 Kiko.log，定位 704–705 行 Push capability／aps-environment 冲突。
+- [x] 按用户已确定不做推送，移除签名权限、环境配置并同步生成脚本；未配置时不触发 APNs 注册或推送后端请求。
+- [x] 结构检查先红后绿，plist／Ruby／Swift 语法通过；隔离再生工程检查通过且 target build settings 保持。
+- **Status:** complete for local fix/static validation. Source push and a new CI build are still needed; no native build/run/install.
 
 ### Phase24: Codemagic 原生打包与上传配置（2026-12-08）
 - [x] 识别原文件为 Unison／Runner 模板；核对 Kiko 共享 scheme、Release、签名与版本信息。

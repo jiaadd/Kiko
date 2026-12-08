@@ -31,11 +31,11 @@ catalogs = Dir.glob(File.join(root, 'Kiko', 'Resources', '*.xcassets')).map { |p
 abort 'Asset catalog resource membership mismatch' unless resources.grep(/\.xcassets$/).sort == catalogs
 info = Xcodeproj::Plist.read_from_path(File.join(root, 'Kiko/Resources/Info.plist'))
 entitlements = Xcodeproj::Plist.read_from_path(File.join(root, 'Kiko/Resources/Kiko.entitlements'))
-abort 'Push entitlement variable mismatch' unless entitlements == { 'aps-environment' => '$(KIKO_PUSH_ENVIRONMENT)' }
-abort 'Push Info variable mismatch' unless info['KikoPushEnvironment'] == '$(KIKO_PUSH_ENVIRONMENT)'
+abort 'Unexpected push entitlement for push-disabled app' if entitlements.key?('aps-environment')
+abort 'Unexpected push environment in Info.plist' if info.key?('KikoPushEnvironment')
 abort 'Unexpected background mode' if info.key?('UIBackgroundModes')
 capability = project.root_object.attributes.dig('TargetAttributes', app.uuid, 'SystemCapabilities', 'com.apple.Push', 'enabled')
-abort 'Missing Push capability' unless capability.to_s == '1'
+abort 'Unexpected enabled Push capability' if capability.to_s == '1'
 abort 'Entitlements must not be copied as a resource' if resources.include?('Kiko.entitlements')
 # Team absence or a blank value is unset. Validate existing configuration, never
 # require a developer account or overwrite a user's Manual/Automatic choice.
@@ -57,8 +57,8 @@ end
   attributes.each { |key, value| check_signing_value(key, value) }
 end
 app.build_configurations.each do |config|
-  abort 'Push environment mismatch' unless config.build_settings['KIKO_PUSH_ENVIRONMENT'] == (config.name == 'Debug' ? 'development' : 'production')
-  abort 'Push signing path mismatch' unless config.build_settings['CODE_SIGN_ENTITLEMENTS'] == 'Kiko/Resources/Kiko.entitlements'
+  abort 'Unexpected push build environment' if config.build_settings.key?('KIKO_PUSH_ENVIRONMENT')
+  abort 'App signing path mismatch' unless config.build_settings['CODE_SIGN_ENTITLEMENTS'] == 'Kiko/Resources/Kiko.entitlements'
   abort 'Unexpected bundle identifier' unless config.build_settings['PRODUCT_BUNDLE_IDENTIFIER'] == 'com.kiko.travelcommunity'
   abort 'Unexpected Swift mode' unless config.build_settings['SWIFT_VERSION'] == '5.0'
   abort 'Unexpected deployment target' unless config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] == '16.0'

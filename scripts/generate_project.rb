@@ -54,7 +54,6 @@ resources.new_file('Info.plist')
 resources.new_file('Kiko.entitlements')
 project.root_object.attributes['TargetAttributes'] = [app, tests].to_h do |target|
   attributes = (existing_signing_attributes[target.name] || {}).dup
-  attributes['SystemCapabilities'] = { 'com.apple.Push' => { 'enabled' => 1 } } if target == app
   [target.uuid, attributes]
 end
 app.resources_build_phase.add_file_reference(resources.new_file('PrivacyInfo.xcprivacy'))
@@ -87,7 +86,6 @@ end
 end
 app.build_configurations.each do |config|
   config.build_settings['CODE_SIGN_ENTITLEMENTS'] = 'Kiko/Resources/Kiko.entitlements'
-  config.build_settings['KIKO_PUSH_ENVIRONMENT'] = config.name == 'Debug' ? 'development' : 'production'
   config.build_settings['PRODUCT_BUNDLE_IDENTIFIER'] = 'com.kiko.travelcommunity'
   config.build_settings['INFOPLIST_FILE'] = 'Kiko/Resources/Info.plist'
   config.build_settings['GENERATE_INFOPLIST_FILE'] = 'NO'

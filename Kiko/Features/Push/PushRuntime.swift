@@ -22,18 +22,20 @@ final class PushRuntime: NSObject, UNUserNotificationCenterDelegate {
         onEvent = handler
         if let earlyEvent { self.earlyEvent = nil; if Date().timeIntervalSince(earlyEvent.received) < 60 { handler(earlyEvent.id, earlyEvent.received) } }
     }
-    func refresh(registerWithAPNs: Bool = true) {
+    func refresh() {
+        // Builds without a push environment do not contact APNs or its backend.
+        guard let environment = PushEnvironment.current else { return }
         refreshID = UUID(); let id = refreshID; refreshTask?.cancel()
         refreshTask = Task {
             let settings = await UNUserNotificationCenter.current().notificationSettings()
             guard id == self.refreshID, !Task.isCancelled else { return }
             self.permission = Self.permission(settings.authorizationStatus)
-            if self.permission == .allowed && registerWithAPNs { UIApplication.shared.registerForRemoteNotifications() }
             NotificationCenter.default.post(name: Self.changed, object: nil)
-            await self.registration.reconcile(permission: self.permission, token: self.latestToken, environment: PushEnvironment.current)
+            await self.registration.reconcile(permission: self.permission, token: self.latestToken, environment: environment)
         }
     }
     func enable() async {
+        guard PushEnvironment.current != nil else { return }
         let settings = await UNUserNotificationCenter.current().notificationSettings()
         if settings.authorizationStatus == .notDetermined {
             do { _ = try await UNUserNotificationCenter.current().requestAuthorization(options: [.alert, .sound, .badge]) }
@@ -45,10 +47,10 @@ final class PushRuntime: NSObject, UNUserNotificationCenterDelegate {
         guard PushAttempt.token(token) != nil else { registrationFailed(); return }
         let changed = latestToken != token || apnsFailed
         latestToken = token; registration.updateToken(token); apnsFailed = false
-        if changed { refresh(registerWithAPNs: false) }
+        if changed { refresh() }
     }
     func registrationFailed() {
-        latestToken = nil; registration.updateToken(nil); apnsFailed = true; refresh(registerWithAPNs: false)
+        latestToken = nil; registration.updateToken(nil); apnsFailed = true; refresh()
     }
     func suspend() { refreshID = UUID(); refreshTask?.cancel(); refreshTask = nil; registration.end() }
     func consume(_ response: UNNotificationResponse) {

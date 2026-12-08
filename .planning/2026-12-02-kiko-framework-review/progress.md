@@ -415,3 +415,16 @@ Implemented ten-file native change: actual-layout initial skeletons; same-view c
 - 用户确认com.kiko.travelcommunity，取代旧工程BID。codemagic.yaml由Unison／Runner改为Kiko原生工程、Kiko集成、AppleID6844414912，app_store签名与auth: integration上传；false送审选项只保留手动送审，未禁用上传。版本脚本不再吞权限错误。
 - 同步生成／检查脚本、URL类型、商品源表包名和本地服务端标识；8SKU价格数量与Git原始版本一致。官方Schema／4脚本语法／工程65+16结构／plist通过，5版本号情况通过，29受影响Deno回归通过。
 - 未编译／运行／安装iOS；未触发远端构建、IPA上传、送审、后端部署或提交推送。后端BID源码在真实Apple验单配置时需部署，旧验收范围不扩大。证据codemagic/，配置说明docs/codemagic-setup.md。
+
+## 2026-12-08 — Codemagic 缺少 App Store 描述文件已补齐
+
+- 用户已推送 codex/foundation-auth 的 2df80b3；实际首轮构建页面识别 Kiko iOS App Store 后提示 No matching profiles found，已非配置文件找不到的问题。
+- 原生 Safari 实际核对：Kiko 分发证书存在，已保存的描述文件仅有另一应用。通过 Kiko 集成查询苹果已有的 Kiko／com.kiko.travelcommunity App Store profile，选择后填写引用名 Kiko 并 Download selected 导入。最终页面显示 app_store、准确 BID、2027-12-08 到期，Certificate 绿色匹配。
+- 未生成／撤销证书或 API key，未使用另一应用集成，未改业务代码／YAML，未提交推送、重跑远端构建或上传 IPA。完整出包及上传仍待用户下一轮构建；本次仅确认缺少的匹配描述文件已补齐。同步 docs/codemagic-setup.md 与当前计划。
+
+## 2026-12-08 — Phase25 归档推送权限冲突修正
+
+- 用户提供 Kiko.log；704–705 行为首个具体错误：profile Kiko 缺少 Push Notifications／aps-environment，随后 ARCHIVE FAILED／65。此前描述文件导入已有效，当前是遗留工程权限冲突。
+- 按用户已明确不做系统推送，移除 app entitlements 的 aps-environment、SystemCapabilities 的 Push、Debug／Release 的 KIKO_PUSH_ENVIRONMENT 及 Info 推送字段。生成脚本同步；运行模块未配置环境时早返，移除 APNs 注册调用，现有站内消息链路未修改。
+- 现有结构检查按无推送契约更新后先失败 Unexpected push entitlement，修正后通过65应用／16测试源码；3 plist、2 Ruby语法、修改 Swift 的 frontend parse通过。临时隔离工程再生和结构检查通过，全部 target build settings 与修正后工程逐项一致；隔离目录自动清理。
+- 未本地编译／运行／安装、未触发CI、未操作苹果后台／证书、未提交推送。当前修复需要用户提交推送新代码后重跑 CI；不能将静态检查当作完整归档上传成功。同步配置说明与当前计划。
