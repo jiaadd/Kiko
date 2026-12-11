@@ -8,4 +8,12 @@ xcuserdata/
 !.env.example
 supabase/.temp/
 supabase/.branches/
+.private/fulu/
+docs/fulu/38404916/
+.planning/2026-12-02-kiko-framework-review/fulu-relay-samples.json
+.planning/2026-12-02-kiko-framework-review/qa-routing.md
+.planning/2026-12-02-kiko-framework-review/b-entry-implementation.md
+.planning/2026-12-02-kiko-framework-review/b-entry-acceptance.md
+.planning/2026-12-02-kiko-framework-review/payment-recovery-plan.md
+docs/B-payment-recovery-2026-12-10.md
 

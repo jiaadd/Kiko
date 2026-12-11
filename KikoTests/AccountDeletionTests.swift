@@ -56,7 +56,7 @@ final class AccountDeletionTests: XCTestCase {
         for failure in [false, true] {
             let (store, storage, api) = try await harness()
             let window = UIWindow(); let old = UIViewController(); window.rootViewController = old
-            let coordinator = AppCoordinator(window: window, store: store, configuration: Self.configuration)
+            let coordinator = AppCoordinator(window: window, store: store, configuration: Self.configuration, usesLocalEntry: false)
             storage.failClear = failure
             coordinator.finishAccountDeletion(userID: api.session.user.id, receipt: receipt())
             XCTAssertFalse(window.rootViewController === old)
@@ -77,7 +77,7 @@ final class AccountDeletionTests: XCTestCase {
     func testSessionExpiryUsesCoordinatorNeutralRootAfterAuthorizedTeardown() async throws {
         let (store, storage, api) = try await harness()
         let window = UIWindow(); let old = UIViewController(); window.rootViewController = old
-        let coordinator = AppCoordinator(window: window, store: store, configuration: Self.configuration)
+        let coordinator = AppCoordinator(window: window, store: store, configuration: Self.configuration, usesLocalEntry: false)
         coordinator.trackAccountDeletion(userID: api.session.user.id, active: true)
         api.expiredRefresh = true
         let service = AccountDeletionService(account: store, userID: api.session.user.id) { _, _ in
@@ -108,7 +108,7 @@ final class AccountDeletionTests: XCTestCase {
     func testProfileDenialAfterNoneWaitsForCanonicalStatusBeforeRootTeardown() async throws {
         let (store, storage, api) = try await harness()
         let window = UIWindow(), old = UIViewController(); window.rootViewController = old
-        let root = AppCoordinator(window: window, store: store, configuration: Self.configuration)
+        let root = AppCoordinator(window: window, store: store, configuration: Self.configuration, usesLocalEntry: false)
         root.trackAccountDeletion(userID: api.session.user.id, active: true)
         let started = expectation(description: "fallback status")
         var result: CheckedContinuation<AccountDeletionReceipt, Error>?
@@ -135,7 +135,7 @@ final class AccountDeletionTests: XCTestCase {
             api.profileDenied = true; let canonical = receipt()
             api.statusHandler = { token in XCTAssertEqual(token, "access"); return canonical }
             let store = AccountStore(api: api, storage: storage)
-            let root = AppCoordinator(window: UIWindow(), store: store, configuration: Self.configuration)
+            let root = AppCoordinator(window: UIWindow(), store: store, configuration: Self.configuration, usesLocalEntry: false)
             var recovered: AccountDeletionReceipt?
             let render = store.onStateChange
             store.onStateChange = { state in
@@ -157,7 +157,7 @@ final class AccountDeletionTests: XCTestCase {
     }
     func testDelayedRecoveryStatusCannotClearNewIdentity() async throws {
         let (store, storage, api) = try await harness()
-        let root = AppCoordinator(window: UIWindow(), store: store, configuration: Self.configuration)
+        let root = AppCoordinator(window: UIWindow(), store: store, configuration: Self.configuration, usesLocalEntry: false)
         let started = expectation(description: "old status")
         var pending: CheckedContinuation<AccountDeletionReceipt, Error>?
         api.statusHandler = { _ in try await withCheckedThrowingContinuation { pending = $0; started.fulfill() } }
@@ -174,17 +174,17 @@ final class AccountDeletionTests: XCTestCase {
         storage.value = try api.session.credentials()
         api.statusHandler = { _ in throw AccountError.server(code: "invalid_session", message: "ended", status: 401) }
         let store = AccountStore(api: api, storage: storage)
-        let root = AppCoordinator(window: UIWindow(), store: store, configuration: Self.configuration)
+        let root = AppCoordinator(window: UIWindow(), store: store, configuration: Self.configuration, usesLocalEntry: false)
         await store.restore()
         XCTAssertEqual(store.state, .signedOut); XCTAssertNil(storage.value)
         XCTAssertEqual(root.accountDeletionNotice, .unknown); XCTAssertEqual(api.profileCalls, 0)
     }
     func testColdInvalidRefreshShowsNeutralSessionNoticeInActualRoot() async throws {
         let api = DeletionAPI(), storage = DeletionCredentials()
-        storage.value = try api.session.credentials(); api.expiredRefresh = true
+        storage.value = try api.session.credentials(now: Date().addingTimeInterval(-7200)); api.expiredRefresh = true
         let store = AccountStore(api: api, storage: storage)
         let window = UIWindow()
-        let root = AppCoordinator(window: window, store: store, configuration: Self.configuration)
+        let root = AppCoordinator(window: window, store: store, configuration: Self.configuration, usesLocalEntry: false)
         await store.restore()
         XCTAssertEqual(store.state, .signedOut); XCTAssertNil(storage.value)
         XCTAssertEqual(root.accountDeletionNotice?.title, "Session ended")
@@ -197,7 +197,7 @@ final class AccountDeletionTests: XCTestCase {
     func testOrdinaryAuthorizedExpiryShowsSameNeutralRootNotice() async throws {
         let (store, storage, api) = try await harness()
         let window = UIWindow()
-        let root = AppCoordinator(window: window, store: store, configuration: Self.configuration)
+        let root = AppCoordinator(window: window, store: store, configuration: Self.configuration, usesLocalEntry: false)
         api.expiredRefresh = true
         do {
             let _: String = try await store.authorized { _ in throw AccountError.server(code: "invalid_session", message: "ended", status: 401) }
@@ -209,10 +209,10 @@ final class AccountDeletionTests: XCTestCase {
     }
     func testColdInvalidRefreshCannotHideSecureClearFailure() async throws {
         let api = DeletionAPI(), storage = DeletionCredentials()
-        storage.value = try api.session.credentials(); storage.failClear = true; api.expiredRefresh = true
+        storage.value = try api.session.credentials(now: Date().addingTimeInterval(-7200)); storage.failClear = true; api.expiredRefresh = true
         let store = AccountStore(api: api, storage: storage)
         let window = UIWindow()
-        let root = AppCoordinator(window: window, store: store, configuration: Self.configuration)
+        let root = AppCoordinator(window: window, store: store, configuration: Self.configuration, usesLocalEntry: false)
         await store.restore()
         guard case .unavailable = store.state else { return XCTFail("Secure clear failure must remain locked") }
         XCTAssertNotNil(storage.value); XCTAssertNil(root.accountDeletionNotice)
@@ -220,9 +220,9 @@ final class AccountDeletionTests: XCTestCase {
     }
     func testLateInvalidColdRefreshCannotEndNewIdentityOrShowExpiredNotice() async throws {
         let api = DeletionAPI(), storage = DeletionCredentials()
-        storage.value = try api.session.credentials()
+        storage.value = try api.session.credentials(now: Date().addingTimeInterval(-7200))
         let store = AccountStore(api: api, storage: storage)
-        let root = AppCoordinator(window: UIWindow(), store: store, configuration: Self.configuration)
+        let root = AppCoordinator(window: UIWindow(), store: store, configuration: Self.configuration, usesLocalEntry: false)
         let started = expectation(description: "cold refresh suspended")
         var pending: CheckedContinuation<TokenSession, Error>?
         api.refreshHandler = { try await withCheckedThrowingContinuation { pending = $0; started.fulfill() } }

@@ -1,6 +1,6 @@
 # Kiko Codemagic 配置
 
-更新日期：2026-12-08。适用项目：`/Users/shangbao666/Desktop/Project/Kiko`。
+更新日期：2026-12-10。适用项目：`/Users/shangbao666/Desktop/Project/Kiko`。
 
 ## 配置值
 
@@ -11,7 +11,7 @@
 | App Store Connect Apple ID | `6844414912` |
 | Bundle ID | `com.kiko.travelcommunity`（用户确认与苹果记录一致） |
 | Xcode 工程 | 根目录 `Kiko.xcodeproj` |
-| 共享 Scheme／归档配置 | `Kiko`／`Release` |
+| 共享 Scheme／归档配置 | `Kiko App Store`／`Release` |
 | 签名类型 | `app_store` |
 | 发布认证 | `publishing.app_store_connect.auth: integration` |
 | IPA 产物 | `build/ios/ipa/*.ipa` |
@@ -21,10 +21,12 @@
 1. 检查原生工程、共享 Scheme 和 Bundle ID。
 2. 从 Codemagic 已配置的签名资料中匹配 App Store 证书及描述文件，通过 `xcode-project use-profiles` 应用于构建环境。
 3. 通过 `Kiko` 集成读取 App Store 与 TestFlight 构建号，递增并取与 Codemagic 构建计数的较大值。首包成功查询但结果为空时从 1 开始；认证或权限错误直接中止，不静默吞掉。
-4. 使用 `--project Kiko.xcodeproj --scheme Kiko` 归档、导出签名 IPA，收集 IPA、dSYM 与构建日志。
+4. 使用 `--project Kiko.xcodeproj --scheme "Kiko App Store"` 归档、导出签名 IPA，收集 IPA、dSYM 与构建日志。
 5. 使用 `auth: integration` 上传 App Store Connect。`submit_to_testflight: false` 与 `submit_to_app_store: false` 表示不自动送审，不禁用上传。
 
 根目录 YAML 进入远端仓库后，在 Codemagic 选择该分支与 `kiko-ios-app-store`。Codemagic 后台需有名为 `Kiko` 的有效 App Store Connect 集成，以及匹配 `com.kiko.travelcommunity` 的有效 App Store 证书和描述文件。证书／私钥继续保存在 Codemagic 后台，不写入工程。
+
+Xcode 常用方案直接命名为 `Kiko`，使用 Debug 配置及 `im.seex.sao2`；Codemagic 使用 `Kiko App Store` 的 Release 归档配置及 `com.kiko.travelcommunity`。本次仅调整方案名称与引用，已有签名团队保持原值。
 
 ### 2026-12-08 后台签名资料核对
 

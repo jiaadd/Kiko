@@ -4,12 +4,214 @@
 2026-12-07 用户再次改为攀岩社区，以 `/Users/shangbao666/Desktop/图库-37/海外A面20 2/` 全部32张PNG为准。保留Kiko、现有8商品及原用户数据，取消直播；发布成功99 Coins，失败不扣。旧AI方向已由本轮取代。2026-12-08用户为Apple ID 6844414912确认Bundle ID为com.kiko.travelcommunity，取代此前工程com.kiko.app。
 
 ## Next Step
-用户已推送 codex/foundation-auth 的 2df80b3；已导入 Kiko 描述文件。后续 Kiko.log 显示工程遗留推送权限与该 profile 冲突；按既定不做推送范围已移除签名要求并同步生成配置、禁用 APNs 注册，结构／语法／隔离再生检查通过。需用户提交推送本次修改再构建，助手未重跑 CI，归档导出上传尚未通过验证。继续保留原生新版暂不安装要求；后端包名变更仅本地源码，真实 Apple 验单启用时需部署并配置 APPLE_APP_ID 6844414912。
+2026-12-11 Phase50：用户确认最新版A面冷启动和卸载重装“都测了，都过了”，这两项按用户验收通过收口，无独立计时数值。当前只需回答B面尚未单独确认的额外边界场景，保留Phase49所有用户验收结论；不主动构建、安装或修改产品。
+
+2026-12-11 Phase49：用户明确确认“这些我都验收了”，承接上一条B面剩余清单。上述项目按用户本轮真机验收结果收口；Phase48暂停排查不再继续。无新的开发任务，不主动追加构建、安装、支付或平台修改。详细证据类型见progress/findings Phase49；不能把用户验收确认写成新增实现或助手独立测试。
+
+2026-12-11 Phase48：用户再次要求修复B换号报错，并说明当前屏幕已复现、B身份按设备码识别。保留安装UUID和原上游字段；先用独立真机XCUITest读取当前画面（activate、不launch、不重置会话），对应非暂停日志定位原生Socket或远端网页来源，再按原因最小修复。当前日志13:36已有一次真实新登录/启动B/订阅/内容就绪，无native socket failure；不能据此认定正常或报错已修好。
+
+2026-12-11 Phase47：用户要求退出登录直接回登录表单，不回欢迎页。保留首次无会话的欢迎入口及删除/会话失效专属通知页。已新增真实导航回归，真机RED2项中首次欢迎通过、退出根不是Login而失败；再补退出后冷启RED1项失败，复用现有安全清除标记修正冷启落点；AppCoordinator现在记住本进程已认证/明确退出意图，A/B退出均用新Login作为唯一根，复用忘记密码接线；重复render不会回欢迎，重设密码成功也不再叠加第二个Login。沿用当前已授权真机验证，最终AccountStore/Deletion/EntryLifecycle相关67项真机全部通过（0失败/跳过），新包已安装并由devicectl无暂停启动；未改变认证接口、平台分流、支付、签名或Bundle ID，不新增本地业务缓存。
+
+2026-12-11 Phase46：继续完成 A/B 启动约3秒目标及 Phase45 换号连接定位。已复用仍有效的 Keychain 令牌、并行身份与删除状态校验，并将客户端分流+启动合成一次请求；启动中转 local-entry-start v4 ACTIVE 已上线且三文件回读逐字相同。A 仍按真实服务端路由，B 上游请求/原文和支付确认权限保持；不新增用户内容本地缓存。新增 DEBUG 单调时钟阶段日志及 Socket 数字错误码，不暂停UI、不输出账号/令牌/URL/消息。当前48项受控Node与真机64项原生回归全部通过（0失败/跳过），10文件Swift语法、73/18工程结构和diff通过。真机构建并启动新版；首个B样本从AppDelegate到页面显示4.462秒，尚未达3秒，A计时/换号底层原因/侧滑实测仍待后续。用户现已明确授权构建、安装并运行真机验证；已构建当前快照并以devicectl console采集非暂停日志；已向用户一次请求换号+侧滑操作，等待真实错误及交互结果。
+
+2026-12-11 Phase45 纠正：临时接收断点曾命中，但未取得原始错误；自动继续配置及CUA工具失败导致诊断暂停影响手机操作。已承认此问题并删除本轮所有临时断点，最后Xcode为Finished running，无可用本次错误捕获。用户已完成复现，不再在无捕获机制时重复要求操作。B在线WebKit边缘历史返回代码已完成；不能据已知调试暂停宣称业务卡死已修复。
+
+2026-12-11 Phase44：用户要求原生B设置在商店/评分开关开启时才显示商店评论链接、关闭隐藏。已确认当前设置固定两项Support/Log out，无商店入口。通过CUA原生Chrome实际读取Kiko配置及参数说明：推广开启，但现有文档/冻结启动三字段没有商店评分开关或地址字段，不能将推广状态或openBrowser瞬时事件擅当评分开关。用户回复“我去问一下”，等待平台提供开关状态接口/字段与取值、评论链接字段或接口。收到后再接条件菜单和系统跳转；本轮未改产品源码、后台、模板或平台开关，未构建运行。Phase43误退出修复及Phase42移除12秒等待保持。
+
+2026-12-11 Phase43：用户澄清为跳转App Store评论失败、回欢迎/登录页，非视频评论区。B首页复用网页适配器默认允许Close且onClose绑定logout，网页关闭会注销会话并销毁齿轮所在B根。已在首页传入既有allowsClose:false并移除该logout绑定；客服弹层正常关闭、显式退出和Socket外链原合同保留。新增一个首页关闭不销毁文档/不调用关闭回调的原生回归源码，未执行。Swift语法、73/18结构和6项源链路静态检查通过；无构建/运行/安装。后台仅只读核对分流正常、健康无warning。需更新手机复验评论真实跳转、返回B和设置再次打开；未把App Store拉起标为通过。浏览器自动化超时，备用只读元数据可达但Chrome禁止脚本，未修改浏览器安全设置或平台配置。
+
+2026-12-11 Phase42：用户要求进入B面压缩到5秒内。已删除网页成功后完整等待12秒的固定停留、截止时间和计时任务，更新现有就绪/重试/取消用例。当前明确目标取代技能原12–20秒停留要求，内容真实就绪后立即显示；保留认证、Socket订阅确认及原12秒失败超时、在线文档成功回调、会话隔离及失败重试，不新增用户本地缓存。Swift语法、73应用/18测试工程结构和6项源链路静态检查通过；未构建、运行或安装，现有XCTest未执行。更新版实际真机从启动/登录到可用页面是否小于5秒仍须计时，不将移除固定等待当成整体5秒实测通过。
+
+2026-12-11 Phase41：用户要求删除B独立登录、统一A入口，并明确A必须登录后看内容。已删除AppCoordinator.signedOut中usesLocalEntry直接建登录表单的分支，所有包首次无会话/退出后共用原A引导页→showLogin→同一邮箱登录/新邮箱自动注册。A社区根仅在signedIn构建，B仅在entryAuthenticated后的有效身份分流中构建；无游客入口，协议及找回密码可在未登录阅读/使用。原有有效会话恢复继续使用。Swift语法与73应用/18测试工程成员检查通过；未构建、运行、安装，真机新入口待下一次Xcode运行验证。本次统一登录取代早期B未登录入口需与A视觉分开的要求，登录后B内容仍按原分流。Phase40后端即时投递与真实0.794秒/用户自动余额更新证据保持，不据本轮静态修改扩大原生运行结论。
+
+59项Node受控回归、14项真实角色SQL回滚检查、3条隔离出站请求及Swift/工程/元数据静态检查通过。新增12项原生用例未执行，历史结果不覆盖本次源码。原订单/Keychain归属、签名、构建BID、商品和双模板字段保持。详见.private/fulu/38404916/promotion-routing-20261210/README.md。
 
 ## Current Phase
-Phase25 complete within source fix/static validation scope; no native build/run/install or assistant-triggered CI build/upload.
+Phase49 complete: the user explicitly confirmed all items in the preceding B-side list were personally accepted. Wake-up was also confirmed working. This closes the current B-side acceptance round; do not resume Phase48 or request repeated checks without a new issue. Source and external configuration did not change, and user acceptance is distinct from independently captured tests or timing guarantees. Historical phase checklists below preserve their original evidence dates.
 
 ## Phases
+
+### Phase49: 用户确认本轮B面验收（2026-12-11）
+- [x] 用户确认此前所列项目均已实际验收，按用户结果收口。
+- [x] 唤醒已由用户确认正常，换号报错不继续排查。
+- [x] 明确为用户验收证据，未新增源码/后台更改或独立运行测试。
+- **Status:** complete by user acceptance; no further work requested.
+
+### Phase47: 退出直接回登录页（2026-12-11）
+- [x] 追踪A社区、B设置/Socket/加载层和账号不可用退出入口；根路由统一signedOut欢迎页是当前原因。
+- [x] 新增真实导航栈回归并真机RED：初次欢迎通过，退出Login根断言失败（2项/1失败）。
+- [x] 已登录或明确退出时建立单Login根，保留Forgot password接线和首次欢迎；重设密码不叠加Login。
+- [x] 两Swift语法、73/18工程结构及diff静态通过；冻结141文件新快照。
+- [x] 中间GREEN66项全部通过（0失败/跳过）；补充冷启RED1项实际失败，读取现有退出标记修正。
+- [x] 最终67项真机GREEN全部通过（0失败/跳过），141源/55产物文件摘要一致，新包已安装并无暂停启动。
+- **Status:** complete for logout → login, first-launch welcome and cold post-logout entry; final device67/0/0, built/installed/launched. Earlier connection root cause and speed/edge-back acceptance remain separate.
+
+### Phase46: A/B启动目标约3秒与非暂停诊断（2026-12-11）
+- [x] 找到有效令牌仍强制刷新、分流和启动重复请求/认证的额外等待；首页数据请求已并行，不做推测性重构。
+- [x] 复用有效令牌、并行身份/删除状态检查；原生会话代次和删除门禁保留。
+- [x] 启动中转合并服务端路由；A精确marker，B冻结上游原文；支付确认默认仍严格只接受B。
+- [x] 48项Node受控测试通过；local-entry-start v4 ACTIVE部署且三源文件回读逐字一致。
+- [x] 添加无个人数据的DEBUG单调时钟阶段及Socket错误日志；10Swift语法、73/18结构、diff静态通过。
+- [x] 本轮已授权并真机构建/安装/运行新版，64项相关原生回归全部通过，0失败/跳过；无暂停断点。
+- [ ] 当前日志持续采集；按用户新纠正的B直接退出→另一个账号登录B捕获真实失败/返回结果，A启动仍须计时。
+- [ ] 实测首个B样本4.462秒（恢复0.522/启动0.956/Socket1.433/网页1.548）；A与不同条件样本待验，不能声称达到3秒。
+- **Status:** source/backend/static + device build/64 native tests complete; first B runtime sample 4.462s. Active non-pausing capture awaits live switch/swipe results; A timing and ~3s target pending.
+
+### Phase45: B 面边缘返回与换号连接中断（2026-12-11）
+- [x] 确认侧滑指左边缘返回，并取得连接错误原文。
+- [x] 核对在线页复用适配器及 A 登出、新登录、会话快照、Socket 代次隔离链路。
+- [x] 在线 B 文档开启 WebKit 历史手势；不增加原生路由退出或脚本返回入口。
+- [ ] 捕获换号后实际底层网络错误/协议错误，按原因修复并检查。
+- [x] 静态核查完成；新版边缘返回与换号真机回归转 Phase46，尚未执行。
+- **Status:** edge-back source/static complete; breakpoint capture failed and was removed. Non-pausing diagnosis continues in Phase46; no new native build or install.
+
+### Phase44: 设置商店评论入口按后台开关显隐（2026-12-11）
+- [x] 确认原生设置固定两项且未接商店入口；用户明确只在开启时显示。
+- [x] 原生Chrome只读核对Kiko当前配置、参数说明及冻结启动回包；未找到商店/评分状态和评论地址字段。
+- [ ] 平台补充实际开关状态接口/完整字段路径、开关取值、评论链接来源；用户已表示去询问。
+- [ ] 据真实契约接入条件菜单、点击系统商店跳转和返回保留会话，静态核对并按授权验收。
+- **Status:** waiting for actual platform field/API documentation; no product code or platform configuration change in this scope.
+
+### Phase43: 商店评论后误退出及设置齿轮消失（2026-12-11）
+- [x] 确认用户操作为商店评论，错误落点为欢迎/登录页；追踪关闭、外链、前后台和认证分流。
+- [x] 只读核对Supabase分流enabled/defaultB/双BID、健康检查及最近路由/注销请求。
+- [x] 首页关闭事件不再注销；客服关闭、显式退出和Socket外链原合同保留。
+- [x] 添加首页关闭不销毁文档的回归源码并静态检查；未授权构建运行。
+- [ ] 更新版真机商店评论→返回B→设置再打开验收。
+- **Status:** code/static complete; device review navigation, B return and Settings reopening pending. No backend/platform/payment changes.
+
+### Phase42: B面进入速度目标5秒（2026-12-11）
+- [x] 追踪认证、分流、启动、Socket订阅、网页就绪及固定等待链路。
+- [x] 删除页面已成功后的12秒固定等待及对应计时任务，更新现有就绪状态用例。
+- [x] 静态核对无额外成功延迟、会话/失败/重试条件及工程结构。
+- [ ] 更新版真机实际计时；未授权构建运行，本轮不据静态检查宣称已达到5秒。
+- **Status:** code/static complete; actual under-5-second device latency pending. No build/run/install authorized in this scope.
+
+### Phase41: 统一A登录，未登录不可浏览内容（2026-12-11）
+- [x] 核对Scene/AppCoordinator/AccountStore真实链路及引导、找回密码、退出/会话失效路径。
+- [x] 删除B分支直接显示表单的入口，统一原A引导和登录/自动注册流程。
+- [x] 确认A根仅signedIn、B根仅有效已认证身份后分流构建，无游客/深链绕过入口。
+- [x] Swift frontend语法与73应用/18测试结构检查通过；未构建或运行。
+- **Status:** code/static complete; new device UI entry requires a later Xcode run. No backend/payment/signing changes.
+
+### Phase40: 充值到账延迟（2026-12-11）
+- [x] 真实单前后时间定位分钟cron首次投递延迟，非平台处理耗时。
+- [x] 两BID即时派发测试有效RED，最小受理函数修正及原回归在回滚事务GREEN。
+- [x] 管理迁移上线，版本由服务器分配；两BID/旧回归线上再次通过，源码逐字节/ACL/合成数据清理核对通过。
+- [x] 新真实沙盒购买0.096秒开始投递、0.794秒平台确认；用户确认余额很快自动增加。
+- **Status:** complete for reported first-dispatch latency and this real purchase's automatic balance update. No App source/build/install or wallet/manual-credit changes; existing failure recovery remains intact.
+
+### Phase39: 平台开启沙盒后的真实原单复验（2026-12-11）
+- [x] 用户报告开启后，实查最新登记首次worker投递HTTP200/code0/confirmed，10:06:01北京时间。
+- [x] 三笔历史unknown原冻结封包各单次补验（pg_net75/76/77），全部HTTP200/code0/pay success；不改原业务单/Apple交易/完整收据/版本/安装号。
+- [x] 仅在实际对应HTTP200及整数code0证据存在时，调用既有operator reconciliation/CAS登记三单provider confirmed，审计引用保留；回读四笔confirmed，原失败attempt不覆盖。
+- [x] 用户重新进入B钱包确认钻石增加；本次支付验单与实际到账完成。未取得逐单精确前后余额，不冒称四笔逐单对账或幂等/卸载/换号全面通过。
+- **Status:** complete for current real Sandbox purchase/provider confirmation and user-confirmed balance increase. Adverse recovery cases remain separate. No app source/build/install/deploy/platform-save changes or manual credits.
+
+### Phase38: 继续平台验单与沙盒要求核对（2026-12-11）
+- [x] 实查当前测试绑定、域名/缓存健康、操作日志分类和版本开关；无支付验单日志或沙盒状态入口。
+- [x] 阅读平台测试内购公告，确认沙盒模式需测试人员另行开启，绑定本身不自动开启；未推断当前开关状态。
+- [x] 原冻结封包单次诊断（pg_net 72）仍HTTP400 / Invalid parameters，未改字段、原单或归属。
+- [x] 跟踪本轮新登记收据从pending到首次投递unknown/HTTP400；与两笔旧单分别记录，未主动发起Apple购买。
+- [ ] 平台确认App38404916沙盒状态并提供具体拒绝日志，随后核对原单实际到账。
+- **Status:** accessible platform testing complete; provider-side Sandbox confirmation / validation evidence required. No source/build/install/deploy/config-save or credit-ledger changes.
+
+### Phase37: 用户购买成功但钻石未到账（2026-12-10）
+- [x] 读取公司 Kiko 两笔真实持久收据及上游投递结果；只输出脱敏元数据。
+- [x] 核对 live 商品覆盖、五字段映射、验单路径和域名；未保存平台配置。
+- [x] Apple 只读验证两笔均 Sandbox status0，同条交易/SKU/数量匹配；生产端21007符合沙盒收据。
+- [x] 原始业务单/Apple交易/收据/安装号/版本五字段不变，单次诊断重报取得 HTTP400 / Invalid parameters；无新增Apple购买或本地赠币。
+- [ ] 平台提供拒绝参数的具体日志，依已确认契约修复或协调，再核对原单平台确认和实际钻石余额。
+- **Status:** blocked on specific upstream validation evidence, not on receipt availability. No source/build/install/deployment/platform-save changes; no receipt or transaction identifiers exported to files.
+
+### Phase36: 真机 $4.99 点击无响应（2026-12-10）
+- [x] 只读核对当前平台测试内购映射及用户运行包。
+- [x] 初始0命中后捕获真实业务消息、原生入口及Apple有效商品，取代“未到receive”的中间判断。
+- [x] 实际收据同条匹配却被空取消日期误拒；修正1712完整IA5STRING解析并补回归源码。
+- [x] 清理全部本轮临时断点并确认Running；静态语法、iOS类型检查、工程及冻结契约核对通过。
+- [ ] 新版真机旧单恢复、系统弹窗与取消重试、平台受理及真实到账分别验收。
+- **Status:** source/static correction complete; device acceptance pending. No new app build/install, platform edits, credential export or payment; new XCTest assertions not executed.
+
+### Phase34: hnopen推广开关与两个App Bundle ID（2026-12-10）
+- [x] 用户明确以hnopen推广开关为准，两个真实App BID为im.seex.sao2和com.kiko.travelcommunity；.tests仅单元测试目标。
+- [x] 用户选择平台未放行都进A；使用已保存默认H5精确marker，网络/鉴权错误不冒充关闭。
+- [x] 原生及服务端支持两个真实App BID，历史订单/Keychain按原Bundle隔离；正式签名/商品未改。
+- [x] 59Node、14真实角色SQL回滚检查、Swift/工程/元数据及线上源码回读通过；新增12原生用例未执行，无构建/安装/实付。
+- **Status:** complete for code/backend/platform setting; device/native off/on and real purchase acceptance pending. Platform switch remains ON; no live off/on toggle was performed.
+
+### Phase33: 按当前技能补齐全部代码遗漏（2026-12-10）
+- [x] 核实当前技能v2.10.0、项目/分支/未提交改动并冻结本轮源码哈希。
+- [x] 核对支付、启动/Socket/WebView、后端/模板和Git交付全部条款。
+- [x] 对真实偏差做最小修复，保留原合同与已授权用户体验。
+- [x] 8项静态命令、3条生产中转实际离线捕获、模板/ZIP/映射/Git核对通过；18原生回归源码未执行。
+- **Status:** complete for code/static/offline work; no new native build/run/device/payment/remote change. Current runtime/device/real receipt/provider credit remain pending.
+
+### Phase32: 方案命名与退出防重、支付遮罩核对（2026-12-10）
+- [x] 常用方案改名Kiko，App Store归档独立方案，生成器/检查器/CI/说明同步；逐字节核对原XML与pbxproj不变。
+- [x] 追踪B设置、加载页、网页关闭、Socket及A设置退出路径；网页/Socket既有防重保持。
+- [x] B退出点击即禁用、复用加载控件恢复、原会话身份约束；A确认前防重、确认时再核对账号。
+- [x] 新增2个退出重复点击/重试覆盖，Swift parse/工程73+18/diff静态通过；用例未执行。
+- [x] 独立只读审查证明Socket/网页/中转均无B权威到账信号；2xx及deliveryStatus=confirmed都不能当作到账。已向用户解释技能第67行定义，不改支付成功条件。
+- [x] 用户后续明确按技能执行，Phase33保留落盘解除；此处不再是代码交付阻塞。实际到账仍需独立验收证据。
+- **Status:** current source/static checks complete; the former credit-gating choice is superseded by Phase33. Physical purchase and actual provider-credit acceptance remain pending. No build/run/install/remote changes.
+
+### Phase31: 按接入技能核对购买事件（2026-12-10）
+- [x] 读取安装技能v2.10.0及购买、Socket参考，对照真实入口和当前冻结契约。
+- [x] 找到等待实际到账的UI／finish门槛、后台继续按钮、2xx后的额外JSON受理判定以及附加错误弹窗。
+- [x] 以技能行为更新有效回归；保留原账号、精确交易绑定、原包持久化、既定退避和幂等收尾。
+- [x] 修改偏差并移除无约定120秒解锁计时器；完整231/0/0（支付47、入口11），Swift parse／工程／差异／冻结契约检查通过。268源与51文件模拟器产物绑定，未安装真机。
+- [x] 更新说明与记忆，列出实际检查和留给用户的购买验证范围；详见本机 skill-payment-audit-20261210/README.md。
+- **Status:** complete for requested code audit and regression. Physical purchase behavior remains for the user.
+
+### Phase30: 真机沙盒验收（2026-12-10）
+- [x] 用户连接iPhone12并恢复真机配合；有线paired、开发者模式enabled、DDI可用。im.seex.sao2及正式Kiko在此机均未安装。
+- [x] 既有JPTS6M4T5B开发描述文件涵盖该机与本地BID，现有私钥证书匹配；使用CLI覆盖签名，不改工程真实签名，不新增／撤销云端签名资源。
+- [x] 构建真机本地包，使用现有Automatic开发签名CLI覆盖；签名BID为im.seex.sao2、get-task-allow为true、来源268项与上一轮一致。安装命令报连接中断后，devicectl实际成功启动本包；应用清单查询返回空，保留此工具异常，不重复覆盖安装。
+- [ ] 原生与B实际商品入口、系统沙盒购买弹窗；用户澄清实际是选择支付渠道后退出出错，不能据此前表述记原生弹窗通过。设备设置已登录沙盒账号，环境确认前禁止付款。
+- [ ] 复现并修复首次选择App Store、未付款退出后无法再次发起；先记录实际Socket／SKU／队列结果，写失败回归后修正，不放开未知或已付款订单自动重购。
+- [x] 真机非敏感边界日志证明连续点击均重新查询商品，未被支付锁阻断；ddpfjppcryvuodbh在im.seex.sao2沙盒下无效。新增失败提示回归有效RED（2方法：取消重试通过，缺少UIAlert失败）。
+- [x] 平台测试SKU占用已解决：用户明确授权恢复HiHey16491464的$4.99／2450钻原SKU htpgpussncayyktu，重新打开核对保存；共享管理器原其他App由外部操作先解绑，本轮未操作该App。Kiko38404916于14:26:02绑定im.seex.sao2及唯一$4.99覆盖neiku_30，其余6档及推广开关不变。解绑时平台自动恢复原bundle com.kiko.app和SKU ddpfjppcryvuodbh；测试进行中保持绑定。
+- [x] 商品查询失败的可见提示修复：先释放遮罩，再仅在原账号／原窗口仍前台且没有其他支付或弹窗时显示；取消与旧订单重放不自动重购。44支付／227完整原生回归均0失败0跳过，73应用／18测试结构、Swift parse及diff通过。
+- [x] 新268源快照冻结，Debug真机构建成功；19文件产物保留哈希，devicectl确认im.seex.sao2更新安装成功，未卸载或清理金融凭证。
+- [x] 用户解锁后14:18成功启动新版（runtime-phone-unlocked.log，PID43211）；用户反馈Purchase unavailable，与旧SKU查询失败吻合。尚待新绑定SKU的实际Apple系统弹窗及取消重试结果。
+- [x] 新SKU实际返回有效商品并提交Apple，14:31:05收到Sandbox purchased；没有将其等同平台到账。后台只读查询无新登记，保存待确认状态。
+- [x] 修复真机重启后Apple省略applicationUsername时，使用已存精确交易号／商品／数量／环境／原账号恢复；RED有效，签名模拟器229/0/0，14:44真机queueMatched=true并实际取票完成，收据仍未匹配、无封包。后续实际购买按Phase31交还用户，未知交易／冲突／他账号仍隔离。
+- [ ] 真机首屏UI自动化：私有独立runner在与IDE建立连接前退出74，实际执行0用例；不能将构建或启动当作UI通过。
+- [ ] 断网／杀进程／重复／换号补单，分别记录本地证据、中转受理、平台送达和实际余额，不能合并为通过。
+- **Status:** in_progress. User authorization supersedes earlier phone deferral; authoritative provider credit contract still unavailable.
+
+### Phase28: B 历史风险逐项模拟器验收（2026-12-10）
+- [x] 记录25项历史问题／配置反馈／审查／追加支付测试；不把外部项目问题直接当作Kiko已复现。
+- [x] 当前源码真实构建；独立 iOS26 模拟器214原生测试通过，BID／两个唤醒地址及重装安装标识核对。
+- [x] 实际登录／B／WSS／H5／设置／冷启／后台返回／退出返回重登与真实WebContent进程终止恢复通过；外链及设备媒体授权记录待真机。
+- [x] 支付31原生、后端49Node及真实数据库回滚验证；区分本地封包／中转受理／Apple和实际到账。
+- [x] 最终267源文件／51 app文件绑定；实际UI5次通过；临时QA删除，22资料／钱包摘要保留，凭据副本清理。
+- **Status:** complete for Simulator execution/report, not all25 external/payment requirements. One 0-test UI result was rejected and superseded by a real1-test pass. See b-entry-acceptance.md.
+
+### Phase29: 支付缺口及真机／上游验收（2026-12-10）
+- [x] 支付恢复证据改为独立钥匙串原子快照，旧文件成功迁移并回读后清理；错误fail-closed。模拟器真实卸载重装原账号原收据逐字节恢复；未履约成功交易不再提前finish。
+- [x] 本地遮罩不再因封包／受理／超时提前放行；显式后台继续只保存选择并保留补单。42支付／225原生全过，新268源／51安装文件一致。
+- [ ] 平台实际到账的权威回执：用户确认暂无文档，需要向平台确认。生产适配器仅accepted，真实到账后自动解除与finish仍未闭环。
+- [ ] 用户配合真机后验证实际SKU／系统弹窗、真实沙盒付款及断网／杀进程／重复／换号补单。
+- [ ] 实际商店／UPI指令往返、WSS短断网、播放声音及相机／麦克风授权释放。
+- **Status:** local fixes verified and handed off; provider-credit integration and physical acceptance pending. New results payment-fixes-20261210; no real payment, provider credit proof, backend deployment or release in this round.
+
+### Phase26: 本地账号分组及包标识（2026-12-10）
+- [x] 核对干净源码 `bddbc55`、当前 Supabase 项目、无测试分支、指定账号 UUID 与现有登录入口。
+- [x] 独立 QA 接口／私有配置表：指定账号 A，其他账号默认 B；鉴权、有效会话及禁止客户端改分组。
+- [x] Debug／Kiko Local 本地归档标识 `im.seex.sao2`，同步生成器与静态检查；沿用产品文案，Release 不变。
+- [x] 11 Node／10线上SQL回归、未登录HTTP拒绝／原函数版本比较、工程静态与隔离再生检查通过。
+- [x] 冻结映射、双模板／嵌套JSON／离线启动与两订单样本校验；平台导入保存版本1，推广已开状态只读核对。
+- [x] 记录 B 页面尚待接线；用户明确 B 不显示任何 A 页面且失败不回落 A。
+- **Scope:** 详见 `qa-routing.md`；不改已有登录接口，不创建付费分支，不构建或发布。
+
+### Phase27: 独立 B 客户端接线（2026-12-10）
+- [x] 读取随包第二阶段参考并盘点原生入口／WebView／购买服务。
+- [x] 本地登录／恢复会话调用分组；A/B 独立根页与清理，迟到回调不串号，B 失败停留并重试；B 不读取社区 Profile。
+- [x] 两个认证中转 v2 ACTIVE、安装UUID、会话绑定配置快照、Socket与独立B导航／客服；协议由B网页提供。
+- [x] 复用StoreKit1观察者与支付服务，订单归属／持久化／收据精确匹配／恢复投递；两处专项复审问题修正。
+- [x] 按实际授权验证：48项Node、线上SQL及两中转v2部署、Swift语法／工程／plist／ZIP／模板确定性及独立复审；28项新增原生用例未运行。
+- **Scope:** source/backend/static handoff complete; device permissions, live WSS/H5, installation UUID reinstall stability and Apple/upstream credit are unverified. No iOS build/run/install.
 
 ### Phase25: Codemagic 归档推送权限冲突（2026-12-08）
 - [x] 读取用户 Kiko.log，定位 704–705 行 Push capability／aps-environment 冲突。
@@ -212,6 +414,8 @@ Phase25 complete within source fix/static validation scope; no native build/run/
 ## Errors Encountered
 | Error | Resolution |
 |-------|------------|
+| 2026-12-11恢复时running-summary工具不再可用 | 首次调用未执行任何工作；发现列表亦无该工具，改由本任务计划记录进度，不重复调用 |
+| 2026-12-11临时断点/自动继续配置及CUA超时 | 曾暂停手机且未采到根因；已清除本轮全部临时断点，改用DEBUG非暂停数值日志；不将此当业务死锁证据 |
 | running summary 参数起初不符合工具格式 | 查工具声明后改用三个短 labels，已成功 |
 | 系统 python3 没有 PIL，临时联系图脚本未执行 | 改为直接查看原 PNG，没有安装依赖或修改原图 |
 | git log 无提交可读 | 核实为空仓库，按新项目处理 |

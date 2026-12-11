@@ -16,7 +16,7 @@ workflows:
       vars:
         BUNDLE_ID: "com.kiko.travelcommunity"
         XCODE_PROJECT: "Kiko.xcodeproj"
-        XCODE_SCHEME: "Kiko"
+        XCODE_SCHEME: "Kiko App Store"
         APP_STORE_APPLE_ID: "6844414912"
 
       xcode: latest

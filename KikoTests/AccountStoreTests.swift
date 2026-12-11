@@ -1,7 +1,152 @@
 import XCTest
+import UIKit
 @testable import Kiko
 
 final class AccountStoreTests: XCTestCase {
+    @MainActor
+    func testLogoutFromEitherAccountModeOpensOneLoginRootWithWorkingPasswordRecovery() async throws {
+        for localEntry in [false, true] {
+            let api = StubAccountAPI()
+            api.userResult = Self.session.user
+            api.profileResult = Profile(id: Self.session.user.id, displayName: "Climber", avatarURL: nil)
+            let storage = MemoryCredentials()
+            storage.value = try Self.session.credentials()
+            let store = AccountStore(api: api, storage: storage, usesLocalEntry: localEntry)
+            await store.restore()
+            let window = UIWindow()
+            let configuration = AppConfiguration(supabaseURL: URL(string: "https://example.test")!, publicAPIKey: "fixture", termsURL: nil, privacyURL: nil)
+            let coordinator = AppCoordinator(window: window, store: store, configuration: configuration, usesLocalEntry: localEntry)
+
+            try store.signOut()
+
+            XCTAssertEqual(store.state, .signedOut)
+            XCTAssertNil(storage.value)
+            let navigation = try XCTUnwrap(window.rootViewController as? UINavigationController)
+            let login = try XCTUnwrap(navigation.topViewController as? LoginViewController)
+            XCTAssertEqual(navigation.viewControllers.count, 1)
+            try store.signOut()
+            XCTAssertTrue(navigation.topViewController === login)
+            XCTAssertNotNil(login.onForgotPassword)
+            login.onForgotPassword?()
+            XCTAssertTrue(navigation.topViewController is ForgotPasswordViewController)
+            XCTAssertEqual(navigation.viewControllers.count, 2)
+            _ = navigation.popViewController(animated: false)
+            XCTAssertTrue(navigation.topViewController === login)
+            withExtendedLifetime(coordinator) {}
+        }
+    }
+
+    @MainActor
+    func testColdLaunchAfterLogoutOpensLoginUsingTheExistingRemovalFence() async throws {
+        let suite = "Kiko.LogoutEntry.\(UUID().uuidString)"
+        let defaults = try XCTUnwrap(UserDefaults(suiteName: suite))
+        defer { defaults.removePersistentDomain(forName: suite) }
+        let items = MemoryCredentials()
+        items.value = try Self.session.credentials()
+        let storage = KeychainCredentialStore(items: items, defaults: defaults)
+        try storage.clear()
+        let store = AccountStore(api: StubAccountAPI(), storage: storage)
+        let window = UIWindow()
+        let configuration = AppConfiguration(supabaseURL: URL(string: "https://example.test")!, publicAPIKey: "fixture", termsURL: nil, privacyURL: nil)
+        let coordinator = AppCoordinator(window: window, store: store, configuration: configuration, usesLocalEntry: false)
+
+        await store.restore()
+
+        let navigation = try XCTUnwrap(window.rootViewController as? UINavigationController)
+        XCTAssertTrue(navigation.topViewController is LoginViewController)
+        XCTAssertEqual(navigation.viewControllers.count, 1)
+        XCTAssertNil(items.value)
+        withExtendedLifetime(coordinator) {}
+    }
+
+    @MainActor
+    func testFreshSignedOutLaunchKeepsTheWelcomeEntry() async throws {
+        let store = AccountStore(api: StubAccountAPI(), storage: MemoryCredentials())
+        let window = UIWindow()
+        let configuration = AppConfiguration(supabaseURL: URL(string: "https://example.test")!, publicAPIKey: "fixture", termsURL: nil, privacyURL: nil)
+        let coordinator = AppCoordinator(window: window, store: store, configuration: configuration, usesLocalEntry: false)
+        await store.restore()
+        let navigation = try XCTUnwrap(window.rootViewController as? UINavigationController)
+        XCTAssertTrue(navigation.topViewController is ClimbWelcomeViewController)
+        XCTAssertEqual(navigation.viewControllers.count, 1)
+        withExtendedLifetime(coordinator) {}
+    }
+
+    @MainActor
+    func testFailedLogoutDeletionCannotRestoreOldCredentialsAfterRecreation() throws {
+        let suite = "Kiko.LogoutFence.\(UUID().uuidString)"
+        let defaults = try XCTUnwrap(UserDefaults(suiteName: suite))
+        defer { defaults.removePersistentDomain(forName: suite) }
+        let items = MemoryCredentials()
+        items.value = try Self.session.credentials()
+        items.clearFailure = AccountError.secureStorage
+        let first = KeychainCredentialStore(items: items, defaults: defaults)
+        XCTAssertThrowsError(try first.clear())
+        XCTAssertNotNil(items.value)
+        let recreated = KeychainCredentialStore(items: items, defaults: defaults)
+        XCTAssertNil(try recreated.read())
+        XCTAssertEqual(items.clearCalls, 2)
+        items.clearFailure = nil
+        XCTAssertNil(try recreated.read())
+        XCTAssertNil(items.value)
+        XCTAssertEqual(items.clearCalls, 3)
+        let next = try Self.session.credentials()
+        try recreated.save(next)
+        XCTAssertEqual(try KeychainCredentialStore(items: items, defaults: defaults).read(), next)
+    }
+
+    @MainActor
+    func testFailedNewSessionWriteKeepsLogoutFence() throws {
+        let suite = "Kiko.LogoutFence.\(UUID().uuidString)"
+        let defaults = try XCTUnwrap(UserDefaults(suiteName: suite))
+        defer { defaults.removePersistentDomain(forName: suite) }
+        let items = MemoryCredentials()
+        let storage = KeychainCredentialStore(items: items, defaults: defaults)
+        try storage.clear()
+        items.saveFailure = AccountError.secureStorage
+        XCTAssertThrowsError(try storage.save(Self.session.credentials()))
+        XCTAssertNil(try KeychainCredentialStore(items: items, defaults: defaults).read())
+    }
+    @MainActor
+    func testLocalAuthenticationAndForegroundRefreshDoNotReadCommunityProfile() async throws {
+        let api = StubAccountAPI(); api.loginResult = .authenticated(Self.session); api.userResult = Self.session.user
+        api.profileFailure = URLError(.cannotConnectToHost)
+        let store = AccountStore(api: api, storage: MemoryCredentials(), usesLocalEntry: true)
+        try await store.continueWithEmail(LoginInput(email: "user@example.com", password: "password"))
+        XCTAssertEqual(store.state, .entryAuthenticated(userID: Self.session.user.id))
+        await store.reloadEntryIdentity()
+        XCTAssertEqual(store.state, .entryAuthenticated(userID: Self.session.user.id))
+        XCTAssertEqual(api.profileCalls, 0)
+    }
+
+    @MainActor
+    func testLocalForegroundOfflineKeepsTheCurrentIdentityWithoutRootStateChange() async throws {
+        let api = StubAccountAPI(); api.loginResult = .authenticated(Self.session); api.userResult = Self.session.user
+        let storage = MemoryCredentials()
+        let store = AccountStore(api: api, storage: storage, usesLocalEntry: true)
+        try await store.continueWithEmail(LoginInput(email: "user@example.com", password: "password"))
+        let saved = storage.value
+        var changes = 0
+        store.onStateChange = { _ in changes += 1 }
+        api.userFailure = URLError(.notConnectedToInternet)
+        await store.reloadEntryIdentity()
+        XCTAssertEqual(store.state, .entryAuthenticated(userID: Self.session.user.id))
+        XCTAssertEqual(storage.value, saved)
+        XCTAssertEqual(changes, 0)
+        XCTAssertEqual(api.profileCalls, 0)
+    }
+
+    @MainActor
+    func testCommunityProfileLoadsOnlyAfterExplicitASelection() async throws {
+        let api = StubAccountAPI(); api.loginResult = .authenticated(Self.session); api.userResult = Self.session.user
+        let profile = Profile(id: Self.session.user.id, displayName: "Climber", avatarURL: nil); api.profileResult = profile
+        let store = AccountStore(api: api, storage: MemoryCredentials(), usesLocalEntry: true)
+        try await store.continueWithEmail(LoginInput(email: "user@example.com", password: "password"))
+        XCTAssertEqual(api.profileCalls, 0)
+        await store.loadEntryCommunityProfile()
+        XCTAssertEqual(store.state, .signedIn(profile))
+        XCTAssertEqual(api.profileCalls, 1)
+    }
     @MainActor
     func testEmailContinueSignsInExistingAccountWithoutRegistering() async throws {
         let api = StubAccountAPI()
@@ -181,11 +326,49 @@ final class AccountStoreTests: XCTestCase {
     }
 
     @MainActor
+    func testColdRestoreReusesValidCredentialsWhileStillValidatingTheAccount() async throws {
+        for localEntry in [false, true] {
+            let api = StubAccountAPI()
+            api.userResult = Self.session.user
+            let profile = Profile(id: Self.session.user.id, displayName: "Climber", avatarURL: nil)
+            api.profileResult = profile
+            let storage = MemoryCredentials()
+            let saved = try Self.session.credentials()
+            storage.value = saved
+            let store = AccountStore(api: api, storage: storage, usesLocalEntry: localEntry)
+
+            await store.restore()
+
+            XCTAssertEqual(api.refreshCalls, 0)
+            XCTAssertEqual(storage.value, saved)
+            XCTAssertEqual(store.state, localEntry ? .entryAuthenticated(userID: saved.userID) : .signedIn(profile))
+        }
+    }
+
+    @MainActor
+    func testExpiredColdRestoreRenewsCredentialsBeforeOpeningContent() async throws {
+        let api = StubAccountAPI()
+        api.refreshSession = Self.session
+        api.userResult = Self.session.user
+        let profile = Profile(id: Self.session.user.id, displayName: "Climber", avatarURL: nil)
+        api.profileResult = profile
+        let storage = MemoryCredentials()
+        storage.value = try Self.session.credentials(now: Date().addingTimeInterval(-7200))
+        let store = AccountStore(api: api, storage: storage)
+
+        await store.restore()
+
+        XCTAssertEqual(api.refreshCalls, 1)
+        XCTAssertEqual(store.state, .signedIn(profile))
+        XCTAssertGreaterThan(try XCTUnwrap(storage.value).expiresAt.timeIntervalSinceNow, 60)
+    }
+
+    @MainActor
     func testNetworkFailurePreservesSecureCredentialsForRetry() async throws {
         let api = StubAccountAPI()
         api.refreshFailure = URLError(.notConnectedToInternet)
         let storage = MemoryCredentials()
-        let saved = try Self.session.credentials()
+        let saved = try Self.session.credentials(now: Date().addingTimeInterval(-7200))
         storage.value = saved
         let store = AccountStore(api: api, storage: storage)
         await store.restore()
@@ -198,7 +381,7 @@ final class AccountStoreTests: XCTestCase {
         let api = StubAccountAPI()
         api.refreshFailure = AccountError.server(code: "refresh_token_not_found", message: "Expired", status: 400)
         let storage = MemoryCredentials()
-        storage.value = try Self.session.credentials()
+        storage.value = try Self.session.credentials(now: Date().addingTimeInterval(-7200))
         let store = AccountStore(api: api, storage: storage)
         await store.restore()
         XCTAssertNil(storage.value)
@@ -239,7 +422,7 @@ final class AccountStoreTests: XCTestCase {
         let profile = Profile(id: Self.session.user.id, displayName: "Traveler", avatarURL: nil)
         api.profileResult = profile
         let storage = MemoryCredentials()
-        storage.value = try Self.session.credentials()
+        storage.value = try Self.session.credentials(now: Date().addingTimeInterval(-7200))
         let store = AccountStore(api: api, storage: storage)
         let started = expectation(description: "Refresh started")
         api.onRefresh = { started.fulfill() }
@@ -302,9 +485,12 @@ final class AccountStoreTests: XCTestCase {
 @MainActor
 private final class MemoryCredentials: CredentialStoring {
     var value: SessionCredentials?
+    var clearFailure: Error?
+    var saveFailure: Error?
+    var clearCalls = 0
     func read() throws -> SessionCredentials? { value }
-    func save(_ credentials: SessionCredentials) throws { value = credentials }
-    func clear() throws { value = nil }
+    func save(_ credentials: SessionCredentials) throws { if let saveFailure { throw saveFailure }; value = credentials }
+    func clear() throws { clearCalls += 1; if let clearFailure { throw clearFailure }; value = nil }
 }
 
 @MainActor
@@ -323,10 +509,12 @@ private final class StubAccountAPI: AccountServing {
     var refreshFailure: Error = URLError(.notConnectedToInternet)
     var refreshSession: TokenSession?
     var userResult: AuthUser?
+    var userFailure: Error?
     var profileFailure: Error = AccountError.invalidResponse
     var updatedPassword: String?
     var refreshCalls = 0
     var profileResult: Profile?
+    var profileCalls = 0
     var suspendRefresh = false
     var onRefresh: (() -> Void)?
     var refreshContinuation: CheckedContinuation<TokenSession, Error>?
@@ -363,10 +551,12 @@ private final class StubAccountAPI: AccountServing {
         throw refreshFailure
     }
     func user(accessToken: String) async throws -> AuthUser {
+        if let userFailure { throw userFailure }
         guard let userResult else { throw AccountError.invalidResponse }
         return userResult
     }
     func profile(userID: UUID, accessToken: String) async throws -> Profile {
+        profileCalls += 1
         if let profileResult { return profileResult }
         throw profileFailure
     }

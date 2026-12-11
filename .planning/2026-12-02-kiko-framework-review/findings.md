@@ -1,4 +1,58 @@
+## 2026-12-11 — Phase50：用户确认最新版A面冷启动及卸载重装验收通过
+
+- 用户在说明最新版A面已登录冷启动测速、真机卸载重装尚未由助手完整复验后，明确回复“我都测了，都过了”。按该上下文记录为用户实际验收通过，不再要求重复这两项。
+- 未获得单独计时数值，不据此写出稳定3秒或助手独立测试结论。产品源码、安装包和后台未改变。
+- 用户随后询问B面还有哪些未测项目；只核对既有验收矩阵，Phase49用户已接受的项目保持通过，不恢复为待验。
+
+## 2026-12-11 — Phase49：用户确认B面本轮验收完成
+
+- 用户在收到剩余项清单后明确回复“这些我都验收了”。范围承接该清单：换号连接、商店评论入口、启动速度、左边缘返回、支付异常恢复，以及当前支付遮罩表现；唤醒此前也已由用户确认正常。
+- 本轮以用户真机验收确认收口，记录为用户验收通过/接受当前表现。停止Phase48报错排查，不再把上述项目作为本轮待用户验收项。
+- 此确认不等于助手新增修复、取得平台开关字段、完成独立故障注入测试或测得稳定3秒；源码、平台配置和支付遮罩时机均未因此改变。此前各阶段记录保留为当时的证据，后续不得把用户验收反馈误写成助手独立实测。
+- 本次仅更新当前任务记录，无构建、运行、安装、后台写入或新增付款。
+
+# 2026-12-11 — Phase48 用户暂停换号报错排查
+
+- 用户说明B按设备码识别，设备UUID保持。13:36本轮登录B/订阅/内容就绪，未捕获原生失败，不能据此否认用户画面报错。
+- 独立UI runner构建后bootstrap code74退出，0用例；Xcode设备截图无返回，未取得屏幕。已一次请求截图，用户回复“那就不管这个了”，暂停排查。没有修改产品源码、后台或支付，不宣称修好。新问题为唤醒通道测试，先核对工程URL Types。
+
 # Findings & Decisions — Kiko
+
+## 2026-12-11 — Phase47：退出后直接登录表单
+
+- 最终结果：cold-green-device真机67/67通过，0失败/0跳过；141源文件与最终构建一致、55产物文件含debug dylib完整归档，当前im.seex.sao2已由测试安装并重新无断点启动。证据`.private/fulu/38404916/logout-login-20261211/README.md`。此前66与4.462秒均为旧快照，不扩大为新版本测速或换号通过；当前日志改为runtime-final-filtered.log，前一67592/20017采集进程已因更新结束。
+- 后续发现并闭环冷启：中间66项GREEN后设备无凭据启动会回欢迎（RAM标记不跨进程），新增冷启退出标记回归实际RED1/1失败；CredentialStoring新增默认false的requiresSignIn，Keychain实现读取已有session.removal.pending，AccountStore转发、Coordinator初始选登录。不新增偏好键或用户内容缓存。新认证时清除旧通知，密码重设保持单Login。最终67项真机回归运行中；中间66项不覆盖这次补充。
+- 根因：AppCoordinator所有signedOut都构造ClimbWelcomeViewController，localEntryLogout显式二次render也走相同路径。当前要求改为已认证/明确退出后单Login根；首次无会话欢迎入口和删除/会话失效通知保留。
+- 新增两项实际UIKit导航回归：A/Auth-only B均检查退出后单Login根、清空凭据、重复退出稳定、Forgot password可进可退；另核对首次无会话仍欢迎。真机RED实际2项/1失败，失败为LoginViewController解包为空，符合当前缺口。
+- 修改仅AppCoordinator和AccountStoreTests：运行时退出意图、复用Login工厂，首页不挂欢迎在返回栈下；密码重设提交成功后直接替换单Login。此标记仅RAM，不做用户本地内容缓存。
+- 141文件新快照冻结、两Swift parse、73/18工程结构及diff通过。原64项是旧快照；66项相关真机GREEN运行中，按本会话已明确授权执行，无新支付/后台/签名/BID更改。
+- Phase46新诊断：13:15:23当前进程Socket receive出现NSPOSIXErrorDomain code9 close0，13:15:28重新订阅成功，13:15:29身份检查完成；期间没有新的startup_request_begin，不能判为新登录或旧账号配置复用的证据。原日志保存在前一scope runtime-filtered.log。新测试按授权替换/结束旧进程，日志采集67592已退出；新包安装后继续非暂停捕获。用户尚未回报这次实际换号报错的操作完成。
+
+## 2026-12-11 — Phase46：启动优化与非暂停诊断（源码/后端/静态完成，真机待验）
+
+- 目标从旧5秒更新为约3秒；不新增用户内容本地缓存。AccountStore.restore复用有效Keychain令牌，过期/拒绝仍走已有刷新及generation；loadEntryIdentity以async let并行Auth与删除状态检查。A Profile仍在删除检查后读取。
+- AppCoordinator只调用一次startup；local-entry-start在原Auth+真实session/路由校验内直接返回A精确marker，B才调用原上游并保留回包原字节。security.authorize第三参数默认false，支付confirm仍拒绝A。两App BID都覆盖，旧客户端双调用兼容。
+- 测试首轮发现放宽authorize默认会影响confirm，已在部署前修正为显式nativeRoute=true仅startup使用。最终Node48/48，0失败/跳过；10Swift frontend parse、73应用/18测试结构及diff静态通过。新原生用例尚未执行，不等同编译通过。
+- 公司Kiko dmbxaalmrqnypjprlwbx，local-entry-start v4 ACTIVE，部署ID83af473a-8e41-4bd9-9f9f-9b546606043e，部署后与本次恢复只读回取均三文件逐字一致。未改数据库、平台开关、商品、签名/BID或支付时序。
+- DEBUG日志仅含单调时钟阶段、Socket错误域/数字code/close/action/status；不含个人标识、密钥、地址或消息，Release不编入。不加断点、重试/兜底或改变失败成功条件。
+- Phase45实际捕获纠正：接收断点曾命中但原始错误未读取；自动继续命令配置/输入失败且CUA超时，诊断暂停影响设备。所有本轮临时断点已清除，最后Xcode为Finished running；用户已完成复现但无有效错误捕获。换号连接根因及业务卡死尚未确认，不宣称已修好。
+- 新版未构建/运行/安装，在线侧滑未实测，3秒实际耗时未计。依据AGENTS日常不构建/运行的约定，待本轮明确授权后用非暂停捕获验证，不再次让用户在无诊断能力时重复操作。
+
+## 2026-12-11 — Phase45：B 面边缘返回与换号连接中断
+
+- 用户确认从左边缘右滑返回上一页；`EntryWeb.mount` 原先统一设为 false。在线 B 文档（首页/在线客服）的 WebKit 历史手势现已开启，本地反馈及原生模态关闭行为保持。当前明确需求取代技能对在线网页历史手势的默认禁用；未添加透明热区、注入脚本或返回 A 的导航。
+- 连接报错原文由用户提供；现源码 `EntrySocket` 在 receive 抛错及 Ably action 5/6/9/13 时显示通用中断提示。仅有提示无法区分网络、服务器断开或凭据拒绝，不能据此删除提示或更换账号配置。
+- 已核对 AccountStore generation、AppCoordinator 身份/任务代次、EntryRoot.shutdown 和独立 Socket generation；尚无证据表明新登录使用了旧账号凭据。启动中转直接返回上游原文，无跨账号缓存。
+- 现有 iPhone 调试进程可读，日志只有 WebContent 媒体信息。通过 Xcode 设置两处单次诊断断点、恢复原进程并请用户重现；未构建、启动新进程、安装或修改后台。
+
+## 2026-12-10 — Local B second-stage findings
+
+- Root isolation requires decoupling the authenticated identity from A's Profile SELECT. Local Auth now publishes `entryAuthenticated`; only a confirmed A route loads community data. Foreground B verifies Auth without changing the current page on temporary network failure.
+- A duplicate invitation while support is already open must be consumed, not queued for reopening after close. Loading/errors must leave B settings and offline support reachable, including VoiceOver.
+- WKWebView purpose isolation retains A legal capture denial and grants B media only from the system camera/microphone results. Local feedback is main-frame/current-file/document fenced; online pages cannot invoke its mail payload bridge. Close/background stops native capture as well as local media tracks.
+- Optional startup support values must remain raw even when unusable as HTTPS; order and SKU originals must preserve nonblank whitespace. Both relay v2 fixes have RED/GREEN regressions and are deployed.
+- StoreKit interruption recovery needs actual original-window key focus in addition to app/scene activity. Same-object queue redelivery after finish still needs B-only dispatch for supplemental finish; original A dispatch keeps its finished-object skip.
+- No user-content disk cache. Keychain connection credentials and protected transaction evidence are distinct persistence requirements; settled payment ownership records/envelopes are currently retained. No claim that this source has passed native compilation or runtime acceptance.
 
 ## 2026-12-08 无用代码清理
 - 90旧文件删除：30应用源码／3测试／54素材或描述／3旧脚本，净减6087Swift行；当前65应用／16测试。
@@ -213,3 +267,115 @@ RemoteImageView previously cancelled, blanked and decoded full image on the main
 - 用户已明确确认新苹果记录使用 com.kiko.travelcommunity；按此同步主程序／测试目标两配置、生成／检查脚本、URL类型、商品源表包名与本地 Apple 验单／APNs Topic。8SKU价格数量逐项不变，旧商品前缀和Keychain服务名保留。历史app_id38404916仍是非Apple编号；CI明确使用6844414912，后续服务端APPLE_APP_ID也应使用新值。
 - 最终官方Schema／4bash语法／native preflight／plist／Ruby结构（65+16源）通过；5种构建号情况实际agvtool仅改隔离元数据副本，通过。29受影响Deno回归（17commerce+12push）通过，无真实Apple交易／推送／服务端部署；后端新BID源码待真实验单配置时部署。原模板未确认收件人通知已移除。证据codemagic/与docs/codemagic-setup.md。
 - 已读取Supabase changelog；本轮不改SDK或Supabase API，相关breaking changes不适用。Deno不在PATH，临时目录只读工具搜索遇不存在／受限目录，npm也不在PATH；从官方npm平台包按SHA512校验获得隔离Deno2.9.6，未改项目依赖和锁文件。
+## 2026-12-10 — 本地 B 分组与第一阶段契约
+- 当前源根 /Users/shangbao666/Desktop/Project/Kiko，起始干净 bddbc55；现有登录共用 AccountStore 成功回调，AppCoordinator 当前仍直接建攀岩根页。后台返回分组不等于客户端已切B。
+- 新私有 kiko_qa 配置只配 im.seex.sao2，qa-routing 用Auth核验及private.social_live检查会话。service_role此前缺private schema usage／该函数execute，需要明确仅授予服务角色。RPC保持SECURITY INVOKER，未添加客户端可调用的高权限函数。
+- 模板第一阶段已由明确授权的Safari控制台操作完成导入保存版本1；文件导航选中后须显式点击Upload。生成映射只放本地private目录，重新导出沿用同一映射才能保持既有平台契约。
+- 用户最新约束：B根页及导航不应包含A首页／动态／消息／个人页，B错误不回A；内部环境隔离不意味着产品界面添加测试标签。后续按第二阶段实现，此条是需求而非运行通过证据。
+- Apple数值AppID6844414912、Release BID com.kiko.travelcommunity，与平台AppID38404916及本地Debug BID im.seex.sao2是不同标识，不能全局替换。普通Kiko Archive Release保持；本地用Kiko Local Archive Debug。
+- 工程生成脚本会重新生成元数据UUID；对既有工程不应直接覆盖大量无关diff。最终恢复原元数据后只改两BID，隔离目录验证再生结构／全部目标设置一致。
+
+## 2026-12-10 — Phase29 支付恢复更新（取代下方旧支付缺口实现状态）
+
+- ApplicationSupport不是卸载恢复存储。新独立钥匙串原子快照保存完整账号绑定与收据；迁移前校验、写入、回读全成功才删除旧文件，不可读或损坏时不回退旧文件。
+- 受理和到账需要不同状态。当前中转只提供accepted，confirmed也是送达结果；原生解析器对所有送达状态及额外credit字段均只识别受理。真实平台协议未提供，不编造查询路径，不从余额变化猜测归属。
+- 未确认履约的成功交易不提前finish，已付款遮罩不由收据／HTTP／120秒超时解除；显式Continue in background只持久保存用户选择，不销单不改归属。真后台／退出可释放旧窗口，原用户前台恢复等待。
+- 实际新225原生通过；独立模拟器真实卸载重装后，同签名访问组的原账号／订单／交易／完整封包逐字节恢复。该记录为隔离合成凭证，无真实上游投递；清理通过，不扩大为真实Apple付款或设备抹除证明。
+- 线上权威到账适配和真实沙盒付款依旧待平台及真机。Apple文档：https://developer.apple.com/documentation/storekit/finishing-a-transaction ，要求交付后再finish；本轮用户要求取代旧技能本地落盘后独立finish的实现。
+
+## 2026-12-10 — Phase28 运行发现与验收边界
+
+- 一个UIView不能同时作为多个UIViewController的根view。复用启动加载对象时应将其作为各自容器的子视图，避免重复认证状态回调触发真实层级异常。
+- 同一H5已作为B主页面时，再处理同一客服邀请会形成重复全屏网页并遮住原生设置。先核对实际宿主数量与页面来源，再修复重复展示；不能仅因WKWebView存在就判业务页面可用。
+- H5远端HTML didFinish可能仍是空SPA；等待可见正文／画布／媒体后结束加载，且任务需受当前导航与会话围栏约束。网页进程退出后的代理回归与真实强制终止是两种证据，本轮两者均通过。
+- Xcode选择器可退出0却运行0方法。ui-web-recovery旧结果被拒；枚举确认4方法、使用明确排除1–3的方法后，ui-web-recovery-final实际执行1并恢复成功。不能仅看TEST SUCCEEDED。
+- Auth退出先持久标记清理待完成，再删Keychain；读取时遇标记继续清理但永不恢复旧身份。只有新会话成功写入才撤除标记。该标记是最小认证状态，非用户内容缓存；不夸大为卸载+Keychain异常组合的全面证明。
+- Socket冷恢复时即使原先没有本地配置快照，也应按restored语义移除原有rewind前缀，降低旧命令再播；不能改原始保存回包。普通失焦与真正后台、窗口替换也需分别验证。
+- 安装UUID重装保持，不等于支付文件也保持。当前支付文件在ApplicationSupport；离线封包后独立finish，若受理前卸载会丢文件，是明确待修风险。中转持久202不等于上游发放，confirmed也不等于用户余额；实际到账需要独立权威证据。
+- 本轮实际UI只证明B入口／设置／生命周期与恢复。没有真实Apple弹窗、支付、UPI指令、真机声音或媒体释放证据；所有受控测试在25项矩阵注明其层级。
+
+## 2026-12-10 Phase30 真机SKU与反馈（取代支付锁推测）
+
+- iPhone上的Debug运行日志确认im.seex.sao2与Sandbox；连续真实点击都进入原生且busy=false，查询回包始终invalid=ddpfjppcryvuodbh、entered=false。有App Store／Apple Pay选项的网页不是原生Apple购买界面；尚无真实购买或到账证据。
+- 用户允许只将38404916的$4.99／2450钻档临时改为neiku_30。平台明确拒绝保存“该内购ID已被占用，请更换”；取消后原值及其他6档保留。共享测试管理器已用于另一App，未擅自切换或解绑。
+- 实际缺少商品失败提示已有效RED→GREEN；44支付、227原生全过。新构建更新安装成功，但启动时设备Locked，需要解锁才能继续真机观察；不能将模拟器UIAlert断言或安装成功当作真机购买通过。
+- 此处不改变Phase29本地支付凭证保护：独立Keychain和未履约成功交易保留策略已取代上方Phase28文件风险描述。权威到账接口仍无合同，accepted／deliveryStatus=confirmed不视为钻石到账。
+
+## 2026-12-10 — Phase31 按技能核对 Socket/StoreKit
+
+- 用户最新要求以安装技能 ios-fulu-sb-integration v2.10.0 为准，实际购买修改后自行测试；本轮取代Phase29等待到账才解锁/finish策略。
+- 移除creditConfirmed/continueInBackground及等待页/按钮、额外Purchase unavailable App弹窗、2xx后的JSON成功条件、无约定120秒自动解锁和临时诊断。完整匹配原包落盘即解锁，finish与HTTP分别执行；2xx持久记受理，真实到账独立。
+- 保留原账号精确交易归属、传统收据同条匹配、Keychain凭证、既定退避与有限复读、单在途/补finish；Socket沿用现有Ably目标频道和既有去重契约，不改四事件路径。
+- 有效RED为5方法/16失败断言及计时器1方法/1失败；最终签名模拟器231/0/0（支付47、入口11），Swift parse、73应用/18测试工程结构、diff、冻结契约及凭据形状检查通过。268源仅3生产+2测试改变；51文件App和双Mach-O UUID留证。
+- 未安装或操作真机购买，无平台/后端变更，无提交推送；原neiku_30 Sandbox purchased凭证保留，实际收据/平台受理/到账不判通过。本机证据 .private/fulu/38404916/skill-payment-audit-20261210/README.md。
+
+## 2026-12-10 — Phase33 规范偏差与兼容核对
+
+本轮确有遗漏：首页T只用于订阅未用于就绪后停留；客服邀请在web存在时忽略；媒体来源/导航代次、自设DOM超时和客服Retry覆盖超出v2.10；原生购买准备期无遮罩、验单错误后遮罩挡住既有Retry；缺票扫描未限制原窗口前台。已沿原路径修正，未改变HTTP成功定义或新增业务按钮。已接线且存在使用中产物的旧B符号按templates.md兼容条款恢复现名，仅本轮29新职责分配随机名并保留私有声明索引。trusted IP来源未证明时省略符合规范，不把任意头补成可信IP。线下三请求捕获来自生产fetch边界，expectedRequests执行前删除，真实网络0；不能代证平台或余额。
+
+## 2026-12-10 — Phase34 平台开关的可观测合同
+
+hnopen官方Guide将推广关闭、版本/IP/设备等未放行统一返回默认H5，不提供独立promotion开关字段；用户明确接受此统一分支。已配置精确URL marker，仅整数code0/data对象且URL全值相等选择A；不靠缺字段/非0/网络异常猜关闭。默认H5是模板字段之外的设置，后续重导入必须保留。平台两包共用AppID，但neiku_30仍临时属于im.seex.sao2，双BID接线不构成正式IAP产品可用证明。旧“仅im包分流”结论被用户本轮选择取代；签名及实际App BID设置不改。
+
+## 2026-12-10 — Phase37 真实收据已受理，平台拒绝验单
+
+- Supabase 两笔 neiku_30 / Sandbox / im.seex.sao2 已持久登记；原始出站五键与冻结参数映射一致，业务单是非空原字符串，收据为传统PKCS#7 Base64，版本/设备/交易/订单字段逐项对应。两笔首次平台调用均HTTP400、无业务成功码，当前unknown；这取代此前“尚无后端登记”的旧运行结论。
+- 对 Apple 官方 verifyReceipt 进行只读诊断，生产端21007、沙盒端两笔status0；Apple返回的Bundle以及同条交易号、SKU、quantity1、无撤销日期均匹配。收据有效仍不证明平台发钻。官方字段说明：https://developer.apple.com/documentation/appstorereceipts/status 。
+- 平台当前测试绑定17:39:27、唯一$4.99/2450覆盖neiku_30、五键别名和/v4/o2rg58vy均一致；健康检查确认域名绑定App38404916。未切换/保存开关或商品。控制台未找到订单验单日志入口。
+- 空JSON探测返回配置的200/code0/pay success，仅证明该路径可返回静态配置；不含验单三项时未进入真实验单，不能当作支付通过。真实原单五字段原样单次诊断重报返回HTTP400、application/json、{"code":400,"msg":"Invalid parameters"}；没有具体字段或Apple错误码，需平台侧拒绝日志进一步定位。
+- 本机直连空探测为CloudFront地区403，Supabase实际投递为400，两个出口分开记录；不据地区拦截更改方法、加密钥或挪订单字段。未把响应笼统400推测成沙盒开关或收据错误。
+
+## 2026-12-11 — Phase38 平台沙盒模式与测试绑定是独立条件
+
+- hnopen 系统公告《新功能上线：测试内购 ID 管理》（2026-10-16 14:14:04）明文要求：绑定测试内购不会自动开启沙盒模式，须联系测试人员开启。这是新增待核条件，不是证明 Kiko 沙盒当前关闭。当前测试内购页面只显示生效中的 im.seex.sao2 / neiku_30，未显示模式状态或开启控件；版本开关亦无此项。
+- 管理后台健康检查：域名映射App38404916，配置数据库/Redis均v2、发布DONE，默认H5全值及商品缓存一致；操作日志分类只含后台管理操作，未找到收据验证日志。未保存或切换任何配置。
+- 09:39:11北京时间，原单原冻结五字段经Supabase单次诊断（pg_net72）仍HTTP400/application-json/{"code":400,"msg":"Invalid parameters"}，无更具体拒绝原因。
+- 09:39:24后台另新增一笔neiku_30/Sandbox/im.seex.sao2收据，09:40:02首次平台投递HTTP400、unknown、claim_count1；两笔旧单仍unknown。新增登记不代表本轮助手发起新Apple付款，也未单独对其执行Apple诊断。未改订单状态、归属、余额或凭证。
+- 下一步由平台确认该App沙盒模式并提供验单拒绝日志；不能根据公告或笼统400擅改请求合同、标记发钻或反复新购。当前工程无需因此追加本地构建/安装。
+
+## 2026-12-11 — Phase39 开启沙盒后的平台确认及用户余额证据（取代Phase38阻塞）
+
+- 用户报告平台沙盒已开启后，最新真实登记10:05:27受理、10:06:01首次worker投递HTTP200/业务整数code0/confirmed。测试包仍im.seex.sao2、商品neiku_30、环境Sandbox，无请求字段/客户端源码变更。此前400与开启后的200形成环境变化前后证据，不再把当前错误归为未知参数缺失。
+- 三笔旧unknown均采用各自原始冻结五字段单次补验；pg_net75（10:06:49）、76/77（10:07:49）返回HTTP200/application-json/{"code":0,"message":"pay success"}。没有新建业务单、Apple付款或手动加币。
+- 对三笔旧单仅在对应net响应真实HTTP200、无超时错误、JSON整数code0时调用现有private.local_b_relay_reconcile，expected lease CAS及独立上游响应审计引用保留。最终四笔provider confirmed，旧attempt400/unknown作为历史事实保留，不伪造worker成功历史。
+- 用户重新进入B钱包明确确认钻石增加，证明本次实际到账；未获取具体充值前后余额及逐单发放流水，不能据此宣称四笔逐笔精确对账或重复补单无重复发放全部通过。应用和平台此前定义的受理/送达/余额三层边界继续保留。
+- 本轮未修改App源码、签名、Bundle、平台配置、部署或安装。后续断网/杀进程/卸载/跨账号恢复仅按独立真实证据验收，不将本次成功扩大到该矩阵。
+
+## 2026-12-11 — Phase40 分钟派发造成到账延迟，现已修正
+
+- Phase39证明可以到账，不代表即时。用户继续反馈延迟，真实单10:10:03.085受理、10:11:00.362开始、10:11:01.078平台确认；等待57.277秒，上游0.716秒。原受理RPC只存证，分钟cron是唯一唤醒来源。
+- 20261211021558_immediate_b_relay_dispatch仅扩展现有受理函数：首次新插入和一个短期单次唤醒在同一事务提交，复用现有dispatch/claim/begin/complete；重复或冲突不多排唤醒，cron继续恢复。没有改上游字段/状态含义、Edge函数或App，没有给钱包加币。官方pg_net要求事务提交后才发HTTP，合成回归全部rollback可确保不发假单。
+- 两BID RED均明确queued0，候选回滚及上线后GREEN均通过；原全量SQL回归、线上源码完全一致、SECURITY INVOKER与仅service_role执行、Advisor前后计数不变、合成单0均实查。
+- 用户上线后新沙盒购买10:17:29.752受理，10:17:29.848开始，10:17:30.546平台确认200/code0。真实排队0.096秒，总服务器收据至确认0.794秒；不含前面的Apple支付和客户端上传。用户进一步明确余额很快自动增加，当前界面结果已确认。
+- 该结论不覆盖所有网络条件或独立异常恢复矩阵。证据位于.private/fulu/38404916/immediate-dispatch-20261211/README.md，原函数回滚源码保留但未执行。
+
+## 2026-12-11 — Phase41 共用A未登录入口
+
+- 所谓B独立登录实际是AppCoordinator.signedOut的usesLocalEntry分支直接显示同一个LoginViewController，绕过原A ClimbWelcome引导。没有另一套原生账号服务。已删除此分支，统一A欢迎/登录入口以及既有邮箱自动注册/找回密码。
+- AccountStore始终先恢复或认证有效会话；A社区根只在signedIn构建，B根只在已认证身份完成分流后构建。未登录、恢复中或恢复失败不建内容根；唤醒URL只处理密码恢复，没有访客或内容深链旁路。无需新增一套认证拦截。
+- 本轮用户明确统一登录，取代旧B未登录界面不含A元素的约束；已登录B页面仍沿原独立内容链路。有效会话自动恢复保持，未要求每次启动重新输密码。
+- 唯一产品源码变化为AppCoordinator删除9行。Swift语法与工程73/18结构通过；无新测试/构建/运行/安装、后端或支付变更，真机效果须下一次运行验证。
+
+## 2026-12-11 — Phase42 B面成功后固定等待导致启动下限超过5秒
+
+- 用户当前要求进入B面在5秒内，明确取代ios-fulu-sb-integration v2.10.0原“在线内容首次成功后再完整停留12–20秒”的要求。EntryRoot原documentReady使用Socket的12秒超时值作为网页成功后额外等待；该下限自身已超过目标，不是页面网络下载需要的时间。
+- 已移除页面截止时间、Task.sleep计时及取消辅助方法，保留会话所属的就绪状态；只有当前身份、文档成功、无Socket失败才立刻finishLoading。重试/失败/退出仍清除就绪，订阅恢复不重置已成功内容。Socket真实连接超时12秒是失败处理上限，不是成功等待，保持原样。
+- AppCoordinator分流后获取一次startup并把结果交给根控制器pending；根初次请求直接使用pending，不二次请求上游。网页仍在真实目标频道ATTACHED后创建，在远端主文档didFinish后报就绪；本地中转页不当远端成功。没有为了提速跳过认证/订阅/远端成功，也未新增用户本地缓存。
+- Swift frontend parse、工程73应用/18测试检查及6项源链路检查通过。现有测试源改为即刻就绪、重复回调/恢复、重试和取消后重置，未执行XCTest；未构建运行安装。去掉12秒固定等待是源码事实，不能据此声称所有网络下实际进入均小于5秒，须更新手机后计时。
+- 产品源码仅EntryRoot及对应既有EntryLifecycleTests；后端、平台、支付、签名、Bundle ID和统一登录入口未变。本轮无公共技术资料查询、密钥或支付操作。
+
+## 2026-12-11 — Phase43 商店评论触发网页关闭时误注销B会话
+
+- 用户先称“打开评论”，两次澄清为打开App Store评论失败，随后明确错误落点是欢迎/登录页而非已登录社区首页。因此排查从评论弹层/按钮覆盖转为错误注销链路，未凭最初措辞改社区评论代码。
+- EntryRoot的首页适配器采用默认allowsClose:true，同时adapter.onClose=logout。EntryWeb的Close桥、webViewDidClose和close均能走stop→onClose，进而触发AccountStore.signOut和统一欢迎入口，B根及齿轮随之销毁。主页Close不应被当成账号退出；原有allowsClose参数此前已有，无需扩展新桥或事件。
+- 最小修复：首页传allowsClose:false、移除onClose=logout，保留原网页/Socket会话与齿轮。客服弹层继续使用默认可关闭角色，关闭仍按来源回设置/首页；显式设置Log out及Socket logout保持。原openBrowser仍将平台原URL一次性交给UIApplication，未新增域名改写、备用App ID、延时重开商店或外链兜底。
+- 只读线上配置enabled=true/defaultB/双真实App BID，固定A覆盖1条；健康检查complete且warning为空。最近90分钟路由/启动均200，观察到10:37:11北京时间注销204，但未把该日志关联成这次按钮的逐帧复现。无后台开关或配置写入。
+- 现有EntryLifecycleTests新增关闭方法/窗口关闭回调不会调用关闭处理器或移除文档的原生回归源码；既有客服Close桥用例保持。Swift parse、73应用/18测试工程检查和6项源链路检查通过；未运行XCTest、构建、安装或真机。App Store实际拉起及修复后返回/再次打开设置仍待更新手机复验。
+- CUA窗口清点/目标页均超时并结束活动；备用AppleScript仅只读查到hnopen测试内购页，正文读取被Chrome禁止Apple事件脚本明确拒绝，未开启该设置、未获取浏览器凭据、未提取平台Token。平台真实评论链接本轮未读到，不声称已修正或验收该链接。
+
+## 2026-12-11 — Phase44 设置菜单尚无商店评论条目，需平台真实开关契约
+
+- gbqMJiq5cowRW4的numberOfRows固定2，cell文本仅Support & feedback/Log out，没有读取开关或评论链接。用户明确要开时显示、关时隐藏，不能加一个常驻硬编码商店链接当作满足需求。
+- CUA浏览器Tab连接仍超时；改用受支持的cua.getApp("Google Chrome")成功读取原生AX，并在同一个Kiko平台应用中只读打开配置/参数说明。推广当前开启，配置已保存版本2；实际文档列出roomId/webSocketUrl/h5Url及两个Facebook字段等，但没有商店评分开关/评论地址。项目冻结authenticate回包也仅jjgktc1ku/scgbca9e70/vsawn76f三个映射。
+- 推广开关与未知评分开关不能直接等同，现有openBrowser只传一次打开命令，不是开关状态查询。已询问实际开关位置，用户回复“我去问一下”；等待状态API或启动字段完整路径/开关取值，以及评论链接字段/接口后再实现。未猜字段名、创建替代开关、写入后台或扩展已冻结模板。
+- public网页读取分别不可达/403，没有绕过；旧公开JS及用户最初提供的技能目录也未含对应评分开关资料。没有开启Chrome脚本、提取浏览器Token或使用其他UI自动化替代。原生Chrome本轮已证明可读，后续同类平台只读核对优先使用此可用入口。浏览器活动已结束，页面留在Kiko配置说明，无保存。

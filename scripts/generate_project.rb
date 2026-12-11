@@ -59,6 +59,9 @@ end
 app.resources_build_phase.add_file_reference(resources.new_file('PrivacyInfo.xcprivacy'))
 app.resources_build_phase.add_file_reference(resources.new_file('AppConfiguration.plist'))
 app.resources_build_phase.add_file_reference(resources.new_file('LaunchScreen.storyboard'))
+%w[EntrySupport.zip EntrySupportManifest.json].each do |name|
+  app.resources_build_phase.add_file_reference(resources.new_file(name))
+end
 legal = resources.new_group('Legal', 'Legal')
 Dir.glob(File.join(root, 'Kiko', 'Resources', 'Legal', '*.html')).sort.each do |path|
   app.resources_build_phase.add_file_reference(legal.new_file(File.basename(path)))
@@ -86,12 +89,12 @@ end
 end
 app.build_configurations.each do |config|
   config.build_settings['CODE_SIGN_ENTITLEMENTS'] = 'Kiko/Resources/Kiko.entitlements'
-  config.build_settings['PRODUCT_BUNDLE_IDENTIFIER'] = 'com.kiko.travelcommunity'
+  config.build_settings['PRODUCT_BUNDLE_IDENTIFIER'] = config.name == 'Debug' ? 'im.seex.sao2' : 'com.kiko.travelcommunity'
   config.build_settings['INFOPLIST_FILE'] = 'Kiko/Resources/Info.plist'
   config.build_settings['GENERATE_INFOPLIST_FILE'] = 'NO'
 end
 tests.build_configurations.each do |config|
-  config.build_settings['PRODUCT_BUNDLE_IDENTIFIER'] = 'com.kiko.travelcommunity.tests'
+  config.build_settings['PRODUCT_BUNDLE_IDENTIFIER'] = config.name == 'Debug' ? 'im.seex.sao2.tests' : 'com.kiko.travelcommunity.tests'
   config.build_settings['GENERATE_INFOPLIST_FILE'] = 'YES'
   config.build_settings['TEST_HOST'] = '$(BUILT_PRODUCTS_DIR)/Kiko.app/Kiko'
   config.build_settings['BUNDLE_LOADER'] = '$(TEST_HOST)'
@@ -104,5 +107,13 @@ scheme = Xcodeproj::XCScheme.new
 scheme.add_build_target(app)
 scheme.add_test_target(tests)
 scheme.set_launch_target(app)
+scheme.archive_action.build_configuration = 'Debug'
+scheme.profile_action.build_configuration = 'Debug'
 scheme.save_as(project_path, 'Kiko', true)
+app_store_scheme = Xcodeproj::XCScheme.new
+app_store_scheme.add_build_target(app)
+app_store_scheme.add_test_target(tests)
+app_store_scheme.set_launch_target(app)
+app_store_scheme.save_as(project_path, 'Kiko App Store', true)
+FileUtils.rm_f(File.join(project_path, 'xcshareddata/xcschemes/Kiko Local.xcscheme'))
 puts 'Generated Kiko.xcodeproj (no build performed).'

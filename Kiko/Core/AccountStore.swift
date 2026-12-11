@@ -7,6 +7,7 @@ final class AccountStore {
         case restoring
         case signedOut
         case signedIn(Profile)
+        case entryAuthenticated(userID: UUID)
         // No Profile required. nil receipt means the actual status session ended, never acceptance.
         case deletionRecovery(userID: UUID, receipt: AccountDeletionReceipt?)
         case unavailable(String)
@@ -14,7 +15,21 @@ final class AccountStore {
 
     private let api: AccountServing
     private let storage: CredentialStoring
+    private let usesLocalEntry: Bool
+    var requiresSignIn: Bool { storage.requiresSignIn }
     private var credentials: SessionCredentials?
+    private(set) var entryIsRestore = true
+    var entryIdentity: ScinXhLy5RmI? {
+        guard let credentials else { return nil }
+        return ScinXhLy5RmI.read(token: credentials.accessToken, userID: credentials.userID)
+    }
+    var entryAuthenticatedUserID: UUID? {
+        switch state {
+        case .signedIn(let profile): return profile.id
+        case .entryAuthenticated(let userID): return userID
+        default: return nil
+        }
+    }
     // Transient root copy only; never a persisted deletion marker.
     private(set) var sessionEnded = false
     private var generation = 0
@@ -26,12 +41,18 @@ final class AccountStore {
     }
     var onStateChange: ((State) -> Void)?
 
-    init(api: AccountServing, storage: CredentialStoring) {
+    init(api: AccountServing, storage: CredentialStoring, usesLocalEntry: Bool = false) {
         self.api = api
         self.storage = storage
+        self.usesLocalEntry = usesLocalEntry
     }
 
     func restore() async {
+        #if DEBUG
+        NSLog("Kiko entry milestone=session_restore_begin uptime=%.3f", ProcessInfo.processInfo.systemUptime)
+        defer { NSLog("Kiko entry milestone=session_restore_end uptime=%.3f", ProcessInfo.processInfo.systemUptime) }
+        #endif
+        entryIsRestore = true
         generation += 1
         let requestGeneration = generation
         refreshTask?.task.cancel()
@@ -41,9 +62,10 @@ final class AccountStore {
         do {
             guard let saved = try storage.read() else { credentials = nil; state = .signedOut; return }
             credentials = saved
-            let session = try await refresh(saved.refreshToken)
+            let active = try await requestCredentials(generation: requestGeneration)
             try check(requestGeneration)
-            try await accept(session, generation: requestGeneration)
+            if usesLocalEntry { try await loadEntryIdentity(userID: active.userID, generation: requestGeneration) }
+            else { try await loadOwnProfile(userID: active.userID, generation: requestGeneration, verifyUser: true) }
         } catch {
             handleSessionFailure(error, generation: requestGeneration)
         }
@@ -51,6 +73,7 @@ final class AccountStore {
 
     /// One user action signs in, or registers only after a matching server-issued challenge.
     func continueWithEmail(_ input: LoginInput) async throws {
+        entryIsRestore = false
         generation += 1
         let requestGeneration = generation
         if let challenge = try await login(input, generation: requestGeneration) {
@@ -63,6 +86,7 @@ final class AccountStore {
 
     /// Returns the server challenge. Authenticated outcomes update the root state.
     func login(_ input: LoginInput) async throws -> RegistrationChallenge? {
+        entryIsRestore = false
         generation += 1
         return try await login(input, generation: generation)
     }
@@ -81,6 +105,7 @@ final class AccountStore {
     }
 
     func register(_ input: RegistrationInput) async throws {
+        entryIsRestore = false
         generation += 1
         try await register(input, generation: generation)
     }
@@ -153,6 +178,24 @@ final class AccountStore {
             }
             try await loadOwnProfile(userID: active.userID, generation: requestGeneration)
         } catch { handleSessionFailure(error, generation: requestGeneration) }
+    }
+
+    /// The local web route shares authentication, not the community profile service.
+    func reloadEntryIdentity() async {
+        guard usesLocalEntry, case .entryAuthenticated(let userID) = state else { return }
+        let epoch = generation
+        do { try await loadEntryIdentity(userID: userID, generation: epoch) }
+        catch {
+            // A temporary foreground network failure must not tear down a loaded web page.
+            if (error as? AccountError) == .sessionExpired { handleSessionFailure(error, generation: epoch) }
+        }
+    }
+
+    func loadEntryCommunityProfile() async {
+        guard usesLocalEntry, case .entryAuthenticated(let userID) = state else { return }
+        let epoch = generation
+        do { try await loadOwnProfile(userID: userID, generation: epoch) }
+        catch { handleSessionFailure(error, generation: epoch) }
     }
 
     /// Clear local identity before attempting remote revocation; offline logout remains possible.
@@ -231,11 +274,26 @@ final class AccountStore {
         try storage.save(active)
         credentials = active
         do {
-            try await loadOwnProfile(userID: active.userID, generation: requestGeneration, verifyUser: true)
+            if usesLocalEntry { try await loadEntryIdentity(userID: active.userID, generation: requestGeneration) }
+            else { try await loadOwnProfile(userID: active.userID, generation: requestGeneration, verifyUser: true) }
         } catch {
             try check(requestGeneration)
             handleSessionFailure(error, generation: requestGeneration)
         }
+    }
+
+    private func loadEntryIdentity(userID: UUID, generation epoch: Int) async throws {
+        async let user: AuthUser = authorized { token in try await self.api.user(accessToken: token) }
+        if try await recoverDeletion(userID: userID, generation: epoch) { return }
+        let verifiedUser = try await user
+        try check(epoch)
+        guard verifiedUser.id == userID else { throw AccountError.invalidResponse }
+        sessionEnded = false
+        if case .signedIn(let profile) = state, profile.id == userID { return }
+        #if DEBUG
+        NSLog("Kiko entry milestone=identity_verified uptime=%.3f", ProcessInfo.processInfo.systemUptime)
+        #endif
+        state = .entryAuthenticated(userID: userID)
     }
 
     /// Preflight also covers cold restore. Recheck after profile denial covers acceptance

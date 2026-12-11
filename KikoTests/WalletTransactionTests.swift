@@ -126,6 +126,103 @@ final class WalletTransactionTests: XCTestCase {
         XCTAssertFalse(subject.checkoutLocked)
         XCTAssertTrue(queue.finished.isEmpty)
     }
+    func testDeferredCheckoutEndsItsCoverAndLateOldCallbacksCannotReleaseANewPreparation() async throws {
+        let api = WalletAPIFake(), queue = WalletQueueFake(), engine = WalletPaymentEngine(queue: queue)
+        engine.attach(userID: UUID(), service: api)
+        let scene = try XCTUnwrap(UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }.first)
+        let window = UIWindow(windowScene: scene); window.rootViewController = UIViewController(); window.makeKeyAndVisible()
+        defer { engine.abandonCheckout(); window.isHidden = true }
+        let firstPreparation = UUID(), firstOrder = UUID()
+        XCTAssertTrue(engine.nBXBnSMGbLm9w(firstPreparation, RSzbLQmWqtO4I: window))
+        engine.track(.init(orderID: firstOrder, appAccountToken: firstOrder, productID: "sku", diamonds: 100, catalogVersion: "v"))
+        XCTAssertTrue(engine.WPJYTpbYbl4qnrFsR8lc(firstPreparation))
+        queue.deliver(.init(key: "first-deferred", transactionID: nil, orderID: firstOrder.uuidString, state: .deferred))
+        XCTAssertFalse(engine.checkoutLocked)
+        XCTAssertTrue(window.subviews.filter { $0.accessibilityIdentifier == "entry.payment.cover" }.isEmpty)
+
+        let oldPaidOrder = UUID()
+        engine.track(.init(orderID: oldPaidOrder, appAccountToken: oldPaidOrder, productID: "sku", diamonds: 100, catalogVersion: "v"))
+        engine.abandonCheckout()
+        let newPreparation = UUID()
+        XCTAssertTrue(engine.nBXBnSMGbLm9w(newPreparation, RSzbLQmWqtO4I: window))
+        let cover = try XCTUnwrap(window.subviews.first { $0.accessibilityIdentifier == "entry.payment.cover" })
+        let previousStatus = engine.status
+        queue.deliver(.init(key: "late-cancel", transactionID: nil, orderID: firstOrder.uuidString, state: .canceled))
+        queue.deliver(.init(key: "late-deferred", transactionID: nil, orderID: firstOrder.uuidString, state: .deferred))
+        XCTAssertTrue(engine.WPJYTpbYbl4qnrFsR8lc(newPreparation)); XCTAssertTrue(engine.checkoutLocked)
+        XCTAssertEqual(engine.status, previousStatus)
+
+        let started = expectation(description: "old purchase verification started"), finished = expectation(description: "old purchase independently finished")
+        api.onVerify = { _ in started.fulfill() }; queue.onFinish = { if $0 == "old-paid" { finished.fulfill() } }
+        queue.deliver(.init(key: "old-paid", transactionID: "701", orderID: oldPaidOrder.uuidString, state: .purchased))
+        await fulfillment(of: [started], timeout: 1)
+        api.resolve(.init(transactionID: "701", finishTransaction: true, outcome: "credited", wallet: nil))
+        await fulfillment(of: [finished], timeout: 1)
+        for _ in 0..<8 { await Task.yield() }
+        XCTAssertTrue(engine.WPJYTpbYbl4qnrFsR8lc(newPreparation)); XCTAssertTrue(engine.checkoutLocked)
+        XCTAssertEqual(engine.status, previousStatus)
+        XCTAssertTrue(window.subviews.first { $0.accessibilityIdentifier == "entry.payment.cover" } === cover)
+        XCTAssertEqual(window.subviews.filter { $0.accessibilityIdentifier == "entry.payment.cover" }.count, 1)
+        let unboundStarted = expectation(description: "unbound old payment verification started"), unboundFinished = expectation(description: "unbound old payment finished independently")
+        api.onVerify = { _ in unboundStarted.fulfill() }; queue.onFinish = { if $0 == "unbound-old" { unboundFinished.fulfill() } }
+        queue.deliver(.init(key: "unbound-old", transactionID: "702", orderID: nil, state: .purchased))
+        await fulfillment(of: [unboundStarted], timeout: 1)
+        api.resolve(.init(transactionID: "702", finishTransaction: true, outcome: "credited_elsewhere", wallet: nil))
+        await fulfillment(of: [unboundFinished], timeout: 1)
+        for _ in 0..<8 { await Task.yield() }
+        XCTAssertTrue(engine.WPJYTpbYbl4qnrFsR8lc(newPreparation)); XCTAssertTrue(engine.checkoutLocked)
+        XCTAssertTrue(window.subviews.first { $0.accessibilityIdentifier == "entry.payment.cover" } === cover)
+    }
+    func testNativeVerificationFailureEndsOnlyItsForegroundAndRetrySettlesTheOriginalTransaction() async throws {
+        for transportFailure in [false, true] {
+            let api = WalletAPIFake(), queue = WalletQueueFake(), engine = WalletPaymentEngine(queue: queue)
+            engine.attach(userID: UUID(), service: api)
+            let scene = try XCTUnwrap(UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }.first)
+            let root = UIViewController(), window = UIWindow(windowScene: scene)
+            window.rootViewController = root; window.makeKeyAndVisible()
+            defer { engine.abandonCheckout(); engine.attach(userID: nil, service: nil); window.isHidden = true }
+            let preparation = UUID(), order = UUID()
+            XCTAssertTrue(engine.nBXBnSMGbLm9w(preparation, RSzbLQmWqtO4I: window))
+            engine.track(.init(orderID: order, appAccountToken: order, productID: "sku", diamonds: 100, catalogVersion: "v"))
+            let started = expectation(description: "foreground verification installed")
+            api.onVerify = { _ in started.fulfill() }
+            queue.deliver(.init(key: "original-paid", transactionID: "880", orderID: order.uuidString, state: .purchased))
+            await fulfillment(of: [started], timeout: 1)
+            let failed = idleTransition(engine)
+            if transportFailure { api.reject(URLError(.notConnectedToInternet)) }
+            else { api.resolve(.init(transactionID: "880", finishTransaction: false, outcome: "credited", wallet: nil)) }
+            await fulfillment(of: [failed], timeout: 1)
+            XCTAssertFalse(engine.checkoutLocked)
+            XCTAssertTrue(window.subviews.filter { $0.accessibilityIdentifier == "entry.payment.cover" }.isEmpty)
+            XCTAssertFalse(root.view.accessibilityElementsHidden, "The existing Refresh / retry control must be reachable again")
+            XCTAssertEqual(engine.pendingCount, 1); XCTAssertTrue(queue.finished.isEmpty)
+
+            let retryStarted = expectation(description: "manual retry verifies the original Apple transaction")
+            api.onVerify = { _ in retryStarted.fulfill() }; engine.retryPending()
+            await fulfillment(of: [retryStarted], timeout: 1)
+            XCTAssertEqual(api.verifications, ["880", "880"])
+            let nextPreparation = UUID()
+            XCTAssertTrue(engine.nBXBnSMGbLm9w(nextPreparation, RSzbLQmWqtO4I: window))
+            let cover = try XCTUnwrap(window.subviews.first { $0.accessibilityIdentifier == "entry.payment.cover" })
+            let previousStatus = engine.status, oldFailed = idleTransition(engine)
+            api.reject(URLError(.badServerResponse))
+            await fulfillment(of: [oldFailed], timeout: 1)
+            XCTAssertTrue(engine.WPJYTpbYbl4qnrFsR8lc(nextPreparation))
+            XCTAssertTrue(window.subviews.first { $0.accessibilityIdentifier == "entry.payment.cover" } === cover)
+            XCTAssertEqual(engine.status, previousStatus)
+            XCTAssertEqual(engine.pendingCount, 1); XCTAssertTrue(queue.finished.isEmpty)
+
+            let finalStarted = expectation(description: "original transaction verification resumes"), finished = expectation(description: "authorized original transaction finishes once")
+            api.onVerify = { _ in finalStarted.fulfill() }; queue.onFinish = { _ in finished.fulfill() }
+            engine.retryPending(); await fulfillment(of: [finalStarted], timeout: 1)
+            api.resolve(.init(transactionID: "880", finishTransaction: true, outcome: "credited", wallet: nil))
+            await fulfillment(of: [finished], timeout: 1)
+            XCTAssertEqual(api.verifications, ["880", "880", "880"])
+            XCTAssertEqual(queue.finished, ["original-paid"]); XCTAssertEqual(engine.pendingCount, 0)
+            XCTAssertTrue(engine.WPJYTpbYbl4qnrFsR8lc(nextPreparation))
+            XCTAssertTrue(window.subviews.first { $0.accessibilityIdentifier == "entry.payment.cover" } === cover)
+        }
+    }
     func testUnverifiedResponseStaysUnfinishedAndManualRetryCanConfirm() async {
         let api = WalletAPIFake(), queue = WalletQueueFake(), started = expectation(description: "initial verify installed")
         api.onVerify = { _ in started.fulfill() }
@@ -204,6 +301,7 @@ private final class WalletAPIFake: WalletServing {
         return try await withCheckedThrowingContinuation { continuation = $0; onVerify?(id) }
     }
     func resolve(_ response: WalletConfirmation) { continuation?.resume(returning: response); continuation = nil }
+    func reject(_ error: Error) { continuation?.resume(throwing: error); continuation = nil }
     func snapshot() async throws -> WalletSnapshot { throw AccountError.invalidResponse }
     func begin(requestID: UUID, productID: String) async throws -> WalletOrder { throw AccountError.invalidResponse }
     func history(cursor: WalletCursor?) async throws -> WalletHistoryPage { throw AccountError.invalidResponse }
@@ -287,6 +385,7 @@ final class WalletPackageSelectionTests: XCTestCase {
         let api = WalletSelectionAPI(), store = WalletSelectionStore()
         store.loaded = [WalletSelectionProduct(id: "valid", price: "1.99")]
         let screen = WalletViewController(service: api, payments: WalletPaymentEngine(queue: WalletQueueFake()), storeKit: store)
+        defer { screen.endCommunitySession() }
         screen.loadViewIfNeeded()
         let loaded = expectation(description: "actual screen finishes product loading")
         api.onSnapshot = { }
@@ -309,6 +408,7 @@ final class WalletPackageSelectionTests: XCTestCase {
     func testCatalogPricesRemainSelectableWhenAppleLookupReturnsEmpty() async throws {
         let api = WalletSelectionAPI(), store = WalletSelectionStore()
         let screen = WalletViewController(service: api, payments: WalletPaymentEngine(queue: WalletQueueFake()), storeKit: store)
+        defer { screen.endCommunitySession() }
         screen.loadViewIfNeeded()
         let loaded = expectation(description: "empty real StoreKit response applied")
         store.onLoad = { loaded.fulfill() }
@@ -332,6 +432,7 @@ final class WalletPackageSelectionTests: XCTestCase {
     func testContinueReloadsOnlySelectedAppleProductBeforeServerOrder() async throws {
         let api = WalletSelectionAPI(), store = WalletSelectionStore()
         let screen = WalletViewController(service: api, payments: WalletPaymentEngine(queue: WalletQueueFake()), storeKit: store)
+        defer { screen.endCommunitySession() }
         screen.loadViewIfNeeded()
         let loaded = expectation(description: "initial catalog lookup returned empty")
         store.onLoad = { loaded.fulfill() }; screen.refreshCommunityScreen()
@@ -347,9 +448,103 @@ final class WalletPackageSelectionTests: XCTestCase {
         XCTAssertTrue(descendants(screen.view).compactMap { ($0 as? UILabel)?.text }.contains { $0.contains("2.09") }, "Actual Apple price supersedes reference USD")
         screen.endCommunitySession()
     }
+    func testWalletPreparationUsesOneCoverAcrossProductAndOrderWaitsAndExitCancelsOnlyItsAttempt() async throws {
+        let api = WalletSelectionAPI(), store = WalletSelectionStore(), engine = WalletPaymentEngine(queue: WalletQueueFake())
+        let screen = WalletViewController(service: api, payments: engine, storeKit: store)
+        let scene = try XCTUnwrap(UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }.first)
+        let window = UIWindow(windowScene: scene); window.rootViewController = screen; window.makeKeyAndVisible(); screen.loadViewIfNeeded()
+        defer { screen.endCommunitySession(); window.isHidden = true }
+        let loaded = expectation(description: "initial empty product lookup completed")
+        store.onLoad = { loaded.fulfill() }; screen.refreshCommunityScreen()
+        await fulfillment(of: [loaded], timeout: 1); for _ in 0..<8 { await Task.yield() }; store.onLoad = nil
+        try XCTUnwrap(buttons(screen).first { $0.accessibilityLabel == "Select 220 Coins" }).sendActions(for: .touchUpInside)
+        let resolving = expectation(description: "selected product lookup waits")
+        store.delayProducts = true; store.onLoadStarted = { resolving.fulfill() }
+        let continueButton = try XCTUnwrap(buttons(screen).first { $0.accessibilityIdentifier == "wallet.continue" })
+        continueButton.sendActions(for: .touchUpInside)
+        let cover = try XCTUnwrap(window.subviews.first { $0.accessibilityIdentifier == "entry.payment.cover" })
+        XCTAssertTrue(engine.checkoutLocked); XCTAssertTrue(cover.isUserInteractionEnabled)
+        XCTAssertTrue(screen.view.accessibilityElementsHidden)
+        await fulfillment(of: [resolving], timeout: 1)
+        XCTAssertTrue(api.requestedProducts.isEmpty); XCTAssertTrue(store.purchasedProducts.isEmpty)
+
+        let ordered = expectation(description: "server order waits under the same cover")
+        api.delayOrder = true; api.onBegin = { ordered.fulfill() }
+        store.loaded = [WalletSelectionProduct(id: "valid", price: "1.99")]; store.resumeProducts()
+        await fulfillment(of: [ordered], timeout: 1)
+        XCTAssertTrue(window.subviews.first { $0.accessibilityIdentifier == "entry.payment.cover" } === cover)
+        XCTAssertEqual(window.subviews.filter { $0.accessibilityIdentifier == "entry.payment.cover" }.count, 1)
+        screen.endCommunitySession()
+        XCTAssertFalse(engine.checkoutLocked)
+        XCTAssertTrue(window.subviews.filter { $0.accessibilityIdentifier == "entry.payment.cover" }.isEmpty)
+        api.resumeOrder(); for _ in 0..<8 { await Task.yield() }
+        XCTAssertTrue(store.purchasedProducts.isEmpty)
+    }
+    func testWalletProductPreparationFailureReleasesCoverAndAllowsFreshContinue() async throws {
+        let api = WalletSelectionAPI(), store = WalletSelectionStore(), engine = WalletPaymentEngine(queue: WalletQueueFake())
+        let screen = WalletViewController(service: api, payments: engine, storeKit: store)
+        let scene = try XCTUnwrap(UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }.first)
+        let window = UIWindow(windowScene: scene); window.rootViewController = screen; window.makeKeyAndVisible(); screen.loadViewIfNeeded()
+        defer { screen.endCommunitySession(); window.isHidden = true }
+        let loaded = expectation(description: "initial empty lookup completed")
+        store.onLoad = { loaded.fulfill() }; screen.refreshCommunityScreen()
+        await fulfillment(of: [loaded], timeout: 1); for _ in 0..<8 { await Task.yield() }; store.onLoad = nil
+        try XCTUnwrap(buttons(screen).first { $0.accessibilityLabel == "Select 220 Coins" }).sendActions(for: .touchUpInside)
+        let continueButton = try XCTUnwrap(buttons(screen).first { $0.accessibilityIdentifier == "wallet.continue" })
+        continueButton.sendActions(for: .touchUpInside)
+        XCTAssertTrue(engine.checkoutLocked)
+        for _ in 0..<24 { await Task.yield() }
+        XCTAssertFalse(engine.checkoutLocked); XCTAssertTrue(api.requestedProducts.isEmpty)
+        XCTAssertTrue(window.subviews.filter { $0.accessibilityIdentifier == "entry.payment.cover" }.isEmpty)
+        XCTAssertFalse(screen.view.accessibilityElementsHidden)
+        store.loaded = [WalletSelectionProduct(id: "valid", price: "1.99")]
+        continueButton.sendActions(for: .touchUpInside)
+        for _ in 0..<24 { await Task.yield() }
+        XCTAssertEqual(api.requestedProducts, ["valid"]); XCTAssertEqual(store.purchasedProducts, ["valid"])
+        XCTAssertTrue(engine.checkoutLocked)
+        XCTAssertEqual(window.subviews.filter { $0.accessibilityIdentifier == "entry.payment.cover" }.count, 1)
+    }
+    func testLateExitedWalletDeferCannotReleaseANewCoverWhenServerRequestIDIsReused() async throws {
+        let api = WalletSelectionAPI(), store = WalletSelectionStore(), engine = WalletPaymentEngine(queue: WalletQueueFake())
+        api.delayOrder = true; store.loaded = [WalletSelectionProduct(id: "valid", price: "1.99")]
+        let first = WalletViewController(service: api, payments: engine, storeKit: store)
+        let scene = try XCTUnwrap(UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }.first)
+        let window = UIWindow(windowScene: scene); window.rootViewController = first; window.makeKeyAndVisible(); first.loadViewIfNeeded()
+        let nextAPI = WalletSelectionAPI(), nextStore = WalletSelectionStore()
+        nextAPI.delayOrder = true; nextStore.loaded = [WalletSelectionProduct(id: "valid", price: "1.99")]
+        let next = WalletViewController(service: nextAPI, payments: engine, storeKit: nextStore)
+        defer { first.endCommunitySession(); next.endCommunitySession(); api.resumeOrder(); nextAPI.resumeOrder(); window.isHidden = true }
+        let loaded = expectation(description: "first screen product loaded")
+        store.onLoad = { loaded.fulfill() }; first.refreshCommunityScreen()
+        await fulfillment(of: [loaded], timeout: 1); for _ in 0..<8 { await Task.yield() }
+        try XCTUnwrap(buttons(first).first { $0.accessibilityLabel == "Select 220 Coins" }).sendActions(for: .touchUpInside)
+        let waiting = expectation(description: "first screen awaits order")
+        api.onBegin = { waiting.fulfill() }
+        try XCTUnwrap(buttons(first).first { $0.accessibilityIdentifier == "wallet.continue" }).sendActions(for: .touchUpInside)
+        await fulfillment(of: [waiting], timeout: 1)
+        let request = engine.requestID(for: "valid")
+        first.endCommunitySession(); XCTAssertFalse(engine.checkoutLocked)
+
+        window.rootViewController = next; next.loadViewIfNeeded()
+        let nextLoaded = expectation(description: "next screen product loaded")
+        nextStore.onLoad = { nextLoaded.fulfill() }; next.refreshCommunityScreen()
+        await fulfillment(of: [nextLoaded], timeout: 1); for _ in 0..<8 { await Task.yield() }
+        try XCTUnwrap(buttons(next).first { $0.accessibilityLabel == "Select 220 Coins" }).sendActions(for: .touchUpInside)
+        let nextWaiting = expectation(description: "next screen awaits same idempotent server request")
+        nextAPI.onBegin = { nextWaiting.fulfill() }
+        try XCTUnwrap(buttons(next).first { $0.accessibilityIdentifier == "wallet.continue" }).sendActions(for: .touchUpInside)
+        await fulfillment(of: [nextWaiting], timeout: 1)
+        XCTAssertEqual(engine.requestID(for: "valid"), request)
+        let cover = try XCTUnwrap(window.subviews.first { $0.accessibilityIdentifier == "entry.payment.cover" })
+        api.resumeOrder(); for _ in 0..<24 { await Task.yield() }
+        XCTAssertTrue(engine.checkoutLocked)
+        XCTAssertTrue(window.subviews.first { $0.accessibilityIdentifier == "entry.payment.cover" } === cover)
+        XCTAssertTrue(store.purchasedProducts.isEmpty); XCTAssertTrue(nextStore.purchasedProducts.isEmpty)
+    }
     func testEndingWalletDuringSelectedProductReloadPreventsOrderAndPayment() async throws {
         let api = WalletSelectionAPI(), store = WalletSelectionStore()
         let screen = WalletViewController(service: api, payments: WalletPaymentEngine(queue: WalletQueueFake()), storeKit: store)
+        defer { screen.endCommunitySession() }
         screen.loadViewIfNeeded()
         let loaded = expectation(description: "initial catalog lookup returned empty")
         store.onLoad = { loaded.fulfill() }; screen.refreshCommunityScreen()
@@ -366,6 +561,7 @@ final class WalletPackageSelectionTests: XCTestCase {
         let api = WalletSelectionAPI(), store = WalletSelectionStore()
         store.loaded = [WalletSelectionProduct(id: "valid", price: "1.99")]
         let screen = WalletViewController(service: api, payments: WalletPaymentEngine(queue: WalletQueueFake()), storeKit: store)
+        defer { screen.endCommunitySession() }
         screen.loadViewIfNeeded()
         let loaded = expectation(description: "initial verified price applied")
         store.onLoad = { loaded.fulfill() }; screen.refreshCommunityScreen()
@@ -387,6 +583,7 @@ final class WalletPackageSelectionTests: XCTestCase {
         let api = WalletSelectionAPI(), store = WalletSelectionStore()
         store.canMakePayments = false; store.loaded = [WalletSelectionProduct(id: "valid", price: "1.99")]
         let screen = WalletViewController(service: api, payments: WalletPaymentEngine(queue: WalletQueueFake()), storeKit: store)
+        defer { screen.endCommunitySession() }
         screen.loadViewIfNeeded()
         let loaded = expectation(description: "price returned for restricted device")
         store.onLoad = { loaded.fulfill() }; screen.refreshCommunityScreen()
@@ -405,6 +602,7 @@ final class WalletPackageSelectionTests: XCTestCase {
         store.loaded = [WalletSelectionProduct(id: "valid", price: "1.99")]
         api.delayOrder = true
         let screen = WalletViewController(service: api, payments: WalletPaymentEngine(queue: WalletQueueFake()), storeKit: store)
+        defer { screen.endCommunitySession() }
         screen.loadViewIfNeeded()
         let loaded = expectation(description: "package loaded")
         store.onLoad = { loaded.fulfill() }; screen.refreshCommunityScreen()

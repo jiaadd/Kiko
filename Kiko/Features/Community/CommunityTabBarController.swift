@@ -208,11 +208,12 @@ final class CommunityTabBarController: PrototypeTabBarController {
         settings.hidesBottomBarWhenPushed = true
         settings.onBlacklist = { [weak self, weak settings] in if let settings { self?.router.showPeople(.blocked, from: settings) } }
         settings.onLogout = { [weak self, weak settings] in
-            guard let self, let settings else { return }
+            guard let self, !self.ended, let settings, settings.presentedViewController == nil else { return }
             let alert = UIAlertController(title: "Log out of Kiko?", message: nil, preferredStyle: .alert)
             alert.addAction(UIAlertAction(title: "Cancel", style: .cancel))
             alert.addAction(UIAlertAction(title: "Log out", style: .destructive) { [weak self, weak settings] _ in
-                do { try self?.account.signOut() } catch { settings?.communityError(error) }
+                guard let self, !self.ended, self.account.entryAuthenticatedUserID == self.userID else { return }
+                do { try self.account.signOut() } catch { settings?.communityError(error) }
             })
             settings.present(alert, animated: true)
         }

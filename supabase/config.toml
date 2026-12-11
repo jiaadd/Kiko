@@ -2,6 +2,20 @@
 verify_jwt = false
 entrypoint = './functions/account/index.js'
 
+# Separate local-development entry; validates API key, Auth and live session itself.
+[functions.qa-routing]
+verify_jwt = false
+entrypoint = './functions/qa-routing/index.js'
+
+# Local bundle only; handlers validate the API key, Auth session and server routing.
+[functions.local-entry-start]
+verify_jwt = false
+entrypoint = './functions/local-entry-start/index.js'
+
+[functions.local-entry-confirm]
+verify_jwt = false
+entrypoint = './functions/local-entry-confirm/index.js'
+
 [functions.community]
 verify_jwt = false
 entrypoint = './functions/community/index.js'

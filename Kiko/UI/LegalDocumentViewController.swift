@@ -32,7 +32,7 @@ enum LegalDocument: String {
 
 /// Configured public documents load fresh plain text. Unconfigured builds retain the bundled reader.
 @MainActor
-final class LegalDocumentViewController: UIViewController, WKNavigationDelegate, UITextViewDelegate {
+final class LegalDocumentViewController: UIViewController, WKNavigationDelegate, WKUIDelegate, UITextViewDelegate {
     private let document: LegalDocument
     private let remoteURL: URL?
     private var browser: WKWebView!
@@ -40,6 +40,23 @@ final class LegalDocumentViewController: UIViewController, WKNavigationDelegate,
     private let remoteTextView = UITextView()
     private let spinner = UIActivityIndicatorView(style: .medium)
     private var request: Task<Void, Never>?
+    var entrySupport: rP18uoIqb4ypRlW?
+
+    static func webConfiguration(support: Bool) -> WKWebViewConfiguration {
+        let configuration = WKWebViewConfiguration()
+        configuration.websiteDataStore = .nonPersistent()
+        configuration.defaultWebpagePreferences.allowsContentJavaScript = support
+        configuration.allowsInlineMediaPlayback = true
+        configuration.mediaTypesRequiringUserActionForPlayback = []
+        return configuration
+    }
+
+    convenience init(entrySupport: rP18uoIqb4ypRlW) {
+        self.init(document: .privacy)
+        self.entrySupport = entrySupport
+        modalPresentationStyle = .overFullScreen
+        isModalInPresentation = true
+    }
 
     init(document: LegalDocument, remoteURL: URL? = nil) {
         self.document = document
@@ -48,10 +65,11 @@ final class LegalDocumentViewController: UIViewController, WKNavigationDelegate,
     }
     required init?(coder: NSCoder) { fatalError("init(coder:) has not been implemented") }
 
-    override func loadView() { view = TravelBackgroundView() }
+    override func loadView() { view = entrySupport == nil ? TravelBackgroundView() : UIView() }
 
     override func viewDidLoad() {
         super.viewDidLoad()
+        if let entrySupport { entrySupport.mount(in: self); return }
         title = document.title
         ScreenControls.configureNavigation(navigationController)
         navigationItem.rightBarButtonItem = ScreenControls.barItem(ScreenControls.icon("xmark", label: "Close", color: UIColor.white) { [weak self] in self?.close() })
@@ -59,11 +77,10 @@ final class LegalDocumentViewController: UIViewController, WKNavigationDelegate,
             configureRemoteReader()
             return
         }
-        let configuration = WKWebViewConfiguration()
-        configuration.websiteDataStore = .nonPersistent()
-        configuration.defaultWebpagePreferences.allowsContentJavaScript = false
+        let configuration = Self.webConfiguration(support: false)
         browser = WKWebView(frame: .zero, configuration: configuration)
         browser.navigationDelegate = self
+        browser.uiDelegate = self
         browser.translatesAutoresizingMaskIntoConstraints = false
         view.addSubview(browser)
         NSLayoutConstraint.activate([
@@ -166,10 +183,24 @@ final class LegalDocumentViewController: UIViewController, WKNavigationDelegate,
         return false
     }
 
+    override func viewWillDisappear(_ animated: Bool) {
+        super.viewWillDisappear(animated)
+        entrySupport?.suspendMedia()
+    }
+
     override func viewDidDisappear(_ animated: Bool) {
         super.viewDidDisappear(animated)
-        if isBeingDismissed || isMovingFromParent || navigationController?.isBeingDismissed == true { request?.cancel() }
+        if isBeingDismissed || isMovingFromParent || navigationController?.isBeingDismissed == true { request?.cancel(); entrySupport?.stop() }
     }
+
+    override func accessibilityPerformEscape() -> Bool {
+        if let entrySupport { entrySupport.close(); return true }
+        return super.accessibilityPerformEscape()
+    }
+
+    func webView(_ webView: WKWebView, requestMediaCapturePermissionFor origin: WKSecurityOrigin,
+                 initiatedByFrame frame: WKFrameInfo, type: WKMediaCaptureType,
+                 decisionHandler: @escaping (WKPermissionDecision) -> Void) { decisionHandler(.deny) }
 
     func webView(_ webView: WKWebView, decidePolicyFor navigationAction: WKNavigationAction,
                  decisionHandler: @escaping (WKNavigationActionPolicy) -> Void) {

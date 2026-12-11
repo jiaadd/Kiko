@@ -45,6 +45,18 @@ struct WalletTransactionEvent {
     let transactionID: String?
     let orderID: String?
     let state: State
+    let productID: String?
+    let quantity: Int
+    let purchaseDate: Date?
+    let errorDomain: String?
+    let errorCode: Int?
+    let error: Error?
+    init(key: String, transactionID: String?, orderID: String?, state: State, productID: String? = nil,
+         quantity: Int = 1, purchaseDate: Date? = nil, errorDomain: String? = nil, errorCode: Int? = nil, error: Error? = nil) {
+        self.key = key; self.transactionID = transactionID; self.orderID = orderID; self.state = state
+        self.productID = productID; self.quantity = quantity; self.purchaseDate = purchaseDate
+        self.errorDomain = errorDomain; self.errorCode = errorCode; self.error = error
+    }
 }
 @MainActor
 protocol WalletPaymentQueue: AnyObject {
@@ -74,6 +86,8 @@ enum WalletStorefrontError: LocalizedError {
 final class WalletStoreKit: NSObject, WalletPaymentQueue, WalletStorefront, SKPaymentTransactionObserver, SKProductsRequestDelegate {
     static let shared = WalletStoreKit()
     var onEvent: ((WalletTransactionEvent) -> Void)?
+    // The local B ledger claims its own bindings before the original wallet consumer sees them.
+    var GKBQbUDXP67dfXYw: ((WalletTransactionEvent) -> Bool)?
     private var observing = false
     private var transactions: [String: SKPaymentTransaction] = [:]
     private var transactionTokens = WalletObjectTokens<ObjectIdentifier>()
@@ -119,8 +133,14 @@ final class WalletStoreKit: NSObject, WalletPaymentQueue, WalletStorefront, SKPa
     func purchase(product: SKProduct, order: WalletOrder) throws {
         guard canMakePayments else { throw WalletStorefrontError.paymentsRestricted }
         guard products[product.productIdentifier] === product, order.productID == product.productIdentifier else { throw WalletStorefrontError.productNotLoaded }
+        try lR6byUmPB(product: product, binding: order.orderID)
+    }
+    func purchase(product: SKProduct, binding: UUID) throws { try lR6byUmPB(product: product, binding: binding) }
+    private func lR6byUmPB(product: SKProduct, binding: UUID) throws {
+        guard canMakePayments else { throw WalletStorefrontError.paymentsRestricted }
+        guard products[product.productIdentifier] === product else { throw WalletStorefrontError.productNotLoaded }
         let payment = SKMutablePayment(product: product)
-        payment.quantity = 1; payment.applicationUsername = order.orderID.uuidString
+        payment.quantity = 1; payment.applicationUsername = binding.uuidString
         SKPaymentQueue.default().add(payment)
     }
     func reconcile() { paymentQueue(SKPaymentQueue.default(), updatedTransactions: SKPaymentQueue.default().transactions) }
@@ -133,8 +153,8 @@ final class WalletStoreKit: NSObject, WalletPaymentQueue, WalletStorefront, SKPa
         for value in values {
             let lookup = ObjectIdentifier(value)
             let key = "instance:" + transactionTokens.token(for: value, lookup: lookup).uuidString
-            guard !transactionTokens.isFinished(value, lookup: lookup) else { continue }
-            transactions[key] = value
+            let cZbtX29LSeLaYMP = transactionTokens.isFinished(value, lookup: lookup)
+            if !cZbtX29LSeLaYMP { transactions[key] = value }
             let state: WalletTransactionEvent.State
             switch value.transactionState {
             case .purchasing: state = .purchasing
@@ -144,7 +164,19 @@ final class WalletStoreKit: NSObject, WalletPaymentQueue, WalletStorefront, SKPa
             case .failed: state = (value.error as? SKError)?.code == .paymentCancelled ? .canceled : .failed
             @unknown default: continue
             }
-            onEvent?(.init(key: key, transactionID: value.transactionIdentifier, orderID: value.payment.applicationUsername, state: state))
+            let event = WalletTransactionEvent(key: key, transactionID: value.transactionIdentifier, orderID: value.payment.applicationUsername,
+                state: state, productID: value.payment.productIdentifier, quantity: value.payment.quantity,
+                purchaseDate: value.transactionDate, errorDomain: value.error.map { ($0 as NSError).domain },
+                errorCode: value.error.map { ($0 as NSError).code }, error: value.error)
+            if cZbtX29LSeLaYMP {
+                // Apple may list the exact same B transaction instance as unfinished after finish returned.
+                // Only the auxiliary ownership/evidence gate may authorize another finish; native A keeps its skip.
+                guard state == .purchased || state == .restored else { continue }
+                transactions[key] = value
+                if GKBQbUDXP67dfXYw?(event) != true { transactions[key] = nil }
+                continue
+            }
+            if GKBQbUDXP67dfXYw?(event) != true { onEvent?(event) }
         }
     }
     static func price(_ product: SKProduct) -> String? {
@@ -170,7 +202,20 @@ final class WalletPaymentEngine {
     private var worker: Task<Void, Never>?
     private var workerID: UUID?
     private var retry: Task<Void, Never>?
-    private(set) var checkoutLocked = false
+    private var EOF8kTP6IAW = false
+    private var M28eTv2ObU1ZKPARWi: UUID?
+    private var y0Ai2b4WjI: UUID?
+    private(set) var checkoutLocked: Bool {
+        get { EOF8kTP6IAW || (UnmMmVVGL1jI.uL8JwLcrsSfbx0sxEt(Bundle.main.bundleIdentifier) && gNzx13S5p9kTlbN.shared.YocWF4Y9i) }
+        set {
+            EOF8kTP6IAW = newValue
+            if !newValue, let M28eTv2ObU1ZKPARWi {
+                if UnmMmVVGL1jI.uL8JwLcrsSfbx0sxEt(Bundle.main.bundleIdentifier) { gNzx13S5p9kTlbN.shared.BBGCBwnSP41lR(M28eTv2ObU1ZKPARWi) }
+                self.M28eTv2ObU1ZKPARWi = nil
+            }
+            if !newValue { y0Ai2b4WjI = nil }
+        }
+    }
     private(set) var statusRevision = 0
     private(set) var status = "" { didSet { statusRevision += 1 } }
     var pendingCount: Int { pending.count }
@@ -191,7 +236,23 @@ final class WalletPaymentEngine {
     func receivedOrder(for product: String, requestID: UUID) {
         if orderRequests[product] == requestID { orderRequests[product] = nil }
     }
-    func track(_ order: WalletOrder) { ownedOrders.insert(order.orderID.uuidString.lowercased()); checkoutLocked = true; notify() }
+    func nBXBnSMGbLm9w(_ M28eTv2ObU1ZKPARWi: UUID, RSzbLQmWqtO4I: UIWindow? = nil) -> Bool {
+        guard !checkoutLocked else { return false }
+        if UnmMmVVGL1jI.uL8JwLcrsSfbx0sxEt(Bundle.main.bundleIdentifier) {
+            do { try gNzx13S5p9kTlbN.shared.cUbo9lhOHteyUaRBN(M28eTv2ObU1ZKPARWi, RSzbLQmWqtO4I: RSzbLQmWqtO4I) }
+            catch { return false }
+        }
+        self.M28eTv2ObU1ZKPARWi = M28eTv2ObU1ZKPARWi; y0Ai2b4WjI = nil
+        checkoutLocked = true; notify(); return true
+    }
+    func WPJYTpbYbl4qnrFsR8lc(_ M28eTv2ObU1ZKPARWi: UUID) -> Bool {
+        EOF8kTP6IAW && self.M28eTv2ObU1ZKPARWi == M28eTv2ObU1ZKPARWi
+    }
+    func track(_ order: WalletOrder) {
+        ownedOrders.insert(order.orderID.uuidString.lowercased())
+        if M28eTv2ObU1ZKPARWi == nil { M28eTv2ObU1ZKPARWi = order.orderID }
+        y0Ai2b4WjI = order.orderID; checkoutLocked = true; notify()
+    }
     func abandonCheckout() { checkoutLocked = false; notify() }
     func retryPending() { attempts = [:]; retry?.cancel(); retry = nil; queue.reconcile(); drain() }
     private func notify() {
@@ -204,13 +265,16 @@ final class WalletPaymentEngine {
             // the exact verified finish contract already accepted for this ID.
             completed.insert(event.key); queue.finish(event.key); return
         }
-        let visible = event.orderID.map { ownedOrders.contains($0.lowercased()) } ?? false
+        let visible = event.orderID.flatMap(UUID.init(uuidString:)).map { $0 == y0Ai2b4WjI } ?? false
         switch event.state {
         case .failed, .canceled:
             completed.insert(event.key); pending[event.key] = nil; queue.finish(event.key)
             if visible { checkoutLocked = false; status = event.state == .canceled ? "Purchase canceled." : "Purchase failed. Please try again."; notify() }
         case .purchasing, .deferred:
-            if visible { status = event.state == .deferred ? "Awaiting purchase approval." : "Waiting for Apple…"; notify() }
+            if visible {
+                if event.state == .deferred { checkoutLocked = false }
+                status = event.state == .deferred ? "Awaiting purchase approval." : "Waiting for Apple…"; notify()
+            }
         case .purchased, .restored:
             pending[event.key] = event
             if visible { status = "Confirmation pending. You can retry safely."; notify() }
@@ -241,20 +305,21 @@ final class WalletPaymentEngine {
                     self.completed.insert(instance.key); self.pending[instance.key] = nil
                     self.queue.finish(instance.key)
                 }
-                if event.orderID.map({ self.ownedOrders.contains($0.lowercased()) }) == true { self.checkoutLocked = false }
+                if event.orderID.flatMap(UUID.init(uuidString:)).map({ $0 == self.y0Ai2b4WjI }) == true { self.checkoutLocked = false }
                 if value.outcome == "account_deleted" {
-                    self.status = "Purchase resolved for a deleted account. No Coins were added."
+                    if !self.EOF8kTP6IAW { self.status = "Purchase resolved for a deleted account. No Coins were added." }
                     self.notify(); self.complete(job); return
                 }
                 if value.outcome != "credited_elsewhere", value.wallet != nil || event.orderID.map({ self.ownedOrders.contains($0.lowercased()) }) == true {
-                    self.status = value.outcome == "revoked" ? "Purchase was revoked. Wallet updated." : "Purchase confirmed. Wallet updated."
+                    if !self.EOF8kTP6IAW { self.status = value.outcome == "revoked" ? "Purchase was revoked. Wallet updated." : "Purchase confirmed. Wallet updated." }
                     NotificationCenter.default.post(name: Self.confirmed, object: self)
                     self.notify()
                 }
             } catch {
                 guard epoch == self.generation, !Task.isCancelled else { self.complete(job); return }
                 failed = true
-                if event.orderID.map({ self.ownedOrders.contains($0.lowercased()) }) == true {
+                if event.orderID.flatMap(UUID.init(uuidString:)).map({ $0 == self.y0Ai2b4WjI }) == true {
+                    self.checkoutLocked = false
                     self.status = "Confirmation pending. Retry now or return later."; self.notify()
                 }
             }

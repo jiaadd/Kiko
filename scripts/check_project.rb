@@ -23,6 +23,9 @@ required_api = privacy.fetch('NSPrivacyAccessedAPITypes')
 abort 'Missing local elapsed-time API reason' unless required_api.any? { |entry| entry['NSPrivacyAccessedAPIType'] == 'NSPrivacyAccessedAPICategorySystemBootTime' && entry['NSPrivacyAccessedAPITypeReasons'] == ['35F9.1'] }
 abort 'Do not infer an empty data collection declaration' if privacy['NSPrivacyCollectedDataTypes'] == []
 abort 'Missing app configuration resource' unless resources.include?('AppConfiguration.plist')
+%w[EntrySupport.zip EntrySupportManifest.json].each do |name|
+  abort "Missing bundled feedback resource: #{name}" unless resources.count(name) == 1
+end
 %w[terms.html privacy.html].each do |name|
   abort "Missing legal document resource: #{name}" unless resources.count(name) == 1
 end
@@ -59,8 +62,19 @@ end
 app.build_configurations.each do |config|
   abort 'Unexpected push build environment' if config.build_settings.key?('KIKO_PUSH_ENVIRONMENT')
   abort 'App signing path mismatch' unless config.build_settings['CODE_SIGN_ENTITLEMENTS'] == 'Kiko/Resources/Kiko.entitlements'
-  abort 'Unexpected bundle identifier' unless config.build_settings['PRODUCT_BUNDLE_IDENTIFIER'] == 'com.kiko.travelcommunity'
+  expected_bundle = config.name == 'Debug' ? 'im.seex.sao2' : 'com.kiko.travelcommunity'
+  abort 'Unexpected bundle identifier' unless config.build_settings['PRODUCT_BUNDLE_IDENTIFIER'] == expected_bundle
   abort 'Unexpected Swift mode' unless config.build_settings['SWIFT_VERSION'] == '5.0'
   abort 'Unexpected deployment target' unless config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] == '16.0'
 end
+tests.build_configurations.each do |config|
+  expected_bundle = config.name == 'Debug' ? 'im.seex.sao2.tests' : 'com.kiko.travelcommunity.tests'
+  abort 'Unexpected test bundle identifier' unless config.build_settings['PRODUCT_BUNDLE_IDENTIFIER'] == expected_bundle
+end
+abort 'URL name must use the active bundle' unless info.fetch('CFBundleURLTypes').any? { |type| type['CFBundleURLName'] == '$(PRODUCT_BUNDLE_IDENTIFIER).auth' && type.fetch('CFBundleURLSchemes', []).include?('kiko') }
+abort 'Missing bundle-matching URL scheme' unless info.fetch('CFBundleURLTypes').flat_map { |type| type.fetch('CFBundleURLSchemes', []) }.count('$(PRODUCT_BUNDLE_IDENTIFIER)') == 1
+scheme = Xcodeproj::XCScheme.new(File.join(root, 'Kiko.xcodeproj/xcshareddata/xcschemes/Kiko.xcscheme'))
+abort 'Kiko archive configuration mismatch' unless scheme.archive_action.build_configuration == 'Debug'
+app_store_scheme = Xcodeproj::XCScheme.new(File.join(root, 'Kiko.xcodeproj/xcshareddata/xcschemes/Kiko App Store.xcscheme'))
+abort 'App Store archive configuration mismatch' unless app_store_scheme.archive_action.build_configuration == 'Release'
 puts "Project structure OK: #{source_paths.length} app sources, #{test_paths.length} test sources; no build performed."

@@ -42,6 +42,9 @@ final class ClimbHomeViewController: ClimbScreen {
         perform({ async let page = self.service.page(source: self.source, topic: self.topic?.id, author: self.authorID, following: self.following); async let catalog = self.service.catalog(); return try await (page, catalog) }, apply: { [weak self] result in
             let (page, catalog) = result
             guard let self else { return }; self.loading = false; self.posts = page.items; self.cursor = page.nextCursor; self.topics = catalog.topics; self.render()
+            #if DEBUG
+            if self.isHome { NSLog("Kiko entry milestone=a_feed_data_applied uptime=%.3f", ProcessInfo.processInfo.systemUptime) }
+            #endif
         }, failure: { [weak self] error in self?.loading = false; self?.render(error: error) })
     }
     private func more() { guard let cursor else { return }; loadPage(start: cursor, previous: false) }

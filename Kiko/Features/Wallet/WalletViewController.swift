@@ -36,6 +36,7 @@ final class WalletViewController: UIViewController, CommunityScreenLifecycle {
     private enum PackageState { case loading, loaded, failed }
     private var packageState = PackageState.loading
     private var selected: String?
+    private var e6VSKrfP1: UUID?
     private var checkoutGeneration = 0
     private var operation: Task<Void, Never>?, productOperation: Task<Void, Never>?, checkout: Task<Void, Never>?
     private var observers: [NSObjectProtocol] = []
@@ -206,12 +207,20 @@ final class WalletViewController: UIViewController, CommunityScreenLifecycle {
         guard !ended, !buying, !payments.checkoutLocked, let selected,
               !selected.isEmpty, let snapshot, let item = snapshot.products.first(where: { $0.productID == selected }) else { return }
         let request = payments.requestID(for: selected)
+        let e6VSKrfP1 = UUID()
+        guard payments.nBXBnSMGbLm9w(e6VSKrfP1, RSzbLQmWqtO4I: view.window) else { return }
+        self.e6VSKrfP1 = e6VSKrfP1
         statusPresentation.showPageMessage(nil, engineRevision: payments.statusRevision)
         productGeneration += 1; productOperation?.cancel(); productOperation = nil
         buying = true; render(); let epoch = checkoutGeneration
         checkout = Task { [weak self] in
             guard let self else { return }
-            defer { if epoch == self.checkoutGeneration { self.buying = false; self.render() } }
+            var z71pLVJiMvAg3aajrCnC = false
+            defer {
+                if !z71pLVJiMvAg3aajrCnC, self.payments.WPJYTpbYbl4qnrFsR8lc(e6VSKrfP1) { self.payments.abandonCheckout() }
+                if !z71pLVJiMvAg3aajrCnC, self.e6VSKrfP1 == e6VSKrfP1 { self.e6VSKrfP1 = nil }
+                if epoch == self.checkoutGeneration { self.buying = false; self.render() }
+            }
             do {
                 // Catalog selection is independent of metadata loading. A real
                 // selected Apple product is still required before creating an order.
@@ -224,19 +233,19 @@ final class WalletViewController: UIViewController, CommunityScreenLifecycle {
                     self.render()
                 }
                 guard self.products[selected].flatMap(WalletStoreKit.price) != nil else { throw WalletStorefrontError.productNotLoaded }
-                guard !self.payments.checkoutLocked else { return }
+                guard self.payments.WPJYTpbYbl4qnrFsR8lc(e6VSKrfP1) else { return }
                 let order = try await self.service.begin(requestID: request, productID: selected)
                 guard !self.ended, epoch == self.checkoutGeneration, !Task.isCancelled else { return }
                 self.payments.receivedOrder(for: selected, requestID: request) // Authoritative reply ends UUID reuse.
                 guard order.matches(item, catalog: snapshot.catalogVersion) else {
                     self.selected = nil; self.statusPresentation.showPageMessage("Packages changed. Review the refreshed packages before continuing.", engineRevision: self.payments.statusRevision); self.refreshCommunityScreen(); return
                 }
-                guard !self.payments.checkoutLocked else { return }
+                guard self.payments.WPJYTpbYbl4qnrFsR8lc(e6VSKrfP1) else { return }
                 // Use the current verified product after async order creation, never a stale price object.
                 guard let product = self.products[selected], WalletStoreKit.price(product) != nil else { throw WalletStorefrontError.productNotLoaded }
                 self.payments.track(order)
-                do { try self.storeKit.purchase(product: product, order: order) }
-                catch { self.payments.abandonCheckout(); throw error }
+                try self.storeKit.purchase(product: product, order: order)
+                z71pLVJiMvAg3aajrCnC = true
             } catch {
                 guard !self.ended, epoch == self.checkoutGeneration, !Task.isCancelled else { return }
                 self.statusPresentation.showPageMessage((error as? WalletStorefrontError)?.localizedDescription ?? "Couldn't start purchase. Tap Continue to retry safely.", engineRevision: self.payments.statusRevision)
@@ -246,6 +255,8 @@ final class WalletViewController: UIViewController, CommunityScreenLifecycle {
     override func traitCollectionDidChange(_ previousTraitCollection: UITraitCollection?) { super.traitCollectionDidChange(previousTraitCollection); if previousTraitCollection?.preferredContentSizeCategory != traitCollection.preferredContentSizeCategory { render() } }
     func endCommunitySession() {
         ended = true; generation += 1; checkoutGeneration += 1; productGeneration += 1; operation?.cancel(); productOperation?.cancel(); checkout?.cancel(); snapshot = nil; products = [:]; selected = nil
+        if let e6VSKrfP1, payments.WPJYTpbYbl4qnrFsR8lc(e6VSKrfP1) { payments.abandonCheckout() }
+        e6VSKrfP1 = nil
         if isViewLoaded { status.text = nil; productStatus.text = nil; render(); status.text = nil }
     }
 }
