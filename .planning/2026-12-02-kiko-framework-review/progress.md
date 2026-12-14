@@ -1,3 +1,27 @@
+## 2026-12-14 - Phase53: Version 1.1 for resubmission
+
+- User requested version 1.1 after rollback and said they will package/resubmit. Updated `MARKETING_VERSION` in all four app/test Debug/Release configurations and `scripts/generate_project.rb` to exactly `1.1`; updated `docs/codemagic-setup.md`.
+- Pre-B application source is preserved. Only these three non-planning files now differ from `bddbc55`. BID remains com.kiko.travelcommunity, Apple ID 6844414912, Kiko shared scheme archives Release. Codemagic automatically queries/increments the build number and publishes with auth integration; workflow unchanged.
+- Static project membership65/16, Ruby syntax, project/Info plist, four versions, generator/YAML/scheme/publishing checks and diff whitespace all passed. No build, run, upload, signing change, Git commit or push. User must include the complete rollback/version changes in the remote branch used by Codemagic. Phase52 remains historical exact-rollback evidence; its 1.0.0 version is superseded by this explicit user correction.
+
+## 2026-12-14 - Phase52: Restored the exact pre-B local project
+
+- User requested rollback to before the initial B integration instruction shown in their screenshot. Verified exact root `/Users/shangbao666/Desktop/Project/Kiko`, current HEAD `afde811` and last pre-B commit `bddbc55` (2026-12-08 16:28 +08:00). B code was committed in `d235dd8`; current product files were otherwise clean.
+- Created a full 3,110,029,984-byte archive including `.git`, working files, untracked checklist and private payment evidence at `/Users/shangbao666/Desktop/Project/Kiko-backups/20261214-181606-before-b-rollback/`. SHA-256 is in that directory. Streaming readback verified 418 current source/plan/Git files without mismatches; private evidence is included. Backup folder is private.
+- Restored the union of 411 non-planning tracked paths using the target tree, without resetting HEAD, staging, committing or pushing. All 376 target files are byte-identical; all 35 post-target tracked additions are absent. Removed local Entry modules, support-web bundle, B routing/receipt relay source, related migration/test additions and later scheme. Untracked B checklist moved to the backup directory.
+- Preserved `.planning` history and existing private payment/evidence files. Eight later private ignore patterns moved into local `.git/info/exclude`, allowing tracked `.gitignore` to match the target while preventing accidental exposure. No unexpected untracked product files.
+- App is now the original native climbing community. Debug and Release use `com.kiko.travelcommunity`, version `1.0.0`, original unset development team; shared scheme is `Kiko` with Release Archive. Codemagic uses Kiko integration, Apple ID 6844414912, and publishing auth integration. These are exact historical settings, not a new release configuration.
+- Static checks passed: exact target tree comparison; 65 app/16 test source memberships; all 81 Swift files parsed; five plist/privacy/entitlement checks; both Ruby scripts parsed; YAML/shared scheme/publishing and diff whitespace checks. No build, unit/UI test execution, simulator/device launch, installation or purchase performed. Earlier runtime acceptances belong to their historical versions.
+- Live Supabase functions/tables/order records, hnopen settings and installed apps were not modified. The restored app source no longer calls the B route/relays; cloud removal is outside this local rollback. Git history/branch remains intact, restoration is visible as unstaged changes.
+
+## 2026-12-11 — Phase51：B面完整测试清单整理交付
+
+- 用户要求汇总B面需要测试的内容，覆盖其此前所有反馈问题及补充场景。新增`docs/B面完整测试清单-2026-12-11.md`。
+- 共69个有编号的用例：安装启动10、认证退出换号9、网页设置返回9、外链唤醒7、购买入口/过程13、支付故障恢复/幂等12、客服协议权限播放9。每条包含操作及通过标准，并附历史反馈映射、执行顺序和结果模板。
+- 沿用当前统一登录、退出直达登录页、B设备身份、双实际BID、不建立用户内容缓存及封包落盘解除遮罩的约定。正常沙盒购买、HTTP受理、平台确认、真实余额及故障时点独立记录。
+- 保留Phase49用户B面验收通过、Phase50用户A面冷启动/重装通过；本清单用于后续回归，不重新标为待验，也不把文档交付写成新增测试执行。
+- 文档69个编号唯一、分组数及引用完整性检查通过。本轮仅文档与计划记录，无产品源码/平台配置更改，无构建、安装、运行或付款。
+
 ## 2026-12-11 — Phase50：用户确认最新版A面冷启动及卸载重装验收通过
 
 - 用户在说明最新版A面已登录冷启动测速、真机卸载重装尚未由助手完整复验后，明确回复“我都测了，都过了”。按该上下文记录为用户实际验收通过，不再要求重复这两项。

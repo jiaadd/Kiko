@@ -4,6 +4,20 @@
 2026-12-07 用户再次改为攀岩社区，以 `/Users/shangbao666/Desktop/图库-37/海外A面20 2/` 全部32张PNG为准。保留Kiko、现有8商品及原用户数据，取消直播；发布成功99 Coins，失败不扣。旧AI方向已由本轮取代。2026-12-08用户为Apple ID 6844414912确认Bundle ID为com.kiko.travelcommunity，取代此前工程com.kiko.app。
 
 ## Next Step
+2026-12-14 Phase53: User is preparing to repackage/resubmit and explicitly requested version 1.1. Updated all four app/test Debug/Release MARKETING_VERSION values and the project generator to `1.1`; Codemagic guide synced. The restored pre-B product source remains unchanged. Codemagic still increments build numbers and publishes with auth integration. Structure/Ruby/plist/version/YAML/archive/diff static checks passed; no build/upload/commit/push. This supersedes Phase52 version 1.0.0 only.
+
+2026-12-14 Phase52: User requested rollback to BEFORE the initial B integration message. The exact pre-B commit is `bddbc55` (2026-12-08 16:28 +08:00). A complete project/Git/private-evidence backup is verified. Local source/project/resources/config/scripts/backend source restored; preserve planning history, private payment evidence and Git history. No cloud/platform/device mutation. Current local version is 1.0.0; both app configurations use com.kiko.travelcommunity with the original unset development team. All later B-integration phase entries remain historical and do not describe the restored local version.
+
+### Phase52: Restore the pre-B project (2026-12-14)
+- [x] Verify actual root, HEAD and exact pre-B commit.
+- [x] Full archive at `/Users/shangbao666/Desktop/Project/Kiko-backups/20261214-181606-before-b-rollback/`; 418 current source/plan/Git files match the readable archive.
+- [x] Restored 376 non-planning files byte-identical to the target and removed 35 post-target additions; retained eight private ignore patterns in local Git excludes.
+- [x] Exact target comparison, 65 app / 16 test memberships, 81 Swift syntax parses, five plist checks, Ruby syntax, Codemagic YAML/scheme/publishing and diff checks passed. No build/run/install/tests executed.
+- [x] Updated current plan, findings, progress, backup verification and non-sensitive project memory.
+- **Status:** complete for local pre-B rollback and static verification. Cloud/platform/device and Git history untouched.
+
+2026-12-11 Phase51：B面完整测试清单已整理为`docs/B面完整测试清单-2026-12-11.md`，69条/7组，含全部历史反馈映射和后续结果模板。只交付文档，不执行复测；Phase49/50用户已验收结论保留。
+
 2026-12-11 Phase50：用户确认最新版A面冷启动和卸载重装“都测了，都过了”，这两项按用户验收通过收口，无独立计时数值。当前只需回答B面尚未单独确认的额外边界场景，保留Phase49所有用户验收结论；不主动构建、安装或修改产品。
 
 2026-12-11 Phase49：用户明确确认“这些我都验收了”，承接上一条B面剩余清单。上述项目按用户本轮真机验收结果收口；Phase48暂停排查不再继续。无新的开发任务，不主动追加构建、安装、支付或平台修改。详细证据类型见progress/findings Phase49；不能把用户验收确认写成新增实现或助手独立测试。
@@ -27,7 +41,7 @@
 59项Node受控回归、14项真实角色SQL回滚检查、3条隔离出站请求及Swift/工程/元数据静态检查通过。新增12项原生用例未执行，历史结果不覆盖本次源码。原订单/Keychain归属、签名、构建BID、商品和双模板字段保持。详见.private/fulu/38404916/promotion-routing-20261210/README.md。
 
 ## Current Phase
-Phase49 complete: the user explicitly confirmed all items in the preceding B-side list were personally accepted. Wake-up was also confirmed working. This closes the current B-side acceptance round; do not resume Phase48 or request repeated checks without a new issue. Source and external configuration did not change, and user acceptance is distinct from independently captured tests or timing guarantees. Historical phase checklists below preserve their original evidence dates.
+Phase51 complete: delivered the B-side test checklist with 69 uniquely numbered cases across 7 groups, historical issue mapping, execution order and evidence template. Documentation only; no new runtime tests, purchase or code/configuration changes. Phase49 B acceptance and Phase50 A cold-launch/reinstall acceptance remain user-confirmed passes.
 
 ## Phases
 
