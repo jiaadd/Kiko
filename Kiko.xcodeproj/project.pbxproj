@@ -830,7 +830,8 @@
 				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				MARKETING_VERSION = 1.1;
-				PRODUCT_BUNDLE_IDENTIFIER = com.kiko.travelcommunity;
+				DEVELOPMENT_TEAM = JPTS6M4T5B;
+				PRODUCT_BUNDLE_IDENTIFIER = im.seex.sao2;
 				SDKROOT = iphoneos;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SWIFT_APPROACHABLE_CONCURRENCY = NO;

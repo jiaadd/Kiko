@@ -1,4 +1,17 @@
 import Foundation
+import StoreKit
+
+// Keep the commerce catalog key separate from the device's StoreKit identifier.
+enum WalletStoreIdentifiers {
+    static func appleID(for catalogID: String) -> String {
+        #if DEBUG
+        if Bundle.main.bundleIdentifier == "im.seex.sao2", catalogID == "ddpfjppcryvuodbh" {
+            return "neiku_30"
+        }
+        #endif
+        return catalogID
+    }
+}
 
 struct WalletProduct: Decodable, Equatable {
     let productID: String
@@ -107,7 +120,17 @@ final class WalletService: WalletServing {
     }
     func snapshot() async throws -> WalletSnapshot { try await call("snapshot") }
     func begin(requestID: UUID, productID: String) async throws -> WalletOrder { try await call("begin_order", fields: ["request_id": requestID.uuidString, "product_id": productID]) }
-    func verify(_ id: String) async throws -> WalletConfirmation { try await call("verify_transaction", fields: ["transaction_id": id]) }
+    func verify(_ id: String) async throws -> WalletConfirmation {
+        var fields = ["transaction_id": id]
+        // StoreKit 1 still owns finishing. Read the matching Apple signature only.
+        for await result in StoreKit.Transaction.unfinished {
+            try Task.checkCancellation()
+            guard case .verified(let transaction) = result, String(transaction.id) == id else { continue }
+            fields["signed_transaction"] = result.jwsRepresentation
+            break
+        }
+        return try await call("verify_transaction", fields: fields)
+    }
     func history(cursor: WalletCursor?) async throws -> WalletHistoryPage {
         var fields: [String: Any] = ["limit": 20]; if let cursor { fields["cursor"] = cursor.json }
         return try await call("history", fields: fields)

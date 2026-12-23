@@ -696,3 +696,6 @@ B设置退出立刻禁用列表与关闭，加载页退出即禁用退出/重试
 - 浏览器Tab引用首次传数字错误，改字符串后连接超时；受支持的cua.getApp Chrome原生AX成功，实际进入Kiko配置并阅读参数说明。现有冻结回包/平台出参均无商店评分状态或地址，推广开关保持开启，未进行任何保存或切换。
 - 用户被问及实际开关位置/字段来源后回复“我去问一下”。后续需要平台状态接口/字段和值、评论链接接口/字段；不依赖猜测或把推广状态当评分状态。产品源码、后端和模板保持原样，等待该必要信息。
 - 无构建/运行/安装、测试、购买或平台写入。只更新当前任务记录。浏览器活动已完成，未添加标签、未修改浏览器安全选项或导出凭据。
+
+## 2026-12-23 Kiko wallet recovery
+/Users/shangbao666/Desktop/Project/Kiko. Authorized phone 1 Debug build, install, relaunch and deployment. Original 600 Coins sandbox order confirmed on commerce v6 after Edge runtime ERR_NOT_IMPLEMENTED compatibility fix. Final commerce v7 and commerce-notifications v4 ACTIVE, files matched deployment inputs, SQL confirmed one purchase and balance 600. The sandbox account digest was injected into the deployed commerce entrypoint only. Configure KIKO_SANDBOX_ACCOUNT_SHA256 before future source deployments to retain test access. Compatibility path checks chain and ES256 locally without online OCSP. Production purchase, refunds and App Review sandbox not tested. No Git push.

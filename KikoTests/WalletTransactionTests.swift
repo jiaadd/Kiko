@@ -286,7 +286,8 @@ final class WalletPackageSelectionTests: XCTestCase {
     func testSelectedVerifiedPackageRequestsItsServerOrder() async throws {
         let api = WalletSelectionAPI(), store = WalletSelectionStore()
         store.loaded = [WalletSelectionProduct(id: "valid", price: "1.99")]
-        let screen = WalletViewController(service: api, payments: WalletPaymentEngine(queue: WalletQueueFake()), storeKit: store)
+        let queue = WalletQueueFake()
+        let screen = WalletViewController(service: api, payments: WalletPaymentEngine(queue: queue), storeKit: store)
         screen.loadViewIfNeeded()
         let loaded = expectation(description: "actual screen finishes product loading")
         api.onSnapshot = { }
@@ -294,19 +295,38 @@ final class WalletPackageSelectionTests: XCTestCase {
         screen.refreshCommunityScreen()
         await fulfillment(of: [loaded], timeout: 1)
         await Task.yield()
-        try XCTUnwrap(buttons(screen).first { $0.accessibilityLabel == "Select 220 Coins" }).sendActions(for: .touchUpInside)
-        let continueButton = try XCTUnwrap(buttons(screen).first { $0.accessibilityIdentifier == "wallet.continue" })
-        XCTAssertTrue(continueButton.isEnabled)
-        let ordered = expectation(description: "Continue requests order for verified selection")
+        let ordered = expectation(description: "Only Buy starts checkout")
         api.onBegin = { ordered.fulfill() }
-        continueButton.sendActions(for: .touchUpInside)
+        let tile = try XCTUnwrap(buttons(screen).first { $0.accessibilityLabel == "Select 220 Coins" })
+        tile.sendActions(for: .touchUpInside)
+        await Task.yield()
+        let selected = try XCTUnwrap(buttons(screen).first { $0.accessibilityLabel == "Select 220 Coins" })
+        XCTAssertTrue(selected.isSelected)
+        selected.sendActions(for: .touchUpInside)
+        await Task.yield()
+        XCTAssertTrue(api.requestedProducts.isEmpty)
+        XCTAssertTrue(store.purchasedProducts.isEmpty)
+        let buy = try XCTUnwrap(buttons(screen).first { $0.accessibilityIdentifier == "wallet.continue" })
+        XCTAssertTrue(buy.configuration?.title?.contains("220 Coins") == true)
+        buy.sendActions(for: .touchUpInside)
+        buy.sendActions(for: .touchUpInside)
         await fulfillment(of: [ordered], timeout: 1)
         await Task.yield()
         XCTAssertEqual(api.requestedProducts, ["valid"])
         XCTAssertEqual(store.purchasedProducts, ["valid"])
+        let orderID = try XCTUnwrap(store.lastOrderID)
+        queue.deliver(.init(key: "cancel", transactionID: nil, orderID: orderID, state: .canceled))
+        await Task.yield()
+        let retry = try XCTUnwrap(buttons(screen).first { $0.accessibilityIdentifier == "wallet.continue" })
+        XCTAssertTrue(retry.isEnabled)
+        let reordered = expectation(description: "Cancel permits another purchase")
+        api.onBegin = { reordered.fulfill() }
+        retry.sendActions(for: .touchUpInside)
+        await fulfillment(of: [reordered], timeout: 1)
+        XCTAssertEqual(api.requestedProducts, ["valid", "valid"])
         screen.endCommunitySession()
     }
-    func testCatalogPricesRemainSelectableWhenAppleLookupReturnsEmpty() async throws {
+    func testMissingPricesOfferRetryWithoutCreatingAnOrder() async throws {
         let api = WalletSelectionAPI(), store = WalletSelectionStore()
         let screen = WalletViewController(service: api, payments: WalletPaymentEngine(queue: WalletQueueFake()), storeKit: store)
         screen.loadViewIfNeeded()
@@ -318,31 +338,39 @@ final class WalletPackageSelectionTests: XCTestCase {
         let continueButton = try XCTUnwrap(buttons(screen).first { $0.accessibilityIdentifier == "wallet.continue" })
         XCTAssertTrue(continueButton.isEnabled)
         let prices = descendants(screen.view).compactMap { ($0 as? UILabel)?.text }
-        XCTAssertTrue(prices.contains("US$0.99")); XCTAssertTrue(prices.contains("US$1.99"))
-        let selected = try XCTUnwrap(buttons(screen).first { $0.accessibilityLabel == "Select 100 Coins" })
-        XCTAssertTrue(selected.isEnabled); XCTAssertTrue(selected.isSelected)
+        XCTAssertFalse(prices.contains("US$0.99")); XCTAssertTrue(prices.contains("Retry price"))
+        let selected = try XCTUnwrap(buttons(screen).first { $0.accessibilityLabel == "Reload price for 100 Coins" })
+        XCTAssertTrue(selected.isEnabled); XCTAssertFalse(selected.isSelected)
         store.onLoad = nil
         continueButton.sendActions(for: .touchUpInside)
         for _ in 0..<8 { await Task.yield() }
-        XCTAssertEqual(store.requestedLookups.last, Set(["missing"]))
+        XCTAssertEqual(store.requestedLookups.last, Set(["missing", "valid"]))
         XCTAssertTrue(api.requestedProducts.isEmpty)
         XCTAssertTrue(store.purchasedProducts.isEmpty)
         screen.endCommunitySession()
     }
-    func testContinueReloadsOnlySelectedAppleProductBeforeServerOrder() async throws {
+    func testRetryRefreshesPricesAndRequiresFreshPurchaseTap() async throws {
         let api = WalletSelectionAPI(), store = WalletSelectionStore()
         let screen = WalletViewController(service: api, payments: WalletPaymentEngine(queue: WalletQueueFake()), storeKit: store)
         screen.loadViewIfNeeded()
         let loaded = expectation(description: "initial catalog lookup returned empty")
         store.onLoad = { loaded.fulfill() }; screen.refreshCommunityScreen()
         await fulfillment(of: [loaded], timeout: 1); await Task.yield(); store.onLoad = nil
-        try XCTUnwrap(buttons(screen).first { $0.accessibilityLabel == "Select 220 Coins" }).sendActions(for: .touchUpInside)
+        let refreshed = expectation(description: "Price reloaded")
         store.loaded = [WalletSelectionProduct(id: "valid", price: "2.09")]
-        let ordered = expectation(description: "selected product resolved before order")
+        store.onLoad = { refreshed.fulfill() }
+        try XCTUnwrap(buttons(screen).first { $0.accessibilityLabel == "Reload price for 220 Coins" }).sendActions(for: .touchUpInside)
+        await fulfillment(of: [refreshed], timeout: 1)
+        await Task.yield()
+        XCTAssertTrue(api.requestedProducts.isEmpty)
+        let ordered = expectation(description: "Tap after price is shown starts purchase")
         api.onBegin = { ordered.fulfill() }
+        try XCTUnwrap(buttons(screen).first { $0.accessibilityLabel == "Select 220 Coins" }).sendActions(for: .touchUpInside)
+        await Task.yield()
+        XCTAssertTrue(api.requestedProducts.isEmpty)
         try XCTUnwrap(buttons(screen).first { $0.accessibilityIdentifier == "wallet.continue" }).sendActions(for: .touchUpInside)
         await fulfillment(of: [ordered], timeout: 1); await Task.yield()
-        XCTAssertEqual(store.requestedLookups.last, Set(["valid"]))
+        XCTAssertEqual(store.requestedLookups.last, Set(["valid", "missing"]))
         XCTAssertEqual(api.requestedProducts, ["valid"]); XCTAssertEqual(store.purchasedProducts, ["valid"])
         XCTAssertTrue(descendants(screen.view).compactMap { ($0 as? UILabel)?.text }.contains { $0.contains("2.09") }, "Actual Apple price supersedes reference USD")
         screen.endCommunitySession()
@@ -370,7 +398,6 @@ final class WalletPackageSelectionTests: XCTestCase {
         let loaded = expectation(description: "initial verified price applied")
         store.onLoad = { loaded.fulfill() }; screen.refreshCommunityScreen()
         await fulfillment(of: [loaded], timeout: 1); await Task.yield()
-        try XCTUnwrap(buttons(screen).first { $0.accessibilityLabel == "Select 220 Coins" }).sendActions(for: .touchUpInside)
         let continueButton = try XCTUnwrap(buttons(screen).first { $0.accessibilityIdentifier == "wallet.continue" })
         XCTAssertTrue(continueButton.isEnabled)
         store.onLoad = nil; store.delayProducts = true
@@ -393,7 +420,7 @@ final class WalletPackageSelectionTests: XCTestCase {
         await fulfillment(of: [loaded], timeout: 1); await Task.yield()
         let continueButton = try XCTUnwrap(buttons(screen).first { $0.accessibilityIdentifier == "wallet.continue" })
         XCTAssertFalse(continueButton.isEnabled)
-        XCTAssertEqual(continueButton.title(for: .normal), "Purchases restricted")
+        XCTAssertEqual(continueButton.configuration?.title, "Purchases restricted")
         continueButton.sendActions(for: .touchUpInside)
         XCTAssertTrue(api.requestedProducts.isEmpty)
         XCTAssertTrue(store.purchasedProducts.isEmpty)
@@ -439,6 +466,7 @@ private final class WalletSelectionStore: WalletStorefront {
     var onLoadStarted: (() -> Void)?
     var delayProducts = false
     private var productsContinuation: CheckedContinuation<[SKProduct], Never>?
+    var lastOrderID: String?
     var purchasedProducts: [String] = []
     var requestedLookups: [Set<String>] = []
     func loadProducts(_ ids: Set<String>) async throws -> [SKProduct] {
@@ -449,6 +477,7 @@ private final class WalletSelectionStore: WalletStorefront {
     func resumeProducts() { productsContinuation?.resume(returning: loaded); productsContinuation = nil }
     func purchase(product: SKProduct, order: WalletOrder) throws {
         guard canMakePayments, loaded.contains(where: { $0 === product }), order.productID == product.productIdentifier else { throw AccountError.invalidResponse }
+        lastOrderID = order.orderID.uuidString
         purchasedProducts.append(product.productIdentifier)
     }
 }

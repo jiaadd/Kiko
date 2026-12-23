@@ -64,7 +64,7 @@ enum WalletStorefrontError: LocalizedError {
     var errorDescription: String? {
         switch self {
         case .paymentsRestricted: return "In-app purchases are restricted on this device. Review Screen Time settings and try again."
-        case .productNotLoaded: return "The App Store couldn't load this package. Tap Continue to try again."
+        case .productNotLoaded: return "The App Store couldn't load this package. Refresh packages and try again."
         }
     }
 }
@@ -118,7 +118,7 @@ final class WalletStoreKit: NSObject, WalletPaymentQueue, WalletStorefront, SKPa
     }
     func purchase(product: SKProduct, order: WalletOrder) throws {
         guard canMakePayments else { throw WalletStorefrontError.paymentsRestricted }
-        guard products[product.productIdentifier] === product, order.productID == product.productIdentifier else { throw WalletStorefrontError.productNotLoaded }
+        guard products[product.productIdentifier] === product, WalletStoreIdentifiers.appleID(for: order.productID) == product.productIdentifier else { throw WalletStorefrontError.productNotLoaded }
         let payment = SKMutablePayment(product: product)
         payment.quantity = 1; payment.applicationUsername = order.orderID.uuidString
         SKPaymentQueue.default().add(payment)
@@ -154,7 +154,7 @@ final class WalletStoreKit: NSObject, WalletPaymentQueue, WalletStorefront, SKPa
 }
 
 @MainActor
-final class WalletPaymentEngine {
+final class WalletPaymentEngine: NSObject {
     static let changed = Notification.Name("WalletPaymentEngine.changed")
     static let confirmed = Notification.Name("WalletPaymentEngine.confirmed")
     private let queue: any WalletPaymentQueue
@@ -174,8 +174,10 @@ final class WalletPaymentEngine {
     private(set) var statusRevision = 0
     private(set) var status = "" { didSet { statusRevision += 1 } }
     var pendingCount: Int { pending.count }
+    var verifyingPurchase: Bool { worker != nil }
     init(queue: any WalletPaymentQueue) {
         self.queue = queue
+        super.init()
         queue.onEvent = { [weak self] in self?.receive($0) }
     }
     func attach(userID: UUID?, service: (any WalletServing)?) {

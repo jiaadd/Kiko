@@ -86,7 +86,7 @@ end
 end
 app.build_configurations.each do |config|
   config.build_settings['CODE_SIGN_ENTITLEMENTS'] = 'Kiko/Resources/Kiko.entitlements'
-  config.build_settings['PRODUCT_BUNDLE_IDENTIFIER'] = 'com.kiko.travelcommunity'
+  config.build_settings['PRODUCT_BUNDLE_IDENTIFIER'] = config.name == 'Debug' ? 'im.seex.sao2' : 'com.kiko.travelcommunity'
   config.build_settings['INFOPLIST_FILE'] = 'Kiko/Resources/Info.plist'
   config.build_settings['GENERATE_INFOPLIST_FILE'] = 'NO'
 end

@@ -6,17 +6,18 @@ export function unavailable(code='commerce_unavailable'){throw Object.assign(new
 function fail(status,code,message){throw Object.assign(new Error(message),{status,code});}
 const keys=(v,allowed)=>v&&typeof v==='object'&&!Array.isArray(v)&&Object.keys(v).every(k=>allowed.includes(k));
 export function validateRequest(b){
- const fields={snapshot:[],begin_order:['request_id','product_id'],verify_transaction:['transaction_id'],history:['cursor','limit']};
+ const fields={snapshot:[],begin_order:['request_id','product_id'],verify_transaction:['transaction_id','signed_transaction'],history:['cursor','limit']};
  if(!b||!fields[b.action]||!keys(b,['action',...fields[b.action]])) invalid();
  if(b.action==='begin_order'&&(!UUID.test(b.request_id??'')||typeof b.product_id!=='string'||b.product_id.length<1||b.product_id.length>200)) invalid();
  if(b.action==='verify_transaction'&&(typeof b.transaction_id!=='string'||!DIGITS.test(b.transaction_id))) invalid();
+ if(b.signed_transaction!==undefined && (typeof b.signed_transaction!=='string'||b.signed_transaction.length>32768||!/^[A-Za-z0-9_-]+[.][A-Za-z0-9_-]+[.][A-Za-z0-9_-]+$/.test(b.signed_transaction))) invalid();
  if(b.action==='history'){
   if(b.limit!==undefined&&(!Number.isInteger(b.limit)||b.limit<1||b.limit>20)) invalid();
   if(b.cursor!==undefined&&(!keys(b.cursor,['timestamp','event_key'])||typeof b.cursor.timestamp!=='string'||!/^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(?:\.\d{1,6})?(?:Z|[+-]\d\d:\d\d)$/.test(b.cursor.timestamp)||!Number.isFinite(Date.parse(b.cursor.timestamp))||typeof b.cursor.event_key!=='string'||!b.cursor.event_key.length||b.cursor.event_key.length>200)) invalid();
  }
 }
-export function validateTransaction(tx,id,environment){
- if(!tx||typeof id!=='string'||!DIGITS.test(id)||tx.transactionId!==id||!UUID.test(tx.appAccountToken??'')||typeof tx.productId!=='string'||!tx.productId.length||tx.quantity!==1||tx.type!=='Consumable'||tx.bundleId!=='com.kiko.travelcommunity'||tx.environment!==environment||!Number.isSafeInteger(tx.signedDate)||tx.signedDate<=0|| (tx.revocationDate!==undefined&&(!Number.isSafeInteger(tx.revocationDate)||tx.revocationDate<=0))) unavailable('verification_pending');
+export function validateTransaction(tx,id,environment,bundle='com.kiko.travelcommunity'){
+ if(!tx||typeof id!=='string'||!DIGITS.test(id)||tx.transactionId!==id||!UUID.test(tx.appAccountToken??'')||typeof tx.productId!=='string'||!tx.productId.length||tx.quantity!==1||tx.type!=='Consumable'||tx.bundleId!==bundle||tx.environment!==environment||!Number.isSafeInteger(tx.signedDate)||tx.signedDate<=0|| (tx.revocationDate!==undefined&&(!Number.isSafeInteger(tx.revocationDate)||tx.revocationDate<=0))) unavailable('verification_pending');
 }
 function decode(s){return JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(s.replaceAll('-','+').replaceAll('_','/').padEnd(Math.ceil(s.length/4)*4,'=')),c=>c.charCodeAt(0))));}
 function validKey(v,kind){if(typeof v!=='string')return false;if(v.startsWith(kind==='public'?'sb_publishable_':'sb_secret_'))return v.length>20;try{return decode(v.split('.')[1]).role===(kind==='public'?'anon':'service_role');}catch{return false;}}
@@ -55,9 +56,13 @@ export function createHandler({env=name=>Deno.env.get(name),fetcher=fetch,apple,
    const rpc=(action,payload)=>call('/rest/v1/rpc/commerce_action',{p_user_id:user.id,p_session_id:claims.session_id,p_action:action,p_payload:payload});
    if(b.action==='verify_transaction'){
     // Live session gate happens before the potentially expensive Apple call too.
-    await rpc('snapshot',{});const tx=await service.transaction(b.transaction_id);result=await settle(user.id,claims.session_id,tx);
+    await rpc('snapshot',{});
+    const tx=b.signed_transaction
+     ? await service.signedTransaction(b.transaction_id,b.signed_transaction,user.id)
+     : await service.transaction(b.transaction_id);
+    result=await settle(user.id,claims.session_id,tx);
    }else{const {action,...payload}=b;result=await rpc(action,payload);if(action==='snapshot')result.verification_ready=service.ready;}
   }
   return new Response(JSON.stringify(result),{status:200,headers:HEADERS});
- }catch(e){return new Response(JSON.stringify({code:e.code??'commerce_unavailable',message:e.status?e.message:'Confirmation is pending. Please try again.'}),{status:e.status??503,headers:HEADERS});}};
+ }catch(e){console.warn("wallet_request_failed",e.code??"unknown");return new Response(JSON.stringify({code:e.code??'commerce_unavailable',message:e.status?e.message:'Confirmation is pending. Please try again.'}),{status:e.status??503,headers:HEADERS});}};
 }

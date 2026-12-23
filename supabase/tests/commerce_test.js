@@ -110,3 +110,22 @@ for(const failedStage of ['outer','nested']){
   assert.equal(outerCalls,failedStage==='outer'?2:1);assert.equal(nestedCalls,failedStage==='nested'?1:0);
  });
 }
+
+Deno.test('Signed device purchase requires verified bundle, sandbox account and exact test SKU',async()=>{
+ const bytes=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('kiko-sandbox:'+token));
+ const digest=Array.from(new Uint8Array(bytes),b=>b.toString(16).padStart(2,'0')).join('');
+ const env=k=>k==='KIKO_SANDBOX_ACCOUNT_SHA256'?digest:undefined;
+ const sample={...tx,environment:'Sandbox',bundleId:'im.seex.sao2',productId:'neiku_30'};
+ const check=(record,user=token)=>appleService(env,{makeVerifier:(environment,bundle)=>({
+  verifyAndDecodeTransaction:async()=>{
+   if(record.environment!==environment||record.bundleId!==bundle) throw Error('wrong verifier');
+   return record;
+  }
+ })}).signedTransaction('123','signed',user);
+ assert.equal((await check(sample)).productId,'ddpfjppcryvuodbh');
+ assert.equal((await check(tx)).productId,'sku');
+ await assert.rejects(check(sample,'other'));
+ for(const patch of [{environment:'Production'},{productId:'other'},{transactionId:'456'},{quantity:2},{bundleId:'com.kiko.app'}]){
+  await assert.rejects(check({...sample,...patch}));
+ }
+});
